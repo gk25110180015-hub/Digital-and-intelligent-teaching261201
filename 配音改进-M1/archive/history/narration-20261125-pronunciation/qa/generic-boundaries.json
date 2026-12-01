@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "cache_hits": 2,
+  "cases": [
+    {
+      "text": "化成两个定积分然后求解。",
+      "passed": true,
+      "unit": {
+        "text": "定积分",
+        "protected": true,
+        "start_sample": 49920,
+        "inner_pauses_samples": [],
+        "end_sample": 84600,
+        "pause_after_samples": 4800
+      },
+      "events": [
+        {
+          "text": "化成两个",
+          "start_s": 0.0,
+          "end_s": 2.08,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 0,
+          "duration": 20800000
+        },
+        {
+          "text": "定积分",
+          "start_s": 2.08,
+          "end_s": 3.525,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 20800000,
+          "duration": 14450000
+        },
+        {
+          "text": "然后求解。",
+          "start_s": 3.725,
+          "end_s": 6.275,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 37250000,
+          "duration": 25500000
+        }
+      ]
+    },
+    {
+      "text": "计算曲线积分然后作差。",
+      "passed": true,
+      "unit": {
+        "text": "曲线积分",
+        "protected": true,
+        "start_sample": 28800,
+        "inner_pauses_samples": [],
+        "end_sample": 66960,
+        "pause_after_samples": 4800
+      },
+      "events": [
+        {
+          "text": "计算",
+          "start_s": 0.0,
+          "end_s": 1.2,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 0,
+          "duration": 12000000
+        },
+        {
+          "text": "曲线",
+          "start_s": 1.2,
+          "end_s": 1.83,
+          "timing_source": "term_pcm_splice",
+          "raw_text": "取线。",
+          "phonemes": "qu3 xian4",
+          "bank_token": "curve",
+          "type": "WordBoundary",
+          "offset": 12000000,
+          "duration": 6300000
+        },
+        {
+          "text": "积分",
+          "start_s": 1.83,
+          "end_s": 2.79,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 18300000,
+          "duration": 9600000
+        },
+        {
+          "text": "然后",
+          "start_s": 2.99,
+          "end_s": 4.035,
+          "timing_source": "measured_pcm",
+          "type": "WordBoundary",
+          "offset": 29900000,
+          "duration": 10450000
+        },
+        {
+          "text": "作差",
+          "start_s": 4.035,
+          "end_s": 4.69,
+          "timing_source": "term_pcm_splice",
+          "raw_text": "做插。",
+          "phonemes": "zuo4 cha1",
+          "bank_token": "difference",
+          "type": "WordBoundary",
+          "offset": 40350000,
+          "duration": 6550000
+        }
+      ]
+    }
+  ]
+}

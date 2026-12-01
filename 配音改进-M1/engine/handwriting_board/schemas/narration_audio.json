@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "narration_audio",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "board_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "plan_audio_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provider_mode": {
+      "enum": [
+        "reference",
+        "auto",
+        "edge-preview",
+        "local-auto",
+        "azure"
+      ]
+    },
+    "sample_rate": {
+      "const": 24000
+    },
+    "channels": {
+      "const": 1
+    },
+    "sample_width_bytes": {
+      "const": 2
+    },
+    "capabilities": {
+      "type": "object",
+      "properties": {
+        "supports_ssml": {
+          "type": "boolean"
+        },
+        "supports_bookmarks": {
+          "type": "boolean"
+        },
+        "supports_word_boundaries": {
+          "type": "boolean"
+        },
+        "supports_phoneme": {
+          "type": "boolean"
+        },
+        "supports_mathml": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "supports_ssml",
+        "supports_bookmarks",
+        "supports_word_boundaries",
+        "supports_phoneme",
+        "supports_mathml"
+      ]
+    },
+    "cache_hits": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "utterances": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/track"
+      },
+      "minItems": 1
+    },
+    "term_library": {
+      "type": "object",
+      "required": [
+        "version",
+        "registry_sha256"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "registry_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "board_revision",
+    "plan_audio_hash",
+    "provider_mode",
+    "sample_rate",
+    "channels",
+    "sample_width_bytes",
+    "capabilities",
+    "cache_hits",
+    "utterances"
+  ],
+  "$defs": {
+    "event": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "WordBoundary"
+          ]
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_s": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "offset",
+        "duration",
+        "text",
+        "start_s",
+        "end_s"
+      ]
+    },
+    "track": {
+      "type": "object",
+      "properties": {
+        "utterance_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tts_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provider": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provider_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reading_profile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "enum": [
+            "reference_pcm",
+            "measured_term_splice",
+            "live_edge",
+            "local_tts",
+            "live_azure"
+          ]
+        },
+        "audio_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pcm_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sample_rate": {
+          "const": 24000
+        },
+        "sample_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "duration_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "peak_dbfs": {
+          "type": "number",
+          "maximum": 0
+        },
+        "clipped_samples": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cache_key": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          },
+          "minItems": 0
+        },
+        "events_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "cache_hit": {
+          "type": "boolean"
+        },
+        "alignment_granularity": {
+          "enum": [
+            "provider_word_or_phrase",
+            "measured_utterance"
+          ]
+        },
+        "audio_anchor_source": {
+          "enum": [
+            "provider_boundary",
+            "measured_splice_and_provider",
+            "measured_pcm"
+          ]
+        }
+      },
+      "required": [
+        "utterance_id",
+        "tts_text",
+        "rate",
+        "voice",
+        "provider",
+        "provider_version",
+        "language",
+        "reading_profile",
+        "source",
+        "audio_sha256",
+        "pcm_sha256",
+        "sample_rate",
+        "sample_count",
+        "duration_s",
+        "peak_dbfs",
+        "clipped_samples",
+        "audio_path",
+        "cache_key",
+        "events",
+        "events_sha256",
+        "cache_hit",
+        "alignment_granularity",
+        "audio_anchor_source"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "text": "苤。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4755410,
+      "text": "苤",
+      "start_s": 0.104333,
+      "end_s": 0.579874
+    }
+  ],
+  "rate": "-8%"
+}

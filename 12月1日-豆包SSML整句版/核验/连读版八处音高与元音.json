@@ -1,0 +1,383 @@
+{
+  "source": "4 native Latin-text CMU F AY1 complete sentences, 0.92 rate, explicit pronunciation guide in the request; all 4 actual PCM hashes were verified.",
+  "method": "Same Praat screened F0 and RMS as the IPA comparison, phi spans preceding word end to Chinese number start, number uses its own timestamp. 19-band three-phase LPC vowel envelopes compared to same-voice fight/five, feet/feed (these four controls used speed 1.0) and approved sci-fi. Timed word-only scores separately check window sensitivity; alignment cannot prove absence of an /l/ or listener acceptance. Additional rate-matched controls use fight/feet at speed 0.92 recorded in a different Mandarin sentence.",
+  "median_absolute_pitch_gap_st": 1.345,
+  "median_absolute_level_gap_db": 2.565,
+  "interword_AY_closer_count": 8,
+  "marked_AY_closer_count": 8,
+  "human_listening": "pending",
+  "rows": [
+    {
+      "cue": "p1_07",
+      "number": "一",
+      "pcm_sha256": "a3d5529344e2d4c803dc746eb78af46bb03f89c77d64cc6fe72b7f050ef21b11",
+      "provider_phi_samples": [
+        43800,
+        49560
+      ],
+      "interword_samples": [
+        33720,
+        49560
+      ],
+      "number_samples": [
+        49560,
+        57960
+      ],
+      "f0_phi_hz": 303.4,
+      "f0_number_hz": 318.9,
+      "delta_semitones": -0.86,
+      "delta_rms_db": 1.37,
+      "phi_praat_frames": 21,
+      "number_praat_frames": 64,
+      "f0_at_word_mark_hz": 303.4,
+      "interword_vowel": {
+        "voiced_frames": 22,
+        "ay_db": 5.897,
+        "iy_db": 13.357,
+        "accepted_db": 8.217,
+        "rate_092_distance_db": {
+          "fight": 5.935,
+          "feet": 13.117
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 22,
+        "ay_db": 5.897,
+        "iy_db": 13.357,
+        "accepted_db": 8.217,
+        "rate_092_distance_db": {
+          "fight": 5.935,
+          "feet": 13.117
+        }
+      }
+    },
+    {
+      "cue": "p1_07",
+      "number": "二",
+      "pcm_sha256": "a3d5529344e2d4c803dc746eb78af46bb03f89c77d64cc6fe72b7f050ef21b11",
+      "provider_phi_samples": [
+        154680,
+        159960
+      ],
+      "interword_samples": [
+        154680,
+        159960
+      ],
+      "number_samples": [
+        159960,
+        168120
+      ],
+      "f0_phi_hz": 269.24,
+      "f0_number_hz": 338.77,
+      "delta_semitones": -3.98,
+      "delta_rms_db": -1.84,
+      "phi_praat_frames": 22,
+      "number_praat_frames": 34,
+      "f0_at_word_mark_hz": 269.24,
+      "interword_vowel": {
+        "voiced_frames": 24,
+        "ay_db": 6.387,
+        "iy_db": 12.314,
+        "accepted_db": 8.757,
+        "rate_092_distance_db": {
+          "fight": 7.174,
+          "feet": 11.987
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 24,
+        "ay_db": 6.387,
+        "iy_db": 12.314,
+        "accepted_db": 8.757,
+        "rate_092_distance_db": {
+          "fight": 7.174,
+          "feet": 11.987
+        }
+      }
+    },
+    {
+      "cue": "p1_09",
+      "number": "一",
+      "pcm_sha256": "446f194da5cf5db7796263f31f1064eec9f9d74d9a5fa7528d62a545902677c9",
+      "provider_phi_samples": [
+        154681,
+        159721
+      ],
+      "interword_samples": [
+        154681,
+        167161
+      ],
+      "number_samples": [
+        167161,
+        175321
+      ],
+      "f0_phi_hz": 240.96,
+      "f0_number_hz": 262.75,
+      "delta_semitones": -1.5,
+      "delta_rms_db": 0.79,
+      "phi_praat_frames": 55,
+      "number_praat_frames": 51,
+      "f0_at_word_mark_hz": 239.74,
+      "interword_vowel": {
+        "voiced_frames": 58,
+        "ay_db": 4.431,
+        "iy_db": 9.391,
+        "accepted_db": 6.729,
+        "rate_092_distance_db": {
+          "fight": 5.647,
+          "feet": 10.344
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 12,
+        "ay_db": 6.014,
+        "iy_db": 12.302,
+        "accepted_db": 8.212,
+        "rate_092_distance_db": {
+          "fight": 6.776,
+          "feet": 11.516
+        }
+      }
+    },
+    {
+      "cue": "p1_09",
+      "number": "二",
+      "pcm_sha256": "446f194da5cf5db7796263f31f1064eec9f9d74d9a5fa7528d62a545902677c9",
+      "provider_phi_samples": [
+        264121,
+        268441
+      ],
+      "interword_samples": [
+        264121,
+        273241
+      ],
+      "number_samples": [
+        273241,
+        279481
+      ],
+      "f0_phi_hz": 256.77,
+      "f0_number_hz": 275.42,
+      "delta_semitones": -1.21,
+      "delta_rms_db": 1.21,
+      "phi_praat_frames": 32,
+      "number_praat_frames": 22,
+      "f0_at_word_mark_hz": 257.9,
+      "interword_vowel": {
+        "voiced_frames": 34,
+        "ay_db": 6.472,
+        "iy_db": 13.506,
+        "accepted_db": 8.634,
+        "rate_092_distance_db": {
+          "fight": 6.708,
+          "feet": 13.088
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 10,
+        "ay_db": 7.178,
+        "iy_db": 13.344,
+        "accepted_db": 9.302,
+        "rate_092_distance_db": {
+          "fight": 7.797,
+          "feet": 12.752
+        }
+      }
+    },
+    {
+      "cue": "p1_13",
+      "number": "一",
+      "pcm_sha256": "a2b742fffd5ce3dafe5e694f0ce9be2726c47c531a4a2c3a6db260c638e1c2c9",
+      "provider_phi_samples": [
+        67320,
+        71400
+      ],
+      "interword_samples": [
+        67320,
+        78360
+      ],
+      "number_samples": [
+        78360,
+        82920
+      ],
+      "f0_phi_hz": 240.56,
+      "f0_number_hz": 262.03,
+      "delta_semitones": -1.48,
+      "delta_rms_db": 3.45,
+      "phi_praat_frames": 41,
+      "number_praat_frames": 27,
+      "f0_at_word_mark_hz": 237.87,
+      "interword_vowel": {
+        "voiced_frames": 47,
+        "ay_db": 4.867,
+        "iy_db": 11.295,
+        "accepted_db": 7.708,
+        "rate_092_distance_db": {
+          "fight": 5.745,
+          "feet": 11.623
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 11,
+        "ay_db": 7.212,
+        "iy_db": 12.298,
+        "accepted_db": 8.989,
+        "rate_092_distance_db": {
+          "fight": 8.181,
+          "feet": 11.303
+        }
+      }
+    },
+    {
+      "cue": "p1_13",
+      "number": "二",
+      "pcm_sha256": "a2b742fffd5ce3dafe5e694f0ce9be2726c47c531a4a2c3a6db260c638e1c2c9",
+      "provider_phi_samples": [
+        147480,
+        152280
+      ],
+      "interword_samples": [
+        147480,
+        158040
+      ],
+      "number_samples": [
+        158040,
+        162840
+      ],
+      "f0_phi_hz": 239.65,
+      "f0_number_hz": 276.27,
+      "delta_semitones": -2.46,
+      "delta_rms_db": 5.81,
+      "phi_praat_frames": 32,
+      "number_praat_frames": 34,
+      "f0_at_word_mark_hz": 238.23,
+      "interword_vowel": {
+        "voiced_frames": 40,
+        "ay_db": 6.301,
+        "iy_db": 11.978,
+        "accepted_db": 8.709,
+        "rate_092_distance_db": {
+          "fight": 7.153,
+          "feet": 11.47
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 10,
+        "ay_db": 6.265,
+        "iy_db": 11.647,
+        "accepted_db": 8.396,
+        "rate_092_distance_db": {
+          "fight": 7.374,
+          "feet": 10.907
+        }
+      }
+    },
+    {
+      "cue": "p1_16",
+      "number": "一",
+      "pcm_sha256": "3d13251aa7e9dd88844c30686e85fd6e94fe7dbdaadd3025398f0420a7f27c2e",
+      "provider_phi_samples": [
+        209401,
+        214201
+      ],
+      "interword_samples": [
+        209401,
+        214201
+      ],
+      "number_samples": [
+        214201,
+        220441
+      ],
+      "f0_phi_hz": 241.64,
+      "f0_number_hz": 252.89,
+      "delta_semitones": -0.79,
+      "delta_rms_db": 6.81,
+      "phi_praat_frames": 14,
+      "number_praat_frames": 46,
+      "f0_at_word_mark_hz": 241.64,
+      "interword_vowel": {
+        "voiced_frames": 16,
+        "ay_db": 7.139,
+        "iy_db": 13.068,
+        "accepted_db": 8.844,
+        "rate_092_distance_db": {
+          "fight": 7.532,
+          "feet": 12.535
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 16,
+        "ay_db": 7.139,
+        "iy_db": 13.068,
+        "accepted_db": 8.844,
+        "rate_092_distance_db": {
+          "fight": 7.532,
+          "feet": 12.535
+        }
+      }
+    },
+    {
+      "cue": "p1_16",
+      "number": "二",
+      "pcm_sha256": "3d13251aa7e9dd88844c30686e85fd6e94fe7dbdaadd3025398f0420a7f27c2e",
+      "provider_phi_samples": [
+        274921,
+        279481
+      ],
+      "interword_samples": [
+        274921,
+        279481
+      ],
+      "number_samples": [
+        279481,
+        285481
+      ],
+      "f0_phi_hz": 275.43,
+      "f0_number_hz": 290.58,
+      "delta_semitones": -0.93,
+      "delta_rms_db": 3.29,
+      "phi_praat_frames": 15,
+      "number_praat_frames": 36,
+      "f0_at_word_mark_hz": 275.43,
+      "interword_vowel": {
+        "voiced_frames": 16,
+        "ay_db": 6.571,
+        "iy_db": 12.019,
+        "accepted_db": 8.61,
+        "rate_092_distance_db": {
+          "fight": 7.339,
+          "feet": 11.39
+        }
+      },
+      "marked_vowel": {
+        "voiced_frames": 16,
+        "ay_db": 6.571,
+        "iy_db": 12.019,
+        "accepted_db": 8.61,
+        "rate_092_distance_db": {
+          "fight": 7.339,
+          "feet": 11.39
+        }
+      }
+    }
+  ],
+  "speed_092_controls": {
+    "fight": {
+      "word_samples": [
+        20760,
+        29880
+      ],
+      "file_pcm_sha256": "1f4b646d896ca790dc0bcefd261ebda8035d97b326f6055a896bce4fe1f12acd",
+      "voiced_frames": 47
+    },
+    "feet": {
+      "word_samples": [
+        22680,
+        32760
+      ],
+      "file_pcm_sha256": "512c7b0cb80a91b3e04659822e3d265ad8672970592d1fa78649d256a718f505",
+      "voiced_frames": 54
+    }
+  },
+  "interword_vowel_rate_092_AY_closer": 8,
+  "marked_vowel_rate_092_AY_closer": 8
+}

@@ -1,0 +1,128 @@
+{
+  "published": [
+    {
+      "film": "page_01.mp4",
+      "retained_board_clock": false,
+      "retained_video_stream": false,
+      "identical_lossless_soundtrack": false
+    },
+    {
+      "film": "page_03.mp4",
+      "retained_board_clock": true,
+      "retained_video_stream": true,
+      "identical_lossless_soundtrack": true
+    }
+  ],
+  "review": {
+    "film": "豆包-公式篇-SSML整句版.mp4",
+    "file_sha256": "d672ffb51b7f649acd01995855240c02c64a3aa5bc137656ff2964c0fb3313ed",
+    "sample_rate": 24000,
+    "first_sentence_seconds": [
+      37.01025,
+      46.815875
+    ],
+    "windows": [
+      {
+        "cue": "p1_07",
+        "symbol": "φ一",
+        "film_sample_range": [
+          936606,
+          943086
+        ],
+        "at_seconds": 39.0252,
+        "correlation_decoded_to_master": 0.99997,
+        "utterance": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。"
+      },
+      {
+        "cue": "p1_07",
+        "symbol": "φ二",
+        "film_sample_range": [
+          1065006,
+          1071246
+        ],
+        "at_seconds": 44.3753,
+        "correlation_decoded_to_master": 0.99997,
+        "utterance": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。"
+      },
+      {
+        "cue": "p1_09",
+        "symbol": "φ一",
+        "film_sample_range": [
+          1423505,
+          1427585
+        ],
+        "at_seconds": 59.3127,
+        "correlation_decoded_to_master": 0.99996,
+        "utterance": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。"
+      },
+      {
+        "cue": "p1_09",
+        "symbol": "φ二",
+        "film_sample_range": [
+          1539425,
+          1542545
+        ],
+        "at_seconds": 64.1427,
+        "correlation_decoded_to_master": 0.99998,
+        "utterance": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。"
+      },
+      {
+        "cue": "p1_13",
+        "symbol": "φ一",
+        "film_sample_range": [
+          2219239,
+          2223799
+        ],
+        "at_seconds": 92.4683,
+        "correlation_decoded_to_master": 0.99997,
+        "utterance": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。"
+      },
+      {
+        "cue": "p1_13",
+        "symbol": "φ二",
+        "film_sample_range": [
+          2291479,
+          2295559
+        ],
+        "at_seconds": 95.4783,
+        "correlation_decoded_to_master": 0.99998,
+        "utterance": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。"
+      },
+      {
+        "cue": "p1_16",
+        "symbol": "φ一",
+        "film_sample_range": [
+          3117892,
+          3122452
+        ],
+        "at_seconds": 129.9122,
+        "correlation_decoded_to_master": 0.99995,
+        "utterance": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。"
+      },
+      {
+        "cue": "p1_16",
+        "symbol": "φ二",
+        "film_sample_range": [
+          3186052,
+          3190612
+        ],
+        "at_seconds": 132.7522,
+        "correlation_decoded_to_master": 0.99997,
+        "utterance": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。"
+      }
+    ],
+    "listener_verdict": "pending",
+    "server_filename": "豆包-公式篇-φ校音.mp4"
+  },
+  "previous_comparison": {
+    "cue": "p1_07",
+    "order": [
+      "previous_film",
+      "new_film"
+    ],
+    "previous_samples": 240200,
+    "current_samples": 235335,
+    "previous_film_sha256": "83cb4aad1d273ba7a5c6673208111a4640d612fdb2758d10bd5e3dace5961777",
+    "gap_s": 1
+  }
+}

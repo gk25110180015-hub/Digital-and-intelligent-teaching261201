@@ -1,0 +1,15 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "text": "fie.",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4483750,
+      "text": "fie",
+      "start_s": 0.104333,
+      "end_s": 0.552708
+    }
+  ],
+  "rate": "-8%"
+}

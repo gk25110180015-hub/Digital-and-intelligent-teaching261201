@@ -1,0 +1,921 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "这一行的关键，是把积分区域说清楚。要用不等式把它准确地表示出来，这样才能定出积分限。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "d07da1dd7afb99b8c4d5f4f225b942546b708e06540772de38fb4224872b11ef",
+    "pcm_sha256": "ee1aecd6c50ee8f4390e716c178fa5ee2044b5bc3f39f1920915620749115056",
+    "sample_rate": 24000,
+    "sample_count": 209015,
+    "duration_s": 8.708958333333333,
+    "peak_dbfs": -3.1931,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "这",
+        "start_ms": 0,
+        "end_ms": 235,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 235,
+        "end_ms": 315,
+        "source": "provider"
+      },
+      {
+        "text": "行",
+        "start_ms": 315,
+        "end_ms": 555,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 555,
+        "end_ms": 655,
+        "source": "provider"
+      },
+      {
+        "text": "关",
+        "start_ms": 655,
+        "end_ms": 955,
+        "source": "provider"
+      },
+      {
+        "text": "键，",
+        "start_ms": 955,
+        "end_ms": 1275,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 1445,
+        "end_ms": 1645,
+        "source": "provider"
+      },
+      {
+        "text": "把",
+        "start_ms": 1645,
+        "end_ms": 1795,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 1795,
+        "end_ms": 2005,
+        "source": "provider"
+      },
+      {
+        "text": "分",
+        "start_ms": 2005,
+        "end_ms": 2195,
+        "source": "provider"
+      },
+      {
+        "text": "区",
+        "start_ms": 2195,
+        "end_ms": 2445,
+        "source": "provider"
+      },
+      {
+        "text": "域",
+        "start_ms": 2445,
+        "end_ms": 2485,
+        "source": "provider"
+      },
+      {
+        "text": "说",
+        "start_ms": 2485,
+        "end_ms": 2725,
+        "source": "provider"
+      },
+      {
+        "text": "清",
+        "start_ms": 2725,
+        "end_ms": 3065,
+        "source": "provider"
+      },
+      {
+        "text": "楚。",
+        "start_ms": 3065,
+        "end_ms": 3355,
+        "source": "provider"
+      },
+      {
+        "text": "要",
+        "start_ms": 3825,
+        "end_ms": 3965,
+        "source": "provider"
+      },
+      {
+        "text": "用",
+        "start_ms": 3965,
+        "end_ms": 4105,
+        "source": "provider"
+      },
+      {
+        "text": "不",
+        "start_ms": 4105,
+        "end_ms": 4245,
+        "source": "provider"
+      },
+      {
+        "text": "等",
+        "start_ms": 4245,
+        "end_ms": 4435,
+        "source": "provider"
+      },
+      {
+        "text": "式",
+        "start_ms": 4435,
+        "end_ms": 4825,
+        "source": "provider"
+      },
+      {
+        "text": "把",
+        "start_ms": 4855,
+        "end_ms": 4965,
+        "source": "provider"
+      },
+      {
+        "text": "它",
+        "start_ms": 4965,
+        "end_ms": 5105,
+        "source": "provider"
+      },
+      {
+        "text": "准",
+        "start_ms": 5105,
+        "end_ms": 5365,
+        "source": "provider"
+      },
+      {
+        "text": "确",
+        "start_ms": 5365,
+        "end_ms": 5565,
+        "source": "provider"
+      },
+      {
+        "text": "地",
+        "start_ms": 5565,
+        "end_ms": 5675,
+        "source": "provider"
+      },
+      {
+        "text": "表",
+        "start_ms": 5675,
+        "end_ms": 5855,
+        "source": "provider"
+      },
+      {
+        "text": "示",
+        "start_ms": 5855,
+        "end_ms": 6045,
+        "source": "provider"
+      },
+      {
+        "text": "出",
+        "start_ms": 6045,
+        "end_ms": 6225,
+        "source": "provider"
+      },
+      {
+        "text": "来，",
+        "start_ms": 6225,
+        "end_ms": 6475,
+        "source": "provider"
+      },
+      {
+        "text": "这",
+        "start_ms": 6865,
+        "end_ms": 7035,
+        "source": "provider"
+      },
+      {
+        "text": "样",
+        "start_ms": 7035,
+        "end_ms": 7195,
+        "source": "provider"
+      },
+      {
+        "text": "才",
+        "start_ms": 7195,
+        "end_ms": 7375,
+        "source": "provider"
+      },
+      {
+        "text": "能",
+        "start_ms": 7375,
+        "end_ms": 7515,
+        "source": "provider"
+      },
+      {
+        "text": "定",
+        "start_ms": 7515,
+        "end_ms": 7695,
+        "source": "provider"
+      },
+      {
+        "text": "出",
+        "start_ms": 7695,
+        "end_ms": 7865,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 7865,
+        "end_ms": 8045,
+        "source": "provider"
+      },
+      {
+        "text": "分",
+        "start_ms": 8045,
+        "end_ms": 8215,
+        "source": "provider"
+      },
+      {
+        "text": "限。",
+        "start_ms": 8215,
+        "end_ms": 8565,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "ee1aecd6c50ee8f4390e716c178fa5ee2044b5bc3f39f1920915620749115056",
+  "events": [
+    {
+      "text": "这",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.0,
+      "end_s": 0.235
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.235,
+      "end_s": 0.315
+    },
+    {
+      "text": "行",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.315,
+      "end_s": 0.555
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.555,
+      "end_s": 0.655
+    },
+    {
+      "text": "关",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.655,
+      "end_s": 0.955
+    },
+    {
+      "text": "键",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 0.955,
+      "end_s": 1.275
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.445,
+      "end_s": 1.645
+    },
+    {
+      "text": "把",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.645,
+      "end_s": 1.795
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.795,
+      "end_s": 2.005
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.005,
+      "end_s": 2.195
+    },
+    {
+      "text": "区",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.195,
+      "end_s": 2.445
+    },
+    {
+      "text": "域",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.445,
+      "end_s": 2.485
+    },
+    {
+      "text": "说",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.485,
+      "end_s": 2.725
+    },
+    {
+      "text": "清",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 2.725,
+      "end_s": 3.065
+    },
+    {
+      "text": "楚",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.065,
+      "end_s": 3.355
+    },
+    {
+      "text": "要",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.825,
+      "end_s": 3.965
+    },
+    {
+      "text": "用",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.965,
+      "end_s": 4.105
+    },
+    {
+      "text": "不",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.105,
+      "end_s": 4.245
+    },
+    {
+      "text": "等",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.245,
+      "end_s": 4.435
+    },
+    {
+      "text": "式",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.435,
+      "end_s": 4.825
+    },
+    {
+      "text": "把",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 4.855,
+      "end_s": 4.965
+    },
+    {
+      "text": "它",
+      "spoken_span": [
+        23,
+        24
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 4.965,
+      "end_s": 5.105
+    },
+    {
+      "text": "准",
+      "spoken_span": [
+        24,
+        25
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 5.105,
+      "end_s": 5.365
+    },
+    {
+      "text": "确",
+      "spoken_span": [
+        25,
+        26
+      ],
+      "provider_event_span": [
+        23,
+        24
+      ],
+      "provider_normalized_span": [
+        23,
+        24
+      ],
+      "start_s": 5.365,
+      "end_s": 5.565
+    },
+    {
+      "text": "地",
+      "spoken_span": [
+        26,
+        27
+      ],
+      "provider_event_span": [
+        24,
+        25
+      ],
+      "provider_normalized_span": [
+        24,
+        25
+      ],
+      "start_s": 5.565,
+      "end_s": 5.675
+    },
+    {
+      "text": "表",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        25,
+        26
+      ],
+      "provider_normalized_span": [
+        25,
+        26
+      ],
+      "start_s": 5.675,
+      "end_s": 5.855
+    },
+    {
+      "text": "示",
+      "spoken_span": [
+        28,
+        29
+      ],
+      "provider_event_span": [
+        26,
+        27
+      ],
+      "provider_normalized_span": [
+        26,
+        27
+      ],
+      "start_s": 5.855,
+      "end_s": 6.045
+    },
+    {
+      "text": "出",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        27,
+        28
+      ],
+      "provider_normalized_span": [
+        27,
+        28
+      ],
+      "start_s": 6.045,
+      "end_s": 6.225
+    },
+    {
+      "text": "来",
+      "spoken_span": [
+        30,
+        31
+      ],
+      "provider_event_span": [
+        28,
+        29
+      ],
+      "provider_normalized_span": [
+        28,
+        29
+      ],
+      "start_s": 6.225,
+      "end_s": 6.475
+    },
+    {
+      "text": "这",
+      "spoken_span": [
+        32,
+        33
+      ],
+      "provider_event_span": [
+        29,
+        30
+      ],
+      "provider_normalized_span": [
+        29,
+        30
+      ],
+      "start_s": 6.865,
+      "end_s": 7.035
+    },
+    {
+      "text": "样",
+      "spoken_span": [
+        33,
+        34
+      ],
+      "provider_event_span": [
+        30,
+        31
+      ],
+      "provider_normalized_span": [
+        30,
+        31
+      ],
+      "start_s": 7.035,
+      "end_s": 7.195
+    },
+    {
+      "text": "才",
+      "spoken_span": [
+        34,
+        35
+      ],
+      "provider_event_span": [
+        31,
+        32
+      ],
+      "provider_normalized_span": [
+        31,
+        32
+      ],
+      "start_s": 7.195,
+      "end_s": 7.375
+    },
+    {
+      "text": "能",
+      "spoken_span": [
+        35,
+        36
+      ],
+      "provider_event_span": [
+        32,
+        33
+      ],
+      "provider_normalized_span": [
+        32,
+        33
+      ],
+      "start_s": 7.375,
+      "end_s": 7.515
+    },
+    {
+      "text": "定",
+      "spoken_span": [
+        36,
+        37
+      ],
+      "provider_event_span": [
+        33,
+        34
+      ],
+      "provider_normalized_span": [
+        33,
+        34
+      ],
+      "start_s": 7.515,
+      "end_s": 7.695
+    },
+    {
+      "text": "出",
+      "spoken_span": [
+        37,
+        38
+      ],
+      "provider_event_span": [
+        34,
+        35
+      ],
+      "provider_normalized_span": [
+        34,
+        35
+      ],
+      "start_s": 7.695,
+      "end_s": 7.865
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        38,
+        39
+      ],
+      "provider_event_span": [
+        35,
+        36
+      ],
+      "provider_normalized_span": [
+        35,
+        36
+      ],
+      "start_s": 7.865,
+      "end_s": 8.045
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        39,
+        40
+      ],
+      "provider_event_span": [
+        36,
+        37
+      ],
+      "provider_normalized_span": [
+        36,
+        37
+      ],
+      "start_s": 8.045,
+      "end_s": 8.215
+    },
+    {
+      "text": "限",
+      "spoken_span": [
+        40,
+        41
+      ],
+      "provider_event_span": [
+        37,
+        38
+      ],
+      "provider_normalized_span": [
+        37,
+        38
+      ],
+      "start_s": 8.215,
+      "end_s": 8.565
+    }
+  ],
+  "events_sha256": "ae1a4bee9882fec00e5735bb93e2b672fc3b95b5d7f70394ae549ca77768acc6",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "894da2e30a168d68f06b1f0734bc2db516af928526649c47e88497c918e96a0b"
+}

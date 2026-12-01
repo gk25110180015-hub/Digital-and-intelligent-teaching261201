@@ -1,0 +1,96 @@
+{
+  "groups": [
+    {
+      "title": "数学口读四式",
+      "filename": "03_数学口读四式.mp4",
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "editable_ir": "ir/01.json",
+      "source": "input/001/数学口读四式.md",
+      "rows": [
+        {
+          "id": "e001",
+          "content": "f(x)",
+          "source_tex": "f(x)",
+          "semantic_role": "formula",
+          "reading_order": 1,
+          "bbox": [
+            240,
+            80,
+            1680,
+            260
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.8,
+          "pause_after": 0.38,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e002",
+          "content": "f'(x)",
+          "source_tex": "f'(x)",
+          "semantic_role": "formula",
+          "reading_order": 2,
+          "bbox": [
+            240,
+            300,
+            1680,
+            480
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.8,
+          "pause_after": 0.38,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e003",
+          "content": "\\frac{52}{15}",
+          "source_tex": "\\frac{52}{15}",
+          "semantic_role": "formula",
+          "reading_order": 3,
+          "bbox": [
+            240,
+            520,
+            1680,
+            700
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.8,
+          "pause_after": 0.38,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e004",
+          "content": "\\sqrt{x+1}",
+          "source_tex": "\\sqrt{x+1}",
+          "semantic_role": "formula",
+          "reading_order": 4,
+          "bbox": [
+            240,
+            740,
+            1680,
+            920
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.8,
+          "pause_after": 0.38,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        }
+      ]
+    }
+  ]
+}

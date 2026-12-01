@@ -1,0 +1,147 @@
+{
+  "model": "doubao-seed-tts-3.0",
+  "checks": [
+    {
+      "cue": "p1_01",
+      "term": "累次积分",
+      "rule": {
+        "start": 4,
+        "end": 8,
+        "text": "累次积分",
+        "kind": "pinyin",
+        "value": "lei3 ci4 ji1 fen1"
+      }
+    },
+    {
+      "cue": "p1_02",
+      "term": "累次积分",
+      "rule": {
+        "start": 0,
+        "end": 4,
+        "text": "累次积分",
+        "kind": "pinyin",
+        "value": "lei3 ci4 ji1 fen1"
+      }
+    },
+    {
+      "cue": "p1_07",
+      "term": "phi",
+      "rule": {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_07",
+      "term": "phi",
+      "rule": {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_09",
+      "term": "phi",
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_09",
+      "term": "phi",
+      "rule": {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_13",
+      "term": "phi",
+      "rule": {
+        "start": 13,
+        "end": 16,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_13",
+      "term": "phi",
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_16",
+      "term": "phi",
+      "rule": {
+        "start": 44,
+        "end": 47,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    },
+    {
+      "cue": "p1_16",
+      "term": "phi",
+      "rule": {
+        "start": 61,
+        "end": 64,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      }
+    }
+  ],
+  "media": [
+    {
+      "duration_s": 144.68,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "sha256": "085d3bf3121c440324005c64021a2397fb60fd8648d22d5a0e5dcce9b333fca2"
+    },
+    {
+      "duration_s": 134.38,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "sha256": "0b981fe8a5438d3938291c36ba1ddb4bb357218fbeff2f59307ffc0f40b2a78e"
+    }
+  ],
+  "observation_clip": {
+    "file": "豆包-方括号讲写同步复核.mp4",
+    "start_in_film": "1:41.46",
+    "observation_in_film": "1:45.46",
+    "observation_text": "现在对照这对方括号，先把 x 看成常数，算完里面的积分，再算外面这一层。"
+  },
+  "listening_extracts": [
+    {
+      "at": "0:00.48",
+      "spoken_text": "我们来看累次积分。"
+    },
+    {
+      "at": "0:37.01",
+      "spoken_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。"
+    }
+  ]
+}

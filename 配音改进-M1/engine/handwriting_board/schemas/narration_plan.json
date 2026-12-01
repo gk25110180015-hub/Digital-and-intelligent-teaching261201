@@ -1,0 +1,268 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "narration_plan",
+  "type": "object",
+  "properties": {
+    "default_provider": {
+      "enum": ["doubao", "qwen", "reference", "auto", "local-auto", "edge-preview", "azure"]
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "board_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "mode": {
+      "const": "read_only"
+    },
+    "reading_profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "utterances": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/utterance"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "board_revision",
+    "mode",
+    "reading_profile",
+    "utterances"
+  ],
+  "$defs": {
+    "utterance": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_text": {
+          "type": "string"
+        },
+        "source_latex": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ir_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "semantic_node_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "spoken_text": {
+          "type": "string"
+        },
+        "tts_text": {
+          "type": "string"
+        },
+        "subtitle_text": {
+          "type": "string"
+        },
+        "pause_after_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/binding"
+          },
+          "minItems": 0
+        },
+        "rule_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "needs_reading_review": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "page_id",
+        "source_file",
+        "source_text",
+        "source_latex",
+        "ir_sources",
+        "semantic_node_ids",
+        "spoken_text",
+        "tts_text",
+        "subtitle_text",
+        "pause_after_ms",
+        "bindings",
+        "rule_version"
+      ],
+      "if": {
+        "not": {
+          "required": [
+            "needs_reading_review"
+          ]
+        }
+      },
+      "then": {
+        "properties": {
+          "spoken_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tts_text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "binding": {
+      "type": "object",
+      "properties": {
+        "element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "object_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "stroke_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "semantic": {
+          "type": "string"
+        },
+        "policy": {
+          "enum": [
+            "semantic_group",
+            "semantic_paraphrase",
+            "silent_attached",
+            "word_anchor",
+            "compound_phrase"
+          ]
+        },
+        "attach_to": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spoken_span": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "anchor_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "semantic_utterance_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "element_id",
+        "object_ids",
+        "stroke_ids",
+        "semantic",
+        "policy"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "policy": {
+                "const": "silent_attached"
+              }
+            },
+            "required": [
+              "policy"
+            ]
+          },
+          "then": {
+            "required": [
+              "attach_to"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "policy": {
+                "const": "word_anchor"
+              }
+            },
+            "required": [
+              "policy"
+            ]
+          },
+          "then": {
+            "required": [
+              "anchor_text",
+              "spoken_span"
+            ]
+          }
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content": {
+          "type": "string"
+        },
+        "source_latex": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "element_id",
+        "content",
+        "source_latex"
+      ]
+    }
+  }
+}

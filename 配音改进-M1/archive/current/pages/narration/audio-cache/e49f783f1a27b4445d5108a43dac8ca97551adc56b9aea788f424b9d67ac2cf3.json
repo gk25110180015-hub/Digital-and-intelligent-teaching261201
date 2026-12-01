@@ -1,0 +1,141 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "而积分次序的选择，会直接影响计算过程的简洁与复杂。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "46ac9df7aadda5d868c76a8419af9de932b2552f6abcd5c914e55865b77d462c",
+    "source_event_hash": "714e0cc826c74fbe6701fc3f6389611b66f1a86c0e9ed2df150b58e732ba5841"
+  },
+  "cache_key": "e49f783f1a27b4445d5108a43dac8ca97551adc56b9aea788f424b9d67ac2cf3",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2309580,
+      "text": "而",
+      "start_s": 0.104333,
+      "end_s": 0.335291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3625000,
+      "duration": 4076250,
+      "text": "积分",
+      "start_s": 0.3625,
+      "end_s": 0.770125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7837080,
+      "duration": 3940000,
+      "text": "次序",
+      "start_s": 0.783708,
+      "end_s": 1.177708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11777080,
+      "duration": 815410,
+      "text": "的",
+      "start_s": 1.177708,
+      "end_s": 1.259249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12728330,
+      "duration": 6114160,
+      "text": "选择",
+      "start_s": 1.272833,
+      "end_s": 1.884249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21695830,
+      "duration": 1766250,
+      "text": "会",
+      "start_s": 2.169583,
+      "end_s": 2.346208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23462080,
+      "duration": 3804160,
+      "text": "直接",
+      "start_s": 2.346208,
+      "end_s": 2.726624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27402080,
+      "duration": 4891250,
+      "text": "影响",
+      "start_s": 2.740208,
+      "end_s": 3.229333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32565410,
+      "duration": 3396660,
+      "text": "计算",
+      "start_s": 3.256541,
+      "end_s": 3.596207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36097910,
+      "duration": 3532500,
+      "text": "过程",
+      "start_s": 3.609791,
+      "end_s": 3.963041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39630410,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 3.963041,
+      "end_s": 4.058166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40853330,
+      "duration": 5298750,
+      "text": "简洁",
+      "start_s": 4.085333,
+      "end_s": 4.615208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46423750,
+      "duration": 1358750,
+      "text": "与",
+      "start_s": 4.642375,
+      "end_s": 4.77825
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47918330,
+      "duration": 6114160,
+      "text": "复杂",
+      "start_s": 4.791833,
+      "end_s": 5.403249
+    }
+  ],
+  "events_sha256": "714e0cc826c74fbe6701fc3f6389611b66f1a86c0e9ed2df150b58e732ba5841",
+  "metrics": {
+    "audio_sha256": "12d963832c1c8255a21c8de0469d6b61cb12e1c011574eb5bbabc39d16b63a5a",
+    "pcm_sha256": "46ac9df7aadda5d868c76a8419af9de932b2552f6abcd5c914e55865b77d462c",
+    "sample_rate": 24000,
+    "sample_count": 145152,
+    "duration_s": 6.048,
+    "peak_dbfs": -5.9751,
+    "clipped_samples": 0
+  }
+}

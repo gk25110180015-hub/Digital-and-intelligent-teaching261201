@@ -1,0 +1,346 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "这个等式还有一种常用的简写。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "bf8b07e723aeb86cf5d6a83a97a7323f5b6aa4b01ddd36f151e949c7ca527199",
+    "pcm_sha256": "f1e7882bc1eaf22b01c75ea351d9e742ea3ddf0e066efeb6b18b69b8fee4d710",
+    "sample_rate": 24000,
+    "sample_count": 67907,
+    "duration_s": 2.829458333333333,
+    "peak_dbfs": -3.2932,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "这",
+        "start_ms": 55,
+        "end_ms": 255,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 255,
+        "end_ms": 335,
+        "source": "provider"
+      },
+      {
+        "text": "等",
+        "start_ms": 335,
+        "end_ms": 535,
+        "source": "provider"
+      },
+      {
+        "text": "式",
+        "start_ms": 535,
+        "end_ms": 815,
+        "source": "provider"
+      },
+      {
+        "text": "还",
+        "start_ms": 815,
+        "end_ms": 1065,
+        "source": "provider"
+      },
+      {
+        "text": "有",
+        "start_ms": 1065,
+        "end_ms": 1165,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 1165,
+        "end_ms": 1265,
+        "source": "provider"
+      },
+      {
+        "text": "种",
+        "start_ms": 1265,
+        "end_ms": 1445,
+        "source": "provider"
+      },
+      {
+        "text": "常",
+        "start_ms": 1445,
+        "end_ms": 1745,
+        "source": "provider"
+      },
+      {
+        "text": "用",
+        "start_ms": 1745,
+        "end_ms": 1895,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 1895,
+        "end_ms": 2015,
+        "source": "provider"
+      },
+      {
+        "text": "简",
+        "start_ms": 2015,
+        "end_ms": 2275,
+        "source": "provider"
+      },
+      {
+        "text": "写。",
+        "start_ms": 2275,
+        "end_ms": 2565,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "f1e7882bc1eaf22b01c75ea351d9e742ea3ddf0e066efeb6b18b69b8fee4d710",
+  "events": [
+    {
+      "text": "这",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.055,
+      "end_s": 0.255
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.255,
+      "end_s": 0.335
+    },
+    {
+      "text": "等",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.335,
+      "end_s": 0.535
+    },
+    {
+      "text": "式",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.535,
+      "end_s": 0.815
+    },
+    {
+      "text": "还",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.815,
+      "end_s": 1.065
+    },
+    {
+      "text": "有",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.065,
+      "end_s": 1.165
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.165,
+      "end_s": 1.265
+    },
+    {
+      "text": "种",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.265,
+      "end_s": 1.445
+    },
+    {
+      "text": "常",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.445,
+      "end_s": 1.745
+    },
+    {
+      "text": "用",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 1.745,
+      "end_s": 1.895
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 1.895,
+      "end_s": 2.015
+    },
+    {
+      "text": "简",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.015,
+      "end_s": 2.275
+    },
+    {
+      "text": "写",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.275,
+      "end_s": 2.565
+    }
+  ],
+  "events_sha256": "96fc5d8ed5c5c7ef228afe14478f76bbc21bd8891208f53f67176de376396934",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "b457c7add861d66ca2f1be99d7022731d4e1cc600ba8d5646eac0e145f311e4b"
+}

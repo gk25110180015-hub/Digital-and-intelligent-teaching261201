@@ -1,0 +1,23 @@
+{
+  "text": "做插。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2717500,
+      "text": "做",
+      "start_s": 0.104333,
+      "end_s": 0.376083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3760830,
+      "duration": 3940410,
+      "text": "插",
+      "start_s": 0.376083,
+      "end_s": 0.770124
+    }
+  ],
+  "rate": "-8%"
+}

@@ -1,0 +1,1 @@
+Counter({'double-integral': 8, 'phi': 8, 'psi': 4, 'curve': 3, 'difference': 1, 'prime': 1}) [{'utterance_id': 'p1_02', 'length_ms': 200.0, 'interior_rms_dbfs': np.float64(-102.84)}] min_corr 0.999923

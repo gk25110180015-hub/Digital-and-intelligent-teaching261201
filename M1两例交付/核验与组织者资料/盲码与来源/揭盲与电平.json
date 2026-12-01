@@ -1,0 +1,85 @@
+{
+  "status": "awaiting_human_listeners",
+  "layout_seed": "bfd1bfe138a1718598a777bc3aed11b4",
+  "code_to_arm": {
+    "formula": {
+      "A": "doubao",
+      "B": "qwen",
+      "C": "archive"
+    },
+    "example": {
+      "A": "qwen",
+      "B": "doubao",
+      "C": "archive"
+    }
+  },
+  "audio": {
+    "formula": {
+      "A": {
+        "file": "公式篇-A.wav",
+        "samples": 1747216,
+        "seconds": 72.80066666666667,
+        "source_lufs": -21.721177370746332,
+        "gain_db": -1.2788226292536677,
+        "output_lufs": -22.999996378837285,
+        "source_sample_peak_dbfs": -2.4638554723608714,
+        "wav_sha256": "76f5993b75e77cc8801656c5baeb870a661dfa08093420c5fec474ab7910d0b9"
+      },
+      "B": {
+        "file": "公式篇-B.wav",
+        "samples": 1676997,
+        "seconds": 69.874875,
+        "source_lufs": -22.83558197006443,
+        "gain_db": -0.16441802993557175,
+        "output_lufs": -23.000000393335636,
+        "source_sample_peak_dbfs": -4.096831570023892,
+        "wav_sha256": "bc4eae7388e4a3fc8aa0cc4dbe8425bfb720e7aa29901aac3d142ff5fbf0bced"
+      },
+      "C": {
+        "file": "公式篇-C.wav",
+        "samples": 1916967,
+        "seconds": 79.873625,
+        "source_lufs": -20.016913180237093,
+        "gain_db": -2.9830868197629066,
+        "output_lufs": -22.99999874246014,
+        "source_sample_peak_dbfs": -2.90243854360415,
+        "wav_sha256": "31cded2683fce915b297ade818f4d1a5e07c45db90fbf8d13f4bcd2a216fd2eb"
+      }
+    },
+    "example": {
+      "A": {
+        "file": "例题篇-A.wav",
+        "samples": 1711975,
+        "seconds": 71.33229166666666,
+        "source_lufs": -22.372566055256367,
+        "gain_db": -0.6274339447436326,
+        "output_lufs": -22.999999979563423,
+        "source_sample_peak_dbfs": -3.887391405249593,
+        "wav_sha256": "6fc98c34e5acd7738887ad4eb28d67bb1646eeae5c807889d7f2ee77c40891e1"
+      },
+      "B": {
+        "file": "例题篇-B.wav",
+        "samples": 1885105,
+        "seconds": 78.54604166666667,
+        "source_lufs": -21.482804416954874,
+        "gain_db": -1.517195583045126,
+        "output_lufs": -23.000000291962696,
+        "source_sample_peak_dbfs": -3.99336908502228,
+        "wav_sha256": "549d49cc053441d86585fb1d0050634bd14b6c68dfb9022a0d6cb8f21e2145fc"
+      },
+      "C": {
+        "file": "例题篇-C.wav",
+        "samples": 1842870,
+        "seconds": 76.78625,
+        "source_lufs": -19.631202754574716,
+        "gain_db": -3.3687972454252844,
+        "output_lufs": -22.999999202755262,
+        "source_sample_peak_dbfs": -3.145731440932999,
+        "wav_sha256": "ebbb9e9d77044930b9f35d05d51e847bb6db81982cfe728fe6b31d549141619d"
+      }
+    }
+  },
+  "level_method": "mono BS.1770 integrated LUFS; one constant gain per excerpt in comparison mode",
+  "silence_policy": "original plan pause_after_ms between legacy cues; same pause after each corresponding semantic unit; no visual writing holds",
+  "inference_limit": "Each arm includes its own voice and segmentation; listener preferences apply to the complete route."
+}

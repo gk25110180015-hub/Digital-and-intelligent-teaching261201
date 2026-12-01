@@ -1,0 +1,197 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "在矩形区域 D 上，x 属于 a 到 b 的闭区间，y 属于 c 到 d 的闭区间。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "03430cf2e5712c05fd7295fad389281899fd89cedb39b516c98bfb3decbf4fe7",
+    "source_event_hash": "35f6302f8b1b11821fd28e1ce11aa9a9bd196cba9fe64bb19d26c8f7dd8d29de"
+  },
+  "cache_key": "decf80e527942b27f6c27bbb19c7ef5ee78a1f69ab55ea625b457e0eef671b56",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2309580,
+      "text": "在",
+      "start_s": 0.104333,
+      "end_s": 0.335291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3625000,
+      "duration": 4076250,
+      "text": "矩形",
+      "start_s": 0.3625,
+      "end_s": 0.770125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7837080,
+      "duration": 3125000,
+      "text": "区域",
+      "start_s": 0.783708,
+      "end_s": 1.096208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11097910,
+      "duration": 2037910,
+      "text": "D",
+      "start_s": 1.109791,
+      "end_s": 1.313582
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13135830,
+      "duration": 3396660,
+      "text": "上",
+      "start_s": 1.313583,
+      "end_s": 1.653249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19250000,
+      "duration": 3532500,
+      "text": "x",
+      "start_s": 1.925,
+      "end_s": 2.27825
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22918330,
+      "duration": 4212080,
+      "text": "属于",
+      "start_s": 2.291833,
+      "end_s": 2.713041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27402080,
+      "duration": 1630410,
+      "text": "a",
+      "start_s": 2.740208,
+      "end_s": 2.903249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29032500,
+      "duration": 2309580,
+      "text": "到",
+      "start_s": 2.90325,
+      "end_s": 3.134208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31478330,
+      "duration": 1766250,
+      "text": "b",
+      "start_s": 3.147833,
+      "end_s": 3.324458
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33244580,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 3.324458,
+      "end_s": 3.419583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34467500,
+      "duration": 3668330,
+      "text": "闭区",
+      "start_s": 3.44675,
+      "end_s": 3.813583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38135830,
+      "duration": 3532500,
+      "text": "间",
+      "start_s": 3.813583,
+      "end_s": 4.166833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44114160,
+      "duration": 2717500,
+      "text": "y",
+      "start_s": 4.411416,
+      "end_s": 4.683166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46831660,
+      "duration": 4076250,
+      "text": "属于",
+      "start_s": 4.683166,
+      "end_s": 5.090791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51179160,
+      "duration": 2445830,
+      "text": "c",
+      "start_s": 5.117916,
+      "end_s": 5.362499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53760830,
+      "duration": 2037910,
+      "text": "到",
+      "start_s": 5.376083,
+      "end_s": 5.579874
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55798750,
+      "duration": 1902080,
+      "text": "d",
+      "start_s": 5.579875,
+      "end_s": 5.770083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57701250,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 5.770125,
+      "end_s": 5.86525
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58923750,
+      "duration": 3668330,
+      "text": "闭区",
+      "start_s": 5.892375,
+      "end_s": 6.259208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62592500,
+      "duration": 3396660,
+      "text": "间",
+      "start_s": 6.25925,
+      "end_s": 6.598916
+    }
+  ],
+  "events_sha256": "35f6302f8b1b11821fd28e1ce11aa9a9bd196cba9fe64bb19d26c8f7dd8d29de",
+  "metrics": {
+    "audio_sha256": "d590920efce0d5d8bc67d2ea96f4beaa521a9cfc8fb831c3e98eda78b5f1eb67",
+    "pcm_sha256": "03430cf2e5712c05fd7295fad389281899fd89cedb39b516c98bfb3decbf4fe7",
+    "sample_rate": 24000,
+    "sample_count": 173376,
+    "duration_s": 7.224,
+    "peak_dbfs": -5.0235,
+    "clipped_samples": 0
+  }
+}

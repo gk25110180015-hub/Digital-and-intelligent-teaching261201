@@ -1,0 +1,16 @@
+{
+  "method": "Source-independent LPC-smoothed spectral envelope, three phases, gain normalized. Mandarin \u5728/\u518d and English /a\u026a/ are approximate reference vowels. Not an identity score.",
+  "unique_windows": 12,
+  "median_rmse_db": {
+    "phi": {
+      "native44": 6.297,
+      "preserved": 5.921,
+      "carrier": 6.108
+    },
+    "psi": {
+      "native44": 6.617,
+      "preserved": 5.325,
+      "carrier": 4.924
+    }
+  }
+}

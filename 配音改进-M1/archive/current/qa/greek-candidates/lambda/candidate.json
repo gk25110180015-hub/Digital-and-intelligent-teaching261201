@@ -1,0 +1,18 @@
+{
+  "name": "lambda",
+  "source_text": "lambda.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6385830,
+      "text": "lambda",
+      "start_s": 0.104333,
+      "end_s": 0.742916
+    }
+  ],
+  "pcm_sha256": "65c97e41e1ad4690b766183e3da2d1a267085b47ff5496a542551f22baff1fc1",
+  "samples": 44928
+}

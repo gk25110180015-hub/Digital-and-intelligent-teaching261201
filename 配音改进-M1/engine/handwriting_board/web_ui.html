@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学板书工作台</title>
+<style>
+:root{font:16px/1.5 "Instrument Sans","PingFang SC","Microsoft YaHei",sans-serif;color:#1b332e;background:#f3f4ee}
+*{box-sizing:border-box}body{margin:0}header{background:#203935;color:#fff;padding:24px max(5vw,24px)}
+h1,h2,h3,p{margin:0}h1{font-size:22px;font-weight:650;letter-spacing:.04em}h2{font-size:21px;margin-bottom:15px}h3{font-size:16px;margin:18px 0 8px}
+main{max-width:1240px;margin:28px auto;padding:0 22px;display:grid;grid-template-columns:310px minmax(0,1fr);gap:22px;align-items:start}
+section,aside{background:#fff;border:1px solid #d5dbd3;border-radius:9px;padding:22px}aside section{padding:0;border:0}aside section+section{margin-top:24px;border-top:1px solid #d9ded8;padding-top:20px}
+label{display:block;margin:12px 0;color:#344b42;font-size:14px}input,select,textarea{display:block;width:100%;font:inherit;border:1px solid #b7c4ba;border-radius:4px;background:#fff;padding:8px;margin-top:4px}button,.filelink{font:inherit;cursor:pointer;border-radius:5px;padding:7px 13px;border:1px solid #a4b6a6;background:#fff;color:#214d3d}button:disabled{opacity:.42;cursor:default}button.primary{background:#285e4c;color:white;border-color:#285e4c}.tools,.links{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#list{display:grid;gap:6px}#list button{text-align:left;display:flex;justify-content:space-between;gap:8px}#list span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}small,.note{color:#586c60;font-size:13px}#notice{white-space:pre-wrap;color:#893411;font-size:14px;margin-bottom:12px}
+textarea{font:13px/1.5 "IBM Plex Mono",monospace;resize:vertical;min-height:250px;color:#112a21;background:#fafbf8}summary{cursor:pointer;color:#295b45}code{overflow-wrap:anywhere}
+.filelink{display:inline-block;text-decoration:none}.source{font-size:13px}a{color:#285e4c}#info{margin-bottom:16px}hr{border:0;border-top:1px solid #d8ded6;margin-top:18px}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:0 12px}header{padding:16px}section,aside{padding:16px}}
+</style></head>
+<body><header><h1>数学板书工作台</h1></header>
+<main><aside><section><h2>新建任务</h2><form id="newJob">
+<label>上传素材<input id="files" type="file" multiple required accept=".png,.jpg,.jpeg,.webp,.tif,.tiff,.bmp,.pdf,.txt,.md,.tex,.latex,.markdown"></label>
+<small>每次最多 47 MiB。支持图片、PDF、讲义源文件和文本。</small>
+<label>页码分组<input id="groups" placeholder="如 1,2;3,4，留空自动分组"></label>
+<label>书写速度<select id="speed"><option value=".72">慢</option><option value="1" selected>标准</option><option value="1.5">快</option></select></label>
+<label>板面<select id="background"><option value="original">保留素材背景</option><option value="white">纯白</option><option value="blackboard">黑板</option></select></label>
+<label>书写方式<select id="mode"><option value="auto">自动混合</option><option value="phase_c">Phase C 逐笔书写（讲义源文件或四张已校对课件）</option><option value="page_reveal">逐行显现</option><option value="glyph_outline">字形描边（文本或公式）</option><option value="stroke_template">可用笔画模板</option></select></label>
+<label><input type="checkbox" id="pen" style="width:auto;display:inline"> 显示笔尖</label>
+<button class="primary" id="create">生成分镜</button></form></section>
+<section><h2>任务记录</h2><div id="list"></div></section></aside>
+<section><div id="notice" role="status" aria-live="polite"></div><h2 id="title">分镜与视频</h2><p id="info" class="note">从左侧选择任务，查看分镜、预览和成片。</p><div id="detail"></div></section></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), states={queued:"等待执行",running:"执行中",review:"校对分镜",preview_ready:"预览已生成",complete:"质检通过",failed:"任务失败"};
+let selected="",current=null,loading=false,generation=0;
+function elem(tag,content,cls){const n=document.createElement(tag);if(content!==undefined)n.textContent=content;if(cls)n.className=cls;return n}
+function err(e){$("notice").textContent=e.message}
+async function api(url,data){const options=data===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json","X-Board-Action":"1"},body:JSON.stringify(data)};
+const response=await fetch(url,options);const result=await response.json();if(!response.ok)throw Error(result.error||response.statusText);return result}
+function endpoint(suffix=""){return "/api/jobs/"+selected+suffix}
+function download(path,label){const a=elem("a",label,"filelink");a.href=endpoint("/file?path=")+encodeURIComponent(path);a.download="";return a}
+function button(label,action,disabled=false,primary=false){const b=elem("button",label,primary?"primary":"");b.type="button";b.disabled=disabled;b.onclick=async()=>{b.disabled=true;try{await action()}catch(e){err(e);b.disabled=disabled}};return b}
+async function list(){const jobs=await api("/api/jobs");const menu=$("list");menu.replaceChildren();if(!jobs.length)menu.append(elem("small","暂无任务"));
+for(const j of jobs){const b=button("",()=>openJob(j.id));b.append(elem("span",j.label),elem("small",states[j.status]));menu.append(b)}return jobs}
+async function openJob(id){const v=++generation;selected=id;const j=await api(endpoint());if(v===generation){current=j;redraw(j)}}
+async function act(name,extra={}){if(loading)return;loading=true;try{await api(endpoint("/"+name),{revision:current.revision,...extra});await openJob(selected);await list()}finally{loading=false}}
+function redraw(j){const d=$("detail");d.replaceChildren();$("title").textContent=j.label;$("info").textContent=(states[j.status]||j.status)+(j.pages?" · "+j.pages.length+" 页":"");
+$("notice").textContent=j.error||"";const busy=j.status==="queued"||j.status==="running";if(busy)return;
+if(j.status==="failed")d.append(button("重试上次操作",()=>act("retry")));
+if(!j.pages)return;const g=(j.video_groups||[]).map(v=>v.title+"（"+v.pages.map(i=>i+1).join("、")+" 页）").join("，");
+d.append(elem("p",g,"note"));d.append(elem("h3","校对分镜"));const message=j.approved?"当前版本已确认。修改后需要重新确认。":("待核对对象 "+j.pending.length+" 个。请先查看各页原稿和板书内容。");d.append(elem("p",message,"note"));
+const pageSel=elem("select");pageSel.setAttribute("aria-label","选择页码");for(const p of j.pages){const o=elem("option","第 "+p.page+" 页");o.value=p.page-1;pageSel.append(o)}
+const panel=elem("div");d.append(pageSel,panel);function drawPage(){panel.replaceChildren();const p=j.pages[Number(pageSel.value)];panel.append(download(p.source,"下载本页原稿"));
+const ol=elem("ol");for(const e of [...p.elements].sort((a,b)=>a.reading_order-b.reading_order)){const li=elem("li");li.append(elem("span",e.source_tex||e.content));if(e.review_reason)li.append(elem("div",e.review_reason,"note"));ol.append(li)}panel.append(ol);
+const ed=elem("details");ed.append(elem("summary","编辑此页的书写内容、顺序、位置与停顿"));ed.append(elem("p","bbox 依次为左、上、右、下的页面坐标。截图保真渲染会保留原图像素。","note"));const t=elem("textarea");
+const rows=p.elements.map(e=>Object.fromEntries(["id",e.type==="math"?"source_tex":"content","reading_order","bbox","duration","pause_after"].filter(k=>k in e).map(k=>[k,e[k]])));t.value=JSON.stringify(rows,null,2);t.setAttribute("aria-label","页面对象 JSON");
+ed.append(t,button("保存此页修改",async()=>{const val=JSON.parse(t.value);await act("edit",{page:p.page,elements:val})}));panel.append(ed)}pageSel.onchange=drawPage;drawPage();
+const actions=elem("div",undefined,"tools");actions.append(button("确认当前分镜",()=>act("approve",{confirm:true}),j.approved,true),button("生成 720p 预览",()=>act("preview"),!j.approved),button("生成 1080p 成片并质检",()=>act("final"),!j.approved));d.append(actions);
+if(j.artifacts.length){d.append(elem("hr"),elem("h3","项目文件"));const bar=elem("div",undefined,"links");for(const p of j.artifacts)bar.append(download(p,p));d.append(bar)}}
+function pack(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve({name:file.name,data:String(r.result).split(",")[1]});r.onerror=()=>reject(Error("无法读取文件 "+file.name));r.readAsDataURL(file)})}
+$("newJob").onsubmit=async e=>{e.preventDefault();$("notice").textContent="";$("create").disabled=true;try{const files=[...$("files").files];if(files.reduce((n,f)=>n+f.size,0)>47*1024*1024)throw Error("每次上传最多 47 MiB");const options={speed:Number($("speed").value),mode:$("mode").value,background:$("background").value,pen:$("pen").checked};const groups=$("groups").value.trim();if(groups){if(!/^\d+(?:\s*[,;]\s*\d+)*$/.test(groups))throw Error("请输入以逗号或分号分隔的页码");options.groups=groups.split(";").map(g=>g.split(",").map(n=>Number(n)-1))}
+const result=await api("/api/jobs",{files:await Promise.all(files.map(pack)),options});await list();await openJob(result.id)}catch(e){err(e)}finally{$("create").disabled=false}};
+(async()=>{try{const token=location.hash.slice(1);if(token){history.replaceState(null,"",location.pathname);await api("/api/session",{token})}const jobs=await list();if(jobs.length)await openJob(jobs[0].id);
+setInterval(async()=>{if(loading)return;try{await list();if(current&&["queued","running"].includes(current.status))await openJob(selected)}catch(e){err(e)}},2500)}catch(e){err(e)}})();
+</script></body></html>

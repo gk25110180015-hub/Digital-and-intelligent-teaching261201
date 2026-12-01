@@ -1,0 +1,39 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "text": "先说 fie 一次。",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3125000,
+      "text": "先",
+      "start_s": 0.104333,
+      "end_s": 0.416833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4168330,
+      "duration": 2309580,
+      "text": "说",
+      "start_s": 0.416833,
+      "end_s": 0.647791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6478330,
+      "duration": 2581660,
+      "text": "fie",
+      "start_s": 0.647833,
+      "end_s": 0.905999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9195830,
+      "duration": 5027080,
+      "text": "一次",
+      "start_s": 0.919583,
+      "end_s": 1.422291
+    }
+  ],
+  "rate": "-8%"
+}

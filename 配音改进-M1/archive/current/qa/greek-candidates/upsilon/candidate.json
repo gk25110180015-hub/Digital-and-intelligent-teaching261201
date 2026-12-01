@@ -1,0 +1,18 @@
+{
+  "name": "upsilon",
+  "source_text": "upsilon.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 7472910,
+      "text": "upsilon",
+      "start_s": 0.104333,
+      "end_s": 0.851624
+    }
+  ],
+  "pcm_sha256": "4f1da8b8602cac392309de2692e89ddc9894701f302597daabd5fb4403976f4c",
+  "samples": 44928
+}

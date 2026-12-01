@@ -1,0 +1,419 @@
+{
+  "case": "p1_07",
+  "model": "doubao-seed-tts-3.0",
+  "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+  "endpoint": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+  "request_id": "4d2cfd3b-1fe2-4997-b251-fdbf611a8884",
+  "payload": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "pcm",
+      "sample_rate": 24000
+    },
+    "voice_settings": {
+      "instructions": [
+        "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+        "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+      ],
+      "speed": 0.92
+    },
+    "enable_subtitle": true,
+    "ssml": "<speak>对每个这样的 x，<phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 一在 x 处的值小于等于 y，而 y 又小于等于 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 二在 x 处的值。</speak>"
+  },
+  "target": "phi",
+  "expected_transcript": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+  "listening": "pending",
+  "http_status": 200,
+  "provider_log_id": "20261201132235729936BEAAFF13B9C51C",
+  "status": "audio_received",
+  "samples": 203663,
+  "sha256_pcm": "a3d5529344e2d4c803dc746eb78af46bb03f89c77d64cc6fe72b7f050ef21b11",
+  "alignment_events": [
+    {
+      "text": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "words": [
+        {
+          "word": "对",
+          "startTime": 0,
+          "endTime": 0.235,
+          "confidence": 0.83184254
+        },
+        {
+          "confidence": 0.9750381,
+          "word": "每",
+          "startTime": 0.235,
+          "endTime": 0.465
+        },
+        {
+          "word": "个",
+          "startTime": 0.465,
+          "endTime": 0.585,
+          "confidence": 0.9626398
+        },
+        {
+          "confidence": 0.9409322,
+          "word": "这",
+          "startTime": 0.585,
+          "endTime": 0.715
+        },
+        {
+          "word": "样",
+          "startTime": 0.715,
+          "endTime": 0.825,
+          "confidence": 0.98408496
+        },
+        {
+          "endTime": 0.935,
+          "confidence": 0.88363683,
+          "word": "的",
+          "startTime": 0.825
+        },
+        {
+          "confidence": 0.8605586,
+          "word": "x，",
+          "startTime": 0.935,
+          "endTime": 1.405
+        },
+        {
+          "confidence": 0.78485394,
+          "word": "phi",
+          "startTime": 1.825,
+          "endTime": 2.065
+        },
+        {
+          "endTime": 2.415,
+          "confidence": 0.7921976,
+          "word": "一",
+          "startTime": 2.065
+        },
+        {
+          "word": "在",
+          "startTime": 2.415,
+          "endTime": 2.635,
+          "confidence": 0.8477937
+        },
+        {
+          "word": "x",
+          "startTime": 2.745,
+          "endTime": 3.035,
+          "confidence": 0.77092946
+        },
+        {
+          "word": "处",
+          "startTime": 3.035,
+          "endTime": 3.205,
+          "confidence": 0.74655026
+        },
+        {
+          "word": "的",
+          "startTime": 3.205,
+          "endTime": 3.335,
+          "confidence": 0.76857185
+        },
+        {
+          "startTime": 3.335,
+          "endTime": 3.585,
+          "confidence": 0.861381,
+          "word": "值"
+        },
+        {
+          "word": "小",
+          "startTime": 3.585,
+          "endTime": 3.925,
+          "confidence": 0.9408512
+        },
+        {
+          "confidence": 0.8442999,
+          "word": "于",
+          "startTime": 3.925,
+          "endTime": 4.025
+        },
+        {
+          "word": "等",
+          "startTime": 4.025,
+          "endTime": 4.215,
+          "confidence": 0.9211066
+        },
+        {
+          "confidence": 0.90583587,
+          "word": "于",
+          "startTime": 4.215,
+          "endTime": 4.355
+        },
+        {
+          "word": "y，",
+          "startTime": 4.355,
+          "endTime": 4.605,
+          "confidence": 0.6872748
+        },
+        {
+          "confidence": 0.94009537,
+          "word": "而",
+          "startTime": 4.995,
+          "endTime": 5.225
+        },
+        {
+          "word": "y",
+          "startTime": 5.225,
+          "endTime": 5.545,
+          "confidence": 0.7600131
+        },
+        {
+          "word": "又",
+          "startTime": 5.545,
+          "endTime": 5.705,
+          "confidence": 0.87884176
+        },
+        {
+          "word": "小",
+          "startTime": 5.705,
+          "endTime": 6.015,
+          "confidence": 0.9637399
+        },
+        {
+          "word": "于",
+          "startTime": 6.015,
+          "endTime": 6.135,
+          "confidence": 0.90118325
+        },
+        {
+          "confidence": 0.88492113,
+          "word": "等",
+          "startTime": 6.135,
+          "endTime": 6.345
+        },
+        {
+          "endTime": 6.445,
+          "confidence": 0.907051,
+          "word": "于",
+          "startTime": 6.345
+        },
+        {
+          "startTime": 6.445,
+          "endTime": 6.665,
+          "confidence": 0.51764715,
+          "word": "phi"
+        },
+        {
+          "word": "二",
+          "startTime": 6.665,
+          "endTime": 7.005,
+          "confidence": 0.8766078
+        },
+        {
+          "word": "在",
+          "startTime": 7.085,
+          "endTime": 7.255,
+          "confidence": 0.8180545
+        },
+        {
+          "word": "x",
+          "startTime": 7.255,
+          "endTime": 7.655,
+          "confidence": 0.8099717
+        },
+        {
+          "word": "处",
+          "startTime": 7.655,
+          "endTime": 7.805,
+          "confidence": 0.779612
+        },
+        {
+          "word": "的",
+          "startTime": 7.805,
+          "endTime": 7.925,
+          "confidence": 0.7102076
+        },
+        {
+          "startTime": 7.925,
+          "endTime": 8.205,
+          "confidence": 0.8463051,
+          "word": "值。"
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    }
+  ],
+  "cue_id": "p1_07",
+  "source_plan_sha256": "06528b280faee6b3d363f163d6f4c316f8bd2e29696b6187607f62a39033fb93",
+  "provider_transcript": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+  "transcript_check": "matched",
+  "normalized_expected": "对每个这样的xphi一在x处的值小于等于y而y又小于等于phi二在x处的值",
+  "normalized_returned": "对每个这样的xphi一在x处的值小于等于y而y又小于等于phi二在x处的值",
+  "retrieval": {
+    "version": "2026-12-01.1",
+    "checked_on": "2026-12-01",
+    "method": "exact_letter_index",
+    "profile": "math-en",
+    "corpus_sha256": "ee1ac58d5fbf501254e23bdbd4e9dcba30005a9149961a9e8d6e92d3e0c66429",
+    "query_spans": [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "letter": "phi"
+      },
+      {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "letter": "phi"
+      }
+    ],
+    "hits": [
+      {
+        "id": "phi/course",
+        "letter": "phi",
+        "variant": "course",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "source_ids": [
+          "course"
+        ],
+        "selection_basis": "既有课程发音档案",
+        "guide": "数学字母 phi 按英语字母名称连读，课程音标为 ipa faɪ。",
+        "sources": [
+          {
+            "id": "course",
+            "title": "课程希腊字母发音档案",
+            "path": "references/math-lexicon/greek-letters.json",
+            "version": "2026-11-25-zh-female-greek-v1",
+            "scope": "当前课程的英语字母名选择"
+          }
+        ]
+      },
+      {
+        "id": "phi/en-fai",
+        "letter": "phi",
+        "variant": "en-fai",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "cmu": "F AY1",
+        "source_ids": [
+          "cambridge-phi",
+          "oxford-phi",
+          "valdosta-math"
+        ],
+        "selection_basis": "2026-12-01 课程使用者指定：与 fly 的元音相同，开头只有 f。英语词典及数理课堂资料均有此读法。",
+        "guide": "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。",
+        "sources": [
+          {
+            "id": "cambridge-phi",
+            "title": "Cambridge Dictionary — English pronunciation of phi",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/phi",
+            "scope": "English, UK and US"
+          },
+          {
+            "id": "oxford-phi",
+            "title": "Oxford Advanced American Dictionary — phi",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/phi",
+            "scope": "North American English"
+          },
+          {
+            "id": "valdosta-math",
+            "title": "Valdosta State University — Greek Alphabet Commonly used in Math and Physics",
+            "url": "https://barnbaum.valdosta.edu/personal/teaching_MISC/greek.htm",
+            "scope": "US mathematics and physics classroom, row for the named letter"
+          }
+        ]
+      },
+      {
+        "id": "phi/en-fii",
+        "letter": "phi",
+        "variant": "en-fii",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "fiː",
+        "cmu": "F IY1",
+        "source_ids": [
+          "valdosta-math",
+          "hmc-math"
+        ],
+        "selection_basis": "部分英语数理课程使用与 fee 同音的变体。",
+        "guide": "数学符号 phi 读成一个英语音节 /fiː/，与英语 fee 同音。",
+        "sources": [
+          {
+            "id": "valdosta-math",
+            "title": "Valdosta State University — Greek Alphabet Commonly used in Math and Physics",
+            "url": "https://barnbaum.valdosta.edu/personal/teaching_MISC/greek.htm",
+            "scope": "US mathematics and physics classroom, row for the named letter"
+          },
+          {
+            "id": "hmc-math",
+            "title": "Harvey Mudd College CS 152 — Greek Mathematical Symbols",
+            "url": "https://www.cs.hmc.edu/~rhodes/cs152/handouts/GreekSymbols.pdf",
+            "scope": "US mathematics teaching handout, table 1, row named in the reading record"
+          }
+        ]
+      },
+      {
+        "id": "phi/el-fi",
+        "letter": "phi",
+        "variant": "el-fi",
+        "language": "el",
+        "alphabet": "ipa",
+        "phonemes": "fi",
+        "source_ids": [
+          "modern-el-phi"
+        ],
+        "selection_basis": "现代希腊语的字母名 φι。词典给出 [fí]，这里以 /fi/ 记录音段。",
+        "guide": "在现代希腊语中，字母名 φι 发一个音节 /fi/。",
+        "sources": [
+          {
+            "id": "modern-el-phi",
+            "title": "Dictionary of Standard Modern Greek — φι, Centre for the Greek Language",
+            "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%A6",
+            "scope": "Modern Greek letter name. Dictionary transcription [fí]."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "letter": "phi",
+        "variant": "en-fai",
+        "record_id": "phi/en-fai",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "cmu": "F AY1",
+        "guide": "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。",
+        "alias": null,
+        "source_ids": [
+          "cambridge-phi",
+          "oxford-phi",
+          "valdosta-math"
+        ],
+        "selection_basis": "2026-12-01 课程使用者指定：与 fly 的元音相同，开头只有 f。英语词典及数理课堂资料均有此读法。",
+        "acoustic_verification": "pending"
+      }
+    ],
+    "selected_evidence_sha256": "97a673464cb277c289e5e53b0e04f7575d5306e1cf2db348bf5426bdda89541e"
+  },
+  "phi_windows": [
+    {
+      "spoken_span": [
+        9,
+        12
+      ],
+      "independent_service_interval": true,
+      "start_sample": 43800,
+      "end_sample": 49560,
+      "file": "p1_07-phi-1.wav"
+    },
+    {
+      "spoken_span": [
+        38,
+        41
+      ],
+      "independent_service_interval": true,
+      "start_sample": 154680,
+      "end_sample": 159960,
+      "file": "p1_07-phi-2.wav"
+    }
+  ],
+  "human_verdict": "pending"
+}

@@ -1,0 +1,77 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "于是，I 等于，外层 y 从零到四。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "6492c8814020b8f201dbe4b64143ea41319a14a4171240f4ee37143187270825",
+    "source_event_hash": "0e36c3920de494f8be0951e2a225614f86f6fd24f42a701602755ab86cdbc8de"
+  },
+  "cache_key": "b8fcf06a21c01c7e0cbf9193a4008a686b44dd4f4fc14616ef55d3a05025125e",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5570830,
+      "text": "于是",
+      "start_s": 0.104333,
+      "end_s": 0.661416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9467500,
+      "duration": 1766250,
+      "text": "I",
+      "start_s": 0.94675,
+      "end_s": 1.123375
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11369580,
+      "duration": 5298750,
+      "text": "等于",
+      "start_s": 1.136958,
+      "end_s": 1.666833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19114160,
+      "duration": 4347910,
+      "text": "外层",
+      "start_s": 1.911416,
+      "end_s": 2.346207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23462080,
+      "duration": 2445830,
+      "text": "y",
+      "start_s": 2.346208,
+      "end_s": 2.590791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26179160,
+      "duration": 9782500,
+      "text": "从零到四",
+      "start_s": 2.617916,
+      "end_s": 3.596166
+    }
+  ],
+  "events_sha256": "0e36c3920de494f8be0951e2a225614f86f6fd24f42a701602755ab86cdbc8de",
+  "metrics": {
+    "audio_sha256": "5123df7d2629d16e9dab51e0e4426df7d4cb74a688456cbdaaa02024f81c2cb9",
+    "pcm_sha256": "6492c8814020b8f201dbe4b64143ea41319a14a4171240f4ee37143187270825",
+    "sample_rate": 24000,
+    "sample_count": 100800,
+    "duration_s": 4.2,
+    "peak_dbfs": -5.2132,
+    "clipped_samples": 0
+  }
+}

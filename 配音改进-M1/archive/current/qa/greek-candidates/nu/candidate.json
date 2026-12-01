@@ -1,0 +1,18 @@
+{
+  "name": "nu",
+  "source_text": "nu.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4347910,
+      "text": "nu",
+      "start_s": 0.104333,
+      "end_s": 0.539124
+    }
+  ],
+  "pcm_sha256": "f7923475075106e51d893ba87690920f3ef3ccec9ed08e23cddb81db37603f7c",
+  "samples": 44928
+}

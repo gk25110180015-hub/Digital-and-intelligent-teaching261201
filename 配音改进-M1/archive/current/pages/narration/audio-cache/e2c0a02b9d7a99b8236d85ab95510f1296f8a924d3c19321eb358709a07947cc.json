@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "若，D 是满足下列条件的点 x，y 的集合。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "f9a64463707438f86bb327f645d975c1964b52c9eb392b0ce421f4a1259dc37d",
+    "source_event_hash": "34d9f2b8a6fb05fb9255428fda20ae63da8c262dcdcd53afeaefe27aa2664c4a"
+  },
+  "cache_key": "e2c0a02b9d7a99b8236d85ab95510f1296f8a924d3c19321eb358709a07947cc",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3532500,
+      "text": "若",
+      "start_s": 0.104333,
+      "end_s": 0.457583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7972910,
+      "duration": 2173750,
+      "text": "D",
+      "start_s": 0.797291,
+      "end_s": 1.014666
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10282500,
+      "duration": 1358750,
+      "text": "是",
+      "start_s": 1.02825,
+      "end_s": 1.164125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11777080,
+      "duration": 4347910,
+      "text": "满足",
+      "start_s": 1.177708,
+      "end_s": 1.612499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16396660,
+      "duration": 3260830,
+      "text": "下列",
+      "start_s": 1.639666,
+      "end_s": 1.965749
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19793330,
+      "duration": 4076250,
+      "text": "条件",
+      "start_s": 1.979333,
+      "end_s": 2.386958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23869580,
+      "duration": 815410,
+      "text": "的",
+      "start_s": 2.386958,
+      "end_s": 2.468499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24820830,
+      "duration": 2717080,
+      "text": "点",
+      "start_s": 2.482083,
+      "end_s": 2.753791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27537910,
+      "duration": 4347910,
+      "text": "x",
+      "start_s": 2.753791,
+      "end_s": 3.188582
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33923750,
+      "duration": 2173750,
+      "text": "y",
+      "start_s": 3.392375,
+      "end_s": 3.60975
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36097910,
+      "duration": 1087080,
+      "text": "的",
+      "start_s": 3.609791,
+      "end_s": 3.718499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37320830,
+      "duration": 5842500,
+      "text": "集合",
+      "start_s": 3.732083,
+      "end_s": 4.316333
+    }
+  ],
+  "events_sha256": "34d9f2b8a6fb05fb9255428fda20ae63da8c262dcdcd53afeaefe27aa2664c4a",
+  "metrics": {
+    "audio_sha256": "bf8bc6bee027de31ac526eb1696f25796db9680346d4748fb5e22c8cd0ca6f7d",
+    "pcm_sha256": "f9a64463707438f86bb327f645d975c1964b52c9eb392b0ce421f4a1259dc37d",
+    "sample_rate": 24000,
+    "sample_count": 118656,
+    "duration_s": 4.944,
+    "peak_dbfs": -4.7207,
+    "clipped_samples": 0
+  }
+}

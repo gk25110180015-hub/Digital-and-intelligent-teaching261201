@@ -1,0 +1,1223 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "videos": [
+    {
+      "file": "preview/01_累次积分公式.mp4",
+      "errors": [],
+      "pages": [
+        {
+          "page_id": "page_01",
+          "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+          "start_frame": 0,
+          "blank_mae": 0.493,
+          "hold_mae": 0.0,
+          "hold_seconds": 2.0,
+          "final_frame": {
+            "mae": 0.59,
+            "ink_pixels": 28866,
+            "ink_recall": 1.0,
+            "ink_mae": 2.178
+          },
+          "verified_sample": {
+            "sha256": "9f88f48817d99ee1846313a4cce0608506229bcbd4c4649bcf415f1e4cd2c670",
+            "manifest_blocks": 11,
+            "result_52_over_15": false
+          },
+          "low_confidence": [],
+          "motion_sources": {
+            "makemeahanzi/graphics.txt": 591,
+            "designed_symbol_template": 171
+          },
+          "motion_levels": {
+            "stroke_template": 762
+          },
+          "elements": [
+            {
+              "id": "e001",
+              "content": "累次积分",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 31
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.305,
+                "ink_pixels": 1713,
+                "ink_recall": 1.0,
+                "ink_mae": 4.93
+              }
+            },
+            {
+              "id": "e002",
+              "content": "累次积分是把二重积分化成两个定积分依次计算。关键是把积分区域用不等式准确表示出",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 278
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.855,
+                "ink_pixels": 7638,
+                "ink_recall": 1.0,
+                "ink_mae": 2.052
+              }
+            },
+            {
+              "id": "e003",
+              "content": "来。",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 8
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.032,
+                "ink_pixels": 281,
+                "ink_recall": 1.0,
+                "ink_mae": 1.951
+              }
+            },
+            {
+              "id": "e004",
+              "content": "先积 y 再积 x",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 35
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.886,
+                "ink_pixels": 865,
+                "ink_recall": 1.0,
+                "ink_mae": 5.815
+              }
+            },
+            {
+              "id": "e005",
+              "content": "若",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 8
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.683,
+                "ink_pixels": 271,
+                "ink_recall": 1.0,
+                "ink_mae": 1.649
+              }
+            },
+            {
+              "id": "e006",
+              "content": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+              "tex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+              "math_tokens": [
+                "D",
+                "=",
+                "x",
+                "y",
+                "\\mid",
+                "a",
+                "\\leq",
+                "x",
+                "\\leq",
+                "b",
+                "\\varphi",
+                "_",
+                "1",
+                "x",
+                "\\leq",
+                "y",
+                "\\leq",
+                "\\varphi",
+                "_",
+                "2",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 40
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.798,
+                "ink_pixels": 2765,
+                "ink_recall": 1.0,
+                "ink_mae": 1.807
+              }
+            },
+            {
+              "id": "e007",
+              "content": "则称 D 为 x 型区域。固定 x 后，y 从下边界 φ₁(x) 变化到上边界 φ₂(x)，先对 y 积分，再让",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 184
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.91,
+                "ink_pixels": 3623,
+                "ink_recall": 1.0,
+                "ink_mae": 1.778
+              }
+            },
+            {
+              "id": "e008",
+              "content": "x 在 [a,b] 上变化，得到",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 48
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.779,
+                "ink_pixels": 1681,
+                "ink_recall": 1.0,
+                "ink_mae": 1.737
+              }
+            },
+            {
+              "id": "e009",
+              "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+              "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+              "math_tokens": [
+                "\\iint",
+                "_",
+                "D",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma",
+                "=",
+                "\\int",
+                "_",
+                "a",
+                "^",
+                "b",
+                "\\left",
+                "\\int",
+                "_",
+                "\\varphi",
+                "_",
+                "1",
+                "x",
+                "^",
+                "\\varphi",
+                "_",
+                "2",
+                "x",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "y",
+                "\\right",
+                "\\mathrm",
+                "d",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 48
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.753,
+                "ink_pixels": 4715,
+                "ink_recall": 1.0,
+                "ink_mae": 1.814
+              }
+            },
+            {
+              "id": "e010",
+              "content": "也常简写为",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 36
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.737,
+                "ink_pixels": 1071,
+                "ink_recall": 1.0,
+                "ink_mae": 1.691
+              }
+            },
+            {
+              "id": "e011",
+              "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+              "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+              "math_tokens": [
+                "\\iint",
+                "_",
+                "D",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma",
+                "=",
+                "\\int",
+                "_",
+                "a",
+                "^",
+                "b",
+                "\\mathrm",
+                "d",
+                "x",
+                "\\int",
+                "_",
+                "\\varphi",
+                "_",
+                "1",
+                "x",
+                "^",
+                "\\varphi",
+                "_",
+                "2",
+                "x",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "y"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 46
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.762,
+                "ink_pixels": 4243,
+                "ink_recall": 1.0,
+                "ink_mae": 1.89
+              }
+            }
+          ]
+        },
+        {
+          "page_id": "page_02",
+          "source_file": "input/002/3d7cb0f67a1183ab2b42bdd8b9b42808.png",
+          "start_frame": 2225,
+          "blank_mae": 0.374,
+          "hold_mae": 0.0,
+          "hold_seconds": 2.0,
+          "final_frame": {
+            "mae": 0.482,
+            "ink_pixels": 30983,
+            "ink_recall": 1.0,
+            "ink_mae": 2.162
+          },
+          "verified_sample": {
+            "sha256": "a5ab5b17625f2f8de2fc8ab7b29a7a8dd6389bda0fd3acf4ee634bea07abd1a9",
+            "manifest_blocks": 8,
+            "result_52_over_15": false
+          },
+          "low_confidence": [],
+          "motion_sources": {
+            "makemeahanzi/graphics.txt": 333,
+            "designed_symbol_template": 171
+          },
+          "motion_levels": {
+            "stroke_template": 504
+          },
+          "elements": [
+            {
+              "id": "e001",
+              "content": "累次积分",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 31
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.3,
+                "ink_pixels": 1674,
+                "ink_recall": 1.0,
+                "ink_mae": 5.025
+              }
+            },
+            {
+              "id": "e002",
+              "content": "先积 x 再积 y",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 35
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.885,
+                "ink_pixels": 935,
+                "ink_recall": 1.0,
+                "ink_mae": 5.64
+              }
+            },
+            {
+              "id": "e003",
+              "content": "如果区域可以表示为",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 55
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.803,
+                "ink_pixels": 2468,
+                "ink_recall": 1.0,
+                "ink_mae": 1.679
+              }
+            },
+            {
+              "id": "e004",
+              "content": "D=\\{(x,y)\\mid c\\leq y\\leq d,\\ \\psi_1(y)\\leq x\\leq\\psi_2(y)\\},",
+              "tex": "D=\\{(x,y)\\mid c\\leq y\\leq d,\\ \\psi_1(y)\\leq x\\leq\\psi_2(y)\\},",
+              "math_tokens": [
+                "D",
+                "=",
+                "x",
+                "y",
+                "\\mid",
+                "c",
+                "\\leq",
+                "y",
+                "\\leq",
+                "d",
+                "\\psi",
+                "_",
+                "1",
+                "y",
+                "\\leq",
+                "x",
+                "\\leq",
+                "\\psi",
+                "_",
+                "2",
+                "y"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 40
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.812,
+                "ink_pixels": 3608,
+                "ink_recall": 1.0,
+                "ink_mae": 1.8
+              }
+            },
+            {
+              "id": "e005",
+              "content": "则称 D 为 y 型区域，相应的计算公式为",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 104
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.835,
+                "ink_pixels": 2839,
+                "ink_recall": 1.0,
+                "ink_mae": 1.706
+              }
+            },
+            {
+              "id": "e006",
+              "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_c^d\\left[\\int_{\\psi_1(y)}^{\\psi_2(y)}f(x,y)\\,\\mathrm{d}x\\right]\\mathrm{d}y.",
+              "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_c^d\\left[\\int_{\\psi_1(y)}^{\\psi_2(y)}f(x,y)\\,\\mathrm{d}x\\right]\\mathrm{d}y.",
+              "math_tokens": [
+                "\\iint",
+                "_",
+                "D",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma",
+                "=",
+                "\\int",
+                "_",
+                "c",
+                "^",
+                "d",
+                "\\left",
+                "\\int",
+                "_",
+                "\\psi",
+                "_",
+                "1",
+                "y",
+                "^",
+                "\\psi",
+                "_",
+                "2",
+                "y",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "x",
+                "\\right",
+                "\\mathrm",
+                "d",
+                "y"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 48
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.749,
+                "ink_pixels": 4886,
+                "ink_recall": 1.0,
+                "ink_mae": 1.768
+              }
+            },
+            {
+              "id": "e007",
+              "content": "在矩形区域 D = [a,b] × [c,d] 上，两种积分次序都可以使用：",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 134
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.595,
+                "ink_pixels": 7232,
+                "ink_recall": 1.0,
+                "ink_mae": 1.938
+              }
+            },
+            {
+              "id": "e008",
+              "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_c^d f(x,y)\\,\\mathrm{d}y=\\int_c^d\\mathrm{d}y\\int_a^b f(x,y)\\,\\mathrm{d}x.",
+              "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_c^d f(x,y)\\,\\mathrm{d}y=\\int_c^d\\mathrm{d}y\\int_a^b f(x,y)\\,\\mathrm{d}x.",
+              "math_tokens": [
+                "\\iint",
+                "_",
+                "D",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma",
+                "=",
+                "\\int",
+                "_",
+                "a",
+                "^",
+                "b",
+                "\\mathrm",
+                "d",
+                "x",
+                "\\int",
+                "_",
+                "c",
+                "^",
+                "d",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "y",
+                "=",
+                "\\int",
+                "_",
+                "c",
+                "^",
+                "d",
+                "\\mathrm",
+                "d",
+                "y",
+                "\\int",
+                "_",
+                "a",
+                "^",
+                "b",
+                "f",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 57
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.192,
+                "ink_pixels": 7341,
+                "ink_recall": 1.0,
+                "ink_mae": 2.066
+              }
+            }
+          ]
+        }
+      ],
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "nb_frames": "3820",
+        "duration": "152.800000"
+      }
+    },
+    {
+      "file": "preview/02_累次积分例题.mp4",
+      "errors": [],
+      "pages": [
+        {
+          "page_id": "page_03",
+          "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+          "start_frame": 0,
+          "blank_mae": 0.204,
+          "hold_mae": 0.0,
+          "hold_seconds": 2.0,
+          "final_frame": {
+            "mae": 0.293,
+            "ink_pixels": 21457,
+            "ink_recall": 1.0,
+            "ink_mae": 2.168
+          },
+          "verified_sample": {
+            "sha256": "dc2c88b0bc77bd23395fa60567cfd892882c1a7caa8d99de24c9a10dd842be53",
+            "manifest_blocks": 10,
+            "result_52_over_15": true
+          },
+          "low_confidence": [],
+          "motion_sources": {
+            "makemeahanzi/graphics.txt": 300,
+            "designed_symbol_template": 179
+          },
+          "motion_levels": {
+            "stroke_template": 479
+          },
+          "elements": [
+            {
+              "id": "e001",
+              "content": "例题",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 23
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.804,
+                "ink_pixels": 502,
+                "ink_recall": 1.0,
+                "ink_mae": 5.315
+              }
+            },
+            {
+              "id": "e002",
+              "content": "计算",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 18
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.694,
+                "ink_pixels": 347,
+                "ink_recall": 1.0,
+                "ink_mae": 1.76
+              }
+            },
+            {
+              "id": "e003",
+              "content": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+              "tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+              "math_tokens": [
+                "I",
+                "=",
+                "\\iint",
+                "_",
+                "D",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 19
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.721,
+                "ink_pixels": 2092,
+                "ink_recall": 1.0,
+                "ink_mae": 1.673
+              }
+            },
+            {
+              "id": "e004",
+              "content": "其中 D 是曲线 y = x² 与 y = 2x 所围成的区域。",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 97
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.844,
+                "ink_pixels": 2353,
+                "ink_recall": 1.0,
+                "ink_mae": 1.771
+              }
+            },
+            {
+              "id": "e005",
+              "content": "解（先积 y 再积 x）：两条曲线的交点满足 x² = 2x，所以 x = 0, 2。区域可表示为",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 189
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.542,
+                "ink_pixels": 4552,
+                "ink_recall": 1.0,
+                "ink_mae": 2.121
+              }
+            },
+            {
+              "id": "e006",
+              "content": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+              "tex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+              "math_tokens": [
+                "D",
+                "=",
+                "x",
+                "y",
+                "\\mid",
+                "0",
+                "\\leq",
+                "x",
+                "\\leq",
+                "2",
+                "x",
+                "^",
+                "2",
+                "\\leq",
+                "y",
+                "\\leq",
+                "2",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 34
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.257,
+                "ink_pixels": 2947,
+                "ink_recall": 1.0,
+                "ink_mae": 2.263
+              }
+            },
+            {
+              "id": "e007",
+              "content": "因此",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 12
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.059,
+                "ink_pixels": 475,
+                "ink_recall": 1.0,
+                "ink_mae": 1.912
+              }
+            },
+            {
+              "id": "e008",
+              "content": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+              "tex": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+              "math_tokens": [
+                "I",
+                "=",
+                "\\int",
+                "_",
+                "0",
+                "^",
+                "2",
+                "\\mathrm",
+                "d",
+                "x",
+                "\\int",
+                "_",
+                "x",
+                "^",
+                "2",
+                "^",
+                "2",
+                "x",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "y"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 27
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.137,
+                "ink_pixels": 2533,
+                "ink_recall": 1.0,
+                "ink_mae": 2.231
+              }
+            },
+            {
+              "id": "e009",
+              "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+              "tex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+              "math_tokens": [
+                "=",
+                "\\int",
+                "_",
+                "0",
+                "^",
+                "2",
+                "\\left",
+                "x",
+                "y",
+                "\\frac",
+                "y",
+                "^",
+                "2",
+                "2",
+                "\\right",
+                "_",
+                "x",
+                "^",
+                "2",
+                "^",
+                "2",
+                "x",
+                "\\mathrm",
+                "d",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 25
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.107,
+                "ink_pixels": 2541,
+                "ink_recall": 1.0,
+                "ink_mae": 2.185
+              }
+            },
+            {
+              "id": "e010",
+              "content": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+              "tex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+              "math_tokens": [
+                "=",
+                "\\int",
+                "_",
+                "0",
+                "^",
+                "2",
+                "\\left",
+                "4",
+                "x",
+                "^",
+                "2",
+                "x",
+                "^",
+                "3",
+                "\\frac",
+                "1",
+                "2",
+                "x",
+                "^",
+                "4",
+                "\\right",
+                "\\mathrm",
+                "d",
+                "x",
+                "=",
+                "\\frac",
+                "52",
+                "15"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 35
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.178,
+                "ink_pixels": 3115,
+                "ink_recall": 1.0,
+                "ink_mae": 2.291
+              }
+            }
+          ]
+        },
+        {
+          "page_id": "page_04",
+          "source_file": "input/004/b0b167a25f37a17fb7c1593d7378dea3.png",
+          "start_frame": 1616,
+          "blank_mae": 0.173,
+          "hold_mae": 0.006,
+          "hold_seconds": 2.0,
+          "final_frame": {
+            "mae": 0.282,
+            "ink_pixels": 29860,
+            "ink_recall": 1.0,
+            "ink_mae": 2.002
+          },
+          "verified_sample": {
+            "sha256": "f80cd521c682754125f42f70e039181ac24d6b6b43445a4565b140397f986197",
+            "manifest_blocks": 12,
+            "result_52_over_15": false
+          },
+          "low_confidence": [],
+          "motion_sources": {
+            "makemeahanzi/graphics.txt": 618,
+            "designed_symbol_template": 107
+          },
+          "motion_levels": {
+            "stroke_template": 725
+          },
+          "elements": [
+            {
+              "id": "e001",
+              "content": "例题",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 23
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.814,
+                "ink_pixels": 611,
+                "ink_recall": 1.0,
+                "ink_mae": 5.255
+              }
+            },
+            {
+              "id": "e002",
+              "content": "计算",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 18
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.697,
+                "ink_pixels": 468,
+                "ink_recall": 1.0,
+                "ink_mae": 1.683
+              }
+            },
+            {
+              "id": "e003",
+              "content": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+              "tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+              "math_tokens": [
+                "I",
+                "=",
+                "\\iint",
+                "_",
+                "D",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "\\sigma"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 19
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.72,
+                "ink_pixels": 2302,
+                "ink_recall": 1.0,
+                "ink_mae": 1.626
+              }
+            },
+            {
+              "id": "e004",
+              "content": "其中 D 是曲线 y = x² 与 y = 2x 所围成的区域。",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 97
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.839,
+                "ink_pixels": 2470,
+                "ink_recall": 1.0,
+                "ink_mae": 1.749
+              }
+            },
+            {
+              "id": "e005",
+              "content": "解（先积 x 再积 y）：",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 52
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.135,
+                "ink_pixels": 1117,
+                "ink_recall": 1.0,
+                "ink_mae": 2.116
+              }
+            },
+            {
+              "id": "e006",
+              "content": "区域也可写成",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 34
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.16,
+                "ink_pixels": 1404,
+                "ink_recall": 1.0,
+                "ink_mae": 2.017
+              }
+            },
+            {
+              "id": "e007",
+              "content": "D=\\left\\{(x,y)\\mid 0\\leq y\\leq 4,\\ \\frac{y}{2}\\leq x\\leq\\sqrt{y}\\right\\}.",
+              "tex": "D=\\left\\{(x,y)\\mid 0\\leq y\\leq 4,\\ \\frac{y}{2}\\leq x\\leq\\sqrt{y}\\right\\}.",
+              "math_tokens": [
+                "D",
+                "=",
+                "\\left",
+                "x",
+                "y",
+                "\\mid",
+                "0",
+                "\\leq",
+                "y",
+                "\\leq",
+                "4",
+                "\\frac",
+                "y",
+                "2",
+                "\\leq",
+                "x",
+                "\\leq",
+                "\\sqrt",
+                "y",
+                "\\right"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 34
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.216,
+                "ink_pixels": 6116,
+                "ink_recall": 1.0,
+                "ink_mae": 1.864
+              }
+            },
+            {
+              "id": "e008",
+              "content": "于是",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 12
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.053,
+                "ink_pixels": 432,
+                "ink_recall": 1.0,
+                "ink_mae": 1.945
+              }
+            },
+            {
+              "id": "e009",
+              "content": "I=\\int_0^4\\mathrm{d}y\\int_{y/2}^{\\sqrt{y}}(x+y)\\,\\mathrm{d}x,",
+              "tex": "I=\\int_0^4\\mathrm{d}y\\int_{y/2}^{\\sqrt{y}}(x+y)\\,\\mathrm{d}x,",
+              "math_tokens": [
+                "I",
+                "=",
+                "\\int",
+                "_",
+                "0",
+                "^",
+                "4",
+                "\\mathrm",
+                "d",
+                "y",
+                "\\int",
+                "_",
+                "y",
+                "2",
+                "^",
+                "\\sqrt",
+                "y",
+                "x",
+                "y",
+                "\\mathrm",
+                "d",
+                "x"
+              ],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 28
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.109,
+                "ink_pixels": 3294,
+                "ink_recall": 1.0,
+                "ink_mae": 2.004
+              }
+            },
+            {
+              "id": "e010",
+              "content": "结果相同。",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 33
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.12,
+                "ink_pixels": 1027,
+                "ink_recall": 1.0,
+                "ink_mae": 2.081
+              }
+            },
+            {
+              "id": "e011",
+              "content": "由此可见，确定积分区域的表示方式是计算二重积分的基础，而积分次序的选择会直接影响",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 290
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.817,
+                "ink_pixels": 7680,
+                "ink_recall": 1.0,
+                "ink_mae": 2.039
+              }
+            },
+            {
+              "id": "e012",
+              "content": "计算过程的简洁与复杂。",
+              "tex": null,
+              "math_tokens": [],
+              "actual_level": "stroke_template",
+              "motion_levels": {
+                "stroke_template": 85
+              },
+              "overlaps": [],
+              "pixel_comparison": {
+                "mae": 0.297,
+                "ink_pixels": 2938,
+                "ink_recall": 1.0,
+                "ink_mae": 1.996
+              }
+            }
+          ]
+        }
+      ],
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "nb_frames": "3663",
+        "duration": "146.520000"
+      }
+    }
+  ],
+  "reference": "用解码帧核对静态笔画合成、页首、停留和内容清单。截图提供原文与布局坐标。"
+}

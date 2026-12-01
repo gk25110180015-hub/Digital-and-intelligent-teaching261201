@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "errors": [],
+  "quality": "final",
+  "groups": [
+    {
+      "filename": "03_数学口读四式.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "263f38d80702d4cd3d817e7b348d5610c6fe146cf9d773a9ba7b5bc6122136da",
+      "duration_s": 11.92,
+      "frames": 298,
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "audio": {
+        "expected_samples": 286080,
+        "decoded_samples": 286720,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -4.53,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "probe_fx",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "probe_prime",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "probe_fraction",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "probe_root",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_01",
+          "strokes": 24,
+          "on_entry": 0,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 0,
+              "reference_pixels": 0,
+              "observed_pixels": 0,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 160,
+              "completed_strokes": 18,
+              "reference_pixels": 19452,
+              "observed_pixels": 19320,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 297,
+              "completed_strokes": 24,
+              "reference_pixels": 32051,
+              "observed_pixels": 31743,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [
+            {
+              "word": "撇",
+              "anchor_s": 3.0758333333333336,
+              "anchor_timing_source": "term_pcm_splice",
+              "first_visible_frame": 77,
+              "offset_ms": 4.17
+            }
+          ],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 35,
+              "utterance_id": "probe_fx",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 90,
+              "utterance_id": "probe_prime",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 148,
+              "utterance_id": "probe_fraction",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 220,
+              "utterance_id": "probe_root",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

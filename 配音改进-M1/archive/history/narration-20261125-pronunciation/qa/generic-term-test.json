@@ -1,0 +1,51 @@
+{
+  "text": "比较曲线，再作差。",
+  "passed": true,
+  "source": "measured_term_splice",
+  "events": [
+    {
+      "text": "比较",
+      "start_s": 0.0,
+      "end_s": 1.2265416666666666,
+      "timing_source": "measured_pcm",
+      "type": "WordBoundary",
+      "offset": 0,
+      "duration": 12265417
+    },
+    {
+      "text": "曲线",
+      "start_s": 1.2265416666666666,
+      "end_s": 1.8565416666666668,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "取线。",
+      "phonemes": "qu3 xian4",
+      "bank_token": "curve",
+      "type": "WordBoundary",
+      "offset": 12265417,
+      "duration": 6300000
+    },
+    {
+      "text": "，再",
+      "start_s": 1.8565416666666668,
+      "end_s": 2.8594583333333334,
+      "timing_source": "measured_pcm",
+      "type": "WordBoundary",
+      "offset": 18565417,
+      "duration": 10029167
+    },
+    {
+      "text": "作差",
+      "start_s": 2.8594583333333334,
+      "end_s": 3.5144583333333332,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "做插。",
+      "phonemes": "zuo4 cha1",
+      "bank_token": "difference",
+      "type": "WordBoundary",
+      "offset": 28594583,
+      "duration": 6550000
+    }
+  ],
+  "pcm_sha256": "e27a635886bbf725b2c0ec24e4cb88f4e97282f5e4439ccd2825cc64242903f1",
+  "cache_hits_on_rerun": 1
+}

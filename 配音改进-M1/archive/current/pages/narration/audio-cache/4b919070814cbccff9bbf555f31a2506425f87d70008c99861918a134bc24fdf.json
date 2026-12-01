@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "区域也可写成。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "7b745bc171c6a91d2781583dfb0a62c2736f6605f856b06687cd05898687a7ff",
+    "source_event_hash": "2db60bc7fdc21143c78902e85b3048e3df03b0242ec13d2a26afa5e136c6de7c"
+  },
+  "cache_key": "4b919070814cbccff9bbf555f31a2506425f87d70008c99861918a134bc24fdf",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4891250,
+      "text": "区域",
+      "start_s": 0.104333,
+      "end_s": 0.593458
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6206660,
+      "duration": 1358750,
+      "text": "也",
+      "start_s": 0.620666,
+      "end_s": 0.756541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7565410,
+      "duration": 1494580,
+      "text": "可",
+      "start_s": 0.756541,
+      "end_s": 0.905999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9195830,
+      "duration": 2173750,
+      "text": "写",
+      "start_s": 0.919583,
+      "end_s": 1.136958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11369580,
+      "duration": 3804160,
+      "text": "成",
+      "start_s": 1.136958,
+      "end_s": 1.517374
+    }
+  ],
+  "events_sha256": "2db60bc7fdc21143c78902e85b3048e3df03b0242ec13d2a26afa5e136c6de7c",
+  "metrics": {
+    "audio_sha256": "594341ad5f475b30f3381aaef3f79a00f55bcb32e41e383d8340f923a86a09a6",
+    "pcm_sha256": "7b745bc171c6a91d2781583dfb0a62c2736f6605f856b06687cd05898687a7ff",
+    "sample_rate": 24000,
+    "sample_count": 51264,
+    "duration_s": 2.136,
+    "peak_dbfs": -6.695,
+    "clipped_samples": 0
+  }
+}

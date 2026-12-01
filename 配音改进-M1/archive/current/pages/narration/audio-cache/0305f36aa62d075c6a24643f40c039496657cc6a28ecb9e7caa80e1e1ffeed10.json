@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "则称 D 为 x 型区域。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "82d4c9caa3708018007942f973a05525bcb6b52d2cd77a838594426948760802",
+    "source_event_hash": "7a312b06c7e727222e53e04741ed93c89283a588e972ca70fab220a86d8cb651"
+  },
+  "cache_key": "0305f36aa62d075c6a24643f40c039496657cc6a28ecb9e7caa80e1e1ffeed10",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2173750,
+      "text": "则",
+      "start_s": 0.104333,
+      "end_s": 0.321708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3217500,
+      "duration": 2173750,
+      "text": "称",
+      "start_s": 0.32175,
+      "end_s": 0.539125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5527080,
+      "duration": 1766250,
+      "text": "D",
+      "start_s": 0.552708,
+      "end_s": 0.729333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7293330,
+      "duration": 2989160,
+      "text": "为",
+      "start_s": 0.729333,
+      "end_s": 1.028249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10554160,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 1.055416,
+      "end_s": 1.422249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14222910,
+      "duration": 2581660,
+      "text": "型",
+      "start_s": 1.422291,
+      "end_s": 1.680457
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16940410,
+      "duration": 4891250,
+      "text": "区域",
+      "start_s": 1.694041,
+      "end_s": 2.183166
+    }
+  ],
+  "events_sha256": "7a312b06c7e727222e53e04741ed93c89283a588e972ca70fab220a86d8cb651",
+  "metrics": {
+    "audio_sha256": "856149b803634fd068a78ed84198765197b089ee72af4173afd26eabd6f16cb8",
+    "pcm_sha256": "82d4c9caa3708018007942f973a05525bcb6b52d2cd77a838594426948760802",
+    "sample_rate": 24000,
+    "sample_count": 67392,
+    "duration_s": 2.808,
+    "peak_dbfs": -4.359,
+    "clipped_samples": 0
+  }
+}

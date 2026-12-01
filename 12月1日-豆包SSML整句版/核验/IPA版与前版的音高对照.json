@@ -1,0 +1,674 @@
+{
+  "previous_movie": "豆包-公式篇-音色衔接版.mp4",
+  "previous_movie_sha256": "83cb4aad1d273ba7a5c6673208111a4640d612fdb2758d10bd5e3dace5961777",
+  "measurement": "Praat autocorrelation and 25ms RMS",
+  "method": "Old film uses calibrated complete syllable; native takes use gap between preceding word end and next Mandarin number start. Both Chinese controls use the following same-occurrence number event. 5ms hop, 90–500Hz, voicing threshold 0.55, RMS >= max(-45dBFS, window peak minus 22dB). Gap measurements can contain pause and boundary coarticulation. Energy is median voiced RMS, not perceived loudness.",
+  "median_absolute_within_sentence_gaps": {
+    "previous": {
+      "delta_st": 1.55,
+      "delta_db": 0.9
+    },
+    "native": {
+      "delta_st": 6.5,
+      "delta_db": 1.4
+    }
+  },
+  "rows": [
+    {
+      "cue": "p1_07",
+      "symbol": "φ一",
+      "spoken_span": [
+        9,
+        12
+      ],
+      "new_pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204",
+      "previous": {
+        "phi_samples": [
+          925446,
+          939006
+        ],
+        "chinese_samples": [
+          939006,
+          950286
+        ],
+        "phi": {
+          "voiced_frames": 60,
+          "f0_hz": 258.14,
+          "rms_dbfs": -24.22,
+          "first_to_last_voiced_ms": [
+            107.5,
+            542.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 88,
+          "f0_hz": 252.4,
+          "rms_dbfs": -23.47,
+          "first_to_last_voiced_ms": [
+            17.5,
+            452.5
+          ]
+        },
+        "delta_st": 0.39,
+        "delta_db": -0.75
+      },
+      "native": {
+        "phi_samples": [
+          37560,
+          54840
+        ],
+        "chinese_samples": [
+          54840,
+          63960
+        ],
+        "phi": {
+          "voiced_frames": 22,
+          "f0_hz": 197.94,
+          "rms_dbfs": -18.23,
+          "first_to_last_voiced_ms": [
+            597.5,
+            702.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 70,
+          "f0_hz": 279.61,
+          "rms_dbfs": -21.07,
+          "first_to_last_voiced_ms": [
+            17.5,
+            362.5
+          ]
+        },
+        "delta_st": -5.98,
+        "delta_db": 2.84
+      },
+      "native_word_mark": [
+        48360,
+        54840
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 22,
+        "f0_hz": 197.94,
+        "rms_dbfs": -18.23,
+        "first_to_last_voiced_ms": [
+          147.5,
+          252.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_07",
+      "symbol": "φ二",
+      "spoken_span": [
+        38,
+        41
+      ],
+      "new_pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204",
+      "previous": {
+        "phi_samples": [
+          1062246,
+          1075566
+        ],
+        "chinese_samples": [
+          1081566,
+          1088286
+        ],
+        "phi": {
+          "voiced_frames": 59,
+          "f0_hz": 237.13,
+          "rms_dbfs": -19.93,
+          "first_to_last_voiced_ms": [
+            107.5,
+            537.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 24,
+          "f0_hz": 328.4,
+          "rms_dbfs": -18.89,
+          "first_to_last_voiced_ms": [
+            47.5,
+            162.5
+          ]
+        },
+        "delta_st": -5.64,
+        "delta_db": -1.04
+      },
+      "native": {
+        "phi_samples": [
+          176760,
+          183000
+        ],
+        "chinese_samples": [
+          183000,
+          192840
+        ],
+        "phi": {
+          "voiced_frames": 27,
+          "f0_hz": 168.9,
+          "rms_dbfs": -21.47,
+          "first_to_last_voiced_ms": [
+            112.5,
+            242.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 50,
+          "f0_hz": 263.17,
+          "rms_dbfs": -20.82,
+          "first_to_last_voiced_ms": [
+            17.5,
+            392.5
+          ]
+        },
+        "delta_st": -7.68,
+        "delta_db": -0.65
+      },
+      "native_word_mark": [
+        176760,
+        183000
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 27,
+        "f0_hz": 168.9,
+        "rms_dbfs": -21.47,
+        "first_to_last_voiced_ms": [
+          112.5,
+          242.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_09",
+      "symbol": "φ一",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "new_pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb",
+      "previous": {
+        "phi_samples": [
+          1417930,
+          1431370
+        ],
+        "chinese_samples": [
+          1431490,
+          1441330
+        ],
+        "phi": {
+          "voiced_frames": 58,
+          "f0_hz": 236.36,
+          "rms_dbfs": -19.85,
+          "first_to_last_voiced_ms": [
+            107.5,
+            542.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 76,
+          "f0_hz": 245.95,
+          "rms_dbfs": -20.4,
+          "first_to_last_voiced_ms": [
+            17.5,
+            392.5
+          ]
+        },
+        "delta_st": -0.69,
+        "delta_db": 0.55
+      },
+      "native": {
+        "phi_samples": [
+          164760,
+          178680
+        ],
+        "chinese_samples": [
+          178680,
+          185640
+        ],
+        "phi": {
+          "voiced_frames": 50,
+          "f0_hz": 188.84,
+          "rms_dbfs": -21.93,
+          "first_to_last_voiced_ms": [
+            277.5,
+            522.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 46,
+          "f0_hz": 282.54,
+          "rms_dbfs": -22.74,
+          "first_to_last_voiced_ms": [
+            47.5,
+            272.5
+          ]
+        },
+        "delta_st": -6.98,
+        "delta_db": 0.81
+      },
+      "native_word_mark": [
+        168600,
+        172680
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 8,
+        "f0_hz": 188.17,
+        "rms_dbfs": -19.8,
+        "first_to_last_voiced_ms": [
+          117.5,
+          152.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_09",
+      "symbol": "φ二",
+      "spoken_span": [
+        53,
+        56
+      ],
+      "new_pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb",
+      "previous": {
+        "phi_samples": [
+          1525210,
+          1539370
+        ],
+        "chinese_samples": [
+          1545490,
+          1551010
+        ],
+        "phi": {
+          "voiced_frames": 62,
+          "f0_hz": 221.3,
+          "rms_dbfs": -20.91,
+          "first_to_last_voiced_ms": [
+            112.5,
+            572.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 23,
+          "f0_hz": 289.86,
+          "rms_dbfs": -20.17,
+          "first_to_last_voiced_ms": [
+            37.5,
+            147.5
+          ]
+        },
+        "delta_st": -4.67,
+        "delta_db": -0.74
+      },
+      "native": {
+        "phi_samples": [
+          278040,
+          293880
+        ],
+        "chinese_samples": [
+          293880,
+          299400
+        ],
+        "phi": {
+          "voiced_frames": 34,
+          "f0_hz": 183.73,
+          "rms_dbfs": -19.84,
+          "first_to_last_voiced_ms": [
+            357.5,
+            522.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 26,
+          "f0_hz": 294.73,
+          "rms_dbfs": -18.45,
+          "first_to_last_voiced_ms": [
+            17.5,
+            142.5
+          ]
+        },
+        "delta_st": -8.18,
+        "delta_db": -1.39
+      },
+      "native_word_mark": [
+        284520,
+        287640
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 6,
+        "f0_hz": 190.53,
+        "rms_dbfs": -19.61,
+        "first_to_last_voiced_ms": [
+          87.5,
+          112.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_13",
+      "symbol": "φ一",
+      "spoken_span": [
+        13,
+        16
+      ],
+      "new_pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7",
+      "previous": {
+        "phi_samples": [
+          2214878,
+          2228678
+        ],
+        "chinese_samples": [
+          2228678,
+          2235398
+        ],
+        "phi": {
+          "voiced_frames": 67,
+          "f0_hz": 236.96,
+          "rms_dbfs": -21.97,
+          "first_to_last_voiced_ms": [
+            107.5,
+            557.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 46,
+          "f0_hz": 245.02,
+          "rms_dbfs": -25.97,
+          "first_to_last_voiced_ms": [
+            17.5,
+            242.5
+          ]
+        },
+        "delta_st": -0.58,
+        "delta_db": 4.0
+      },
+      "native": {
+        "phi_samples": [
+          74040,
+          78600
+        ],
+        "chinese_samples": [
+          78600,
+          86520
+        ],
+        "phi": {
+          "voiced_frames": 9,
+          "f0_hz": 205.43,
+          "rms_dbfs": -19.26,
+          "first_to_last_voiced_ms": [
+            132.5,
+            172.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 60,
+          "f0_hz": 257.5,
+          "rms_dbfs": -21.72,
+          "first_to_last_voiced_ms": [
+            17.5,
+            312.5
+          ]
+        },
+        "delta_st": -3.91,
+        "delta_db": 2.46
+      },
+      "native_word_mark": [
+        74040,
+        78600
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 9,
+        "f0_hz": 205.43,
+        "rms_dbfs": -19.26,
+        "first_to_last_voiced_ms": [
+          132.5,
+          172.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_13",
+      "symbol": "φ二",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "new_pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7",
+      "previous": {
+        "phi_samples": [
+          2304998,
+          2318438
+        ],
+        "chinese_samples": [
+          2324678,
+          2330438
+        ],
+        "phi": {
+          "voiced_frames": 58,
+          "f0_hz": 244.94,
+          "rms_dbfs": -22.51,
+          "first_to_last_voiced_ms": [
+            112.5,
+            542.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 40,
+          "f0_hz": 281.57,
+          "rms_dbfs": -21.81,
+          "first_to_last_voiced_ms": [
+            27.5,
+            222.5
+          ]
+        },
+        "delta_st": -2.41,
+        "delta_db": -0.7
+      },
+      "native": {
+        "phi_samples": [
+          146280,
+          150360
+        ],
+        "chinese_samples": [
+          150360,
+          158280
+        ],
+        "phi": {
+          "voiced_frames": 9,
+          "f0_hz": 193.04,
+          "rms_dbfs": -18.04,
+          "first_to_last_voiced_ms": [
+            112.5,
+            152.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 60,
+          "f0_hz": 273.1,
+          "rms_dbfs": -19.45,
+          "first_to_last_voiced_ms": [
+            17.5,
+            312.5
+          ]
+        },
+        "delta_st": -6.01,
+        "delta_db": 1.41
+      },
+      "native_word_mark": [
+        146280,
+        150360
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 9,
+        "f0_hz": 193.04,
+        "rms_dbfs": -18.04,
+        "first_to_last_voiced_ms": [
+          112.5,
+          152.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_16",
+      "symbol": "φ一",
+      "spoken_span": [
+        44,
+        47
+      ],
+      "new_pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32",
+      "previous": {
+        "phi_samples": [
+          3156291,
+          3169491
+        ],
+        "chinese_samples": [
+          3169491,
+          3175491
+        ],
+        "phi": {
+          "voiced_frames": 57,
+          "f0_hz": 241.18,
+          "rms_dbfs": -20.95,
+          "first_to_last_voiced_ms": [
+            112.5,
+            532.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 44,
+          "f0_hz": 238.59,
+          "rms_dbfs": -23.49,
+          "first_to_last_voiced_ms": [
+            17.5,
+            232.5
+          ]
+        },
+        "delta_st": 0.19,
+        "delta_db": 2.54
+      },
+      "native": {
+        "phi_samples": [
+          225000,
+          229560
+        ],
+        "chinese_samples": [
+          229560,
+          237240
+        ],
+        "phi": {
+          "voiced_frames": 12,
+          "f0_hz": 196.6,
+          "rms_dbfs": -22.39,
+          "first_to_last_voiced_ms": [
+            117.5,
+            172.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 58,
+          "f0_hz": 245.14,
+          "rms_dbfs": -21.31,
+          "first_to_last_voiced_ms": [
+            17.5,
+            302.5
+          ]
+        },
+        "delta_st": -3.82,
+        "delta_db": -1.08
+      },
+      "native_word_mark": [
+        225000,
+        229560
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 12,
+        "f0_hz": 196.6,
+        "rms_dbfs": -22.39,
+        "first_to_last_voiced_ms": [
+          117.5,
+          172.5
+        ]
+      }
+    },
+    {
+      "cue": "p1_16",
+      "symbol": "φ二",
+      "spoken_span": [
+        61,
+        64
+      ],
+      "new_pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32",
+      "previous": {
+        "phi_samples": [
+          3250371,
+          3264291
+        ],
+        "chinese_samples": [
+          3271251,
+          3276531
+        ],
+        "phi": {
+          "voiced_frames": 63,
+          "f0_hz": 249.88,
+          "rms_dbfs": -20.9,
+          "first_to_last_voiced_ms": [
+            107.5,
+            562.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 21,
+          "f0_hz": 332.74,
+          "rms_dbfs": -22.62,
+          "first_to_last_voiced_ms": [
+            17.5,
+            117.5
+          ]
+        },
+        "delta_st": -4.96,
+        "delta_db": 1.72
+      },
+      "native": {
+        "phi_samples": [
+          293160,
+          297720
+        ],
+        "chinese_samples": [
+          297720,
+          304440
+        ],
+        "phi": {
+          "voiced_frames": 18,
+          "f0_hz": 172.89,
+          "rms_dbfs": -22.0,
+          "first_to_last_voiced_ms": [
+            87.5,
+            172.5
+          ]
+        },
+        "chinese": {
+          "voiced_frames": 50,
+          "f0_hz": 285.5,
+          "rms_dbfs": -17.75,
+          "first_to_last_voiced_ms": [
+            17.5,
+            262.5
+          ]
+        },
+        "delta_st": -8.68,
+        "delta_db": -4.25
+      },
+      "native_word_mark": [
+        293160,
+        297720
+      ],
+      "native_at_word_mark": {
+        "voiced_frames": 18,
+        "f0_hz": 172.89,
+        "rms_dbfs": -22.0,
+        "first_to_last_voiced_ms": [
+          87.5,
+          172.5
+        ]
+      }
+    }
+  ]
+}

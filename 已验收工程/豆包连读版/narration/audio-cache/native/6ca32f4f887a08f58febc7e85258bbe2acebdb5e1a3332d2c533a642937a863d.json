@@ -1,0 +1,558 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "题目要求计算 I。它是 x 加 y 在区域 D 上的二重积分。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "pronunciation_dictionary": {
+          "tone": [
+            "二重积分/(er4)(chong2)(ji1)(fen1)"
+          ]
+        }
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "35c9e8b545d8a6c0d43542328dfaa3aa9798aae3d410585e10faaae8b95318c8",
+    "pcm_sha256": "824f954abf6d1b3918052d6a79f7e6191cbf7672d883069f54b101d60fbacda1",
+    "sample_rate": 24000,
+    "sample_count": 146114,
+    "duration_s": 6.0880833333333335,
+    "peak_dbfs": -8.3327,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "题",
+        "start_ms": 0,
+        "end_ms": 245,
+        "source": "provider"
+      },
+      {
+        "text": "目",
+        "start_ms": 245,
+        "end_ms": 425,
+        "source": "provider"
+      },
+      {
+        "text": "要",
+        "start_ms": 425,
+        "end_ms": 605,
+        "source": "provider"
+      },
+      {
+        "text": "求",
+        "start_ms": 605,
+        "end_ms": 845,
+        "source": "provider"
+      },
+      {
+        "text": "计",
+        "start_ms": 845,
+        "end_ms": 1035,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 1035,
+        "end_ms": 1295,
+        "source": "provider"
+      },
+      {
+        "text": "I。",
+        "start_ms": 1505,
+        "end_ms": 1615,
+        "source": "provider"
+      },
+      {
+        "text": "它",
+        "start_ms": 2200,
+        "end_ms": 2275,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 2275,
+        "end_ms": 2385,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 2385,
+        "end_ms": 2785,
+        "source": "provider"
+      },
+      {
+        "text": "加",
+        "start_ms": 2785,
+        "end_ms": 3095,
+        "source": "provider"
+      },
+      {
+        "text": "y",
+        "start_ms": 3095,
+        "end_ms": 3405,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 3575,
+        "end_ms": 3775,
+        "source": "provider"
+      },
+      {
+        "text": "区",
+        "start_ms": 3775,
+        "end_ms": 4035,
+        "source": "provider"
+      },
+      {
+        "text": "域",
+        "start_ms": 4035,
+        "end_ms": 4185,
+        "source": "provider"
+      },
+      {
+        "text": "D",
+        "start_ms": 4215,
+        "end_ms": 4385,
+        "source": "provider"
+      },
+      {
+        "text": "上",
+        "start_ms": 4385,
+        "end_ms": 4675,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 4675,
+        "end_ms": 4825,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 4865,
+        "end_ms": 5045,
+        "source": "provider"
+      },
+      {
+        "text": "重",
+        "start_ms": 5045,
+        "end_ms": 5285,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 5285,
+        "end_ms": 5515,
+        "source": "provider"
+      },
+      {
+        "text": "分。",
+        "start_ms": 5515,
+        "end_ms": 5845,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "824f954abf6d1b3918052d6a79f7e6191cbf7672d883069f54b101d60fbacda1",
+  "events": [
+    {
+      "text": "题",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.0,
+      "end_s": 0.245
+    },
+    {
+      "text": "目",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.245,
+      "end_s": 0.425
+    },
+    {
+      "text": "要",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.425,
+      "end_s": 0.605
+    },
+    {
+      "text": "求",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.605,
+      "end_s": 0.845
+    },
+    {
+      "text": "计",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.845,
+      "end_s": 1.035
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.035,
+      "end_s": 1.295
+    },
+    {
+      "text": "I",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.505,
+      "end_s": 1.615
+    },
+    {
+      "text": "它",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 2.2,
+      "end_s": 2.275
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 2.275,
+      "end_s": 2.385
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.385,
+      "end_s": 2.785
+    },
+    {
+      "text": "加",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.785,
+      "end_s": 3.095
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 3.095,
+      "end_s": 3.405
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 3.575,
+      "end_s": 3.775
+    },
+    {
+      "text": "区",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 3.775,
+      "end_s": 4.035
+    },
+    {
+      "text": "域",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 4.035,
+      "end_s": 4.185
+    },
+    {
+      "text": "D",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 4.215,
+      "end_s": 4.385
+    },
+    {
+      "text": "上",
+      "spoken_span": [
+        24,
+        25
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 4.385,
+      "end_s": 4.675
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        25,
+        26
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.675,
+      "end_s": 4.825
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        26,
+        27
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.865,
+      "end_s": 5.045
+    },
+    {
+      "text": "重",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 5.045,
+      "end_s": 5.285
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        28,
+        29
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 5.285,
+      "end_s": 5.515
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.515,
+      "end_s": 5.845
+    }
+  ],
+  "events_sha256": "4c2c31b20fa5393d7fbe062e97f2e7e5213c5a87deb5d5b254b260f489733230",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "ade61f7a3eb9038e22480024f00f0e02595186d7a12be53bc2c1f9b296783053"
+}

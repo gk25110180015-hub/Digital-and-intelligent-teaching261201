@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "也常简写为。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "410aafce982dd6582b7799e2137a18f0710d70c85579920c81d3028345fb55cc",
+    "source_event_hash": "c7d130c918996f2a9bde7b140260a28caab1eb62145bb202e09177cdd884299e"
+  },
+  "cache_key": "028c1a75551a19ed2ea7f9a0cf28653e7dbad1450888d4365bd6909bf2c868c4",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 1630410,
+      "text": "也",
+      "start_s": 0.104333,
+      "end_s": 0.267374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2809580,
+      "duration": 2717500,
+      "text": "常",
+      "start_s": 0.280958,
+      "end_s": 0.552708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5527080,
+      "duration": 4347910,
+      "text": "简写",
+      "start_s": 0.552708,
+      "end_s": 0.987499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9875000,
+      "duration": 3532500,
+      "text": "为",
+      "start_s": 0.9875,
+      "end_s": 1.34075
+    }
+  ],
+  "events_sha256": "c7d130c918996f2a9bde7b140260a28caab1eb62145bb202e09177cdd884299e",
+  "metrics": {
+    "audio_sha256": "8f0cd38b641835e687af55195f420f83cc0b579069f9eae06c68083408c3106b",
+    "pcm_sha256": "410aafce982dd6582b7799e2137a18f0710d70c85579920c81d3028345fb55cc",
+    "sample_rate": 24000,
+    "sample_count": 47232,
+    "duration_s": 1.968,
+    "peak_dbfs": -4.6865,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "version": "zh-classroom-greek-20261125",
+  "registry_sha256": "974082f4f92463235440e0946ba088b9c8092798aa5f25f918433b34b01a0b19",
+  "recognition_sha256": "d1afe488d07831401ece7d288ebaaf58331cf3983eed2dfd1a8e5f5fd3c2bd04",
+  "lexicon_sha256": "459dca766588fa2563bff703c0bcf7ca6adec8ca86b79971d3f5e3428276ae98",
+  "greek_letters": [
+    "alpha",
+    "beta",
+    "gamma",
+    "delta",
+    "epsilon",
+    "zeta",
+    "eta",
+    "theta",
+    "iota",
+    "kappa",
+    "lambda",
+    "mu",
+    "nu",
+    "xi",
+    "omicron",
+    "pi",
+    "rho",
+    "sigma",
+    "tau",
+    "upsilon",
+    "phi",
+    "chi",
+    "psi",
+    "omega"
+  ],
+  "recordings": [
+    {
+      "recording": "alpha-fbbf1e6fff74c099",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "ac8cc3ff75ea8bb69bc7d9456e9615cdc3093eb9115b472d2c26d3834b6a6017",
+      "sample_count": 13800
+    },
+    {
+      "recording": "beta-d3d89b63e2e36919",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "9b3c76694c35f7853bfa4b646f9f9727cc28bbc73fe9da92c3e785ba078527f6",
+      "sample_count": 12120
+    },
+    {
+      "recording": "chi-94a116f80e2f52c7",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "2c17d7c907fa8328faf947a61143684db35b0facbb6135b6f48b03f770b27706",
+      "sample_count": 8760
+    },
+    {
+      "recording": "convert",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "a4b027a746a31229e3fba4c0c44a9dff6392d400a84ecad8b252c8ba58c2a16b",
+      "sample_count": 44928
+    },
+    {
+      "recording": "curve",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+      "sample_count": 44928
+    },
+    {
+      "recording": "delta-717dea5899d7472c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "225e770819a9e59add1a0f15b06e45259901554b734dc4b657fc0ed14e03ebc4",
+      "sample_count": 14040
+    },
+    {
+      "recording": "difference",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "167df2dc58e19f614cb9f21b73987def5e5e22a45d6f0a77b42298f2d59578fa",
+      "sample_count": 44928
+    },
+    {
+      "recording": "double-integral",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+      "sample_count": 44928
+    },
+    {
+      "recording": "epsilon-ff19fe29f1ec788b",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "936439de12e530d5480469026314db477f0a029878e64b8c6e40ab56c5fff011",
+      "sample_count": 15960
+    },
+    {
+      "recording": "eta-131c43c50af83343",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "a9671ed233da33851d0c19ae194b9b6107cc5deac5fb856d2ac7b4e0b96426b4",
+      "sample_count": 11400
+    },
+    {
+      "recording": "gamma-076d49edfa6f5121",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "26ad9051c100d63dffb652b9da318ee3c44b78c6ca319a90c6c76af3a321b8cc",
+      "sample_count": 12120
+    },
+    {
+      "recording": "iota-7b6efbfa487952b7",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "4d2230ebd823269961437aa99085195e9ddd2151f8f2f6982764d27aea947736",
+      "sample_count": 15480
+    },
+    {
+      "recording": "kappa-bfd3c31efb5e809c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "a1582728ece5409e11462226eedc549c315c4cbd4df3a7f2a9c67a0384d8aa06",
+      "sample_count": 12600
+    },
+    {
+      "recording": "lambda-1a7f8df055651991",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "6c6693c51be5d06bfbe30fc9179a2ecb114dcf4ca6edb76b31774670437c42c3",
+      "sample_count": 14280
+    },
+    {
+      "recording": "mu-9ec2437915acdd74",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "f2fa53a6bb910b3380eb01ea3393d9bf6366702792714bdf22629f23899b0c03",
+      "sample_count": 8760
+    },
+    {
+      "recording": "nu-29d595a5e2014c8d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "9955ba974c9e0da0696e2af4527c1791189688bcc2ca8fbb0b655c8968319c14",
+      "sample_count": 9480
+    },
+    {
+      "recording": "omega-3e01ec14a39a2531",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "00769f6277a34ae803c4033fc03ad093703f840390f8d7eb354bc21add1e1a3d",
+      "sample_count": 15240
+    },
+    {
+      "recording": "omicron-516874b7f635bbb7",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "662adcd865fda479f9b4e98b92fdade11ddbf922330013ca8486d86d924aebcb",
+      "sample_count": 17640
+    },
+    {
+      "recording": "one",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+      "sample_count": 44928
+    },
+    {
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97",
+      "sample_count": 8520
+    },
+    {
+      "recording": "pi-1bd5bec170d6693d",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "2b9cc7155e71b022852a03181c468f6bafec0250a67ee2f9494028864fd5f5ce",
+      "sample_count": 9480
+    },
+    {
+      "recording": "prime",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "2e08b3a4e1c1f2dc794cc7ab06fd9d39c9e3b191ce5afa37e799ce0a5d101ae5",
+      "sample_count": 44928
+    },
+    {
+      "recording": "psi-9762f01fe78119ce",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951",
+      "sample_count": 9384
+    },
+    {
+      "recording": "rho-c096b343d1facf02",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "ea4f2f12bb8f3baac453cae5308e72099de74d007bd850d34332f10f8084d7cc",
+      "sample_count": 9240
+    },
+    {
+      "recording": "sigma-c36fe5932c62f035",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "b35859a90f35db99b9805a609261d96c7fb6d839518dedb932d20f4d793ab273",
+      "sample_count": 14760
+    },
+    {
+      "recording": "tau-422bef404ef9611a",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "22390ba2541db2d296c51c61c6ef3c7367117e985825bc45c589bee694f1dc8e",
+      "sample_count": 8760
+    },
+    {
+      "recording": "theta-184c9d43c5c6e44c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "edf7d434353931f61e65a7eb7d9eb930d749b079bb262e35a1468d1c45a99f07",
+      "sample_count": 13800
+    },
+    {
+      "recording": "two",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+      "sample_count": 44928
+    },
+    {
+      "recording": "upsilon-4867508ba7e3ed4c",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "814b44273141bdc94a7f072cc84e3cfa614d06fae2422b1d371a21fa6fab8b9c",
+      "sample_count": 16920
+    },
+    {
+      "recording": "xi-3a2f8c843337c970",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "f301e40e5c414e40359c75af828896b8154000ed68bf9ac8e2eb5ba7581de4ed",
+      "sample_count": 9720
+    },
+    {
+      "recording": "zeta-a3dea857719aecf8",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pcm_sha256": "37f9e377ae17d7899752c8e411a02014df11964cd9fea4e8600107ecdb1db63a",
+      "sample_count": 13560
+    }
+  ]
+}

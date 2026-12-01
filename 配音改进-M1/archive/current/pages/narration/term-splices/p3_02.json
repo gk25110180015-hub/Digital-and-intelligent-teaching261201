@@ -1,0 +1,158 @@
+{
+  "id": "p3_02",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "773c46fe209f05e0f08a004dd6b07b7faa3ba7157c3d7502ec7becd0d28841e0",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "计算",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.5934583333333333,
+      "offset": 1043333,
+      "duration": 4891250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.593458
+    },
+    {
+      "type": "WordBoundary",
+      "text": "I",
+      "start_s": 0.5934583333333333,
+      "end_s": 0.933125,
+      "offset": 5934583,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.593458,
+      "original_end_s": 0.933124
+    },
+    {
+      "type": "WordBoundary",
+      "text": "I 等于 x 加 y",
+      "start_s": 1.5489166666666667,
+      "end_s": 3.1385833333333335,
+      "offset": 15489167,
+      "duration": 15896667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.548916,
+      "original_end_s": 3.138583
+    },
+    {
+      "type": "WordBoundary",
+      "text": "在",
+      "start_s": 3.4103333333333334,
+      "end_s": 3.6277083333333335,
+      "offset": 34103333,
+      "duration": 2173750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.410333,
+      "original_end_s": 3.627708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "区域",
+      "start_s": 3.6412916666666666,
+      "end_s": 3.9945416666666667,
+      "offset": 36412917,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.641291,
+      "original_end_s": 3.994541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "D",
+      "start_s": 4.008166666666667,
+      "end_s": 4.198375,
+      "offset": 40081667,
+      "duration": 1902083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.008166,
+      "original_end_s": 4.198374
+    },
+    {
+      "type": "WordBoundary",
+      "text": "上",
+      "start_s": 4.198375,
+      "end_s": 4.402166666666667,
+      "offset": 41983750,
+      "duration": 2037917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.198375,
+      "original_end_s": 4.402166
+    },
+    {
+      "type": "WordBoundary",
+      "text": "的",
+      "start_s": 4.402166666666667,
+      "end_s": 4.4972916666666665,
+      "offset": 44021667,
+      "duration": 951250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.402166,
+      "original_end_s": 4.497291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二重积分",
+      "start_s": 4.586458333333334,
+      "end_s": 5.6414583333333335,
+      "offset": 45864583,
+      "duration": 10550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二虫积分。",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "bank_token": "double-integral"
+    }
+  ],
+  "utterance_id": "p3_02",
+  "sample_count": 148796,
+  "source_pcm_sha256": "67abde398e68e8b06d48aa6beab7f17374fe664afc9c0f799441159209901f14",
+  "placements": [
+    {
+      "term_id": "double_integral",
+      "label": "二重积分",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "start_sample": 110075,
+      "end_sample": 135395,
+      "inserted_silence_samples": 0,
+      "text": "二虫积分。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2445830,
+          "text": "二",
+          "start_s": 0.104333,
+          "end_s": 0.348916
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3489160,
+          "duration": 2717500,
+          "text": "虫",
+          "start_s": 0.348916,
+          "end_s": 0.620666
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6342500,
+          "duration": 5570830,
+          "text": "积分",
+          "start_s": 0.63425,
+          "end_s": 1.191333
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "double-integral",
+      "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+      "crop_start_sample": 4680,
+      "crop_end_sample": 30000
+    }
+  ],
+  "events_sha256": "b0d9544de35b2fcb5a94e28830792fb3b0718368cf377d7d990a838ea43df9c2"
+}

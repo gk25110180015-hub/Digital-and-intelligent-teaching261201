@@ -1,0 +1,338 @@
+{
+  "method": "24 kHz decoded AAC: local speech RMS and normalized-autocorrelation F0 (40 ms/10 ms); exclude numerals and x/y from Mandarin reference. Pool the closest two Mandarin word windows per occurrence and deduplicate within the same utterance.",
+  "mode": "final",
+  "old": {
+    "phi": {
+      "occurrences": 8,
+      "term": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.93,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 16,
+        "median_f0_hz": 239.3,
+        "active_rms_dbfs": -18.34,
+        "duration_ms": 292.12,
+        "voiced_tilt_db": -16.52
+      },
+      "numeral": {
+        "windows": 8,
+        "median_f0_hz": 306.35,
+        "active_rms_dbfs": -18.14,
+        "duration_ms": 377.5,
+        "voiced_tilt_db": -8.06
+      },
+      "latin": {
+        "windows": 12,
+        "median_f0_hz": 192.05,
+        "active_rms_dbfs": -21.62,
+        "duration_ms": 363.29,
+        "voiced_tilt_db": -8.27
+      },
+      "f0_gap_semitones": -7.54,
+      "level_gap_db": 0.65,
+      "numeral_gap_semitones": -11.82,
+      "latin_gap_semitones": -3.73
+    },
+    "psi": {
+      "occurrences": 4,
+      "term": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.29,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 8,
+        "median_f0_hz": 209.05,
+        "active_rms_dbfs": -18.25,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -17.02
+      },
+      "numeral": {
+        "windows": 4,
+        "median_f0_hz": 269.75,
+        "active_rms_dbfs": -18.98,
+        "duration_ms": 128.31,
+        "voiced_tilt_db": -10.4
+      },
+      "latin": {
+        "windows": 6,
+        "median_f0_hz": 265.3,
+        "active_rms_dbfs": -17.45,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -8.48
+      },
+      "f0_gap_semitones": -5.08,
+      "level_gap_db": -0.6,
+      "numeral_gap_semitones": -9.49,
+      "latin_gap_semitones": -9.2
+    }
+  },
+  "new": {
+    "phi": {
+      "occurrences": 8,
+      "term": {
+        "duration_ms": 355.0,
+        "active_rms_dbfs": -18.31,
+        "median_f0_hz": 256.7,
+        "voiced_tilt_db": -5.74,
+        "leading_ms": 100.0,
+        "trailing_ms": 35.0
+      },
+      "mandarin": {
+        "windows": 16,
+        "median_f0_hz": 239.3,
+        "active_rms_dbfs": -18.34,
+        "duration_ms": 292.12,
+        "voiced_tilt_db": -16.44
+      },
+      "numeral": {
+        "windows": 8,
+        "median_f0_hz": 306.35,
+        "active_rms_dbfs": -18.14,
+        "duration_ms": 377.5,
+        "voiced_tilt_db": -8.08
+      },
+      "latin": {
+        "windows": 12,
+        "median_f0_hz": 192.05,
+        "active_rms_dbfs": -21.62,
+        "duration_ms": 363.29,
+        "voiced_tilt_db": -8.31
+      },
+      "f0_gap_semitones": 1.22,
+      "level_gap_db": 0.03,
+      "numeral_gap_semitones": -3.06,
+      "latin_gap_semitones": 5.02
+    },
+    "psi": {
+      "occurrences": 4,
+      "term": {
+        "duration_ms": 391.0,
+        "active_rms_dbfs": -18.31,
+        "median_f0_hz": 229.7,
+        "voiced_tilt_db": -9.18,
+        "leading_ms": 0.0,
+        "trailing_ms": 41.0
+      },
+      "mandarin": {
+        "windows": 8,
+        "median_f0_hz": 210.1,
+        "active_rms_dbfs": -18.25,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -17.03
+      },
+      "numeral": {
+        "windows": 4,
+        "median_f0_hz": 269.75,
+        "active_rms_dbfs": -18.97,
+        "duration_ms": 128.31,
+        "voiced_tilt_db": -10.43
+      },
+      "latin": {
+        "windows": 6,
+        "median_f0_hz": 265.3,
+        "active_rms_dbfs": -17.45,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -8.47
+      },
+      "f0_gap_semitones": 1.54,
+      "level_gap_db": -0.06,
+      "numeral_gap_semitones": -2.78,
+      "latin_gap_semitones": -2.49
+    }
+  },
+  "checks": {
+    "phi": {
+      "pitch_gap_improved": true,
+      "level_matches": true,
+      "duration_reduced": true
+    },
+    "psi": {
+      "pitch_gap_improved": true,
+      "level_matches": true,
+      "duration_reduced": true
+    }
+  },
+  "thresholds": {
+    "f0_improves_for_each_letter": true,
+    "active_rms_gap_db_max": 3,
+    "new_atom_max_ms": 470
+  },
+  "windows": {
+    "p1_07": [
+      {
+        "term": "phi",
+        "start_sample": 3224,
+        "end_sample": 11744,
+        "correlation": 0.999987,
+        "left_step_fs": 3.1e-05,
+        "right_step_fs": 0.000977
+      },
+      {
+        "term": "phi",
+        "start_sample": 82883,
+        "end_sample": 91403,
+        "correlation": 0.999989,
+        "left_step_fs": 6.1e-05,
+        "right_step_fs": 0.000366
+      }
+    ],
+    "p1_09": [
+      {
+        "term": "phi",
+        "start_sample": 66237,
+        "end_sample": 74757,
+        "correlation": 0.999989,
+        "left_step_fs": 3.1e-05,
+        "right_step_fs": 0.000397
+      },
+      {
+        "term": "phi",
+        "start_sample": 130090,
+        "end_sample": 138610,
+        "correlation": 0.999986,
+        "left_step_fs": 6.1e-05,
+        "right_step_fs": 0.000153
+      }
+    ],
+    "p1_13": [
+      {
+        "term": "phi",
+        "start_sample": 38846,
+        "end_sample": 47366,
+        "correlation": 0.999988,
+        "left_step_fs": 0.000458,
+        "right_step_fs": 0.000183
+      },
+      {
+        "term": "phi",
+        "start_sample": 74325,
+        "end_sample": 82845,
+        "correlation": 0.999989,
+        "left_step_fs": 3.1e-05,
+        "right_step_fs": 0.000122
+      }
+    ],
+    "p1_16": [
+      {
+        "term": "phi",
+        "start_sample": 85994,
+        "end_sample": 94514,
+        "correlation": 0.999989,
+        "left_step_fs": 0.000244,
+        "right_step_fs": 0.000244
+      },
+      {
+        "term": "phi",
+        "start_sample": 120801,
+        "end_sample": 129321,
+        "correlation": 0.999988,
+        "left_step_fs": 0.000458,
+        "right_step_fs": 0.000153
+      }
+    ],
+    "p2_06": [
+      {
+        "term": "psi",
+        "start_sample": 3224,
+        "end_sample": 12608,
+        "correlation": 0.99996,
+        "left_step_fs": 6.1e-05,
+        "right_step_fs": 3.1e-05
+      },
+      {
+        "term": "psi",
+        "start_sample": 81268,
+        "end_sample": 90652,
+        "correlation": 0.99996,
+        "left_step_fs": 0.000214,
+        "right_step_fs": 0.000793
+      }
+    ],
+    "p2_10": [
+      {
+        "term": "psi",
+        "start_sample": 40696,
+        "end_sample": 50080,
+        "correlation": 0.999389,
+        "left_step_fs": 0.008453,
+        "right_step_fs": 6.1e-05
+      },
+      {
+        "term": "psi",
+        "start_sample": 66864,
+        "end_sample": 76248,
+        "correlation": 0.999968,
+        "left_step_fs": 0.000519,
+        "right_step_fs": 3.1e-05
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "label": "旧版",
+      "id": "p1_07",
+      "start_s": 0.0,
+      "duration_s": 5.519666666666667
+    },
+    {
+      "label": "新版",
+      "id": "p1_07",
+      "start_s": 5.92,
+      "duration_s": 5.249666666666666
+    },
+    {
+      "label": "旧版",
+      "id": "p2_06",
+      "start_s": 11.969,
+      "duration_s": 5.156958333333334
+    },
+    {
+      "label": "新版",
+      "id": "p2_06",
+      "start_s": 17.526,
+      "duration_s": 4.858958333333334
+    }
+  ],
+  "evidence": {
+    "p1_07": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 108952,
+      "new_other_samples": 108952
+    },
+    "p1_09": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 156015,
+      "new_other_samples": 156015
+    },
+    "p1_13": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 142883,
+      "new_other_samples": 142883
+    },
+    "p1_16": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 189553,
+      "new_other_samples": 189553
+    },
+    "p2_06": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 97847,
+      "new_other_samples": 97847
+    },
+    "p2_10": {
+      "identical_pcm_outside_greek": true,
+      "old_other_samples": 128255,
+      "new_other_samples": 128255
+    }
+  },
+  "wav_sha256": "6abcb267d0aad386cf5d82ef68353787f528436e1c5654f240874bc4308be666"
+}

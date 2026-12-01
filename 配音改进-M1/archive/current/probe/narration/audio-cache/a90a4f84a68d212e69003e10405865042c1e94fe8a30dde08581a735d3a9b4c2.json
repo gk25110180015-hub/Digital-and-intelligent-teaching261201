@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "x 加一，整体开平方。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "3fb04ffa42580c4e42fe0b7914dbe41bc27e86538ea669ace19e4b830d78a047",
+    "source_event_hash": "88b04568775a25384a635d219dfac9d23ac0e534a016afda7dcb143dab954c1f"
+  },
+  "cache_key": "a90a4f84a68d212e69003e10405865042c1e94fe8a30dde08581a735d3a9b4c2",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3940410,
+      "text": "x",
+      "start_s": 0.104333,
+      "end_s": 0.498374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4983750,
+      "duration": 2581660,
+      "text": "加",
+      "start_s": 0.498375,
+      "end_s": 0.756541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7565410,
+      "duration": 2989160,
+      "text": "一",
+      "start_s": 0.756541,
+      "end_s": 1.055457
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12864160,
+      "duration": 4347910,
+      "text": "整体",
+      "start_s": 1.286416,
+      "end_s": 1.721207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17347910,
+      "duration": 6929160,
+      "text": "开平方",
+      "start_s": 1.734791,
+      "end_s": 2.427707
+    }
+  ],
+  "events_sha256": "88b04568775a25384a635d219dfac9d23ac0e534a016afda7dcb143dab954c1f",
+  "metrics": {
+    "audio_sha256": "11d2cfff3da12d9f5f4e0d31ab5f193c72a22ee7a2b852b7e774ee60c0dd2656",
+    "pcm_sha256": "3fb04ffa42580c4e42fe0b7914dbe41bc27e86538ea669ace19e4b830d78a047",
+    "sample_rate": 24000,
+    "sample_count": 73728,
+    "duration_s": 3.072,
+    "peak_dbfs": -5.3918,
+    "clipped_samples": 0
+  }
+}

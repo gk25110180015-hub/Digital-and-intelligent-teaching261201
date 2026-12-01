@@ -1,0 +1,17 @@
+{
+  "source": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "public_carrier": "读作 sigh，接下来。",
+  "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+  "crossfade_start_sample": 2952,
+  "crossfade_end_sample": 3528,
+  "normalized_rms_requested_db": -18.3,
+  "pitch_ratio": 0.745,
+  "final_level_trim_db": 1.29,
+  "metrics": {
+    "duration_s": 0.391,
+    "f0_median_hz": 228.6,
+    "active_rms_db": -17.7
+  },
+  "source_file": "psi-carrier/speech.wav"
+}

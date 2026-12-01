@@ -1,0 +1,136 @@
+{
+  "version": "2026-12-01",
+  "scope": "中文数学课堂；用户指定声调优先",
+  "protected_terms": [
+    "二重积分",
+    "累次积分",
+    "定积分",
+    "不定积分",
+    "积分区域",
+    "积分次序",
+    "积分变量",
+    "积分上下限",
+    "积分上限",
+    "积分下限",
+    "被积函数",
+    "原函数",
+    "分子",
+    "分母",
+    "平方根",
+    "函数值",
+    "曲线积分",
+    "曲面积分",
+    "曲线",
+    "曲面",
+    "积分区间",
+    "闭区间",
+    "开区间",
+    "偏导数",
+    "二阶导数",
+    "积分",
+    "弧长",
+    "微分",
+    "不等式",
+    "矩形区域",
+    "求导",
+    "作差",
+    "做差"
+  ],
+  "pronunciations": [
+    {
+      "term_id": "iterated_integral",
+      "forms": ["累次积分"],
+      "phonemes": "lei3 ci4 ji1 fen1",
+      "language": "zh-CN",
+      "alphabet": "pinyin",
+      "priority": 100,
+      "native_only": true
+    },
+    {
+      "term_id": "double_integral",
+      "forms": [
+        "二重积分"
+      ],
+      "phonemes": "er4 chong2 ji1 fen1",
+      "language": "zh-CN",
+      "alphabet": "pinyin",
+      "priority": 100,
+      "break_before_next": [
+        "化成",
+        "化为"
+      ]
+    },
+    {
+      "term_id": "curve",
+      "forms": [
+        "曲线"
+      ],
+      "phonemes": "qu3 xian4",
+      "language": "zh-CN",
+      "alphabet": "pinyin",
+      "priority": 100
+    },
+    {
+      "term_id": "difference",
+      "forms": [
+        "作差",
+        "做差"
+      ],
+      "phonemes": "zuo4 cha1",
+      "language": "zh-CN",
+      "alphabet": "pinyin",
+      "priority": 100
+    },
+    {
+      "term_id": "prime",
+      "forms": [
+        "撇"
+      ],
+      "phonemes": "pie3",
+      "language": "zh-CN",
+      "alphabet": "pinyin",
+      "priority": 100,
+      "semantic": [
+        "'",
+        "′",
+        "prime"
+      ]
+    },
+    {
+      "term_id": "phi",
+      "forms": [
+        "phi"
+      ],
+      "phonemes": "faɪ",
+      "language": "en-US",
+      "alphabet": "ipa",
+      "priority": 100,
+      "semantic": [
+        "φ",
+        "ϕ",
+        "Φ"
+      ],
+      "reference_text": "斐"
+    },
+    {
+      "term_id": "psi",
+      "forms": [
+        "psi"
+      ],
+      "phonemes": "saɪ",
+      "language": "en-US",
+      "alphabet": "ipa",
+      "priority": 100,
+      "semantic": [
+        "ψ",
+        "Ψ"
+      ],
+      "reference_text": "普赛"
+    }
+  ],
+  "clause_transitions": [
+    "然后",
+    "接着",
+    "再来计算"
+  ]
+}

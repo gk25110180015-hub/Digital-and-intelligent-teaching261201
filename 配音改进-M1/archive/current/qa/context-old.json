@@ -1,0 +1,1166 @@
+{
+  "summary": {
+    "phi": {
+      "occurrences": 8,
+      "term": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.93,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 16,
+        "median_f0_hz": 239.3,
+        "active_rms_dbfs": -18.34,
+        "duration_ms": 292.12,
+        "voiced_tilt_db": -16.52
+      },
+      "numeral": {
+        "windows": 8,
+        "median_f0_hz": 306.35,
+        "active_rms_dbfs": -18.14,
+        "duration_ms": 377.5,
+        "voiced_tilt_db": -8.06
+      },
+      "latin": {
+        "windows": 12,
+        "median_f0_hz": 192.05,
+        "active_rms_dbfs": -21.62,
+        "duration_ms": 363.29,
+        "voiced_tilt_db": -8.27
+      },
+      "f0_gap_semitones": -7.54,
+      "level_gap_db": 0.65
+    },
+    "psi": {
+      "occurrences": 4,
+      "term": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.29,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 8,
+        "median_f0_hz": 209.05,
+        "active_rms_dbfs": -18.25,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -17.02
+      },
+      "numeral": {
+        "windows": 4,
+        "median_f0_hz": 269.75,
+        "active_rms_dbfs": -18.98,
+        "duration_ms": 128.31,
+        "voiced_tilt_db": -10.4
+      },
+      "latin": {
+        "windows": 6,
+        "median_f0_hz": 265.3,
+        "active_rms_dbfs": -17.45,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -8.48
+      },
+      "f0_gap_semitones": -5.08,
+      "level_gap_db": -0.6
+    }
+  },
+  "rows": [
+    {
+      "term": "phi",
+      "utterance": "p1_07",
+      "sample_in_mp4": 943448,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.93,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_07/3",
+          "text": "小于",
+          "signal": {
+            "duration_ms": 339.67,
+            "active_rms_dbfs": -16.69,
+            "median_f0_hz": 205.1,
+            "voiced_tilt_db": -13.59,
+            "leading_ms": 60.0,
+            "trailing_ms": 9.7
+          }
+        },
+        {
+          "key": "p1_07/4",
+          "text": "等于",
+          "signal": {
+            "duration_ms": 298.92,
+            "active_rms_dbfs": -18.13,
+            "median_f0_hz": 177.8,
+            "voiced_tilt_db": -25.21,
+            "leading_ms": 0.0,
+            "trailing_ms": 8.9
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_07/1",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.91,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        },
+        {
+          "key": "p1_07/9",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.78,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_07/2",
+          "text": "x",
+          "signal": {
+            "duration_ms": 397.96,
+            "active_rms_dbfs": -21.18,
+            "median_f0_hz": 225.4,
+            "voiced_tilt_db": -8.52,
+            "leading_ms": 0.0,
+            "trailing_ms": 8.0
+          }
+        },
+        {
+          "key": "p1_07/5",
+          "text": "y",
+          "signal": {
+            "duration_ms": 312.5,
+            "active_rms_dbfs": -17.06,
+            "median_f0_hz": 285.7,
+            "voiced_tilt_db": -5.96,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_07",
+      "sample_in_mp4": 1026347,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.92,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_07/7",
+          "text": "等于",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -18.09,
+            "median_f0_hz": 186.1,
+            "voiced_tilt_db": -25.79,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        },
+        {
+          "key": "p1_07/6",
+          "text": "小于",
+          "signal": {
+            "duration_ms": 353.25,
+            "active_rms_dbfs": -17.12,
+            "median_f0_hz": 198.3,
+            "voiced_tilt_db": -14.64,
+            "leading_ms": 60.0,
+            "trailing_ms": 3.2
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_07/9",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.78,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        },
+        {
+          "key": "p1_07/1",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.91,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_07/10",
+          "text": "x",
+          "signal": {
+            "duration_ms": 412.12,
+            "active_rms_dbfs": -23.07,
+            "median_f0_hz": 175.2,
+            "voiced_tilt_db": -9.16,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.1
+          }
+        },
+        {
+          "key": "p1_07/5",
+          "text": "y",
+          "signal": {
+            "duration_ms": 312.5,
+            "active_rms_dbfs": -17.06,
+            "median_f0_hz": 285.7,
+            "voiced_tilt_db": -5.96,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_09",
+      "sample_in_mp4": 1249917,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.92,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_09/5",
+          "text": "边界",
+          "signal": {
+            "duration_ms": 380.42,
+            "active_rms_dbfs": -19.54,
+            "median_f0_hz": 282.4,
+            "voiced_tilt_db": -17.2,
+            "leading_ms": 0.0,
+            "trailing_ms": 0.4
+          }
+        },
+        {
+          "key": "p1_09/4",
+          "text": "从下",
+          "signal": {
+            "duration_ms": 461.96,
+            "active_rms_dbfs": -18.56,
+            "median_f0_hz": 216.2,
+            "voiced_tilt_db": -16.0,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.0
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_09/7",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.92,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.91,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        },
+        {
+          "key": "p1_09/14",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.8,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_09/8",
+          "text": "x",
+          "signal": {
+            "duration_ms": 384.96,
+            "active_rms_dbfs": -22.21,
+            "median_f0_hz": 193.6,
+            "voiced_tilt_db": -10.57,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.0
+          }
+        },
+        {
+          "key": "p1_09/3",
+          "text": "y",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -14.23,
+            "median_f0_hz": 315.8,
+            "voiced_tilt_db": -5.47,
+            "leading_ms": 110.0,
+            "trailing_ms": 5.3
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_09",
+      "sample_in_mp4": 1317010,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.68,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.93,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_09/12",
+          "text": "边界",
+          "signal": {
+            "duration_ms": 366.83,
+            "active_rms_dbfs": -20.96,
+            "median_f0_hz": 289.2,
+            "voiced_tilt_db": -19.47,
+            "leading_ms": 0.0,
+            "trailing_ms": 6.8
+          }
+        },
+        {
+          "key": "p1_09/11",
+          "text": "上",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -18.82,
+            "median_f0_hz": 200.0,
+            "voiced_tilt_db": -12.24,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_09/14",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.8,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        },
+        {
+          "key": "p1_09/7",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.92,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.91,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_09/15",
+          "text": "x",
+          "signal": {
+            "duration_ms": 409.12,
+            "active_rms_dbfs": -24.33,
+            "median_f0_hz": 165.5,
+            "voiced_tilt_db": -9.19,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.1
+          }
+        },
+        {
+          "key": "p1_09/8",
+          "text": "x",
+          "signal": {
+            "duration_ms": 384.96,
+            "active_rms_dbfs": -22.21,
+            "median_f0_hz": 193.6,
+            "voiced_tilt_db": -10.57,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.0
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_13",
+      "sample_in_mp4": 1837274,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.92,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_13/2",
+          "text": "从",
+          "signal": {
+            "duration_ms": 258.17,
+            "active_rms_dbfs": -19.21,
+            "median_f0_hz": 228.6,
+            "voiced_tilt_db": -17.11,
+            "leading_ms": 0.0,
+            "trailing_ms": 8.2
+          }
+        },
+        {
+          "key": "p1_13/0",
+          "text": "内层",
+          "signal": {
+            "duration_ms": 625.0,
+            "active_rms_dbfs": -19.12,
+            "median_f0_hz": 255.3,
+            "voiced_tilt_db": -12.33,
+            "leading_ms": 90.0,
+            "trailing_ms": 5.0
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_13/4",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.92,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        },
+        {
+          "key": "p1_13/8",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.79,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_13/1",
+          "text": "y",
+          "signal": {
+            "duration_ms": 271.75,
+            "active_rms_dbfs": -14.53,
+            "median_f0_hz": 307.7,
+            "voiced_tilt_db": -3.45,
+            "leading_ms": 110.0,
+            "trailing_ms": 1.8
+          }
+        },
+        {
+          "key": "p1_13/5",
+          "text": "x",
+          "signal": {
+            "duration_ms": 378.38,
+            "active_rms_dbfs": -21.37,
+            "median_f0_hz": 190.5,
+            "voiced_tilt_db": -10.19,
+            "leading_ms": 0.0,
+            "trailing_ms": 8.4
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_13",
+      "sample_in_mp4": 1875993,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.97,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_13/6",
+          "text": "到",
+          "signal": {
+            "duration_ms": 176.62,
+            "active_rms_dbfs": -16.32,
+            "median_f0_hz": 289.2,
+            "voiced_tilt_db": -8.16,
+            "leading_ms": 90.0,
+            "trailing_ms": 6.6
+          }
+        },
+        {
+          "key": "p1_13/10",
+          "text": "对",
+          "signal": {
+            "duration_ms": 244.58,
+            "active_rms_dbfs": -12.95,
+            "median_f0_hz": 250.0,
+            "voiced_tilt_db": -19.52,
+            "leading_ms": 110.0,
+            "trailing_ms": 4.6
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_13/8",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.79,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        },
+        {
+          "key": "p1_13/4",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.92,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_13/5",
+          "text": "x",
+          "signal": {
+            "duration_ms": 378.38,
+            "active_rms_dbfs": -21.37,
+            "median_f0_hz": 190.5,
+            "voiced_tilt_db": -10.19,
+            "leading_ms": 0.0,
+            "trailing_ms": 8.4
+          }
+        },
+        {
+          "key": "p1_13/9",
+          "text": "x",
+          "signal": {
+            "duration_ms": 359.79,
+            "active_rms_dbfs": -22.57,
+            "median_f0_hz": 177.8,
+            "voiced_tilt_db": -8.02,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.8
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_16",
+      "sample_in_mp4": 2256653,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.97,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_16/8",
+          "text": "从",
+          "signal": {
+            "duration_ms": 258.17,
+            "active_rms_dbfs": -18.61,
+            "median_f0_hz": 214.3,
+            "voiced_tilt_db": -17.03,
+            "leading_ms": 110.0,
+            "trailing_ms": 8.2
+          }
+        },
+        {
+          "key": "p1_16/6",
+          "text": "内层",
+          "signal": {
+            "duration_ms": 407.62,
+            "active_rms_dbfs": -18.67,
+            "median_f0_hz": 300.0,
+            "voiced_tilt_db": -13.32,
+            "leading_ms": 80.0,
+            "trailing_ms": 7.6
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_16/10",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.94,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        },
+        {
+          "key": "p1_16/14",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.78,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_16/7",
+          "text": "y",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -16.43,
+            "median_f0_hz": 275.9,
+            "voiced_tilt_db": -6.7,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        },
+        {
+          "key": "p1_16/11",
+          "text": "x",
+          "signal": {
+            "duration_ms": 359.38,
+            "active_rms_dbfs": -21.88,
+            "median_f0_hz": 180.5,
+            "voiced_tilt_db": -10.79,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.4
+          }
+        }
+      ]
+    },
+    {
+      "term": "phi",
+      "utterance": "p1_16",
+      "sample_in_mp4": 2294700,
+      "signal": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.96,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p1_16/12",
+          "text": "到",
+          "signal": {
+            "duration_ms": 176.62,
+            "active_rms_dbfs": -16.4,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -9.26,
+            "leading_ms": 90.0,
+            "trailing_ms": 6.6
+          }
+        },
+        {
+          "key": "p1_16/16",
+          "text": "对",
+          "signal": {
+            "duration_ms": 244.58,
+            "active_rms_dbfs": -13.3,
+            "median_f0_hz": 252.6,
+            "voiced_tilt_db": -19.52,
+            "leading_ms": 100.0,
+            "trailing_ms": 4.6
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p1_16/14",
+          "text": "二",
+          "signal": {
+            "duration_ms": 400.0,
+            "active_rms_dbfs": -17.35,
+            "median_f0_hz": 320.0,
+            "voiced_tilt_db": 1.78,
+            "leading_ms": 10.0,
+            "trailing_ms": 50.0
+          }
+        },
+        {
+          "key": "p1_16/10",
+          "text": "一",
+          "signal": {
+            "duration_ms": 355.0,
+            "active_rms_dbfs": -18.93,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -17.94,
+            "leading_ms": 20.0,
+            "trailing_ms": 25.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p1_16/11",
+          "text": "x",
+          "signal": {
+            "duration_ms": 359.38,
+            "active_rms_dbfs": -21.88,
+            "median_f0_hz": 180.5,
+            "voiced_tilt_db": -10.79,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.4
+          }
+        },
+        {
+          "key": "p1_16/15",
+          "text": "x",
+          "signal": {
+            "duration_ms": 366.79,
+            "active_rms_dbfs": -23.1,
+            "median_f0_hz": 171.4,
+            "voiced_tilt_db": -7.98,
+            "leading_ms": 0.0,
+            "trailing_ms": 6.8
+          }
+        }
+      ]
+    },
+    {
+      "term": "psi",
+      "utterance": "p2_06",
+      "sample_in_mp4": 2891672,
+      "signal": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.29,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p2_06/3",
+          "text": "小于",
+          "signal": {
+            "duration_ms": 366.83,
+            "active_rms_dbfs": -17.41,
+            "median_f0_hz": 192.0,
+            "voiced_tilt_db": -16.97,
+            "leading_ms": 80.0,
+            "trailing_ms": 6.8
+          }
+        },
+        {
+          "key": "p2_06/4",
+          "text": "等于",
+          "signal": {
+            "duration_ms": 339.67,
+            "active_rms_dbfs": -19.18,
+            "median_f0_hz": 173.9,
+            "voiced_tilt_db": -25.81,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.7
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p2_06/1",
+          "text": "一",
+          "signal": {
+            "duration_ms": 101.21,
+            "active_rms_dbfs": -20.55,
+            "median_f0_hz": 275.9,
+            "voiced_tilt_db": -23.13,
+            "leading_ms": 0.0,
+            "trailing_ms": 1.2
+          }
+        },
+        {
+          "key": "p2_06/9",
+          "text": "二",
+          "signal": {
+            "duration_ms": 152.0,
+            "active_rms_dbfs": -17.4,
+            "median_f0_hz": 274.3,
+            "voiced_tilt_db": 2.58,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.0
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p2_06/2",
+          "text": "y",
+          "signal": {
+            "duration_ms": 312.5,
+            "active_rms_dbfs": -17.0,
+            "median_f0_hz": 300.0,
+            "voiced_tilt_db": -7.96,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.5
+          }
+        },
+        {
+          "key": "p2_06/5",
+          "text": "x",
+          "signal": {
+            "duration_ms": 461.96,
+            "active_rms_dbfs": -22.58,
+            "median_f0_hz": 187.5,
+            "voiced_tilt_db": -13.93,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "term": "psi",
+      "utterance": "p2_06",
+      "sample_in_mp4": 2973292,
+      "signal": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.84,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.29,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p2_06/7",
+          "text": "等于",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -18.45,
+            "median_f0_hz": 181.9,
+            "voiced_tilt_db": -24.71,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        },
+        {
+          "key": "p2_06/6",
+          "text": "小于",
+          "signal": {
+            "duration_ms": 353.25,
+            "active_rms_dbfs": -17.1,
+            "median_f0_hz": 195.9,
+            "voiced_tilt_db": -17.07,
+            "leading_ms": 60.0,
+            "trailing_ms": 3.2
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p2_06/9",
+          "text": "二",
+          "signal": {
+            "duration_ms": 152.0,
+            "active_rms_dbfs": -17.4,
+            "median_f0_hz": 274.3,
+            "voiced_tilt_db": 2.58,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.0
+          }
+        },
+        {
+          "key": "p2_06/1",
+          "text": "一",
+          "signal": {
+            "duration_ms": 101.21,
+            "active_rms_dbfs": -20.55,
+            "median_f0_hz": 275.9,
+            "voiced_tilt_db": -23.13,
+            "leading_ms": 0.0,
+            "trailing_ms": 1.2
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p2_06/10",
+          "text": "y",
+          "signal": {
+            "duration_ms": 312.5,
+            "active_rms_dbfs": -17.84,
+            "median_f0_hz": 260.9,
+            "voiced_tilt_db": -9.01,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.5
+          }
+        },
+        {
+          "key": "p2_06/5",
+          "text": "x",
+          "signal": {
+            "duration_ms": 461.96,
+            "active_rms_dbfs": -22.58,
+            "median_f0_hz": 187.5,
+            "voiced_tilt_db": -13.93,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "term": "psi",
+      "utterance": "p2_10",
+      "sample_in_mp4": 3486100,
+      "signal": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.28,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p2_10/2",
+          "text": "从",
+          "signal": {
+            "duration_ms": 230.96,
+            "active_rms_dbfs": -19.2,
+            "median_f0_hz": 224.3,
+            "voiced_tilt_db": -14.75,
+            "leading_ms": 0.0,
+            "trailing_ms": 1.0
+          }
+        },
+        {
+          "key": "p2_10/0",
+          "text": "内层",
+          "signal": {
+            "duration_ms": 625.0,
+            "active_rms_dbfs": -19.19,
+            "median_f0_hz": 244.9,
+            "voiced_tilt_db": -12.02,
+            "leading_ms": 90.0,
+            "trailing_ms": 5.0
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p2_10/4",
+          "text": "一",
+          "signal": {
+            "duration_ms": 127.21,
+            "active_rms_dbfs": -22.13,
+            "median_f0_hz": 237.6,
+            "voiced_tilt_db": -30.03,
+            "leading_ms": 0.0,
+            "trailing_ms": 7.2
+          }
+        },
+        {
+          "key": "p2_10/8",
+          "text": "二",
+          "signal": {
+            "duration_ms": 129.42,
+            "active_rms_dbfs": -17.09,
+            "median_f0_hz": 265.2,
+            "voiced_tilt_db": 2.33,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.4
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p2_10/1",
+          "text": "x",
+          "signal": {
+            "duration_ms": 380.42,
+            "active_rms_dbfs": -21.42,
+            "median_f0_hz": 226.4,
+            "voiced_tilt_db": -6.65,
+            "leading_ms": 90.0,
+            "trailing_ms": 0.4
+          }
+        },
+        {
+          "key": "p2_10/5",
+          "text": "y",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -16.07,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -7.27,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        }
+      ]
+    },
+    {
+      "term": "psi",
+      "utterance": "p2_10",
+      "sample_in_mp4": 3515844,
+      "signal": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.27,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": [
+        {
+          "key": "p2_10/6",
+          "text": "到",
+          "signal": {
+            "duration_ms": 190.21,
+            "active_rms_dbfs": -18.06,
+            "median_f0_hz": 222.2,
+            "voiced_tilt_db": -14.36,
+            "leading_ms": 0.0,
+            "trailing_ms": 0.2
+          }
+        },
+        {
+          "key": "p2_10/10",
+          "text": "对",
+          "signal": {
+            "duration_ms": 258.17,
+            "active_rms_dbfs": -13.25,
+            "median_f0_hz": 242.4,
+            "voiced_tilt_db": -20.66,
+            "leading_ms": 120.0,
+            "trailing_ms": 8.2
+          }
+        }
+      ],
+      "numeral": [
+        {
+          "key": "p2_10/8",
+          "text": "二",
+          "signal": {
+            "duration_ms": 129.42,
+            "active_rms_dbfs": -17.09,
+            "median_f0_hz": 265.2,
+            "voiced_tilt_db": 2.33,
+            "leading_ms": 0.0,
+            "trailing_ms": 9.4
+          }
+        },
+        {
+          "key": "p2_10/4",
+          "text": "一",
+          "signal": {
+            "duration_ms": 127.21,
+            "active_rms_dbfs": -22.13,
+            "median_f0_hz": 237.6,
+            "voiced_tilt_db": -30.03,
+            "leading_ms": 0.0,
+            "trailing_ms": 7.2
+          }
+        }
+      ],
+      "latin": [
+        {
+          "key": "p2_10/5",
+          "text": "y",
+          "signal": {
+            "duration_ms": 285.33,
+            "active_rms_dbfs": -16.07,
+            "median_f0_hz": 292.7,
+            "voiced_tilt_db": -7.27,
+            "leading_ms": 0.0,
+            "trailing_ms": 5.3
+          }
+        },
+        {
+          "key": "p2_10/9",
+          "text": "y",
+          "signal": {
+            "duration_ms": 312.5,
+            "active_rms_dbfs": -17.05,
+            "median_f0_hz": 269.7,
+            "voiced_tilt_db": -9.6,
+            "leading_ms": 0.0,
+            "trailing_ms": 2.5
+          }
+        }
+      ]
+    }
+  ]
+}

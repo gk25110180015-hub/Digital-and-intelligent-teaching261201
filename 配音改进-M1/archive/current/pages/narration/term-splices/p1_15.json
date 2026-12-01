@@ -1,0 +1,169 @@
+{
+  "id": "p1_15",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "f x y 在区域 D 上的二重积分，等于。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "32f8c3c37d1e10b83f392eee7496e74ed27bfddd954be7bc4bdff612ec73e63f",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "f",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.40325,
+      "offset": 1043333,
+      "duration": 2989167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.403249
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 0.41683333333333333,
+      "end_s": 0.7565,
+      "offset": 4168333,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.416833,
+      "original_end_s": 0.756499
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 0.770125,
+      "end_s": 1.0962083333333332,
+      "offset": 7701250,
+      "duration": 3260833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.770125,
+      "original_end_s": 1.096208
+    },
+    {
+      "type": "WordBoundary",
+      "text": "在",
+      "start_s": 1.2184583333333334,
+      "end_s": 1.4630416666666666,
+      "offset": 12184583,
+      "duration": 2445833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.218458,
+      "original_end_s": 1.463041
+    },
+    {
+      "type": "WordBoundary",
+      "text": "区域",
+      "start_s": 1.476625,
+      "end_s": 1.8162916666666666,
+      "offset": 14766250,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.476625,
+      "original_end_s": 1.816291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "D",
+      "start_s": 1.829875,
+      "end_s": 2.0200833333333335,
+      "offset": 18298750,
+      "duration": 1902083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.829875,
+      "original_end_s": 2.020083
+    },
+    {
+      "type": "WordBoundary",
+      "text": "上",
+      "start_s": 2.020125,
+      "end_s": 2.2239166666666668,
+      "offset": 20201250,
+      "duration": 2037917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.020125,
+      "original_end_s": 2.223916
+    },
+    {
+      "type": "WordBoundary",
+      "text": "的",
+      "start_s": 2.2239166666666668,
+      "end_s": 2.3190416666666667,
+      "offset": 22239167,
+      "duration": 951250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.223916,
+      "original_end_s": 2.319041
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二重积分",
+      "start_s": 2.4142083333333333,
+      "end_s": 3.4692083333333334,
+      "offset": 24142083,
+      "duration": 10550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二虫积分。",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "bank_token": "double-integral"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 3.6387916666666666,
+      "end_s": 4.168666666666667,
+      "offset": 36387917,
+      "duration": 5298750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.514666,
+      "original_end_s": 4.044541
+    }
+  ],
+  "utterance_id": "p1_15",
+  "sample_count": 115299,
+  "source_pcm_sha256": "cf334a8e04d8db9c193c770baa750d421c9dd1c1f79b1d8b270a63f8bc84521b",
+  "placements": [
+    {
+      "term_id": "double_integral",
+      "label": "二重积分",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "start_sample": 57941,
+      "end_sample": 83261,
+      "inserted_silence_samples": 0,
+      "text": "二虫积分。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2445830,
+          "text": "二",
+          "start_s": 0.104333,
+          "end_s": 0.348916
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3489160,
+          "duration": 2717500,
+          "text": "虫",
+          "start_s": 0.348916,
+          "end_s": 0.620666
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 6342500,
+          "duration": 5570830,
+          "text": "积分",
+          "start_s": 0.63425,
+          "end_s": 1.191333
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "double-integral",
+      "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+      "crop_start_sample": 4680,
+      "crop_end_sample": 30000
+    }
+  ],
+  "events_sha256": "3e8b6afbb7c0dd20a5d140a387b38806cdf9b6f48efcd8c05ffd5ecb239e6bf6"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mu",
+  "source_text": "mu.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3940410,
+      "text": "mu",
+      "start_s": 0.104333,
+      "end_s": 0.498374
+    }
+  ],
+  "pcm_sha256": "aa31070b7bf3b0266141edcfd6c58d904c2e595af7dd8eac03348939e4b6c229",
+  "samples": 44928
+}

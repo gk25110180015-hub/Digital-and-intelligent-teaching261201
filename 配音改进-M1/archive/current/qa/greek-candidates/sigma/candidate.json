@@ -1,0 +1,18 @@
+{
+  "name": "sigma",
+  "source_text": "sigma.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6793330,
+      "text": "sigma",
+      "start_s": 0.104333,
+      "end_s": 0.783666
+    }
+  ],
+  "pcm_sha256": "f8dbbb61efbacba61b4da5e12ca500a0c712c37987f196deca3ea798e0d33a8f",
+  "samples": 44928
+}

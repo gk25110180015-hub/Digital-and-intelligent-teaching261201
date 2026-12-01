@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "解。先积 y，再积 x。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "571b7322bae32ae92d54776c202d4f24bb84873fb03293d6d1c0517077a3175c",
+    "source_event_hash": "8f501ca32c39147897c7bd9037b094312c684da4798d94e0e3cc089fa9658892"
+  },
+  "cache_key": "eb839f0b28edfca60d335ccc3973619db814fb9e2a63c4b719a1a855b6fdd76a",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4347910,
+      "text": "解",
+      "start_s": 0.104333,
+      "end_s": 0.539124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11412910,
+      "duration": 3260830,
+      "text": "先",
+      "start_s": 1.141291,
+      "end_s": 1.467374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14673750,
+      "duration": 1630410,
+      "text": "积",
+      "start_s": 1.467375,
+      "end_s": 1.630416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16304160,
+      "duration": 3125000,
+      "text": "y",
+      "start_s": 1.630416,
+      "end_s": 1.942916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21875000,
+      "duration": 2173750,
+      "text": "再",
+      "start_s": 2.1875,
+      "end_s": 2.404875
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24048750,
+      "duration": 2445830,
+      "text": "积",
+      "start_s": 2.404875,
+      "end_s": 2.649458
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26494580,
+      "duration": 5162910,
+      "text": "x",
+      "start_s": 2.649458,
+      "end_s": 3.165749
+    }
+  ],
+  "events_sha256": "8f501ca32c39147897c7bd9037b094312c684da4798d94e0e3cc089fa9658892",
+  "metrics": {
+    "audio_sha256": "0dbf69d74c67e3d027e5c72c28edada038a5df871203addbb5f8d99a50012465",
+    "pcm_sha256": "571b7322bae32ae92d54776c202d4f24bb84873fb03293d6d1c0517077a3175c",
+    "sample_rate": 24000,
+    "sample_count": 91008,
+    "duration_s": 3.792,
+    "peak_dbfs": -3.1457,
+    "clipped_samples": 0
+  }
+}

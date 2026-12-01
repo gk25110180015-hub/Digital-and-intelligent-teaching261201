@@ -1,0 +1,8530 @@
+{
+  "schema_version": "1.0",
+  "board_revision": "5d3b774309138d16ce114c7faa88038df66c84c957dd5bfcf9c5dc0363d3c7a0",
+  "plan_audio_hash": "4a3bbd78c9814fa660abb626474cc56a995f039ea767c9f0f87d2dcfce4a49ef",
+  "provider_mode": "doubao",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "capabilities": {
+    "supports_ssml": false,
+    "supports_bookmarks": false,
+    "supports_word_boundaries": true,
+    "supports_phoneme": true,
+    "supports_mathml": false,
+    "native_sentence": true,
+    "supports_pinyin": true
+  },
+  "cache_hits": 15,
+  "utterances": [
+    {
+      "audio_sha256": "d5d1de67172894a56ebdf258ac6ce5f4c8ec2973a0f10132b265e6bc75b74edf",
+      "pcm_sha256": "2ec278513170596bd12ca39d3a09b099855fb62707cfb6315e93456c8a090167",
+      "sample_rate": 24000,
+      "sample_count": 177284,
+      "duration_s": 7.386833333333334,
+      "peak_dbfs": -4.0439,
+      "clipped_samples": 0,
+      "utterance_id": "p1_01",
+      "tts_text": "累次积分。累次积分，是把二重积分，化成两个定积分，依次计算。",
+      "spoken_text": "累次积分。累次积分，是把二重积分化成两个定积分，依次计算。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "cd8c93c11e808919d3b7f5e2d64d39059df584341acac1c0ae53a31aa2cf3ce0",
+      "submitted_controls": [
+        {
+          "start": 12,
+          "end": 16,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        }
+      ],
+      "request_hash": "08533ba62fdfdc22425c90e9360e5e506cccd3626c3eed9ad82e1da6bf764b46",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "累次积分。累次积分，是把二重积分化成两个定积分，依次计算。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            12,
+            16
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": [
+            10,
+            14
+          ],
+          "request_field": "text",
+          "request_span": [
+            12,
+            16
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/2ec278513170596bd12ca39d3a09b099855fb62707cfb6315e93456c8a090167.original",
+      "raw_sha256": "2ec278513170596bd12ca39d3a09b099855fb62707cfb6315e93456c8a090167",
+      "audio_path": "narration/audio-cache/native/d5d1de67172894a56ebdf258ac6ce5f4c8ec2973a0f10132b265e6bc75b74edf.wav",
+      "cache_key": "08533ba62fdfdc22425c90e9360e5e506cccd3626c3eed9ad82e1da6bf764b46",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "累",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.065,
+          "end_s": 0.325
+        },
+        {
+          "text": "次",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.365,
+          "end_s": 0.545
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.545,
+          "end_s": 0.795
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.795,
+          "end_s": 1.195
+        },
+        {
+          "text": "累",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.88,
+          "end_s": 1.975
+        },
+        {
+          "text": "次",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.975,
+          "end_s": 2.175
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 2.175,
+          "end_s": 2.395
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.395,
+          "end_s": 2.745
+        },
+        {
+          "text": "是",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.905,
+          "end_s": 3.135
+        },
+        {
+          "text": "把",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 3.135,
+          "end_s": 3.305
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.365,
+          "end_s": 3.555
+        },
+        {
+          "text": "重",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.555,
+          "end_s": 3.815
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.815,
+          "end_s": 4.095
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 4.095,
+          "end_s": 4.435
+        },
+        {
+          "text": "化",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.465,
+          "end_s": 4.715
+        },
+        {
+          "text": "成",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.715,
+          "end_s": 4.915
+        },
+        {
+          "text": "两",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.915,
+          "end_s": 5.105
+        },
+        {
+          "text": "个",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 5.105,
+          "end_s": 5.245
+        },
+        {
+          "text": "定",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.245,
+          "end_s": 5.495
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.495,
+          "end_s": 5.695
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 5.695,
+          "end_s": 6.025
+        },
+        {
+          "text": "依",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 6.305,
+          "end_s": 6.475
+        },
+        {
+          "text": "次",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.475,
+          "end_s": 6.685
+        },
+        {
+          "text": "计",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.685,
+          "end_s": 6.915
+        },
+        {
+          "text": "算",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 6.915,
+          "end_s": 7.245
+        }
+      ],
+      "events_sha256": "7c9d66e90c6e0058c1bf7d8e0724d8ac354cbddb07a4d97de6e2be466d491c78",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "3b135707177d9137cde7cb561b2d1b5c102e411832f6b45cd76d2c8721e9661e",
+      "pcm_sha256": "989f13c2baa3aff2bf9ae065f2d50fe867bba5f5bffc14ede82927ee874f200b",
+      "sample_rate": 24000,
+      "sample_count": 104915,
+      "duration_s": 4.371458333333333,
+      "peak_dbfs": -2.4639,
+      "clipped_samples": 0,
+      "utterance_id": "p1_03",
+      "tts_text": "关键是把积分区域，用不等式准确表示出来。",
+      "spoken_text": "关键是把积分区域，用不等式准确表示出来。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fb1ad766c10a2d32b798145ea1728d9f1d64baba004c786c0cedb30c37bc8359",
+      "submitted_controls": [],
+      "request_hash": "70df8528fac1056e921995cf301a5df44f0b791af21c8b5295f1303b76e5ede1",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "关键是把积分区域，用不等式准确表示出来。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/989f13c2baa3aff2bf9ae065f2d50fe867bba5f5bffc14ede82927ee874f200b.original",
+      "raw_sha256": "989f13c2baa3aff2bf9ae065f2d50fe867bba5f5bffc14ede82927ee874f200b",
+      "audio_path": "narration/audio-cache/native/3b135707177d9137cde7cb561b2d1b5c102e411832f6b45cd76d2c8721e9661e.wav",
+      "cache_key": "70df8528fac1056e921995cf301a5df44f0b791af21c8b5295f1303b76e5ede1",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "关",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.045,
+          "end_s": 0.315
+        },
+        {
+          "text": "键",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.315,
+          "end_s": 0.535
+        },
+        {
+          "text": "是",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.535,
+          "end_s": 0.715
+        },
+        {
+          "text": "把",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.715,
+          "end_s": 0.865
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 0.865,
+          "end_s": 1.085
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.085,
+          "end_s": 1.275
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.275,
+          "end_s": 1.545
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 1.545,
+          "end_s": 1.805
+        },
+        {
+          "text": "用",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 1.995,
+          "end_s": 2.195
+        },
+        {
+          "text": "不",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.195,
+          "end_s": 2.345
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 2.345,
+          "end_s": 2.525
+        },
+        {
+          "text": "式",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 2.525,
+          "end_s": 2.825
+        },
+        {
+          "text": "准",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 2.825,
+          "end_s": 3.065
+        },
+        {
+          "text": "确",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.065,
+          "end_s": 3.275
+        },
+        {
+          "text": "表",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 3.275,
+          "end_s": 3.455
+        },
+        {
+          "text": "示",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 3.455,
+          "end_s": 3.635
+        },
+        {
+          "text": "出",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 3.635,
+          "end_s": 3.825
+        },
+        {
+          "text": "来",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 3.825,
+          "end_s": 4.005
+        }
+      ],
+      "events_sha256": "d6554e017d0d37c08cb6d3e92b1abc5594b02acbc0387dd8178e171eeca41299",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "9af30d52da4b42663389fe743792a36611f8748a4eb8469cb98e390da9f5f9ea",
+      "pcm_sha256": "5ba2a692e189c581a5c652448cfb905a4c3f0df78ea131f098a020b951a5fa65",
+      "sample_rate": 24000,
+      "sample_count": 57461,
+      "duration_s": 2.3942083333333333,
+      "peak_dbfs": -8.3784,
+      "clipped_samples": 0,
+      "utterance_id": "p1_04",
+      "tts_text": "先积 y，再积 x。",
+      "spoken_text": "先积 y，再积 x。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "3b75a638620fb0142138b8d1cdda91fd65af7873ae8b7cfd8325487eb1146787",
+      "submitted_controls": [],
+      "request_hash": "6bf5811fabbbeb29d4e82edcf3a0909fae6a3745c40f8d5419a348d1a28ec7e5",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "先积y，再积x。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/5ba2a692e189c581a5c652448cfb905a4c3f0df78ea131f098a020b951a5fa65.original",
+      "raw_sha256": "5ba2a692e189c581a5c652448cfb905a4c3f0df78ea131f098a020b951a5fa65",
+      "audio_path": "narration/audio-cache/native/9af30d52da4b42663389fe743792a36611f8748a4eb8469cb98e390da9f5f9ea.wav",
+      "cache_key": "6bf5811fabbbeb29d4e82edcf3a0909fae6a3745c40f8d5419a348d1a28ec7e5",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "先",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.0,
+          "end_s": 0.345
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.345,
+          "end_s": 0.635
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.635,
+          "end_s": 0.915
+        },
+        {
+          "text": "再",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.135,
+          "end_s": 1.325
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.325,
+          "end_s": 1.555
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.725,
+          "end_s": 2.095
+        }
+      ],
+      "events_sha256": "a02ad9928ff0693baa783a89ec748ee06985ef374b0f4f498cf29eb74afa04cf",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "9b6d0288191c9ffbc9286fc19bb2b58bb53954c6f8e18462bdef6df7fcab755f",
+      "pcm_sha256": "6ec174c251650369ed21426af1ef47a1d6cbfacb5761f5e19797fd72bc37996c",
+      "sample_rate": 24000,
+      "sample_count": 381103,
+      "duration_s": 15.879291666666667,
+      "peak_dbfs": -4.967,
+      "clipped_samples": 0,
+      "utterance_id": "p1_05",
+      "tts_text": "若 D 是满足下列条件的点 x，y 的集合：a 小于等于 x，小于等于 b，phi一 x 小于等于 y，小于等于phi二 x，则称 D 为 x 型区域。",
+      "spoken_text": "若 D 是满足下列条件的点 x，y 的集合：a 小于等于 x，小于等于 b，phi一 x 小于等于 y，小于等于phi二 x，则称 D 为 x 型区域。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fed6a3adaecc475b8e1d3c5958550cff4a70801f706f27096e59a50e2794c617",
+      "submitted_controls": [
+        {
+          "start": 38,
+          "end": 41,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        },
+        {
+          "start": 56,
+          "end": 59,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        }
+      ],
+      "request_hash": "df8b6f8bbab479d8447ddc40d9873a09271d050c4660b6e7f9328410a4569447",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "若D是满足下列条件的点x，y的集合：a小于等于x，小于等于b，fie一x小于等于y，小于等于fie二x，则称D为x型区域。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            38,
+            41
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            27,
+            30
+          ],
+          "request_field": "text",
+          "request_span": [
+            38,
+            41
+          ],
+          "dictionary_index": 0
+        },
+        {
+          "spoken_span": [
+            56,
+            59
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            41,
+            44
+          ],
+          "request_field": "text",
+          "request_span": [
+            56,
+            59
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/6ec174c251650369ed21426af1ef47a1d6cbfacb5761f5e19797fd72bc37996c.original",
+      "raw_sha256": "6ec174c251650369ed21426af1ef47a1d6cbfacb5761f5e19797fd72bc37996c",
+      "audio_path": "narration/audio-cache/native/9b6d0288191c9ffbc9286fc19bb2b58bb53954c6f8e18462bdef6df7fcab755f.wav",
+      "cache_key": "df8b6f8bbab479d8447ddc40d9873a09271d050c4660b6e7f9328410a4569447",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "若",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.085,
+          "end_s": 0.295
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.425,
+          "end_s": 0.715
+        },
+        {
+          "text": "是",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.715,
+          "end_s": 0.935
+        },
+        {
+          "text": "满",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.935,
+          "end_s": 1.135
+        },
+        {
+          "text": "足",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.135,
+          "end_s": 1.325
+        },
+        {
+          "text": "下",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.325,
+          "end_s": 1.655
+        },
+        {
+          "text": "列",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.655,
+          "end_s": 1.795
+        },
+        {
+          "text": "条",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 1.795,
+          "end_s": 2.025
+        },
+        {
+          "text": "件",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.025,
+          "end_s": 2.215
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.215,
+          "end_s": 2.365
+        },
+        {
+          "text": "点",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 2.365,
+          "end_s": 2.645
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 2.715,
+          "end_s": 3.105
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.145,
+          "end_s": 3.455
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.455,
+          "end_s": 3.565
+        },
+        {
+          "text": "集",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 3.565,
+          "end_s": 3.855
+        },
+        {
+          "text": "合",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 3.855,
+          "end_s": 3.885
+        },
+        {
+          "text": "a",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.905,
+          "end_s": 5.195
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 5.195,
+          "end_s": 5.555
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.555,
+          "end_s": 5.665
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.665,
+          "end_s": 5.865
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 5.865,
+          "end_s": 5.995
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 5.995,
+          "end_s": 6.475
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.74,
+          "end_s": 6.905
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.905,
+          "end_s": 7.065
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            33,
+            34
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 7.065,
+          "end_s": 7.265
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 7.265,
+          "end_s": 7.415
+        },
+        {
+          "text": "b",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 7.415,
+          "end_s": 7.645
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            38,
+            41
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            30
+          ],
+          "start_s": 8.535,
+          "end_s": 8.595
+        },
+        {
+          "text": "一",
+          "spoken_span": [
+            41,
+            42
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 8.595,
+          "end_s": 8.925
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            43,
+            44
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            31,
+            32
+          ],
+          "start_s": 9.015,
+          "end_s": 9.435
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            32,
+            33
+          ],
+          "start_s": 9.435,
+          "end_s": 9.735
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            46,
+            47
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            33,
+            34
+          ],
+          "start_s": 9.735,
+          "end_s": 9.885
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            47,
+            48
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 9.885,
+          "end_s": 10.085
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            48,
+            49
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 10.085,
+          "end_s": 10.215
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            50,
+            51
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            36,
+            37
+          ],
+          "start_s": 10.215,
+          "end_s": 10.275
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            52,
+            53
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            37,
+            38
+          ],
+          "start_s": 10.725,
+          "end_s": 11.025
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            53,
+            54
+          ],
+          "provider_event_span": [
+            36,
+            37
+          ],
+          "provider_normalized_span": [
+            38,
+            39
+          ],
+          "start_s": 11.025,
+          "end_s": 11.165
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            54,
+            55
+          ],
+          "provider_event_span": [
+            37,
+            38
+          ],
+          "provider_normalized_span": [
+            39,
+            40
+          ],
+          "start_s": 11.165,
+          "end_s": 11.385
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            55,
+            56
+          ],
+          "provider_event_span": [
+            38,
+            39
+          ],
+          "provider_normalized_span": [
+            40,
+            41
+          ],
+          "start_s": 11.385,
+          "end_s": 11.545
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            56,
+            59
+          ],
+          "provider_event_span": [
+            39,
+            40
+          ],
+          "provider_normalized_span": [
+            41,
+            44
+          ],
+          "start_s": 11.545,
+          "end_s": 11.625
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            59,
+            60
+          ],
+          "provider_event_span": [
+            40,
+            41
+          ],
+          "provider_normalized_span": [
+            44,
+            45
+          ],
+          "start_s": 11.915,
+          "end_s": 12.135
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            61,
+            62
+          ],
+          "provider_event_span": [
+            41,
+            42
+          ],
+          "provider_normalized_span": [
+            45,
+            46
+          ],
+          "start_s": 12.195,
+          "end_s": 12.615
+        },
+        {
+          "text": "则",
+          "spoken_span": [
+            63,
+            64
+          ],
+          "provider_event_span": [
+            42,
+            43
+          ],
+          "provider_normalized_span": [
+            46,
+            47
+          ],
+          "start_s": 13.115,
+          "end_s": 13.355
+        },
+        {
+          "text": "称",
+          "spoken_span": [
+            64,
+            65
+          ],
+          "provider_event_span": [
+            43,
+            44
+          ],
+          "provider_normalized_span": [
+            47,
+            48
+          ],
+          "start_s": 13.355,
+          "end_s": 13.645
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            66,
+            67
+          ],
+          "provider_event_span": [
+            44,
+            45
+          ],
+          "provider_normalized_span": [
+            48,
+            49
+          ],
+          "start_s": 13.715,
+          "end_s": 13.925
+        },
+        {
+          "text": "为",
+          "spoken_span": [
+            68,
+            69
+          ],
+          "provider_event_span": [
+            45,
+            46
+          ],
+          "provider_normalized_span": [
+            49,
+            50
+          ],
+          "start_s": 13.925,
+          "end_s": 14.305
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            70,
+            71
+          ],
+          "provider_event_span": [
+            46,
+            47
+          ],
+          "provider_normalized_span": [
+            50,
+            51
+          ],
+          "start_s": 14.445,
+          "end_s": 14.805
+        },
+        {
+          "text": "型",
+          "spoken_span": [
+            72,
+            73
+          ],
+          "provider_event_span": [
+            47,
+            48
+          ],
+          "provider_normalized_span": [
+            51,
+            52
+          ],
+          "start_s": 14.805,
+          "end_s": 15.055
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            73,
+            74
+          ],
+          "provider_event_span": [
+            48,
+            49
+          ],
+          "provider_normalized_span": [
+            52,
+            53
+          ],
+          "start_s": 15.055,
+          "end_s": 15.435
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            74,
+            75
+          ],
+          "provider_event_span": [
+            49,
+            50
+          ],
+          "provider_normalized_span": [
+            53,
+            54
+          ],
+          "start_s": 15.435,
+          "end_s": 15.585
+        }
+      ],
+      "events_sha256": "60d211ce343a13b33aceed597ae160de66fd00addce9fbe3faf7bb2fc371ac46",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "5beba130c2822ff908968d2b24859b2f1e7a834911b69556764c5c3ef279cd56",
+      "pcm_sha256": "e119caf180aa38c88fff826abe5e562d4f27f867bd0f80217420674282b2294d",
+      "sample_rate": 24000,
+      "sample_count": 182299,
+      "duration_s": 7.595791666666667,
+      "peak_dbfs": -6.1795,
+      "clipped_samples": 0,
+      "utterance_id": "p1_09",
+      "tts_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "spoken_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "59f7f149eb9b4fcc886a050b98e1fe3a960371cc6be42945dec1d5b9fadce5d3",
+      "submitted_controls": [
+        {
+          "start": 13,
+          "end": 16,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        }
+      ],
+      "request_hash": "7f7c5bd79135050859d6674c0f1543a2e7419057c0e1cdd1547bdf07ad7f3a57",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "固定x后，y从下边界fie一x，变化到上边界fie二x。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            13,
+            16
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            9,
+            12
+          ],
+          "request_field": "text",
+          "request_span": [
+            13,
+            16
+          ],
+          "dictionary_index": 0
+        },
+        {
+          "spoken_span": [
+            26,
+            29
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            20,
+            23
+          ],
+          "request_field": "text",
+          "request_span": [
+            26,
+            29
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/e119caf180aa38c88fff826abe5e562d4f27f867bd0f80217420674282b2294d.original",
+      "raw_sha256": "e119caf180aa38c88fff826abe5e562d4f27f867bd0f80217420674282b2294d",
+      "audio_path": "narration/audio-cache/native/5beba130c2822ff908968d2b24859b2f1e7a834911b69556764c5c3ef279cd56.wav",
+      "cache_key": "7f7c5bd79135050859d6674c0f1543a2e7419057c0e1cdd1547bdf07ad7f3a57",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "固",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.045,
+          "end_s": 0.235
+        },
+        {
+          "text": "定",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.235,
+          "end_s": 0.425
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.535,
+          "end_s": 0.915
+        },
+        {
+          "text": "后",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.915,
+          "end_s": 1.305
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.555,
+          "end_s": 1.755
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.755,
+          "end_s": 1.975
+        },
+        {
+          "text": "下",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.975,
+          "end_s": 2.305
+        },
+        {
+          "text": "边",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.305,
+          "end_s": 2.535
+        },
+        {
+          "text": "界",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.535,
+          "end_s": 2.705
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            13,
+            16
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            12
+          ],
+          "start_s": 3.585,
+          "end_s": 3.645
+        },
+        {
+          "text": "一",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.645,
+          "end_s": 3.745
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.895,
+          "end_s": 4.225
+        },
+        {
+          "text": "变",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.435,
+          "end_s": 4.605
+        },
+        {
+          "text": "化",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.605,
+          "end_s": 4.785
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.785,
+          "end_s": 4.895
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 4.895,
+          "end_s": 5.215
+        },
+        {
+          "text": "边",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.215,
+          "end_s": 5.425
+        },
+        {
+          "text": "界",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.425,
+          "end_s": 5.735
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            26,
+            29
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            20,
+            23
+          ],
+          "start_s": 6.255,
+          "end_s": 6.315
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.645,
+          "end_s": 6.875
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 6.975,
+          "end_s": 7.295
+        }
+      ],
+      "events_sha256": "da204c1e34c3be3ee8af57f3c32382ebb83cc78bef09bb7bb51b0cfffb5f2475",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "04507c6f08cfaf6c27e2ca3c3bff02f8588596be29f1fb953c5942ce8345b6d5",
+      "pcm_sha256": "eac9958e9d8919e72d9c304be21faf15f397aedab0cfa1c1317d751abf2a76a7",
+      "sample_rate": 24000,
+      "sample_count": 454697,
+      "duration_s": 18.945708333333332,
+      "peak_dbfs": -7.1581,
+      "clipped_samples": 0,
+      "utterance_id": "p1_10",
+      "tts_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b 积分，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spoken_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b 积分，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "babed0bd61ca8f19d04bd1acf4334b88f7f1ac57686f4a88524d534843082e07",
+      "submitted_controls": [
+        {
+          "start": 46,
+          "end": 50,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        },
+        {
+          "start": 75,
+          "end": 78,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        },
+        {
+          "start": 83,
+          "end": 86,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        }
+      ],
+      "request_hash": "bd885edbf2ff6aa89e429302f10434a3f4f1d717c61513c6c3c20fd4870ed63f",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "先对y积分，再让x在a到b的闭区间上变化，得到：fxy在区域D上的二重积分，等于外层x从a到b积分，内层y从fie一x到fie二x，对fxy积分。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            46,
+            50
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": [
+            30,
+            34
+          ],
+          "request_field": "text",
+          "request_span": [
+            46,
+            50
+          ],
+          "dictionary_index": 0
+        },
+        {
+          "spoken_span": [
+            75,
+            78
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            49,
+            52
+          ],
+          "request_field": "text",
+          "request_span": [
+            75,
+            78
+          ],
+          "dictionary_index": 1
+        },
+        {
+          "spoken_span": [
+            83,
+            86
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            55,
+            58
+          ],
+          "request_field": "text",
+          "request_span": [
+            83,
+            86
+          ],
+          "dictionary_index": 1
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/eac9958e9d8919e72d9c304be21faf15f397aedab0cfa1c1317d751abf2a76a7.original",
+      "raw_sha256": "eac9958e9d8919e72d9c304be21faf15f397aedab0cfa1c1317d751abf2a76a7",
+      "audio_path": "narration/audio-cache/native/04507c6f08cfaf6c27e2ca3c3bff02f8588596be29f1fb953c5942ce8345b6d5.wav",
+      "cache_key": "bd885edbf2ff6aa89e429302f10434a3f4f1d717c61513c6c3c20fd4870ed63f",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "先",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.045,
+          "end_s": 0.385
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.385,
+          "end_s": 0.605
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.605,
+          "end_s": 0.865
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.865,
+          "end_s": 1.085
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.085,
+          "end_s": 1.405
+        },
+        {
+          "text": "再",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.585,
+          "end_s": 1.795
+        },
+        {
+          "text": "让",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.795,
+          "end_s": 1.915
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.025,
+          "end_s": 2.455
+        },
+        {
+          "text": "在",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.455,
+          "end_s": 2.725
+        },
+        {
+          "text": "a",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.795,
+          "end_s": 2.955
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 2.955,
+          "end_s": 3.145
+        },
+        {
+          "text": "b",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.145,
+          "end_s": 3.335
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.335,
+          "end_s": 3.475
+        },
+        {
+          "text": "闭",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.475,
+          "end_s": 3.675
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 3.675,
+          "end_s": 3.875
+        },
+        {
+          "text": "间",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 3.875,
+          "end_s": 4.035
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.035,
+          "end_s": 4.245
+        },
+        {
+          "text": "变",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 4.245,
+          "end_s": 4.465
+        },
+        {
+          "text": "化",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 4.465,
+          "end_s": 4.765
+        },
+        {
+          "text": "得",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.18,
+          "end_s": 5.365
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 5.365,
+          "end_s": 5.395
+        },
+        {
+          "text": "f",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 5.975,
+          "end_s": 6.235
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.295,
+          "end_s": 6.565
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.565,
+          "end_s": 6.885
+        },
+        {
+          "text": "在",
+          "spoken_span": [
+            38,
+            39
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 6.945,
+          "end_s": 7.165
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            39,
+            40
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 7.165,
+          "end_s": 7.455
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            40,
+            41
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 7.455,
+          "end_s": 7.605
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            42,
+            43
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 7.645,
+          "end_s": 7.835
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            44,
+            45
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            28,
+            29
+          ],
+          "start_s": 7.835,
+          "end_s": 8.075
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            29,
+            30
+          ],
+          "start_s": 8.075,
+          "end_s": 8.195
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            46,
+            47
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 8.235,
+          "end_s": 8.395
+        },
+        {
+          "text": "重",
+          "spoken_span": [
+            47,
+            48
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            31,
+            32
+          ],
+          "start_s": 8.395,
+          "end_s": 8.615
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            48,
+            49
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            32,
+            33
+          ],
+          "start_s": 8.615,
+          "end_s": 8.815
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            49,
+            50
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            33,
+            34
+          ],
+          "start_s": 8.815,
+          "end_s": 9.085
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            51,
+            52
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 9.515,
+          "end_s": 9.705
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            52,
+            53
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 9.705,
+          "end_s": 9.835
+        },
+        {
+          "text": "外",
+          "spoken_span": [
+            53,
+            54
+          ],
+          "provider_event_span": [
+            36,
+            37
+          ],
+          "provider_normalized_span": [
+            36,
+            37
+          ],
+          "start_s": 9.835,
+          "end_s": 10.045
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            54,
+            55
+          ],
+          "provider_event_span": [
+            37,
+            38
+          ],
+          "provider_normalized_span": [
+            37,
+            38
+          ],
+          "start_s": 10.045,
+          "end_s": 10.305
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            56,
+            57
+          ],
+          "provider_event_span": [
+            38,
+            39
+          ],
+          "provider_normalized_span": [
+            38,
+            39
+          ],
+          "start_s": 10.305,
+          "end_s": 10.885
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            58,
+            59
+          ],
+          "provider_event_span": [
+            39,
+            40
+          ],
+          "provider_normalized_span": [
+            39,
+            40
+          ],
+          "start_s": 10.885,
+          "end_s": 11.115
+        },
+        {
+          "text": "a",
+          "spoken_span": [
+            60,
+            61
+          ],
+          "provider_event_span": [
+            40,
+            41
+          ],
+          "provider_normalized_span": [
+            40,
+            41
+          ],
+          "start_s": 11.115,
+          "end_s": 11.305
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            62,
+            63
+          ],
+          "provider_event_span": [
+            41,
+            42
+          ],
+          "provider_normalized_span": [
+            41,
+            42
+          ],
+          "start_s": 11.305,
+          "end_s": 11.495
+        },
+        {
+          "text": "b",
+          "spoken_span": [
+            64,
+            65
+          ],
+          "provider_event_span": [
+            42,
+            43
+          ],
+          "provider_normalized_span": [
+            42,
+            43
+          ],
+          "start_s": 11.495,
+          "end_s": 11.695
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            66,
+            67
+          ],
+          "provider_event_span": [
+            43,
+            44
+          ],
+          "provider_normalized_span": [
+            43,
+            44
+          ],
+          "start_s": 11.695,
+          "end_s": 11.895
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            67,
+            68
+          ],
+          "provider_event_span": [
+            44,
+            45
+          ],
+          "provider_normalized_span": [
+            44,
+            45
+          ],
+          "start_s": 11.895,
+          "end_s": 12.235
+        },
+        {
+          "text": "内",
+          "spoken_span": [
+            69,
+            70
+          ],
+          "provider_event_span": [
+            45,
+            46
+          ],
+          "provider_normalized_span": [
+            45,
+            46
+          ],
+          "start_s": 12.585,
+          "end_s": 12.775
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            70,
+            71
+          ],
+          "provider_event_span": [
+            46,
+            47
+          ],
+          "provider_normalized_span": [
+            46,
+            47
+          ],
+          "start_s": 12.775,
+          "end_s": 13.045
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            72,
+            73
+          ],
+          "provider_event_span": [
+            47,
+            48
+          ],
+          "provider_normalized_span": [
+            47,
+            48
+          ],
+          "start_s": 13.045,
+          "end_s": 13.285
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            74,
+            75
+          ],
+          "provider_event_span": [
+            48,
+            49
+          ],
+          "provider_normalized_span": [
+            48,
+            49
+          ],
+          "start_s": 13.435,
+          "end_s": 13.665
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            75,
+            78
+          ],
+          "provider_event_span": [
+            49,
+            50
+          ],
+          "provider_normalized_span": [
+            49,
+            52
+          ],
+          "start_s": 14.155,
+          "end_s": 14.215
+        },
+        {
+          "text": "一",
+          "spoken_span": [
+            78,
+            79
+          ],
+          "provider_event_span": [
+            50,
+            51
+          ],
+          "provider_normalized_span": [
+            52,
+            53
+          ],
+          "start_s": 14.215,
+          "end_s": 14.655
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            80,
+            81
+          ],
+          "provider_event_span": [
+            51,
+            52
+          ],
+          "provider_normalized_span": [
+            53,
+            54
+          ],
+          "start_s": 14.715,
+          "end_s": 15.025
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            82,
+            83
+          ],
+          "provider_event_span": [
+            52,
+            53
+          ],
+          "provider_normalized_span": [
+            54,
+            55
+          ],
+          "start_s": 15.185,
+          "end_s": 15.415
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            83,
+            86
+          ],
+          "provider_event_span": [
+            53,
+            54
+          ],
+          "provider_normalized_span": [
+            55,
+            58
+          ],
+          "start_s": 16.035,
+          "end_s": 16.145
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            86,
+            87
+          ],
+          "provider_event_span": [
+            54,
+            55
+          ],
+          "provider_normalized_span": [
+            58,
+            59
+          ],
+          "start_s": 16.145,
+          "end_s": 16.455
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            88,
+            89
+          ],
+          "provider_event_span": [
+            55,
+            56
+          ],
+          "provider_normalized_span": [
+            59,
+            60
+          ],
+          "start_s": 16.455,
+          "end_s": 16.745
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            90,
+            91
+          ],
+          "provider_event_span": [
+            56,
+            57
+          ],
+          "provider_normalized_span": [
+            60,
+            61
+          ],
+          "start_s": 17.185,
+          "end_s": 17.445
+        },
+        {
+          "text": "f",
+          "spoken_span": [
+            92,
+            93
+          ],
+          "provider_event_span": [
+            57,
+            58
+          ],
+          "provider_normalized_span": [
+            61,
+            62
+          ],
+          "start_s": 17.445,
+          "end_s": 17.675
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            94,
+            95
+          ],
+          "provider_event_span": [
+            58,
+            59
+          ],
+          "provider_normalized_span": [
+            62,
+            63
+          ],
+          "start_s": 17.735,
+          "end_s": 18.005
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            96,
+            97
+          ],
+          "provider_event_span": [
+            59,
+            60
+          ],
+          "provider_normalized_span": [
+            63,
+            64
+          ],
+          "start_s": 18.005,
+          "end_s": 18.305
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            98,
+            99
+          ],
+          "provider_event_span": [
+            60,
+            61
+          ],
+          "provider_normalized_span": [
+            64,
+            65
+          ],
+          "start_s": 18.305,
+          "end_s": 18.505
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            99,
+            100
+          ],
+          "provider_event_span": [
+            61,
+            62
+          ],
+          "provider_normalized_span": [
+            65,
+            66
+          ],
+          "start_s": 18.505,
+          "end_s": 18.785
+        }
+      ],
+      "events_sha256": "e9fac82d4138dc2369b10a3c2b93ed558c07fd837e4311e7f86ab67162f6d2e5",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "0cdb80647d46d429429b6979f9833e5c8cb86dc0f7e2e20a69872bd46b416877",
+      "pcm_sha256": "304b6f91a39b98b2cf44a080c3da4a3459535d857f3e5c2350253a106377b511",
+      "sample_rate": 24000,
+      "sample_count": 354897,
+      "duration_s": 14.787375,
+      "peak_dbfs": -5.7956,
+      "clipped_samples": 0,
+      "utterance_id": "p1_14",
+      "tts_text": "也常简写为：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spoken_text": "也常简写为：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "ffa496862504c02f2da78173f42e7049429bf30faaa70390bde2c08f58e906c3",
+      "submitted_controls": [
+        {
+          "start": 20,
+          "end": 24,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        },
+        {
+          "start": 46,
+          "end": 49,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        },
+        {
+          "start": 54,
+          "end": 57,
+          "text": "phi",
+          "kind": "alias",
+          "value": "fie"
+        }
+      ],
+      "request_hash": "1203769315f2af7c38fc0d0dd27f09f29c7c5b6c60b4040050a73933b70a8a96",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "也常简写为：fxy在区域D上的二重积分，等于外层x从a到b，内层y从fie一x到fie二x，对fxy积分。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            20,
+            24
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": [
+            14,
+            18
+          ],
+          "request_field": "text",
+          "request_span": [
+            20,
+            24
+          ],
+          "dictionary_index": 0
+        },
+        {
+          "spoken_span": [
+            46,
+            49
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            31,
+            34
+          ],
+          "request_field": "text",
+          "request_span": [
+            46,
+            49
+          ],
+          "dictionary_index": 1
+        },
+        {
+          "spoken_span": [
+            54,
+            57
+          ],
+          "kind": "alias",
+          "value": "fie",
+          "returned_normalized_span": [
+            37,
+            40
+          ],
+          "request_field": "text",
+          "request_span": [
+            54,
+            57
+          ],
+          "dictionary_index": 1
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/304b6f91a39b98b2cf44a080c3da4a3459535d857f3e5c2350253a106377b511.original",
+      "raw_sha256": "304b6f91a39b98b2cf44a080c3da4a3459535d857f3e5c2350253a106377b511",
+      "audio_path": "narration/audio-cache/native/0cdb80647d46d429429b6979f9833e5c8cb86dc0f7e2e20a69872bd46b416877.wav",
+      "cache_key": "1203769315f2af7c38fc0d0dd27f09f29c7c5b6c60b4040050a73933b70a8a96",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "也",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.055,
+          "end_s": 0.205
+        },
+        {
+          "text": "常",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.205,
+          "end_s": 0.495
+        },
+        {
+          "text": "简",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.495,
+          "end_s": 0.725
+        },
+        {
+          "text": "写",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.725,
+          "end_s": 0.975
+        },
+        {
+          "text": "为",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 0.975,
+          "end_s": 1.005
+        },
+        {
+          "text": "f",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.655,
+          "end_s": 1.925
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.925,
+          "end_s": 2.285
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.285,
+          "end_s": 2.675
+        },
+        {
+          "text": "在",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.765,
+          "end_s": 2.965
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.965,
+          "end_s": 3.245
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.245,
+          "end_s": 3.435
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.475,
+          "end_s": 3.655
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.655,
+          "end_s": 3.935
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.935,
+          "end_s": 4.105
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.105,
+          "end_s": 4.225
+        },
+        {
+          "text": "重",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.225,
+          "end_s": 4.415
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.415,
+          "end_s": 4.645
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 4.645,
+          "end_s": 4.945
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.435,
+          "end_s": 5.615
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.615,
+          "end_s": 5.755
+        },
+        {
+          "text": "外",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 5.755,
+          "end_s": 5.985
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 5.985,
+          "end_s": 6.225
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.425,
+          "end_s": 6.745
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.745,
+          "end_s": 6.975
+        },
+        {
+          "text": "a",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 7.045,
+          "end_s": 7.195
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 7.195,
+          "end_s": 7.405
+        },
+        {
+          "text": "b",
+          "spoken_span": [
+            38,
+            39
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 7.405,
+          "end_s": 7.655
+        },
+        {
+          "text": "内",
+          "spoken_span": [
+            40,
+            41
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 8.12,
+          "end_s": 8.295
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            41,
+            42
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            28,
+            29
+          ],
+          "start_s": 8.295,
+          "end_s": 8.575
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            43,
+            44
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            29,
+            30
+          ],
+          "start_s": 8.575,
+          "end_s": 8.825
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 8.915,
+          "end_s": 9.165
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            46,
+            49
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            31,
+            34
+          ],
+          "start_s": 9.585,
+          "end_s": 9.645
+        },
+        {
+          "text": "一",
+          "spoken_span": [
+            49,
+            50
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 9.645,
+          "end_s": 10.145
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            51,
+            52
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 10.335,
+          "end_s": 10.655
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            53,
+            54
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            36,
+            37
+          ],
+          "start_s": 10.825,
+          "end_s": 10.965
+        },
+        {
+          "text": "phi",
+          "spoken_span": [
+            54,
+            57
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            37,
+            40
+          ],
+          "start_s": 11.565,
+          "end_s": 11.695
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            57,
+            58
+          ],
+          "provider_event_span": [
+            36,
+            37
+          ],
+          "provider_normalized_span": [
+            40,
+            41
+          ],
+          "start_s": 11.695,
+          "end_s": 11.905
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            59,
+            60
+          ],
+          "provider_event_span": [
+            37,
+            38
+          ],
+          "provider_normalized_span": [
+            41,
+            42
+          ],
+          "start_s": 11.905,
+          "end_s": 12.345
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            61,
+            62
+          ],
+          "provider_event_span": [
+            38,
+            39
+          ],
+          "provider_normalized_span": [
+            42,
+            43
+          ],
+          "start_s": 12.785,
+          "end_s": 13.035
+        },
+        {
+          "text": "f",
+          "spoken_span": [
+            63,
+            64
+          ],
+          "provider_event_span": [
+            39,
+            40
+          ],
+          "provider_normalized_span": [
+            43,
+            44
+          ],
+          "start_s": 13.035,
+          "end_s": 13.255
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            65,
+            66
+          ],
+          "provider_event_span": [
+            40,
+            41
+          ],
+          "provider_normalized_span": [
+            44,
+            45
+          ],
+          "start_s": 13.305,
+          "end_s": 13.605
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            67,
+            68
+          ],
+          "provider_event_span": [
+            41,
+            42
+          ],
+          "provider_normalized_span": [
+            45,
+            46
+          ],
+          "start_s": 13.605,
+          "end_s": 13.905
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            69,
+            70
+          ],
+          "provider_event_span": [
+            42,
+            43
+          ],
+          "provider_normalized_span": [
+            46,
+            47
+          ],
+          "start_s": 13.905,
+          "end_s": 14.125
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            70,
+            71
+          ],
+          "provider_event_span": [
+            43,
+            44
+          ],
+          "provider_normalized_span": [
+            47,
+            48
+          ],
+          "start_s": 14.125,
+          "end_s": 14.405
+        }
+      ],
+      "events_sha256": "b20c735611821f5fe32da3bce0288befaff645f7f8eeab2eb749cb2e6910210c",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "03a4c9bf100739082d5d623b18be0337f4db043414847c25708145008caa7b46",
+      "pcm_sha256": "9fcb8d1dbff0794e53574844f5d4dca06b34bef1225ed3979c425365906a495b",
+      "sample_rate": 24000,
+      "sample_count": 229486,
+      "duration_s": 9.561916666666667,
+      "peak_dbfs": -7.0798,
+      "clipped_samples": 0,
+      "utterance_id": "p3_01",
+      "tts_text": "例题。计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "spoken_text": "例题。计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "d00bafce6943216bae32e23505f393ba1cabe9d7973839579618711982c42818",
+      "submitted_controls": [
+        {
+          "start": 27,
+          "end": 31,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        }
+      ],
+      "request_hash": "dd13f34297698769b3e2482bb410baee0e56120e12a1738cdb2f4007a2198a27",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "例题。计算I。I等于x加y，在区域D上的二重积分。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            27,
+            31
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": [
+            17,
+            21
+          ],
+          "request_field": "text",
+          "request_span": [
+            27,
+            31
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/9fcb8d1dbff0794e53574844f5d4dca06b34bef1225ed3979c425365906a495b.original",
+      "raw_sha256": "9fcb8d1dbff0794e53574844f5d4dca06b34bef1225ed3979c425365906a495b",
+      "audio_path": "narration/audio-cache/native/03a4c9bf100739082d5d623b18be0337f4db043414847c25708145008caa7b46.wav",
+      "cache_key": "dd13f34297698769b3e2482bb410baee0e56120e12a1738cdb2f4007a2198a27",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "例",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.075,
+          "end_s": 0.285
+        },
+        {
+          "text": "题",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.285,
+          "end_s": 0.765
+        },
+        {
+          "text": "计",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 1.425,
+          "end_s": 1.715
+        },
+        {
+          "text": "算",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.715,
+          "end_s": 2.055
+        },
+        {
+          "text": "I",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 2.405,
+          "end_s": 2.635
+        },
+        {
+          "text": "I",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 3.515,
+          "end_s": 3.815
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 3.815,
+          "end_s": 4.105
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 4.105,
+          "end_s": 4.395
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 4.575,
+          "end_s": 5.125
+        },
+        {
+          "text": "加",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 5.245,
+          "end_s": 5.565
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 5.565,
+          "end_s": 5.975
+        },
+        {
+          "text": "在",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 6.465,
+          "end_s": 6.725
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 6.725,
+          "end_s": 7.055
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 7.055,
+          "end_s": 7.305
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 7.365,
+          "end_s": 7.595
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 7.595,
+          "end_s": 7.935
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 7.935,
+          "end_s": 8.185
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 8.235,
+          "end_s": 8.495
+        },
+        {
+          "text": "重",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 8.495,
+          "end_s": 8.815
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 8.815,
+          "end_s": 9.055
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 9.055,
+          "end_s": 9.335
+        }
+      ],
+      "events_sha256": "c04abd92b04d33e268fa38179541f45b63a4ff27a44117e9abeec3c7e4a91bd0",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "f74cd737022e1d01741170dab1faf53e5086420b9e636e9d38d64520d7a8051a",
+      "pcm_sha256": "e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83",
+      "sample_rate": 24000,
+      "sample_count": 182636,
+      "duration_s": 7.6098333333333334,
+      "peak_dbfs": -8.6576,
+      "clipped_samples": 0,
+      "utterance_id": "p3_03",
+      "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "b9c6ec4fdde47fdadd60c94c542248b248fecadc70682314f810d3110c9f1132",
+      "submitted_controls": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "曲线",
+          "kind": "pinyin",
+          "value": "qu3 xian4"
+        }
+      ],
+      "request_hash": "54e1980ab62859389accb589607e3d0c16c0b9ef820875a15c6f165c79610b45",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "其中，D是由曲线y等于x平方，与y等于二x，所围成的区域。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            7,
+            9
+          ],
+          "kind": "pinyin",
+          "value": "qu3 xian4",
+          "returned_normalized_span": [
+            5,
+            7
+          ],
+          "request_field": "text",
+          "request_span": [
+            7,
+            9
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83.original",
+      "raw_sha256": "e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83",
+      "audio_path": "narration/audio-cache/native/f74cd737022e1d01741170dab1faf53e5086420b9e636e9d38d64520d7a8051a.wav",
+      "cache_key": "54e1980ab62859389accb589607e3d0c16c0b9ef820875a15c6f165c79610b45",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "其",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.065,
+          "end_s": 0.315
+        },
+        {
+          "text": "中",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.315,
+          "end_s": 0.575
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.865,
+          "end_s": 1.115
+        },
+        {
+          "text": "是",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.115,
+          "end_s": 1.365
+        },
+        {
+          "text": "由",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.365,
+          "end_s": 1.535
+        },
+        {
+          "text": "曲",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.535,
+          "end_s": 1.805
+        },
+        {
+          "text": "线",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.805,
+          "end_s": 2.215
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.475,
+          "end_s": 2.535
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.645,
+          "end_s": 2.845
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.845,
+          "end_s": 3.035
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.035,
+          "end_s": 3.385
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.385,
+          "end_s": 3.655
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.655,
+          "end_s": 3.955
+        },
+        {
+          "text": "与",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 4.225,
+          "end_s": 4.425
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.555,
+          "end_s": 4.795
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.795,
+          "end_s": 5.025
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 5.025,
+          "end_s": 5.195
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 5.255,
+          "end_s": 5.465
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.525,
+          "end_s": 6.015
+        },
+        {
+          "text": "所",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 6.015,
+          "end_s": 6.265
+        },
+        {
+          "text": "围",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 6.265,
+          "end_s": 6.385
+        },
+        {
+          "text": "成",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 6.385,
+          "end_s": 6.605
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            33,
+            34
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.605,
+          "end_s": 6.715
+        },
+        {
+          "text": "区",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.715,
+          "end_s": 7.125
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            35,
+            36
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 7.125,
+          "end_s": 7.155
+        }
+      ],
+      "events_sha256": "f4a1fbd5c9db2952cf27fa1e246946c1ac09678c67f5137e41d0d7a0d0940e4b",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "00522af48155272ac3f13712a6862a61b33534c87f6dde23a2bf9b3dede6df4f",
+      "pcm_sha256": "ef93439eea985ba62e2ebe10de797bfda4c1cd18498c3cd11c71d38d7c9b3fed",
+      "sample_rate": 24000,
+      "sample_count": 94036,
+      "duration_s": 3.9181666666666666,
+      "peak_dbfs": -4.4329,
+      "clipped_samples": 0,
+      "utterance_id": "p3_04",
+      "tts_text": "解。先积 y，再积 x。",
+      "spoken_text": "解。先积 y，再积 x。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "527485cf3fb826c208a6cfaa1b7057c8f1e08108c18b38c3bc72472da8d02c28",
+      "submitted_controls": [],
+      "request_hash": "7013eb6db36d34fa140d7c8a3dcfdbf19222e574719ed1e12129ac2d4a76e757",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "解。先积y，再积x。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/ef93439eea985ba62e2ebe10de797bfda4c1cd18498c3cd11c71d38d7c9b3fed.original",
+      "raw_sha256": "ef93439eea985ba62e2ebe10de797bfda4c1cd18498c3cd11c71d38d7c9b3fed",
+      "audio_path": "narration/audio-cache/native/00522af48155272ac3f13712a6862a61b33534c87f6dde23a2bf9b3dede6df4f.wav",
+      "cache_key": "7013eb6db36d34fa140d7c8a3dcfdbf19222e574719ed1e12129ac2d4a76e757",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "解",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.0,
+          "end_s": 0.555
+        },
+        {
+          "text": "先",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 1.055,
+          "end_s": 1.465
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 1.465,
+          "end_s": 1.795
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.795,
+          "end_s": 2.135
+        },
+        {
+          "text": "再",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 2.475,
+          "end_s": 2.725
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 2.725,
+          "end_s": 2.975
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 3.135,
+          "end_s": 3.515
+        }
+      ],
+      "events_sha256": "47c7a905d6c3491e6e6ad366740f5730c76c61f594ed5922eba3029bc1dcba5b",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "efdbad0416ada10bbaa95d87ce788c0a00681d5d7c002f745ebca55c9f672a99",
+      "pcm_sha256": "5b89fa92d51d44a68e0cac410ab78181dff54799e1cca7c4fdaf630937fa69a0",
+      "sample_rate": 24000,
+      "sample_count": 172589,
+      "duration_s": 7.191208333333333,
+      "peak_dbfs": -3.9934,
+      "clipped_samples": 0,
+      "utterance_id": "p3_05",
+      "tts_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "spoken_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "f88b414c49636676edcdbc087a7d65adec1c79059ae1f9a21a21c12920ad5e5d",
+      "submitted_controls": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "曲线",
+          "kind": "pinyin",
+          "value": "qu3 xian4"
+        }
+      ],
+      "request_hash": "cffd13c97e8248b8048226a9ae8e70656a7fc4da69d3442fc31109095ee32fb7",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "两条曲线的交点满足，x平方等于二x，所以x等于零或二。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            2,
+            4
+          ],
+          "kind": "pinyin",
+          "value": "qu3 xian4",
+          "returned_normalized_span": [
+            2,
+            4
+          ],
+          "request_field": "text",
+          "request_span": [
+            2,
+            4
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/5b89fa92d51d44a68e0cac410ab78181dff54799e1cca7c4fdaf630937fa69a0.original",
+      "raw_sha256": "5b89fa92d51d44a68e0cac410ab78181dff54799e1cca7c4fdaf630937fa69a0",
+      "audio_path": "narration/audio-cache/native/efdbad0416ada10bbaa95d87ce788c0a00681d5d7c002f745ebca55c9f672a99.wav",
+      "cache_key": "cffd13c97e8248b8048226a9ae8e70656a7fc4da69d3442fc31109095ee32fb7",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "两",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.075,
+          "end_s": 0.265
+        },
+        {
+          "text": "条",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.265,
+          "end_s": 0.505
+        },
+        {
+          "text": "曲",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.505,
+          "end_s": 0.745
+        },
+        {
+          "text": "线",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.745,
+          "end_s": 0.955
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 0.955,
+          "end_s": 1.075
+        },
+        {
+          "text": "交",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.075,
+          "end_s": 1.355
+        },
+        {
+          "text": "点",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.355,
+          "end_s": 1.565
+        },
+        {
+          "text": "满",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 1.565,
+          "end_s": 1.845
+        },
+        {
+          "text": "足",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 1.845,
+          "end_s": 2.205
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.555,
+          "end_s": 2.875
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 2.875,
+          "end_s": 3.145
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.145,
+          "end_s": 3.385
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.385,
+          "end_s": 3.585
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 3.585,
+          "end_s": 3.675
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 3.675,
+          "end_s": 3.915
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 3.915,
+          "end_s": 4.415
+        },
+        {
+          "text": "所",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.865,
+          "end_s": 5.125
+        },
+        {
+          "text": "以",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 5.125,
+          "end_s": 5.295
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.335,
+          "end_s": 5.705
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.705,
+          "end_s": 5.875
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 5.875,
+          "end_s": 6.055
+        },
+        {
+          "text": "零",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 6.055,
+          "end_s": 6.415
+        },
+        {
+          "text": "或",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.445,
+          "end_s": 6.605
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.605,
+          "end_s": 6.635
+        }
+      ],
+      "events_sha256": "f20b1b40cb9c98d28edfa9f55669fe2fd4558d5160ebdc110f4d80a73ed1352b",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "addf4dd6febc1ed62ffaf83a4748dc6da3eb29668ab87c0e88fd74dc02807a6e",
+      "pcm_sha256": "e17e806932f8ff09e0ca1950ae2ceb3e0701dd036703f88ce7eeaa43b4b8146b",
+      "sample_rate": 24000,
+      "sample_count": 282409,
+      "duration_s": 11.767041666666668,
+      "peak_dbfs": -6.9402,
+      "clipped_samples": 0,
+      "utterance_id": "p3_06",
+      "tts_text": "区域可表示为：D 中的点满足零小于等于 x，小于等于二，x 平方小于等于 y，小于等于二 x。",
+      "spoken_text": "区域可表示为：D 中的点满足零小于等于 x，小于等于二，x 平方小于等于 y，小于等于二 x。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "36cbb4377c6e309794520e27e2c66aab0a2393adbb5427e2a07f038715f884d3",
+      "submitted_controls": [],
+      "request_hash": "8e7a0bb28c45e79b0fa367da0fc914b6166cd34839db775cdbb520b2182a680e",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "区域可表示为：D中的点满足零小于等于x，小于等于二，x平方小于等于y，小于等于二x。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/e17e806932f8ff09e0ca1950ae2ceb3e0701dd036703f88ce7eeaa43b4b8146b.original",
+      "raw_sha256": "e17e806932f8ff09e0ca1950ae2ceb3e0701dd036703f88ce7eeaa43b4b8146b",
+      "audio_path": "narration/audio-cache/native/addf4dd6febc1ed62ffaf83a4748dc6da3eb29668ab87c0e88fd74dc02807a6e.wav",
+      "cache_key": "8e7a0bb28c45e79b0fa367da0fc914b6166cd34839db775cdbb520b2182a680e",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "区",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.045,
+          "end_s": 0.475
+        },
+        {
+          "text": "域",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.475,
+          "end_s": 0.545
+        },
+        {
+          "text": "可",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.545,
+          "end_s": 0.735
+        },
+        {
+          "text": "表",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.735,
+          "end_s": 0.935
+        },
+        {
+          "text": "示",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 0.935,
+          "end_s": 1.145
+        },
+        {
+          "text": "为",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.145,
+          "end_s": 1.175
+        },
+        {
+          "text": "D",
+          "spoken_span": [
+            7,
+            8
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.855,
+          "end_s": 2.085
+        },
+        {
+          "text": "中",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.085,
+          "end_s": 2.295
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.295,
+          "end_s": 2.435
+        },
+        {
+          "text": "点",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.435,
+          "end_s": 2.765
+        },
+        {
+          "text": "满",
+          "spoken_span": [
+            12,
+            13
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 2.825,
+          "end_s": 3.045
+        },
+        {
+          "text": "足",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.045,
+          "end_s": 3.465
+        },
+        {
+          "text": "零",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.795,
+          "end_s": 4.135
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 4.135,
+          "end_s": 4.445
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.445,
+          "end_s": 4.585
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.585,
+          "end_s": 4.785
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 4.785,
+          "end_s": 4.915
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 4.915,
+          "end_s": 5.415
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.78,
+          "end_s": 6.005
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 6.005,
+          "end_s": 6.115
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 6.115,
+          "end_s": 6.315
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 6.315,
+          "end_s": 6.455
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.525,
+          "end_s": 6.755
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 7.325,
+          "end_s": 7.665
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 7.665,
+          "end_s": 7.945
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 7.945,
+          "end_s": 8.315
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 8.355,
+          "end_s": 8.655
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            33,
+            34
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 8.655,
+          "end_s": 8.785
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            28,
+            29
+          ],
+          "start_s": 8.785,
+          "end_s": 8.945
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            35,
+            36
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            29,
+            30
+          ],
+          "start_s": 8.945,
+          "end_s": 8.975
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            37,
+            38
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 8.975,
+          "end_s": 9.035
+        },
+        {
+          "text": "小",
+          "spoken_span": [
+            39,
+            40
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            31,
+            32
+          ],
+          "start_s": 9.935,
+          "end_s": 10.235
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            40,
+            41
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            32,
+            33
+          ],
+          "start_s": 10.235,
+          "end_s": 10.355
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            41,
+            42
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            33,
+            34
+          ],
+          "start_s": 10.355,
+          "end_s": 10.555
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            42,
+            43
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 10.555,
+          "end_s": 10.715
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            43,
+            44
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 10.775,
+          "end_s": 10.945
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            36,
+            37
+          ],
+          "provider_normalized_span": [
+            36,
+            37
+          ],
+          "start_s": 10.945,
+          "end_s": 11.465
+        }
+      ],
+      "events_sha256": "26825702d09884e67ae2d02e0c8a5a9e6205ffb4367e9d1a563a89d0ae027645",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "c6742acf6148490b62bd32bc7bd72444628699c617f7d6199a23ddfb94d15190",
+      "pcm_sha256": "444b51a21cca112d9d89be8dd07a7be6f7a958ab46697d5712948022497d6cfc",
+      "sample_rate": 24000,
+      "sample_count": 261216,
+      "duration_s": 10.884,
+      "peak_dbfs": -8.6576,
+      "clipped_samples": 0,
+      "utterance_id": "p3_09",
+      "tts_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "spoken_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "cf85977d46f586c421ef805b22f27401329bbf5b7da55df982990130c4ba3c70",
+      "submitted_controls": [],
+      "request_hash": "628f6cdee0b99a3e1c8565412c6b540bb81618b02ded09adb3fd08b2f0ba6816",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "因此，I等于，外层x从零到二，内层y从x平方到二x，对x加y积分。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/444b51a21cca112d9d89be8dd07a7be6f7a958ab46697d5712948022497d6cfc.original",
+      "raw_sha256": "444b51a21cca112d9d89be8dd07a7be6f7a958ab46697d5712948022497d6cfc",
+      "audio_path": "narration/audio-cache/native/c6742acf6148490b62bd32bc7bd72444628699c617f7d6199a23ddfb94d15190.wav",
+      "cache_key": "628f6cdee0b99a3e1c8565412c6b540bb81618b02ded09adb3fd08b2f0ba6816",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "因",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.125,
+          "end_s": 0.285
+        },
+        {
+          "text": "此",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.285,
+          "end_s": 0.625
+        },
+        {
+          "text": "I",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 1.025,
+          "end_s": 1.235
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.275,
+          "end_s": 1.505
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.505,
+          "end_s": 1.855
+        },
+        {
+          "text": "外",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 2.135,
+          "end_s": 2.325
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 2.325,
+          "end_s": 2.575
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.795,
+          "end_s": 3.165
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 3.295,
+          "end_s": 3.545
+        },
+        {
+          "text": "零",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 3.545,
+          "end_s": 3.885
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.885,
+          "end_s": 4.105
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 4.155,
+          "end_s": 4.405
+        },
+        {
+          "text": "内",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 4.965,
+          "end_s": 5.175
+        },
+        {
+          "text": "层",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 5.175,
+          "end_s": 5.515
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 5.515,
+          "end_s": 5.745
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 6.025,
+          "end_s": 6.295
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 6.375,
+          "end_s": 6.725
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 6.725,
+          "end_s": 6.985
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 6.985,
+          "end_s": 7.295
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 7.395,
+          "end_s": 7.565
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 7.625,
+          "end_s": 7.815
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 7.975,
+          "end_s": 8.365
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 8.895,
+          "end_s": 9.135
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 9.135,
+          "end_s": 9.545
+        },
+        {
+          "text": "加",
+          "spoken_span": [
+            38,
+            39
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 9.545,
+          "end_s": 9.735
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            40,
+            41
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 9.735,
+          "end_s": 10.025
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            42,
+            43
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 10.025,
+          "end_s": 10.175
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            43,
+            44
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 10.175,
+          "end_s": 10.235
+        }
+      ],
+      "events_sha256": "fb70e579a4d33b4bf182ae800a0ac4cc6bd5445291540af8e413a5d3fc6699ca",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "2f7e4bbb7c4f7fe20f486e7ad676f1090d5b17fe1f5fc162748777730f99fbbd",
+      "pcm_sha256": "dd73afb275edbfb96d022cc87ff7368d905483fca9d864e43d074ab50c2ffe28",
+      "sample_rate": 24000,
+      "sample_count": 277561,
+      "duration_s": 11.565041666666668,
+      "peak_dbfs": -4.03,
+      "clipped_samples": 0,
+      "utterance_id": "p3_10",
+      "tts_text": "等于从零到二对 x 积分，方括号内是 x y 加二分之 y 平方。取上限二 x，下限 x 平方，作差。",
+      "spoken_text": "等于从零到二对 x 积分，方括号内是 x y 加二分之 y 平方。取上限二 x，下限 x 平方，作差。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fb75c3c33d1eebf84ff9df2cc83d097c5cffaeb90c97bc7ed98439c4effe77dc",
+      "submitted_controls": [
+        {
+          "start": 48,
+          "end": 50,
+          "text": "作差",
+          "kind": "pinyin",
+          "value": "zuo4 cha1"
+        }
+      ],
+      "request_hash": "0c40f082464c0cedb39bf5108c4015a1e3e3ea31cd00eb1837410de6f1ad120a",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "等于从零到二对x积分，方括号内是xy加二分之y平方。取上限二x，下限x平方，作差。"
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            48,
+            50
+          ],
+          "kind": "pinyin",
+          "value": "zuo4 cha1",
+          "returned_normalized_span": [
+            34,
+            36
+          ],
+          "request_field": "text",
+          "request_span": [
+            48,
+            50
+          ],
+          "dictionary_index": 0
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/dd73afb275edbfb96d022cc87ff7368d905483fca9d864e43d074ab50c2ffe28.original",
+      "raw_sha256": "dd73afb275edbfb96d022cc87ff7368d905483fca9d864e43d074ab50c2ffe28",
+      "audio_path": "narration/audio-cache/native/2f7e4bbb7c4f7fe20f486e7ad676f1090d5b17fe1f5fc162748777730f99fbbd.wav",
+      "cache_key": "0c40f082464c0cedb39bf5108c4015a1e3e3ea31cd00eb1837410de6f1ad120a",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "等",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.055,
+          "end_s": 0.295
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.295,
+          "end_s": 0.515
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 0.515,
+          "end_s": 0.875
+        },
+        {
+          "text": "零",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 0.875,
+          "end_s": 1.155
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.155,
+          "end_s": 1.425
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.465,
+          "end_s": 1.725
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 1.865,
+          "end_s": 2.135
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.135,
+          "end_s": 2.485
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            10,
+            11
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 2.485,
+          "end_s": 2.725
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 2.725,
+          "end_s": 3.045
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.405,
+          "end_s": 3.655
+        },
+        {
+          "text": "括",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 3.655,
+          "end_s": 3.805
+        },
+        {
+          "text": "号",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 3.805,
+          "end_s": 4.025
+        },
+        {
+          "text": "内",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 4.025,
+          "end_s": 4.215
+        },
+        {
+          "text": "是",
+          "spoken_span": [
+            17,
+            18
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 4.215,
+          "end_s": 4.605
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            19,
+            20
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 4.605,
+          "end_s": 5.025
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 5.085,
+          "end_s": 5.335
+        },
+        {
+          "text": "加",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 5.335,
+          "end_s": 5.635
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 5.685,
+          "end_s": 5.875
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 5.875,
+          "end_s": 6.105
+        },
+        {
+          "text": "之",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 6.105,
+          "end_s": 6.275
+        },
+        {
+          "text": "y",
+          "spoken_span": [
+            28,
+            29
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 6.275,
+          "end_s": 6.435
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            30,
+            31
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 6.435,
+          "end_s": 6.725
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 6.725,
+          "end_s": 7.035
+        },
+        {
+          "text": "取",
+          "spoken_span": [
+            33,
+            34
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 7.4,
+          "end_s": 7.585
+        },
+        {
+          "text": "上",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 7.585,
+          "end_s": 7.825
+        },
+        {
+          "text": "限",
+          "spoken_span": [
+            35,
+            36
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 7.825,
+          "end_s": 8.105
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 8.195,
+          "end_s": 8.515
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            38,
+            39
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            28,
+            29
+          ],
+          "start_s": 8.515,
+          "end_s": 8.845
+        },
+        {
+          "text": "下",
+          "spoken_span": [
+            40,
+            41
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            29,
+            30
+          ],
+          "start_s": 9.185,
+          "end_s": 9.445
+        },
+        {
+          "text": "限",
+          "spoken_span": [
+            41,
+            42
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 9.445,
+          "end_s": 9.725
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            43,
+            44
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            31,
+            32
+          ],
+          "start_s": 9.795,
+          "end_s": 10.095
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            32,
+            33
+          ],
+          "start_s": 10.095,
+          "end_s": 10.345
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            46,
+            47
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            33,
+            34
+          ],
+          "start_s": 10.345,
+          "end_s": 10.655
+        },
+        {
+          "text": "作",
+          "spoken_span": [
+            48,
+            49
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 10.845,
+          "end_s": 11.055
+        },
+        {
+          "text": "差",
+          "spoken_span": [
+            49,
+            50
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 11.055,
+          "end_s": 11.435
+        }
+      ],
+      "events_sha256": "2312fe95dfefe570f21a0cf4ea4059294e931e2767c84ad290a75776f3cf0b7e",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "audio_sha256": "8573218f914467023bd651db5a82501ffe4f7d44f57b29e96a4f27477efc7284",
+      "pcm_sha256": "7d464add5ada0e9b8f965a4d4bbcf4c88ff73d1b36d4fb21d64e78a639da7514",
+      "sample_rate": 24000,
+      "sample_count": 344852,
+      "duration_s": 14.368833333333333,
+      "peak_dbfs": -6.3133,
+      "clipped_samples": 0,
+      "utterance_id": "p3_13",
+      "tts_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。等于，十五分之五十二。",
+      "spoken_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。等于，十五分之五十二。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "doubao-seed-tts-3.0",
+      "provider": "doubao",
+      "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "e1c644e748e15128cdc83d88271f8bbf9cf515da6d883bdfec9380bf5a005d32",
+      "submitted_controls": [],
+      "request_hash": "41e855c7c5b498350853eec6b6a9e82def749184ed8b205206481e7b42332787",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "等于，从零到二，对四x平方，减x立方，减二分之一x的四次方，关于x积分。等于，十五分之五十二。"
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/7d464add5ada0e9b8f965a4d4bbcf4c88ff73d1b36d4fb21d64e78a639da7514.original",
+      "raw_sha256": "7d464add5ada0e9b8f965a4d4bbcf4c88ff73d1b36d4fb21d64e78a639da7514",
+      "audio_path": "narration/audio-cache/native/8573218f914467023bd651db5a82501ffe4f7d44f57b29e96a4f27477efc7284.wav",
+      "cache_key": "41e855c7c5b498350853eec6b6a9e82def749184ed8b205206481e7b42332787",
+      "cache_hit": true,
+      "events": [
+        {
+          "text": "等",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "provider_event_span": [
+            0,
+            1
+          ],
+          "provider_normalized_span": [
+            0,
+            1
+          ],
+          "start_s": 0.055,
+          "end_s": 0.335
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            1,
+            2
+          ],
+          "provider_event_span": [
+            1,
+            2
+          ],
+          "provider_normalized_span": [
+            1,
+            2
+          ],
+          "start_s": 0.335,
+          "end_s": 0.725
+        },
+        {
+          "text": "从",
+          "spoken_span": [
+            3,
+            4
+          ],
+          "provider_event_span": [
+            2,
+            3
+          ],
+          "provider_normalized_span": [
+            2,
+            3
+          ],
+          "start_s": 1.025,
+          "end_s": 1.335
+        },
+        {
+          "text": "零",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "provider_event_span": [
+            3,
+            4
+          ],
+          "provider_normalized_span": [
+            3,
+            4
+          ],
+          "start_s": 1.335,
+          "end_s": 1.615
+        },
+        {
+          "text": "到",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "provider_event_span": [
+            4,
+            5
+          ],
+          "provider_normalized_span": [
+            4,
+            5
+          ],
+          "start_s": 1.615,
+          "end_s": 1.865
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "provider_event_span": [
+            5,
+            6
+          ],
+          "provider_normalized_span": [
+            5,
+            6
+          ],
+          "start_s": 1.915,
+          "end_s": 2.195
+        },
+        {
+          "text": "对",
+          "spoken_span": [
+            8,
+            9
+          ],
+          "provider_event_span": [
+            6,
+            7
+          ],
+          "provider_normalized_span": [
+            6,
+            7
+          ],
+          "start_s": 2.625,
+          "end_s": 2.885
+        },
+        {
+          "text": "四",
+          "spoken_span": [
+            9,
+            10
+          ],
+          "provider_event_span": [
+            7,
+            8
+          ],
+          "provider_normalized_span": [
+            7,
+            8
+          ],
+          "start_s": 2.885,
+          "end_s": 3.185
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            11,
+            12
+          ],
+          "provider_event_span": [
+            8,
+            9
+          ],
+          "provider_normalized_span": [
+            8,
+            9
+          ],
+          "start_s": 3.225,
+          "end_s": 3.555
+        },
+        {
+          "text": "平",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "provider_event_span": [
+            9,
+            10
+          ],
+          "provider_normalized_span": [
+            9,
+            10
+          ],
+          "start_s": 3.555,
+          "end_s": 3.855
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            14,
+            15
+          ],
+          "provider_event_span": [
+            10,
+            11
+          ],
+          "provider_normalized_span": [
+            10,
+            11
+          ],
+          "start_s": 3.855,
+          "end_s": 4.225
+        },
+        {
+          "text": "减",
+          "spoken_span": [
+            16,
+            17
+          ],
+          "provider_event_span": [
+            11,
+            12
+          ],
+          "provider_normalized_span": [
+            11,
+            12
+          ],
+          "start_s": 4.625,
+          "end_s": 4.995
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            18,
+            19
+          ],
+          "provider_event_span": [
+            12,
+            13
+          ],
+          "provider_normalized_span": [
+            12,
+            13
+          ],
+          "start_s": 5.065,
+          "end_s": 5.455
+        },
+        {
+          "text": "立",
+          "spoken_span": [
+            20,
+            21
+          ],
+          "provider_event_span": [
+            13,
+            14
+          ],
+          "provider_normalized_span": [
+            13,
+            14
+          ],
+          "start_s": 5.455,
+          "end_s": 5.705
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            21,
+            22
+          ],
+          "provider_event_span": [
+            14,
+            15
+          ],
+          "provider_normalized_span": [
+            14,
+            15
+          ],
+          "start_s": 5.705,
+          "end_s": 6.145
+        },
+        {
+          "text": "减",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "provider_event_span": [
+            15,
+            16
+          ],
+          "provider_normalized_span": [
+            15,
+            16
+          ],
+          "start_s": 6.58,
+          "end_s": 6.875
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "provider_event_span": [
+            16,
+            17
+          ],
+          "provider_normalized_span": [
+            16,
+            17
+          ],
+          "start_s": 7.025,
+          "end_s": 7.215
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            25,
+            26
+          ],
+          "provider_event_span": [
+            17,
+            18
+          ],
+          "provider_normalized_span": [
+            17,
+            18
+          ],
+          "start_s": 7.215,
+          "end_s": 7.445
+        },
+        {
+          "text": "之",
+          "spoken_span": [
+            26,
+            27
+          ],
+          "provider_event_span": [
+            18,
+            19
+          ],
+          "provider_normalized_span": [
+            18,
+            19
+          ],
+          "start_s": 7.445,
+          "end_s": 7.625
+        },
+        {
+          "text": "一",
+          "spoken_span": [
+            27,
+            28
+          ],
+          "provider_event_span": [
+            19,
+            20
+          ],
+          "provider_normalized_span": [
+            19,
+            20
+          ],
+          "start_s": 7.625,
+          "end_s": 7.845
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "provider_event_span": [
+            20,
+            21
+          ],
+          "provider_normalized_span": [
+            20,
+            21
+          ],
+          "start_s": 7.935,
+          "end_s": 8.305
+        },
+        {
+          "text": "的",
+          "spoken_span": [
+            31,
+            32
+          ],
+          "provider_event_span": [
+            21,
+            22
+          ],
+          "provider_normalized_span": [
+            21,
+            22
+          ],
+          "start_s": 8.305,
+          "end_s": 8.445
+        },
+        {
+          "text": "四",
+          "spoken_span": [
+            32,
+            33
+          ],
+          "provider_event_span": [
+            22,
+            23
+          ],
+          "provider_normalized_span": [
+            22,
+            23
+          ],
+          "start_s": 8.445,
+          "end_s": 8.715
+        },
+        {
+          "text": "次",
+          "spoken_span": [
+            33,
+            34
+          ],
+          "provider_event_span": [
+            23,
+            24
+          ],
+          "provider_normalized_span": [
+            23,
+            24
+          ],
+          "start_s": 8.715,
+          "end_s": 8.895
+        },
+        {
+          "text": "方",
+          "spoken_span": [
+            34,
+            35
+          ],
+          "provider_event_span": [
+            24,
+            25
+          ],
+          "provider_normalized_span": [
+            24,
+            25
+          ],
+          "start_s": 8.895,
+          "end_s": 9.245
+        },
+        {
+          "text": "关",
+          "spoken_span": [
+            36,
+            37
+          ],
+          "provider_event_span": [
+            25,
+            26
+          ],
+          "provider_normalized_span": [
+            25,
+            26
+          ],
+          "start_s": 9.685,
+          "end_s": 9.925
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            37,
+            38
+          ],
+          "provider_event_span": [
+            26,
+            27
+          ],
+          "provider_normalized_span": [
+            26,
+            27
+          ],
+          "start_s": 9.925,
+          "end_s": 10.205
+        },
+        {
+          "text": "x",
+          "spoken_span": [
+            39,
+            40
+          ],
+          "provider_event_span": [
+            27,
+            28
+          ],
+          "provider_normalized_span": [
+            27,
+            28
+          ],
+          "start_s": 10.255,
+          "end_s": 10.605
+        },
+        {
+          "text": "积",
+          "spoken_span": [
+            41,
+            42
+          ],
+          "provider_event_span": [
+            28,
+            29
+          ],
+          "provider_normalized_span": [
+            28,
+            29
+          ],
+          "start_s": 10.605,
+          "end_s": 10.885
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            42,
+            43
+          ],
+          "provider_event_span": [
+            29,
+            30
+          ],
+          "provider_normalized_span": [
+            29,
+            30
+          ],
+          "start_s": 10.885,
+          "end_s": 11.215
+        },
+        {
+          "text": "等",
+          "spoken_span": [
+            44,
+            45
+          ],
+          "provider_event_span": [
+            30,
+            31
+          ],
+          "provider_normalized_span": [
+            30,
+            31
+          ],
+          "start_s": 11.655,
+          "end_s": 11.935
+        },
+        {
+          "text": "于",
+          "spoken_span": [
+            45,
+            46
+          ],
+          "provider_event_span": [
+            31,
+            32
+          ],
+          "provider_normalized_span": [
+            31,
+            32
+          ],
+          "start_s": 11.935,
+          "end_s": 12.295
+        },
+        {
+          "text": "十",
+          "spoken_span": [
+            47,
+            48
+          ],
+          "provider_event_span": [
+            32,
+            33
+          ],
+          "provider_normalized_span": [
+            32,
+            33
+          ],
+          "start_s": 12.665,
+          "end_s": 12.955
+        },
+        {
+          "text": "五",
+          "spoken_span": [
+            48,
+            49
+          ],
+          "provider_event_span": [
+            33,
+            34
+          ],
+          "provider_normalized_span": [
+            33,
+            34
+          ],
+          "start_s": 12.955,
+          "end_s": 13.115
+        },
+        {
+          "text": "分",
+          "spoken_span": [
+            49,
+            50
+          ],
+          "provider_event_span": [
+            34,
+            35
+          ],
+          "provider_normalized_span": [
+            34,
+            35
+          ],
+          "start_s": 13.115,
+          "end_s": 13.385
+        },
+        {
+          "text": "之",
+          "spoken_span": [
+            50,
+            51
+          ],
+          "provider_event_span": [
+            35,
+            36
+          ],
+          "provider_normalized_span": [
+            35,
+            36
+          ],
+          "start_s": 13.385,
+          "end_s": 13.585
+        },
+        {
+          "text": "五",
+          "spoken_span": [
+            51,
+            52
+          ],
+          "provider_event_span": [
+            36,
+            37
+          ],
+          "provider_normalized_span": [
+            36,
+            37
+          ],
+          "start_s": 13.585,
+          "end_s": 13.715
+        },
+        {
+          "text": "十",
+          "spoken_span": [
+            52,
+            53
+          ],
+          "provider_event_span": [
+            37,
+            38
+          ],
+          "provider_normalized_span": [
+            37,
+            38
+          ],
+          "start_s": 13.715,
+          "end_s": 13.905
+        },
+        {
+          "text": "二",
+          "spoken_span": [
+            53,
+            54
+          ],
+          "provider_event_span": [
+            38,
+            39
+          ],
+          "provider_normalized_span": [
+            38,
+            39
+          ],
+          "start_s": 13.905,
+          "end_s": 14.195
+        }
+      ],
+      "events_sha256": "bf4b5082c70378982c7ede89418d055cc06785e1e2642fb393515876f925bb29",
+      "bookmarks": [],
+      "alignment_status": "provider_events",
+      "alignment_granularity": "provider_word_or_character",
+      "audio_anchor_source": "provider_boundary"
+    }
+  ]
+}

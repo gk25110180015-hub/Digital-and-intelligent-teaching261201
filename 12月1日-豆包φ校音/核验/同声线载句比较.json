@@ -1,0 +1,124 @@
+{
+  "method": "Three time bins of LPC log-spectral envelopes in periodic frames. Compare same-voice AY and IY controls. The differential is acoustic evidence; naturalness and perceived pronunciation await listener review.",
+  "control_hashes": {
+    "fight": "b808c25318533b04593d34370271685f446a2acaec8a0d049e7972add3c1897f",
+    "five": "72c76cf96db5ee0afa20ef3683a807fdd9f2a46643ae7da50bc42acff4f9990b",
+    "feet": "7ea5a3ea8990d3ca181656ed8ef72d1f000127b15f3385ff6a2e91daad7e46bc",
+    "feed": "46d458ba879ee719c76a8dd4abd0d5315e947786b80a011ddb63d5b3e106866d"
+  },
+  "candidates": [
+    {
+      "carrier": "hifi",
+      "pcm_sha256": "353bd06791d9ac72d7b362e505387441648646e100c95551f220d811757a660a",
+      "distances_rms_db": {
+        "fight": 6.316,
+        "five": 7.228,
+        "feet": 11.975,
+        "feed": 11.51
+      },
+      "voiced_vowel": {
+        "voiced_frames": 33,
+        "formants_hz": [
+          [
+            833.0,
+            1461.0
+          ],
+          [
+            1108.0,
+            1673.0
+          ],
+          [
+            2459.0,
+            2787.0
+          ]
+        ]
+      },
+      "nearer_control_group": "AY"
+    },
+    {
+      "carrier": "rhyme",
+      "pcm_sha256": "ae46b6f981f55e41021928a353e2f3ef691fd09ea62e84a5c42eaa94024952b1",
+      "distances_rms_db": {
+        "fight": 13.334,
+        "five": 13.988,
+        "feet": 5.972,
+        "feed": 7.289
+      },
+      "voiced_vowel": {
+        "voiced_frames": 59,
+        "formants_hz": [
+          [
+            418.0,
+            2834.0
+          ],
+          [
+            383.0,
+            2877.0
+          ],
+          [
+            303.0,
+            2901.0
+          ]
+        ]
+      },
+      "nearer_control_group": "IY"
+    },
+    {
+      "carrier": "scifi",
+      "pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "distances_rms_db": {
+        "fight": 5.817,
+        "five": 7.214,
+        "feet": 10.777,
+        "feed": 10.885
+      },
+      "voiced_vowel": {
+        "voiced_frames": 26,
+        "formants_hz": [
+          [
+            909.0,
+            1499.0
+          ],
+          [
+            1070.0,
+            1497.0
+          ],
+          [
+            251.0,
+            2584.0
+          ]
+        ]
+      },
+      "nearer_control_group": "AY"
+    },
+    {
+      "carrier": "wifi",
+      "pcm_sha256": "075cf1d756481648409aea47ea08a39478477c19639f26a5b628d6e4bbdfe46f",
+      "distances_rms_db": {
+        "fight": 12.178,
+        "five": 9.922,
+        "feet": 13.17,
+        "feed": 12.147
+      },
+      "voiced_vowel": {
+        "voiced_frames": 39,
+        "formants_hz": [
+          [
+            1845.0,
+            2661.0
+          ],
+          [
+            1041.0,
+            1617.0
+          ],
+          [
+            1193.0,
+            1653.0
+          ]
+        ]
+      },
+      "nearer_control_group": "AY"
+    }
+  ],
+  "human_listening": "pending"
+}

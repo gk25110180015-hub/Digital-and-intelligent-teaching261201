@@ -1,0 +1,77 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "等于，从零到二，对 x 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "dcf8eebb01434afa7a60709e9c6df890d4937906a7fff68483ef8edadc899167",
+    "source_event_hash": "55292422d20286378e81d7c51daa925af1aa473d593521b854c5086433351701"
+  },
+  "cache_key": "eb566c231a634f44c8dc029cf2e4a74f1ea250435483b482e347fd30a684a5e4",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5162910,
+      "text": "等于",
+      "start_s": 0.104333,
+      "end_s": 0.620624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8244580,
+      "duration": 2445830,
+      "text": "从",
+      "start_s": 0.824458,
+      "end_s": 1.069041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10690410,
+      "duration": 5842500,
+      "text": "零到二",
+      "start_s": 1.069041,
+      "end_s": 1.653291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19250000,
+      "duration": 2581660,
+      "text": "对",
+      "start_s": 1.925,
+      "end_s": 2.183166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21831660,
+      "duration": 3804160,
+      "text": "x",
+      "start_s": 2.183166,
+      "end_s": 2.563582
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25771660,
+      "duration": 5162910,
+      "text": "积分",
+      "start_s": 2.577166,
+      "end_s": 3.093457
+    }
+  ],
+  "events_sha256": "55292422d20286378e81d7c51daa925af1aa473d593521b854c5086433351701",
+  "metrics": {
+    "audio_sha256": "8d1964d3cab24e4cfeab629670a99e3a888836b4fd99c7c67a507e312555b718",
+    "pcm_sha256": "dcf8eebb01434afa7a60709e9c6df890d4937906a7fff68483ef8edadc899167",
+    "sample_rate": 24000,
+    "sample_count": 89280,
+    "duration_s": 3.72,
+    "peak_dbfs": -4.3893,
+    "clipped_samples": 0
+  }
+}

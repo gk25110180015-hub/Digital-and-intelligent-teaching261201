@@ -1,0 +1,496 @@
+{
+  "case": "classroom-subscript-ay",
+  "endpoint": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+  "payload": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "pcm",
+      "sample_rate": 24000
+    },
+    "voice_settings": {
+      "instructions": [
+        "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+      ],
+      "speed": 0.92
+    },
+    "enable_subtitle": true,
+    "ssml": "<speak>对每个这样的 x，<phoneme alphabet=\"ipa\" ph=\"faɪ\">φ</phoneme> 一在 x 处的值小于等于 y，而 y 又小于等于 <phoneme alphabet=\"ipa\" ph=\"faɪ\">φ</phoneme> 二在 x 处的值。</speak>",
+    "text_type": "ssml"
+  },
+  "template": "对每个这样的 x，{0} 一在 x 处的值小于等于 y，而 y 又小于等于 {1} 二在 x 处的值。",
+  "targets": [
+    [
+      "φ",
+      "faɪ"
+    ],
+    [
+      "φ",
+      "faɪ"
+    ]
+  ],
+  "expected": "对每个这样的 x，φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+  "request_id": "95136bbc-700b-4fb6-9824-15f92ccf1b8d",
+  "human_listening": "pending",
+  "status": "audio_received",
+  "http_status": 200,
+  "provider_log_id": "2026120114392148888ECB2223F1C9212A",
+  "sample_count": 198550,
+  "sha256_pcm": "15c2e88005a70b7b9f6adb259227c3208527934d5850e7f82c958587a17ec00e",
+  "words": [
+    {
+      "text": "对",
+      "start_ms": 45,
+      "end_ms": 235,
+      "source": "provider"
+    },
+    {
+      "text": "每",
+      "start_ms": 235,
+      "end_ms": 465,
+      "source": "provider"
+    },
+    {
+      "text": "个",
+      "start_ms": 465,
+      "end_ms": 605,
+      "source": "provider"
+    },
+    {
+      "text": "这",
+      "start_ms": 605,
+      "end_ms": 745,
+      "source": "provider"
+    },
+    {
+      "text": "样",
+      "start_ms": 745,
+      "end_ms": 885,
+      "source": "provider"
+    },
+    {
+      "text": "的",
+      "start_ms": 885,
+      "end_ms": 995,
+      "source": "provider"
+    },
+    {
+      "text": "x，",
+      "start_ms": 995,
+      "end_ms": 1465,
+      "source": "provider"
+    },
+    {
+      "text": "φ",
+      "start_ms": 1975,
+      "end_ms": 2005,
+      "source": "provider"
+    },
+    {
+      "text": "一",
+      "start_ms": 2005,
+      "end_ms": 2255,
+      "source": "provider"
+    },
+    {
+      "text": "在",
+      "start_ms": 2255,
+      "end_ms": 2435,
+      "source": "provider"
+    },
+    {
+      "text": "x",
+      "start_ms": 2515,
+      "end_ms": 2835,
+      "source": "provider"
+    },
+    {
+      "text": "处",
+      "start_ms": 2835,
+      "end_ms": 3025,
+      "source": "provider"
+    },
+    {
+      "text": "的",
+      "start_ms": 3025,
+      "end_ms": 3165,
+      "source": "provider"
+    },
+    {
+      "text": "值",
+      "start_ms": 3165,
+      "end_ms": 3525,
+      "source": "provider"
+    },
+    {
+      "text": "小",
+      "start_ms": 3555,
+      "end_ms": 3895,
+      "source": "provider"
+    },
+    {
+      "text": "于",
+      "start_ms": 3895,
+      "end_ms": 3985,
+      "source": "provider"
+    },
+    {
+      "text": "等",
+      "start_ms": 3985,
+      "end_ms": 4175,
+      "source": "provider"
+    },
+    {
+      "text": "于",
+      "start_ms": 4175,
+      "end_ms": 4295,
+      "source": "provider"
+    },
+    {
+      "text": "y，",
+      "start_ms": 4295,
+      "end_ms": 4585,
+      "source": "provider"
+    },
+    {
+      "text": "而",
+      "start_ms": 4885,
+      "end_ms": 5115,
+      "source": "provider"
+    },
+    {
+      "text": "y",
+      "start_ms": 5115,
+      "end_ms": 5375,
+      "source": "provider"
+    },
+    {
+      "text": "又",
+      "start_ms": 5435,
+      "end_ms": 5575,
+      "source": "provider"
+    },
+    {
+      "text": "小",
+      "start_ms": 5575,
+      "end_ms": 5845,
+      "source": "provider"
+    },
+    {
+      "text": "于",
+      "start_ms": 5845,
+      "end_ms": 5965,
+      "source": "provider"
+    },
+    {
+      "text": "等",
+      "start_ms": 5965,
+      "end_ms": 6165,
+      "source": "provider"
+    },
+    {
+      "text": "于",
+      "start_ms": 6165,
+      "end_ms": 6275,
+      "source": "provider"
+    },
+    {
+      "text": "φ",
+      "start_ms": 6505,
+      "end_ms": 6535,
+      "source": "provider"
+    },
+    {
+      "text": "二",
+      "start_ms": 6535,
+      "end_ms": 6785,
+      "source": "provider"
+    },
+    {
+      "text": "在",
+      "start_ms": 6785,
+      "end_ms": 6935,
+      "source": "provider"
+    },
+    {
+      "text": "x",
+      "start_ms": 6935,
+      "end_ms": 7335,
+      "source": "provider"
+    },
+    {
+      "text": "处",
+      "start_ms": 7335,
+      "end_ms": 7515,
+      "source": "provider"
+    },
+    {
+      "text": "的",
+      "start_ms": 7515,
+      "end_ms": 7645,
+      "source": "provider"
+    },
+    {
+      "text": "值。",
+      "start_ms": 7645,
+      "end_ms": 7955,
+      "source": "provider"
+    }
+  ],
+  "provider_transcript": "对每个这样的 x， φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+  "normalized_transcript_matches": true,
+  "target_windows": [
+    {
+      "target": "φ",
+      "requested_ph": "faɪ",
+      "status": "separate_provider_window",
+      "returned_text": "φ",
+      "neighbor_gap_samples": [
+        35160,
+        48120
+      ],
+      "samples": [
+        47400,
+        48120
+      ],
+      "returned_tokens": [
+        "φ"
+      ],
+      "file": "classroom-subscript-ay-target1.wav"
+    },
+    {
+      "target": "φ",
+      "requested_ph": "faɪ",
+      "status": "separate_provider_window",
+      "returned_text": "φ",
+      "neighbor_gap_samples": [
+        150600,
+        156840
+      ],
+      "samples": [
+        156120,
+        156840
+      ],
+      "returned_tokens": [
+        "φ"
+      ],
+      "file": "classroom-subscript-ay-target2.wav"
+    }
+  ],
+  "service_events_except_audio": [
+    {
+      "session_id": "bfb8d6c3-37f3-4447-868c-7f54cfbaf4dd",
+      "event": "ready"
+    },
+    {
+      "text": "对每个这样的 x， φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "words": [
+        {
+          "word": "对",
+          "startTime": 0.045,
+          "endTime": 0.235,
+          "confidence": 0.82464236
+        },
+        {
+          "word": "每",
+          "startTime": 0.235,
+          "endTime": 0.465,
+          "confidence": 0.96612185
+        },
+        {
+          "endTime": 0.605,
+          "confidence": 0.9404532,
+          "word": "个",
+          "startTime": 0.465
+        },
+        {
+          "word": "这",
+          "startTime": 0.605,
+          "endTime": 0.745,
+          "confidence": 0.9339508
+        },
+        {
+          "word": "样",
+          "startTime": 0.745,
+          "endTime": 0.885,
+          "confidence": 0.98783875
+        },
+        {
+          "confidence": 0.8979686,
+          "word": "的",
+          "startTime": 0.885,
+          "endTime": 0.995
+        },
+        {
+          "confidence": 0.8174881,
+          "word": "x，",
+          "startTime": 0.995,
+          "endTime": 1.465
+        },
+        {
+          "endTime": 2.005,
+          "confidence": 0.24385625,
+          "word": "φ",
+          "startTime": 1.975
+        },
+        {
+          "endTime": 2.255,
+          "confidence": 0.7229867,
+          "word": "一",
+          "startTime": 2.005
+        },
+        {
+          "word": "在",
+          "startTime": 2.255,
+          "endTime": 2.435,
+          "confidence": 0.9459118
+        },
+        {
+          "word": "x",
+          "startTime": 2.515,
+          "endTime": 2.835,
+          "confidence": 0.8930686
+        },
+        {
+          "word": "处",
+          "startTime": 2.835,
+          "endTime": 3.025,
+          "confidence": 0.90411025
+        },
+        {
+          "word": "的",
+          "startTime": 3.025,
+          "endTime": 3.165,
+          "confidence": 0.94822973
+        },
+        {
+          "word": "值",
+          "startTime": 3.165,
+          "endTime": 3.525,
+          "confidence": 0.7848077
+        },
+        {
+          "word": "小",
+          "startTime": 3.555,
+          "endTime": 3.895,
+          "confidence": 0.9292969
+        },
+        {
+          "word": "于",
+          "startTime": 3.895,
+          "endTime": 3.985,
+          "confidence": 0.85315245
+        },
+        {
+          "word": "等",
+          "startTime": 3.985,
+          "endTime": 4.175,
+          "confidence": 0.9057558
+        },
+        {
+          "word": "于",
+          "startTime": 4.175,
+          "endTime": 4.295,
+          "confidence": 0.9629643
+        },
+        {
+          "word": "y，",
+          "startTime": 4.295,
+          "endTime": 4.585,
+          "confidence": 0.8023356
+        },
+        {
+          "word": "而",
+          "startTime": 4.885,
+          "endTime": 5.115,
+          "confidence": 0.92919105
+        },
+        {
+          "startTime": 5.115,
+          "endTime": 5.375,
+          "confidence": 0.8524126,
+          "word": "y"
+        },
+        {
+          "word": "又",
+          "startTime": 5.435,
+          "endTime": 5.575,
+          "confidence": 0.89557004
+        },
+        {
+          "startTime": 5.575,
+          "endTime": 5.845,
+          "confidence": 0.95854837,
+          "word": "小"
+        },
+        {
+          "word": "于",
+          "startTime": 5.845,
+          "endTime": 5.965,
+          "confidence": 0.93886787
+        },
+        {
+          "word": "等",
+          "startTime": 5.965,
+          "endTime": 6.165,
+          "confidence": 0.893143
+        },
+        {
+          "word": "于",
+          "startTime": 6.165,
+          "endTime": 6.275,
+          "confidence": 0.79470485
+        },
+        {
+          "word": "φ",
+          "startTime": 6.505,
+          "endTime": 6.535,
+          "confidence": 0.37228438
+        },
+        {
+          "endTime": 6.785,
+          "confidence": 0.90077883,
+          "word": "二",
+          "startTime": 6.535
+        },
+        {
+          "word": "在",
+          "startTime": 6.785,
+          "endTime": 6.935,
+          "confidence": 0.8888548
+        },
+        {
+          "word": "x",
+          "startTime": 6.935,
+          "endTime": 7.335,
+          "confidence": 0.84270823
+        },
+        {
+          "word": "处",
+          "startTime": 7.335,
+          "endTime": 7.515,
+          "confidence": 0.9122459
+        },
+        {
+          "endTime": 7.645,
+          "confidence": 0.9080365,
+          "word": "的",
+          "startTime": 7.515
+        },
+        {
+          "confidence": 0.7868412,
+          "word": "值。",
+          "startTime": 7.645,
+          "endTime": 7.955
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    },
+    {
+      "reason": "TTS_STREAM_FINAL_REASON_CLOSED",
+      "is_final": true,
+      "event": "final"
+    }
+  ]
+}

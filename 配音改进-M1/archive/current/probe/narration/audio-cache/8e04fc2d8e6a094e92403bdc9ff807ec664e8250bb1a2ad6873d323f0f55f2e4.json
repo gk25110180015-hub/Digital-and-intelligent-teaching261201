@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "f 撇 x。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "reviewed-term-splice",
+    "provider_version": "1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "measured_term_splice",
+    "source_pcm_sha256": "f438e7669ab4693e5f6ea79b57c40bf3a90e8fe654eac5c93b646a113dfb7400",
+    "source_event_hash": "2bd6011db89fb38b351dfd78641ce93612f59f72d75bb668155768f3d4d85450"
+  },
+  "cache_key": "8e04fc2d8e6a094e92403bdc9ff807ec664e8250bb1a2ad6873d323f0f55f2e4",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "f",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.41683333333333333,
+      "offset": 1043333,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.416833
+    },
+    {
+      "type": "WordBoundary",
+      "text": "撇",
+      "start_s": 0.48383333333333334,
+      "end_s": 0.9138333333333334,
+      "offset": 4838333,
+      "duration": 4300000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "苤。",
+      "phonemes": "pie3",
+      "bank_token": "prime"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 0.9138333333333334,
+      "end_s": 1.3335416666666666,
+      "offset": 9138333,
+      "duration": 4197083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.702166,
+      "original_end_s": 1.204874
+    }
+  ],
+  "events_sha256": "2bd6011db89fb38b351dfd78641ce93612f59f72d75bb668155768f3d4d85450",
+  "metrics": {
+    "audio_sha256": "12c7869f33df8935a53afbbf3af7a43241a48700004158677c592f130d37660a",
+    "pcm_sha256": "f438e7669ab4693e5f6ea79b57c40bf3a90e8fe654eac5c93b646a113dfb7400",
+    "sample_rate": 24000,
+    "sample_count": 48016,
+    "duration_s": 2.0006666666666666,
+    "peak_dbfs": -4.5257,
+    "clipped_samples": 0
+  }
+}

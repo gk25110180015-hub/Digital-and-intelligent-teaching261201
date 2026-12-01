@@ -1,0 +1,250 @@
+{
+  "id": "p2_10",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "内层，x 从psi一 y 到psi二 y，对 f x y 积分。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "ec31675e6250d0771623c1e12860f559246df24fafa959d81424d3a9580ed8ad",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "内层",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.7293333333333333,
+      "offset": 1043333,
+      "duration": 6250000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.729333
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 1.0010833333333333,
+      "end_s": 1.3815,
+      "offset": 10010833,
+      "duration": 3804167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.001083,
+      "original_end_s": 1.381499
+    },
+    {
+      "type": "WordBoundary",
+      "text": "从",
+      "start_s": 1.3815416666666667,
+      "end_s": 1.6125,
+      "offset": 13815417,
+      "duration": 2309583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.381541,
+      "original_end_s": 1.612499
+    },
+    {
+      "type": "WordBoundary",
+      "text": "psi",
+      "start_s": 1.6956666666666667,
+      "end_s": 2.0866666666666664,
+      "offset": 16956667,
+      "duration": 3910000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "sigh",
+      "phonemes": "saɪ",
+      "bank_token": "psi-9762f01fe78119ce"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "一",
+      "start_s": 2.0866666666666664,
+      "end_s": 2.213875,
+      "offset": 20866667,
+      "duration": 1272083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.074458,
+      "original_end_s": 2.251083
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 2.213875,
+      "end_s": 2.4992083333333333,
+      "offset": 22138750,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.251083,
+      "original_end_s": 2.536416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "到",
+      "start_s": 2.4992083333333333,
+      "end_s": 2.689416666666667,
+      "offset": 24992083,
+      "duration": 1902083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.536416,
+      "original_end_s": 2.726624
+    },
+    {
+      "type": "WordBoundary",
+      "text": "psi",
+      "start_s": 2.786,
+      "end_s": 3.177,
+      "offset": 27860000,
+      "duration": 3910000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "sigh",
+      "phonemes": "saɪ",
+      "bank_token": "psi-9762f01fe78119ce"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 3.177,
+      "end_s": 3.306416666666667,
+      "offset": 31770000,
+      "duration": 1294167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.120666,
+      "original_end_s": 3.324457
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 3.306416666666667,
+      "end_s": 3.618916666666667,
+      "offset": 33064167,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.324458,
+      "original_end_s": 3.636958
+    },
+    {
+      "type": "WordBoundary",
+      "text": "对",
+      "start_s": 3.877083333333333,
+      "end_s": 4.13525,
+      "offset": 38770833,
+      "duration": 2581667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.895125,
+      "original_end_s": 4.153291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "f",
+      "start_s": 4.148791666666667,
+      "end_s": 4.406958333333334,
+      "offset": 41487917,
+      "duration": 2581667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.166833,
+      "original_end_s": 4.424999
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 4.420541666666667,
+      "end_s": 4.733041666666667,
+      "offset": 44205417,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.438583,
+      "original_end_s": 4.751083
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 4.746625,
+      "end_s": 4.9775833333333335,
+      "offset": 47466250,
+      "duration": 2309583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.764666,
+      "original_end_s": 4.995624
+    },
+    {
+      "type": "WordBoundary",
+      "text": "积分",
+      "start_s": 4.991208333333334,
+      "end_s": 5.493916666666666,
+      "offset": 49912083,
+      "duration": 5027083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.00925,
+      "original_end_s": 5.511958
+    }
+  ],
+  "utterance_id": "p2_10",
+  "sample_count": 147023,
+  "source_pcm_sha256": "d4cc49489e2e558845a814d0db67ddb8a5c9cc7b0d4bed29f361fb380a7b1057",
+  "placements": [
+    {
+      "term_id": "psi",
+      "label": "psi",
+      "phonemes": "saɪ",
+      "start_sample": 40696,
+      "end_sample": 50080,
+      "inserted_silence_samples": 0,
+      "text": "sigh",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [],
+      "source": "reviewed_recording",
+      "provenance": {
+        "source": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "public_carrier": "读作 sigh，接下来。",
+        "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+        "crossfade_start_sample": 2952,
+        "crossfade_end_sample": 3528,
+        "normalized_rms_requested_db": -18.3,
+        "pitch_ratio": 0.745,
+        "final_level_trim_db": 1.29,
+        "metrics": {
+          "duration_s": 0.391,
+          "f0_median_hz": 228.6,
+          "active_rms_db": -17.7
+        },
+        "source_file": "psi-carrier/speech.wav"
+      },
+      "bank_token": "psi-9762f01fe78119ce",
+      "raw_pcm_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951",
+      "crop_start_sample": 0,
+      "crop_end_sample": 9384
+    },
+    {
+      "term_id": "psi",
+      "label": "psi",
+      "phonemes": "saɪ",
+      "start_sample": 66864,
+      "end_sample": 76248,
+      "inserted_silence_samples": 0,
+      "text": "sigh",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [],
+      "source": "reviewed_recording",
+      "provenance": {
+        "source": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "public_carrier": "读作 sigh，接下来。",
+        "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+        "crossfade_start_sample": 2952,
+        "crossfade_end_sample": 3528,
+        "normalized_rms_requested_db": -18.3,
+        "pitch_ratio": 0.745,
+        "final_level_trim_db": 1.29,
+        "metrics": {
+          "duration_s": 0.391,
+          "f0_median_hz": 228.6,
+          "active_rms_db": -17.7
+        },
+        "source_file": "psi-carrier/speech.wav"
+      },
+      "bank_token": "psi-9762f01fe78119ce",
+      "raw_pcm_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951",
+      "crop_start_sample": 0,
+      "crop_end_sample": 9384
+    }
+  ],
+  "events_sha256": "9b467b07800bc317cd37c515d07f8b3f71a516bbe34464fec1c371056794dc62"
+}

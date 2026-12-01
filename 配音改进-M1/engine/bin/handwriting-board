@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -eu
+board_root="$(cd "$(dirname "$(realpath "$0")")/.." && pwd)"
+export PYTHONPATH="$board_root${PYTHONPATH:+:$PYTHONPATH}"
+if [ -z "${PHASEC_HANZI_DIR:-}" ] && [ -f "$board_root/.tools/phasec/full-index/manifest.json" ]; then
+  export PHASEC_HANZI_DIR="$board_root/.tools/phasec/full-index"
+fi
+if [ -d "$board_root/.tools/root/usr/bin" ]; then
+  export PATH="$board_root/.tools/root/usr/bin:$PATH"
+  export LD_LIBRARY_PATH="$board_root/.tools/root/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+  export TESSDATA_PREFIX="$board_root/.tools/root/usr/share/tesseract-ocr/5/tessdata"
+fi
+if [ -n "${BOARD_PYTHON:-}" ]; then
+  runtime="$BOARD_PYTHON"
+elif [ -x "$board_root/.venv/bin/python" ]; then
+  runtime="$board_root/.venv/bin/python"
+elif [ -f "$board_root/.tools/python" ]; then
+  runtime="$(cat "$board_root/.tools/python")"
+else
+  runtime=python3
+fi
+exec "$runtime" -m handwriting_board "$@"

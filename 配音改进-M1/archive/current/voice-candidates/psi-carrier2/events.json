@@ -1,0 +1,34 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 3125000,
+    "text": "先",
+    "start_s": 0.104333,
+    "end_s": 0.416833
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4168330,
+    "duration": 2173750,
+    "text": "说",
+    "start_s": 0.416833,
+    "end_s": 0.634208
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6614160,
+    "duration": 2989160,
+    "text": "sigh",
+    "start_s": 0.661416,
+    "end_s": 0.960332
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9603330,
+    "duration": 4755410,
+    "text": "一次",
+    "start_s": 0.960333,
+    "end_s": 1.435874
+  }
+]

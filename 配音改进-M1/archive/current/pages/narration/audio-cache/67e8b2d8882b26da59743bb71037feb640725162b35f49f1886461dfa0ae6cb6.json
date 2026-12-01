@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "如果区域可以表示为。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "4e9551ea5852e78d17b137226b29b632b038a51881c43d4f0cc10859ac7525c6",
+    "source_event_hash": "72f4061a8b70f297848148fdfbfbf32a0afaaca52d6461869ec163c00fbfcb01"
+  },
+  "cache_key": "67e8b2d8882b26da59743bb71037feb640725162b35f49f1886461dfa0ae6cb6",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3260830,
+      "text": "如果",
+      "start_s": 0.104333,
+      "end_s": 0.430416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4440410,
+      "duration": 4891250,
+      "text": "区域",
+      "start_s": 0.444041,
+      "end_s": 0.933166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9603330,
+      "duration": 2445830,
+      "text": "可以",
+      "start_s": 0.960333,
+      "end_s": 1.204916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12184580,
+      "duration": 4619580,
+      "text": "表示",
+      "start_s": 1.218458,
+      "end_s": 1.680416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16804160,
+      "duration": 3125000,
+      "text": "为",
+      "start_s": 1.680416,
+      "end_s": 1.992916
+    }
+  ],
+  "events_sha256": "72f4061a8b70f297848148fdfbfbf32a0afaaca52d6461869ec163c00fbfcb01",
+  "metrics": {
+    "audio_sha256": "9e11308353d9f22c8657c7f1755bdfa92867c75ede32b5b3cb9d162148451ea8",
+    "pcm_sha256": "4e9551ea5852e78d17b137226b29b632b038a51881c43d4f0cc10859ac7525c6",
+    "sample_rate": 24000,
+    "sample_count": 62784,
+    "duration_s": 2.616,
+    "peak_dbfs": -3.9215,
+    "clipped_samples": 0
+  }
+}

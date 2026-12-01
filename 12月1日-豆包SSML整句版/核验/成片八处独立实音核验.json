@@ -1,0 +1,729 @@
+{
+  "movie_sha256": "d672ffb51b7f649acd01995855240c02c64a3aa5bc137656ff2964c0fb3313ed",
+  "decoded_samples": 3376128,
+  "sample_rate": 24000,
+  "windows": [
+    {
+      "cue": "p1_07",
+      "symbol": "φ一",
+      "before": "x",
+      "after": "一",
+      "marked_film_samples": [
+        936606,
+        943086
+      ],
+      "interword_film_samples": [
+        925806,
+        943086
+      ],
+      "marked": {
+        "samples": 6480,
+        "voiced_frames": 24,
+        "distance_db": {
+          "AY": 6.88,
+          "IY": 13.505,
+          "approved_fai": 8.554
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 24,
+          "fricative_frame_count": 22,
+          "vowel_center_span_ms": [
+            145.0,
+            260.0
+          ],
+          "fricative_center_span_ms": [
+            20.0,
+            130.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          300,
+          6480
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 22,
+          "nucleus_center_ms": [
+            155.0,
+            260.0
+          ],
+          "leading_noise_frame_count": 22,
+          "leading_noise_center_ms": [
+            20.0,
+            130.0
+          ],
+          "leading_noise_median_high_fraction": 0.7693,
+          "nucleus_median_high_fraction": 0.008
+        }
+      },
+      "interword": {
+        "samples": 17280,
+        "voiced_frames": 24,
+        "distance_db": {
+          "AY": 6.88,
+          "IY": 13.505,
+          "approved_fai": 8.554
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 24,
+          "fricative_frame_count": 22,
+          "vowel_center_span_ms": [
+            595.0,
+            710.0
+          ],
+          "fricative_center_span_ms": [
+            470.0,
+            580.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          11100,
+          17280
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 22,
+          "nucleus_center_ms": [
+            605.0,
+            710.0
+          ],
+          "leading_noise_frame_count": 22,
+          "leading_noise_center_ms": [
+            470.0,
+            580.0
+          ],
+          "leading_noise_median_high_fraction": 0.7693,
+          "nucleus_median_high_fraction": 0.008
+        }
+      },
+      "verified_master_correlation": 0.99997,
+      "cue_pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204"
+    },
+    {
+      "cue": "p1_07",
+      "symbol": "φ二",
+      "before": "于",
+      "after": "二",
+      "marked_film_samples": [
+        1065006,
+        1071246
+      ],
+      "interword_film_samples": [
+        1065006,
+        1071246
+      ],
+      "marked": {
+        "samples": 6240,
+        "voiced_frames": 30,
+        "distance_db": {
+          "AY": 6.039,
+          "IY": 11.178,
+          "approved_fai": 7.412
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 30,
+          "fricative_frame_count": 19,
+          "vowel_center_span_ms": [
+            105.0,
+            250.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            100.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          6240
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 29,
+          "nucleus_center_ms": [
+            105.0,
+            250.0
+          ],
+          "leading_noise_frame_count": 19,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7283,
+          "nucleus_median_high_fraction": 0.0109
+        }
+      },
+      "interword": {
+        "samples": 6240,
+        "voiced_frames": 30,
+        "distance_db": {
+          "AY": 6.039,
+          "IY": 11.178,
+          "approved_fai": 7.412
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 30,
+          "fricative_frame_count": 19,
+          "vowel_center_span_ms": [
+            105.0,
+            250.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            100.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          6240
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 29,
+          "nucleus_center_ms": [
+            105.0,
+            250.0
+          ],
+          "leading_noise_frame_count": 19,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7283,
+          "nucleus_median_high_fraction": 0.0109
+        }
+      },
+      "verified_master_correlation": 0.99997,
+      "cue_pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204"
+    },
+    {
+      "cue": "p1_09",
+      "symbol": "φ一",
+      "before": "界",
+      "after": "一",
+      "marked_film_samples": [
+        1423505,
+        1427585
+      ],
+      "interword_film_samples": [
+        1419665,
+        1433585
+      ],
+      "marked": {
+        "samples": 4080,
+        "voiced_frames": 11,
+        "distance_db": {
+          "AY": 7.392,
+          "IY": 12.76,
+          "approved_fai": 8.657
+        },
+        "frication_landmark_unresolved": "Distinct carrier vowels were not located",
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 10,
+          "nucleus_center_ms": [
+            115.0,
+            160.0
+          ],
+          "leading_noise_frame_count": 20,
+          "leading_noise_center_ms": [
+            10.0,
+            105.0
+          ],
+          "leading_noise_median_high_fraction": 0.688,
+          "nucleus_median_high_fraction": 0.0038
+        }
+      },
+      "interword": {
+        "samples": 13920,
+        "voiced_frames": 55,
+        "distance_db": {
+          "AY": 4.161,
+          "IY": 10.498,
+          "approved_fai": 5.905
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 51,
+          "fricative_frame_count": 24,
+          "vowel_center_span_ms": [
+            275.0,
+            535.0
+          ],
+          "fricative_center_span_ms": [
+            150.0,
+            265.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          3420,
+          13560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 50,
+          "nucleus_center_ms": [
+            275.0,
+            520.0
+          ],
+          "leading_noise_frame_count": 24,
+          "leading_noise_center_ms": [
+            150.0,
+            265.0
+          ],
+          "leading_noise_median_high_fraction": 0.6744,
+          "nucleus_median_high_fraction": 0.0099
+        }
+      },
+      "verified_master_correlation": 0.99996,
+      "cue_pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb"
+    },
+    {
+      "cue": "p1_09",
+      "symbol": "φ二",
+      "before": "界",
+      "after": "二",
+      "marked_film_samples": [
+        1539425,
+        1542545
+      ],
+      "interword_film_samples": [
+        1532945,
+        1548785
+      ],
+      "marked": {
+        "samples": 3120,
+        "voiced_frames": 8,
+        "distance_db": {
+          "AY": 7.237,
+          "IY": 12.87,
+          "approved_fai": 8.887
+        },
+        "frication_landmark_unresolved": "Distinct carrier vowels were not located",
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 9,
+          "nucleus_center_ms": [
+            80.0,
+            120.0
+          ],
+          "leading_noise_frame_count": 13,
+          "leading_noise_center_ms": [
+            10.0,
+            70.0
+          ],
+          "leading_noise_median_high_fraction": 0.6575,
+          "nucleus_median_high_fraction": 0.0025
+        }
+      },
+      "interword": {
+        "samples": 15840,
+        "voiced_frames": 38,
+        "distance_db": {
+          "AY": 6.149,
+          "IY": 13.043,
+          "approved_fai": 8.503
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 36,
+          "fricative_frame_count": 22,
+          "vowel_center_span_ms": [
+            350.0,
+            525.0
+          ],
+          "fricative_center_span_ms": [
+            235.0,
+            340.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          5460,
+          15840
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 35,
+          "nucleus_center_ms": [
+            350.0,
+            520.0
+          ],
+          "leading_noise_frame_count": 22,
+          "leading_noise_center_ms": [
+            235.0,
+            340.0
+          ],
+          "leading_noise_median_high_fraction": 0.5078,
+          "nucleus_median_high_fraction": 0.0058
+        }
+      },
+      "verified_master_correlation": 0.99998,
+      "cue_pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb"
+    },
+    {
+      "cue": "p1_13",
+      "symbol": "φ一",
+      "before": "是",
+      "after": "一",
+      "marked_film_samples": [
+        2219239,
+        2223799
+      ],
+      "interword_film_samples": [
+        2219239,
+        2223799
+      ],
+      "marked": {
+        "samples": 4560,
+        "voiced_frames": 11,
+        "distance_db": {
+          "AY": 7.037,
+          "IY": 9.663,
+          "approved_fai": 7.332
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 12,
+          "fricative_frame_count": 22,
+          "vowel_center_span_ms": [
+            125.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            120.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 12,
+          "nucleus_center_ms": [
+            125.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 22,
+          "leading_noise_center_ms": [
+            10.0,
+            120.0
+          ],
+          "leading_noise_median_high_fraction": 0.7619,
+          "nucleus_median_high_fraction": 0.004
+        }
+      },
+      "interword": {
+        "samples": 4560,
+        "voiced_frames": 11,
+        "distance_db": {
+          "AY": 7.037,
+          "IY": 9.663,
+          "approved_fai": 7.332
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 12,
+          "fricative_frame_count": 22,
+          "vowel_center_span_ms": [
+            125.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            120.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 12,
+          "nucleus_center_ms": [
+            125.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 22,
+          "leading_noise_center_ms": [
+            10.0,
+            120.0
+          ],
+          "leading_noise_median_high_fraction": 0.7619,
+          "nucleus_median_high_fraction": 0.004
+        }
+      },
+      "verified_master_correlation": 0.99997,
+      "cue_pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7"
+    },
+    {
+      "cue": "p1_13",
+      "symbol": "φ二",
+      "before": "是",
+      "after": "二",
+      "marked_film_samples": [
+        2291479,
+        2295559
+      ],
+      "interword_film_samples": [
+        2291479,
+        2295559
+      ],
+      "marked": {
+        "samples": 4080,
+        "voiced_frames": 10,
+        "distance_db": {
+          "AY": 6.747,
+          "IY": 10.552,
+          "approved_fai": 8.561
+        },
+        "frication_landmark_unresolved": "Distinct carrier vowels were not located",
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 10,
+          "nucleus_center_ms": [
+            115.0,
+            160.0
+          ],
+          "leading_noise_frame_count": 17,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7243,
+          "nucleus_median_high_fraction": 0.0022
+        }
+      },
+      "interword": {
+        "samples": 4080,
+        "voiced_frames": 10,
+        "distance_db": {
+          "AY": 6.747,
+          "IY": 10.552,
+          "approved_fai": 8.561
+        },
+        "frication_landmark_unresolved": "Distinct carrier vowels were not located",
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 10,
+          "nucleus_center_ms": [
+            115.0,
+            160.0
+          ],
+          "leading_noise_frame_count": 17,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7243,
+          "nucleus_median_high_fraction": 0.0022
+        }
+      },
+      "verified_master_correlation": 0.99998,
+      "cue_pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7"
+    },
+    {
+      "cue": "p1_16",
+      "symbol": "φ一",
+      "before": "是",
+      "after": "一",
+      "marked_film_samples": [
+        3117892,
+        3122452
+      ],
+      "interword_film_samples": [
+        3117892,
+        3122452
+      ],
+      "marked": {
+        "samples": 4560,
+        "voiced_frames": 15,
+        "distance_db": {
+          "AY": 6.112,
+          "IY": 11.217,
+          "approved_fai": 7.605
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 16,
+          "fricative_frame_count": 19,
+          "vowel_center_span_ms": [
+            105.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            100.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 14,
+          "nucleus_center_ms": [
+            105.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 19,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7733,
+          "nucleus_median_high_fraction": 0.008
+        }
+      },
+      "interword": {
+        "samples": 4560,
+        "voiced_frames": 15,
+        "distance_db": {
+          "AY": 6.112,
+          "IY": 11.217,
+          "approved_fai": 7.605
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 16,
+          "fricative_frame_count": 19,
+          "vowel_center_span_ms": [
+            105.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            100.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 14,
+          "nucleus_center_ms": [
+            105.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 19,
+          "leading_noise_center_ms": [
+            10.0,
+            100.0
+          ],
+          "leading_noise_median_high_fraction": 0.7733,
+          "nucleus_median_high_fraction": 0.008
+        }
+      },
+      "verified_master_correlation": 0.99995,
+      "cue_pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32"
+    },
+    {
+      "cue": "p1_16",
+      "symbol": "φ二",
+      "before": "是",
+      "after": "二",
+      "marked_film_samples": [
+        3186052,
+        3190612
+      ],
+      "interword_film_samples": [
+        3186052,
+        3190612
+      ],
+      "marked": {
+        "samples": 4560,
+        "voiced_frames": 21,
+        "distance_db": {
+          "AY": 5.79,
+          "IY": 11.387,
+          "approved_fai": 7.241
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 20,
+          "fricative_frame_count": 12,
+          "vowel_center_span_ms": [
+            85.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            65.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 19,
+          "nucleus_center_ms": [
+            90.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 12,
+          "leading_noise_center_ms": [
+            10.0,
+            65.0
+          ],
+          "leading_noise_median_high_fraction": 0.751,
+          "nucleus_median_high_fraction": 0.0091
+        }
+      },
+      "interword": {
+        "samples": 4560,
+        "voiced_frames": 21,
+        "distance_db": {
+          "AY": 5.79,
+          "IY": 11.387,
+          "approved_fai": 7.241
+        },
+        "fricative_plus_voiced_nucleus": {
+          "voiced_frame_count": 20,
+          "fricative_frame_count": 12,
+          "vowel_center_span_ms": [
+            85.0,
+            180.0
+          ],
+          "fricative_center_span_ms": [
+            10.0,
+            65.0
+          ]
+        },
+        "acoustic_activity_samples": [
+          60,
+          4560
+        ],
+        "word_frame_observations": {
+          "voiced_nucleus_frame_count": 19,
+          "nucleus_center_ms": [
+            90.0,
+            180.0
+          ],
+          "leading_noise_frame_count": 12,
+          "leading_noise_center_ms": [
+            10.0,
+            65.0
+          ],
+          "leading_noise_median_high_fraction": 0.751,
+          "nucleus_median_high_fraction": 0.0091
+        }
+      },
+      "verified_master_correlation": 0.99997,
+      "cue_pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32"
+    }
+  ],
+  "human_listening": "pending",
+  "controls": {
+    "AY": [
+      {
+        "file": "reference-fight-word.wav",
+        "pcm_sha256": "b808c25318533b04593d34370271685f446a2acaec8a0d049e7972add3c1897f"
+      },
+      {
+        "file": "reference-five-word.wav",
+        "pcm_sha256": "72c76cf96db5ee0afa20ef3683a807fdd9f2a46643ae7da50bc42acff4f9990b"
+      }
+    ],
+    "IY": [
+      {
+        "file": "reference-feet-word.wav",
+        "pcm_sha256": "7ea5a3ea8990d3ca181656ed8ef72d1f000127b15f3385ff6a2e91daad7e46bc"
+      },
+      {
+        "file": "reference-feed-word.wav",
+        "pcm_sha256": "46d458ba879ee719c76a8dd4abd0d5315e947786b80a011ddb63d5b3e106866d"
+      }
+    ],
+    "approved_fai": [
+      {
+        "file": "scifi-syllable.wav",
+        "pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0"
+      }
+    ]
+  },
+  "method": "Decoded MP4 mono PCM. Compare three-bin voiced LPC spectra with two same-speaker AY and two IY controls and approved /faɪ/. Adjacent-word ranges include possible pauses. Frication plus a voiced nucleus is an acoustic landmark and does not certify consonant identity. A short nominal token may omit real speech."
+}

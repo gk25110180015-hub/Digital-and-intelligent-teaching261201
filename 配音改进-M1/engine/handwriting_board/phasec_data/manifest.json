@@ -1,0 +1,748 @@
+{
+  "upstream": "https://github.com/skishore/makemeahanzi",
+  "commit": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+  "graphics_sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+  "built_at": "2026-11-23T04:13:51.163568+00:00",
+  "graphics_records": 9574,
+  "license": "Arphic Public License",
+  "data_modifications": "None. Each JSON is an exact line of graphics.txt.",
+  "pages": {
+    "1": {
+      "image_sha256": "9f88f48817d99ee1846313a4cce0608506229bcbd4c4649bcf415f1e4cd2c670",
+      "counts": {
+        "上": 2,
+        "下": 1,
+        "不": 1,
+        "两": 1,
+        "个": 1,
+        "为": 2,
+        "也": 1,
+        "二": 1,
+        "从": 1,
+        "依": 1,
+        "先": 2,
+        "关": 1,
+        "再": 2,
+        "写": 1,
+        "准": 1,
+        "出": 1,
+        "分": 6,
+        "则": 1,
+        "到": 2,
+        "化": 3,
+        "区": 2,
+        "变": 2,
+        "后": 1,
+        "固": 1,
+        "在": 1,
+        "型": 1,
+        "域": 2,
+        "定": 2,
+        "对": 1,
+        "常": 1,
+        "式": 1,
+        "得": 1,
+        "成": 1,
+        "把": 2,
+        "是": 2,
+        "来": 1,
+        "次": 3,
+        "用": 1,
+        "界": 2,
+        "确": 1,
+        "示": 1,
+        "积": 8,
+        "称": 1,
+        "等": 1,
+        "简": 1,
+        "算": 1,
+        "累": 2,
+        "若": 1,
+        "表": 1,
+        "计": 1,
+        "让": 1,
+        "边": 2,
+        "重": 1,
+        "键": 1
+      }
+    },
+    "2": {
+      "image_sha256": "a5ab5b17625f2f8de2fc8ab7b29a7a8dd6389bda0fd3acf4ee634bea07abd1a9",
+      "counts": {
+        "上": 1,
+        "两": 1,
+        "为": 3,
+        "以": 2,
+        "使": 1,
+        "先": 1,
+        "公": 1,
+        "再": 1,
+        "分": 2,
+        "则": 1,
+        "区": 3,
+        "可": 2,
+        "在": 1,
+        "型": 1,
+        "域": 3,
+        "如": 1,
+        "序": 1,
+        "应": 1,
+        "式": 1,
+        "形": 1,
+        "果": 1,
+        "次": 2,
+        "用": 1,
+        "的": 1,
+        "相": 1,
+        "矩": 1,
+        "示": 1,
+        "种": 1,
+        "积": 4,
+        "称": 1,
+        "算": 1,
+        "累": 1,
+        "表": 1,
+        "计": 1,
+        "都": 1
+      }
+    },
+    "3": {
+      "image_sha256": "dc2c88b0bc77bd23395fa60567cfd892882c1a7caa8d99de24c9a10dd842be53",
+      "counts": {
+        "与": 1,
+        "两": 1,
+        "中": 1,
+        "为": 1,
+        "交": 1,
+        "以": 1,
+        "例": 1,
+        "先": 1,
+        "其": 1,
+        "再": 1,
+        "区": 2,
+        "可": 1,
+        "因": 1,
+        "围": 1,
+        "域": 2,
+        "成": 1,
+        "所": 2,
+        "是": 1,
+        "曲": 2,
+        "条": 1,
+        "此": 1,
+        "满": 1,
+        "点": 1,
+        "的": 2,
+        "示": 1,
+        "积": 2,
+        "算": 1,
+        "线": 2,
+        "表": 1,
+        "解": 1,
+        "计": 1,
+        "足": 1,
+        "题": 1
+      }
+    },
+    "4": {
+      "image_sha256": "f80cd521c682754125f42f70e039181ac24d6b6b43445a4565b140397f986197",
+      "counts": {
+        "与": 2,
+        "中": 1,
+        "也": 1,
+        "二": 1,
+        "于": 1,
+        "会": 1,
+        "例": 1,
+        "先": 1,
+        "其": 1,
+        "再": 1,
+        "写": 1,
+        "分": 3,
+        "区": 3,
+        "可": 2,
+        "同": 1,
+        "响": 1,
+        "围": 1,
+        "域": 3,
+        "基": 1,
+        "复": 1,
+        "定": 1,
+        "序": 1,
+        "式": 1,
+        "影": 1,
+        "成": 2,
+        "所": 1,
+        "择": 1,
+        "接": 1,
+        "方": 1,
+        "是": 3,
+        "曲": 1,
+        "杂": 1,
+        "果": 1,
+        "次": 1,
+        "此": 1,
+        "洁": 1,
+        "由": 1,
+        "的": 5,
+        "直": 1,
+        "相": 1,
+        "础": 1,
+        "确": 1,
+        "示": 1,
+        "积": 5,
+        "程": 1,
+        "简": 1,
+        "算": 3,
+        "线": 1,
+        "结": 1,
+        "而": 1,
+        "表": 1,
+        "见": 1,
+        "解": 1,
+        "计": 3,
+        "过": 1,
+        "选": 1,
+        "重": 1,
+        "题": 1
+      }
+    }
+  },
+  "unique_page_characters": 106,
+  "page_occurrences": 253,
+  "page_strokes": 1842,
+  "pilot": "累次积分先后积分",
+  "pilot_hanzi_strokes": 57,
+  "records": {
+    "上": {
+      "line": 49,
+      "strokes": 3,
+      "sha256": "98d145f4c5ba0b142ea012398d5d6fc557e4050c2da144477998f8590047b792"
+    },
+    "下": {
+      "line": 50,
+      "strokes": 3,
+      "sha256": "1fca4fa11b3450e701920b330f3af823328998307c3a32f49fce7f36fb432059"
+    },
+    "不": {
+      "line": 52,
+      "strokes": 4,
+      "sha256": "b76f8382861ccf13bde02411d6a6dd91097ffdf1bb7a585fbb58853c9fd97a5a"
+    },
+    "与": {
+      "line": 53,
+      "strokes": 3,
+      "sha256": "c241f626bec12ec943cebd15e6fcb55a4542ae32f5957ae20771201b1d34e2a7"
+    },
+    "两": {
+      "line": 70,
+      "strokes": 7,
+      "sha256": "3213616a118987b535c13c0eb4d73d8f37e25856db79f61789468fb985a56628"
+    },
+    "个": {
+      "line": 76,
+      "strokes": 3,
+      "sha256": "1021e83b0fb014452322fa5b710075c9ea02a41242ac8c72cae6c4b50578036d"
+    },
+    "中": {
+      "line": 79,
+      "strokes": 4,
+      "sha256": "de72c36f33aaa25035b8e1473e7c760fff6e183d673d3d8a046053a20e714714"
+    },
+    "为": {
+      "line": 89,
+      "strokes": 4,
+      "sha256": "f6c37ea47d38009a85ad65e1f897761e1e32f1f809b5845ece239950f5b93164"
+    },
+    "也": {
+      "line": 118,
+      "strokes": 3,
+      "sha256": "77d61aeb6ca71af1baea8313e3f45b3b111b5e924844ed279bdffccf8accf156"
+    },
+    "二": {
+      "line": 136,
+      "strokes": 2,
+      "sha256": "7566b55f03a5c3e92dae26b679ee24e796acecf0d5f5107fb6390d06f0a8d4b6"
+    },
+    "于": {
+      "line": 138,
+      "strokes": 3,
+      "sha256": "471bdd557fdec3b12ccfad68078e7467605d11464f518c2a4aead5cfcb458350"
+    },
+    "交": {
+      "line": 154,
+      "strokes": 6,
+      "sha256": "96345857b0a8c8489cd30f93a27a45b7cc2f94970e2e02acb299cb9ea36322a0"
+    },
+    "从": {
+      "line": 187,
+      "strokes": 4,
+      "sha256": "11796fc13a59d141396a7f5f1d775b3aee027ce71585369e9d652e6aba0c86f8"
+    },
+    "以": {
+      "line": 202,
+      "strokes": 4,
+      "sha256": "47e2607d93010c61494e37e52ac3d2abcf08aa7b43811ed4aa19ee97d873f766"
+    },
+    "会": {
+      "line": 229,
+      "strokes": 6,
+      "sha256": "4c0c9610b85c776cb5fbaaaae34a7e15573e29c1fe49d6325eae2f1c2d16b137"
+    },
+    "使": {
+      "line": 290,
+      "strokes": 8,
+      "sha256": "18bbc08abd0ce72cf9bd7c00ef89296d11d6ecaf9784448f9bb540be4d6ee608"
+    },
+    "例": {
+      "line": 296,
+      "strokes": 8,
+      "sha256": "08507748495ec7c834271f7faf2ce2fb742bb333fc2d6ecb495797884889adb6"
+    },
+    "依": {
+      "line": 305,
+      "strokes": 8,
+      "sha256": "e241bb8d2d90023ed35884f39c1876250ba6842f1374d403dc8b9d0656e87b5b"
+    },
+    "先": {
+      "line": 482,
+      "strokes": 6,
+      "sha256": "c1b44ff0bf3d64462463fa3667507b6647ce7698f80acc49968e58c305cbfdc2"
+    },
+    "公": {
+      "line": 503,
+      "strokes": 4,
+      "sha256": "ec80f55b0bee4fe0ddb2292c0aabfef688ea93dbf4e90ab6a24216cb3c0559ae"
+    },
+    "关": {
+      "line": 508,
+      "strokes": 6,
+      "sha256": "1d3835a678751ef65aca68ce1886b5f63fe1bc968b7adecd4130166988be0eac"
+    },
+    "其": {
+      "line": 511,
+      "strokes": 8,
+      "sha256": "5b861000f410cbb9a568e0cc5391967873290acd26bc25dacdb156357d1d065e"
+    },
+    "再": {
+      "line": 528,
+      "strokes": 6,
+      "sha256": "2c3a04bc6d83dcb3a568ce143a89b2ac5321f404a7da331cf002b03c569bf027"
+    },
+    "写": {
+      "line": 538,
+      "strokes": 5,
+      "sha256": "e6e8fef16b9edf4e73109aee512fb474fdf8f37ceb5fbf726dd2165c7701109c"
+    },
+    "准": {
+      "line": 564,
+      "strokes": 10,
+      "sha256": "8456bdd8dc74ba235ab7f08a3b9f53ed33611a9f24428d60fdf7fd600bcdd6fb"
+    },
+    "出": {
+      "line": 590,
+      "strokes": 5,
+      "sha256": "a0b546cacd16a1809a9dab985ad3b55f1768f6c91e6a4b611c4a9fae6724180e"
+    },
+    "分": {
+      "line": 600,
+      "strokes": 4,
+      "sha256": "3d836988b61039e5ed68c61137f88027e762d33132e645713df1909eed42141c"
+    },
+    "则": {
+      "line": 611,
+      "strokes": 6,
+      "sha256": "0c97a295f70b64902ff4e14f375c28b0aaddc4cbd0892174e1b6f3ca38d231e6"
+    },
+    "到": {
+      "line": 624,
+      "strokes": 8,
+      "sha256": "b681494ed27508492eedcf73510e4f7e250ac2b0bde7898b15db1d025e06da04"
+    },
+    "化": {
+      "line": 737,
+      "strokes": 4,
+      "sha256": "31de2c4506ed005a1f9223aab9e703e878ba2e5fea36983ec73513ff202686b6"
+    },
+    "区": {
+      "line": 755,
+      "strokes": 4,
+      "sha256": "32acd86fd48029fdf05464c7feadf8ac937fdf441ab4f71dd14ffd14990ca815"
+    },
+    "变": {
+      "line": 856,
+      "strokes": 8,
+      "sha256": "0c4d3cdabf855f32a194dbad33a69b068f43fda7213e84db7cc8db50e51c76c5"
+    },
+    "可": {
+      "line": 874,
+      "strokes": 5,
+      "sha256": "8fe5c2f76d7c31f33b73cf2cf7f8ee2df08267877ab4f52c9ea6543347866d55"
+    },
+    "同": {
+      "line": 896,
+      "strokes": 6,
+      "sha256": "c4ceafb043765ce06303460e5a322986ad79d46049a20979d653717274a8fc0f"
+    },
+    "后": {
+      "line": 898,
+      "strokes": 6,
+      "sha256": "33eb32db4afb628c05c1b27a78c36b4b038c125ccfd4229dc4f3a5b41b4cc753"
+    },
+    "响": {
+      "line": 1021,
+      "strokes": 9,
+      "sha256": "8f6f6abbd2b8b893ef974ffbb372ccc198b5e2793fc69250d73fb928d2580495"
+    },
+    "因": {
+      "line": 1295,
+      "strokes": 6,
+      "sha256": "b517e5703ee227888f9e69e62a6ed5259d49650aded503f2eb94eb7b9d1a5aa2"
+    },
+    "围": {
+      "line": 1304,
+      "strokes": 7,
+      "sha256": "22ede27c9546f32746921ad6442fdaee66c7b0511feb7623e5970da7aa9fa793"
+    },
+    "固": {
+      "line": 1308,
+      "strokes": 8,
+      "sha256": "39574401217c0d05480091074396000cebbd6765f5c4249dd85f3c9e442987f3"
+    },
+    "在": {
+      "line": 1331,
+      "strokes": 6,
+      "sha256": "c422e6750370c943b26de4a8c367b511cc94b430c1f9d86c7c6fca3d9669e480"
+    },
+    "型": {
+      "line": 1384,
+      "strokes": 9,
+      "sha256": "2685b6c9e29b78f2eefa830c9d81cea71fd05f1c435c136617f94878e7ce41f3"
+    },
+    "域": {
+      "line": 1421,
+      "strokes": 11,
+      "sha256": "fb3872a315bce806ab857e05f5d13a34123a698cf97f74e55525200b62a56f94"
+    },
+    "基": {
+      "line": 1434,
+      "strokes": 11,
+      "sha256": "49b421cbac6530a1c172a5d326e9f0649d60f80b4d88b5e9327dedfb5f8862e7"
+    },
+    "复": {
+      "line": 1532,
+      "strokes": 9,
+      "sha256": "1a9ccdc065d08d4ec5a936a00fa4d059edfd43b83bdf7fdf18343afbaa42b0a7"
+    },
+    "如": {
+      "line": 1597,
+      "strokes": 6,
+      "sha256": "080bc6c9092b0920cb7270dd5f97b6efd710e48f9ab53c2b68225cea6e1e8590"
+    },
+    "定": {
+      "line": 1792,
+      "strokes": 8,
+      "sha256": "937c4806f3a0f36c02fa7944056a82a97647a5cf5086632fc21988d5e6851655"
+    },
+    "对": {
+      "line": 1844,
+      "strokes": 5,
+      "sha256": "0dab1a71803a76b53ed15a5878f4dd4f7fd7231e027d7a833d0bde11cc682ad3"
+    },
+    "常": {
+      "line": 2094,
+      "strokes": 11,
+      "sha256": "1494f6f6b0984227cbb80771ea0849793f2955fc601b9c509e6a20c11e73dd4a"
+    },
+    "序": {
+      "line": 2133,
+      "strokes": 7,
+      "sha256": "c221917f38c633b0f23067c0e5576c1cd122cdc970d96a7a03e341c0bd36a3e7"
+    },
+    "应": {
+      "line": 2137,
+      "strokes": 7,
+      "sha256": "ee7117825f301f4045235ea976d2d3d4157d20034463cc5052c5446ea7f91010"
+    },
+    "式": {
+      "line": 2199,
+      "strokes": 6,
+      "sha256": "beea6b3f5589d47c7c344ebd0756f91dde4b8ead488b0810a337d2b3adbdc2b0"
+    },
+    "形": {
+      "line": 2245,
+      "strokes": 7,
+      "sha256": "c9c2e60823a606f4940bf4c643a0c8f123c82759df89e0577e81717e6b307706"
+    },
+    "影": {
+      "line": 2255,
+      "strokes": 15,
+      "sha256": "68710cdaf623eeda43b28df22f59109ae8d9504ce046628eda07f3f2dfe23adc"
+    },
+    "得": {
+      "line": 2278,
+      "strokes": 11,
+      "sha256": "c08ca7de1e4f3e11da4d1f19b8e53260e172284be76a7753153583fec8100e4e"
+    },
+    "成": {
+      "line": 2571,
+      "strokes": 6,
+      "sha256": "a8a1607faf0857b03efeedc84e4572b487a4f19772f930a24e4c5e7a7370cb31"
+    },
+    "所": {
+      "line": 2601,
+      "strokes": 8,
+      "sha256": "307874062c9b56a207a16e5ea24f6cfb12e45a0223e126624105a6b9a9d3d988"
+    },
+    "把": {
+      "line": 2642,
+      "strokes": 7,
+      "sha256": "aed7ac816e5ac452de472407ba52d283042bce4d4a22a9ab3351d632fb7b57a1"
+    },
+    "择": {
+      "line": 2699,
+      "strokes": 8,
+      "sha256": "36b02c6a6f2dc8dfe0d59b9c0abbba8a26bb5f49f32520426b707da716918211"
+    },
+    "接": {
+      "line": 2791,
+      "strokes": 11,
+      "sha256": "49df9f32357760d73ee5db1a20c95ce3436cac2dcae6d63570bef4d0ea843650"
+    },
+    "方": {
+      "line": 3037,
+      "strokes": 4,
+      "sha256": "550751229564f7f5f08197c64eac37ecbf374707045dd2f3f6d012c4ee87f4b6"
+    },
+    "是": {
+      "line": 3096,
+      "strokes": 9,
+      "sha256": "4f82799f281e7c4c7d2f52d30ab5e493fbd941b07a490138075178b13bcb6a4a"
+    },
+    "曲": {
+      "line": 3172,
+      "strokes": 6,
+      "sha256": "1e8725bcd78c95344ab6f87efcbe3cec437ee6ef2659eedfe23a5b5aada3eef9"
+    },
+    "杂": {
+      "line": 3212,
+      "strokes": 6,
+      "sha256": "601b90253d2300c540075e34bf10eae446a867384cee94c9f6f29c1cdbcdafab"
+    },
+    "条": {
+      "line": 3228,
+      "strokes": 7,
+      "sha256": "3cbe807f66a7f8b2becab6cad2e80cd28112270fae6105dea551185982ba4970"
+    },
+    "来": {
+      "line": 3229,
+      "strokes": 7,
+      "sha256": "85ed74a8f735cb2e0d041b3950b9e744ac41c80c0231a42159fb309b1d7e211e"
+    },
+    "果": {
+      "line": 3256,
+      "strokes": 8,
+      "sha256": "3272f9ab5545d6f0fab13a567dd91881879b23134648f15fea9f45ac09ada0ce"
+    },
+    "次": {
+      "line": 3586,
+      "strokes": 6,
+      "sha256": "08615534d8f546122ebf032e547c980ca0292b284576b196ac85a27c551a697e"
+    },
+    "此": {
+      "line": 3615,
+      "strokes": 6,
+      "sha256": "6c417b6e4a0c939adff31a7c8a36e1d3b374daf0ebbc9f1d03c239e449108402"
+    },
+    "洁": {
+      "line": 3844,
+      "strokes": 9,
+      "sha256": "7ebb21bea0309d1e3ef5716ef382b919dba0ecf28774263a577cc55881f65d25"
+    },
+    "满": {
+      "line": 4075,
+      "strokes": 13,
+      "sha256": "033f361c1a2e0ea358f8162f90e0f05df91eee89d4fe4eacf4bc046d039f3520"
+    },
+    "点": {
+      "line": 4247,
+      "strokes": 9,
+      "sha256": "99733be0d0598fd7a3b4bc684071c76628dbdf9b47e78c604da6ad752c6b3fd7"
+    },
+    "用": {
+      "line": 4672,
+      "strokes": 5,
+      "sha256": "c0004901fca87d7f5b7a876de3a3bf7bd05efd03b6c313d1f20760f547c194d2"
+    },
+    "由": {
+      "line": 4680,
+      "strokes": 5,
+      "sha256": "19882fc9b7a44cd132d5c4a35587fb08f7e41a581c2ceea8c466cbc4ed5bfd00"
+    },
+    "界": {
+      "line": 4695,
+      "strokes": 9,
+      "sha256": "89cedc50f428f31d1700f846763b34371ce5a2641f1c4878be231f99a3b2183a"
+    },
+    "的": {
+      "line": 4867,
+      "strokes": 8,
+      "sha256": "203ca714ae93195e0e2dbfff110ab9bfdb368820c8a820cad8dc0bfc4e94a0e1"
+    },
+    "直": {
+      "line": 4921,
+      "strokes": 8,
+      "sha256": "8de81c735cab57a5e411d3e1b5183cabcaab5e592661ec44283fe3dae9ba1f9f"
+    },
+    "相": {
+      "line": 4922,
+      "strokes": 9,
+      "sha256": "163111d172cca07e2ae4f6f37f36bc6b6cdc6e28d7b85dbc60c1afed3d3bca58"
+    },
+    "矩": {
+      "line": 5025,
+      "strokes": 9,
+      "sha256": "3a1537c0626c07b2bb1272eed3892d95270c61d432e8aff59a4ccd39d592ca3c"
+    },
+    "础": {
+      "line": 5071,
+      "strokes": 10,
+      "sha256": "cd30f378370ab216f8892dcf175a2e3075a847e1e95a189e4bd70192a65e2a74"
+    },
+    "确": {
+      "line": 5088,
+      "strokes": 12,
+      "sha256": "94b8ecf27f7aaacb13b6e6e1b930acaa77044fc48c3bbaec750d8a5daee395ee"
+    },
+    "示": {
+      "line": 5146,
+      "strokes": 5,
+      "sha256": "4af39d0ac38b9bef04dd5c9c906ad80b7693c595935ee199399aa64071e43db2"
+    },
+    "种": {
+      "line": 5211,
+      "strokes": 9,
+      "sha256": "c3422fa40f4be8489158e62d848fdc0a891fcdd4ad27759254b0794a68630712"
+    },
+    "积": {
+      "line": 5225,
+      "strokes": 10,
+      "sha256": "e5d1fd6ea1df03de2e395cfea91ee917c6a77366b5ac99407f19a7ee95390f32"
+    },
+    "称": {
+      "line": 5226,
+      "strokes": 10,
+      "sha256": "ec546abb2e7665c765f1289d798772d44602b7f80b1f17d697280873b9961b30"
+    },
+    "程": {
+      "line": 5236,
+      "strokes": 12,
+      "sha256": "7e737ae67e3160e75f123f1b2adf605bbb070b236e35ddc5d79c14cdab9cb756"
+    },
+    "等": {
+      "line": 5365,
+      "strokes": 12,
+      "sha256": "cde7e1895606687f8d47cc3c82c056aae31cef37887ff95f8775312d50913475"
+    },
+    "简": {
+      "line": 5394,
+      "strokes": 13,
+      "sha256": "8e7b46bd01263f975f8b3d54aacff1be3baa84d202ba6f2d71efed3cb2d305c3"
+    },
+    "算": {
+      "line": 5403,
+      "strokes": 14,
+      "sha256": "6ebba5b66ec5c70ecb93ccd2cf5f0cf4a8f50a230eb74d36397e153ea5a963b0"
+    },
+    "累": {
+      "line": 5561,
+      "strokes": 11,
+      "sha256": "287481a983b6f25f7e9be4b7c025e6b7ff1191eecd0254592f5f7e7216824a62"
+    },
+    "线": {
+      "line": 5710,
+      "strokes": 8,
+      "sha256": "406f3fc5b38d4bcea5b9ac72df8d2f5815739bc3155da1dca7b1445fd643b570"
+    },
+    "结": {
+      "line": 5730,
+      "strokes": 9,
+      "sha256": "2ad39d1698fc480abb594259caa57cc694a41a0e7f00c6190d2b9f2250b854a6"
+    },
+    "而": {
+      "line": 5918,
+      "strokes": 6,
+      "sha256": "af5a93714dd3e5b47434b9f453743fa58f3b082ac7975d9cde1fe7be76d86036"
+    },
+    "若": {
+      "line": 6312,
+      "strokes": 8,
+      "sha256": "232e6e30854d3c2a35d3f0aa392d907c5ed92f82f145fc9c199ef5afe0d2eae3"
+    },
+    "表": {
+      "line": 6905,
+      "strokes": 8,
+      "sha256": "7757d02b1948566efee0cc4d9ffabee1c4bb5647c50165b7db1803b182cefde2"
+    },
+    "见": {
+      "line": 7029,
+      "strokes": 4,
+      "sha256": "e34a44df462ac68410c2c7320800ca7109cec3da23d1db70c79249dc97524427"
+    },
+    "解": {
+      "line": 7049,
+      "strokes": 13,
+      "sha256": "0dfdcb35124a348a45ab356d64982a188f389d55bb3c3196fd4505211f491c7f"
+    },
+    "计": {
+      "line": 7215,
+      "strokes": 4,
+      "sha256": "868885ebb1981247573eb6d6c1b7e916c79b2950b06ead4da3fdefbdd0d7df6b"
+    },
+    "让": {
+      "line": 7223,
+      "strokes": 5,
+      "sha256": "95929f9da1e3563de8d406af512df89a7a860fe6e82d8f286ef018d367e471c1"
+    },
+    "足": {
+      "line": 7554,
+      "strokes": 7,
+      "sha256": "a5ea56b3f25f00f9dfbfb1b1fcab3489b29dd35883af8a575eef5df77be23ba2"
+    },
+    "边": {
+      "line": 7797,
+      "strokes": 5,
+      "sha256": "59e43c115eec35c996ade7c51be125a7c4293efdd9bfa66cdf3d605cdf27feae"
+    },
+    "过": {
+      "line": 7804,
+      "strokes": 6,
+      "sha256": "7dd124e7a0fb2c3c0f7182c060f6adb769e6071b8063996807ec05a078f71b57"
+    },
+    "选": {
+      "line": 7844,
+      "strokes": 9,
+      "sha256": "98106166e23f99f045e5d57e1b85d396634e24cbf28dddb1fc99787a4b7b8ad9"
+    },
+    "都": {
+      "line": 7983,
+      "strokes": 10,
+      "sha256": "e697e8b57f9bdaec5314408e4e21ddeaba0543d4eccd54ee9077266299cf7d13"
+    },
+    "重": {
+      "line": 8080,
+      "strokes": 9,
+      "sha256": "b11af94fe8e1eba1177528146884c127c5e270d7f1a22dbde9cab290da1224db"
+    },
+    "键": {
+      "line": 8394,
+      "strokes": 13,
+      "sha256": "ae6c497395fd7851d30686f7e5e8d4d810b7f8918dcb0740aece02084e0b8ea1"
+    },
+    "题": {
+      "line": 8846,
+      "strokes": 15,
+      "sha256": "af39a6905f9f3a0b1b4261c4837afa028d505a6bf3f0231cdfe865eb05a8063d"
+    }
+  }
+}

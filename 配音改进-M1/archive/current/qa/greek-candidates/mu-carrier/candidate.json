@@ -1,0 +1,18 @@
+{
+  "name": "mu",
+  "source_text": "mew.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3940410,
+      "text": "mew",
+      "start_s": 0.104333,
+      "end_s": 0.498374
+    }
+  ],
+  "pcm_sha256": "633a4198939dbd6d63029772aa8d6363314f379e86afbae5dfe48e3fb60de7b6",
+  "samples": 44928
+}

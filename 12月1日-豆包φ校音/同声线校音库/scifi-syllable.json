@@ -1,0 +1,34 @@
+{
+  "carrier": "scifi",
+  "model": "doubao-seed-tts-3.0",
+  "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+  "speed": 0.92,
+  "target_ipa": "faɪ",
+  "target_letter": "phi",
+  "source_pcm_sha256": "0d0dc47929a6b4828fbbdeec58617f1772e5b7a991c05e2b6c8d9b20dd8deffb",
+  "sample_rate": 24000,
+  "source_span_samples": [
+    25380,
+    37800
+  ],
+  "word_window_samples": [
+    17880,
+    41743
+  ],
+  "syllable_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+  "acoustic_landmarks": {
+    "voiced_frame_count": 17,
+    "fricative_frame_count": 23,
+    "vowel_center_span_ms": [
+      440.0,
+      520.0
+    ],
+    "fricative_center_span_ms": [
+      320.0,
+      430.0
+    ]
+  },
+  "seconds": 0.5175,
+  "method": "english_carrier_final_syllable",
+  "human_listening": "pending"
+}

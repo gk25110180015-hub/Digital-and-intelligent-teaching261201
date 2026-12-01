@@ -1,0 +1,51 @@
+{
+  "method": "exact rational polynomial substitution and integration; expected phrase assertions",
+  "claims": {
+    "p1_05": [
+      "x 可以从 a 取到 b",
+      "y 从 phi 下标一在 x 处的值",
+      "取到 phi 下标二在 x 处的值"
+    ],
+    "p1_10": [
+      "先把 x 当常数",
+      "对 y 积分",
+      "再让 x 从 a 走到 b"
+    ],
+    "p3_09": [
+      "x 加 y",
+      "对 y 从 x 平方积到二 x",
+      "对 x 从零积到二"
+    ],
+    "p3_10": [
+      "y 平方的一半",
+      "先代入上限二 x",
+      "再减去代入下限 x 平方的值"
+    ],
+    "p3_13": [
+      "整个后者",
+      "两项都带负号",
+      "十五分之五十二"
+    ]
+  },
+  "intersection_factorization": "x²−2x=x(x−2), roots 0 and 2",
+  "boundary_order": "2x−x²=x(2−x)≥0 for 0≤x≤2",
+  "upper_minus_lower_coefficients_by_power": {
+    "2": "4",
+    "3": "-1",
+    "4": "-1/2"
+  },
+  "exact_integral": "52/15",
+  "human_math_review": "pending",
+  "listening_review": "pending",
+  "source_plan_sha256": "ecbc4a6fd814972e0d980bb4bc00235181e08a4be982c651de7df1c07a29bfaf",
+  "board_revision": "5d3b774309138d16ce114c7faa88038df66c84c957dd5bfcf9c5dc0363d3c7a0",
+  "stroke_counts": {
+    "page_01": 762,
+    "page_03": 479
+  },
+  "units": 15,
+  "source_image_sha256": {
+    "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png": "9f88f48817d99ee1846313a4cce0608506229bcbd4c4649bcf415f1e4cd2c670",
+    "input/003/dc2c4530a691913e07453799e2c9134d.png": "dc2c88b0bc77bd23395fa60567cfd892882c1a7caa8d99de24c9a10dd842be53"
+  }
+}

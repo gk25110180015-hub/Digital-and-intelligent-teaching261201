@@ -1,0 +1,287 @@
+{
+  "passed": true,
+  "errors": [],
+  "quality": "final",
+  "groups": [
+    {
+      "filename": "page_01.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "87da0e80bd036863757050c6ddca17140f052bd9c98941753e54e2bd60d837e5",
+      "duration_s": 106.48,
+      "frames": 2662,
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "audio": {
+        "expected_samples": 2555520,
+        "decoded_samples": 2555904,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -4.01,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p1_01",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_03",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_05",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_09",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_10",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_14",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_01",
+          "strokes": 762,
+          "on_entry": 0,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 0,
+              "reference_pixels": 0,
+              "observed_pixels": 0,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 1368,
+              "completed_strokes": 449,
+              "reference_pixels": 25522,
+              "observed_pixels": 26499,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99996,
+              "tolerant_precision": 0.99996
+            },
+            {
+              "frame": 2661,
+              "completed_strokes": 762,
+              "reference_pixels": 50717,
+              "observed_pixels": 51705,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99998,
+              "tolerant_precision": 0.99998
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 188,
+              "utterance_id": "p1_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 526,
+              "utterance_id": "p1_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 787,
+              "utterance_id": "p1_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1134,
+              "utterance_id": "p1_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1569,
+              "utterance_id": "p1_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2000,
+              "utterance_id": "p1_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2429,
+              "utterance_id": "p1_14",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "page_03.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "2d7af68b412d6f9f981ff791c0ae781b33bf0b03b3393257eba212ce12ed0b05",
+      "duration_s": 117.44,
+      "frames": 2936,
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "audio": {
+        "expected_samples": 2818560,
+        "decoded_samples": 2819072,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -3.9,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p3_01",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_03",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_05",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_06",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_09",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_10",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_13",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_03",
+          "strokes": 479,
+          "on_entry": 157,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 157,
+              "reference_pixels": 9060,
+              "observed_pixels": 9321,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 1638,
+              "completed_strokes": 380,
+              "reference_pixels": 22423,
+              "observed_pixels": 23304,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 2935,
+              "completed_strokes": 479,
+              "reference_pixels": 38016,
+              "observed_pixels": 39282,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 165,
+              "utterance_id": "p3_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 469,
+              "utterance_id": "p3_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 762,
+              "utterance_id": "p3_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1084,
+              "utterance_id": "p3_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1477,
+              "utterance_id": "p3_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1861,
+              "utterance_id": "p3_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2237,
+              "utterance_id": "p3_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2671,
+              "utterance_id": "p3_13",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

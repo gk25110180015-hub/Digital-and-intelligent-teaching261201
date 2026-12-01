@@ -1,0 +1,94 @@
+[
+  {
+    "passed": true,
+    "project": "probe",
+    "utterance": "probe_prime",
+    "board_revision": "c759446a836c778822b052ff104adcfaaa4d3a8011ec89e491a218a3a0d3adee",
+    "original": "f 撇 x。",
+    "edited": "f 一撇 x。",
+    "baseline_samples": 44928,
+    "edited_samples": 48960,
+    "new_voice": "zh-CN-XiaoxiaoNeural",
+    "new_source": "reference_pcm",
+    "new_events": [
+      {
+        "type": "WordBoundary",
+        "offset": 1043330,
+        "duration": 2853330,
+        "text": "f",
+        "start_s": 0.104333,
+        "end_s": 0.389666
+      },
+      {
+        "type": "WordBoundary",
+        "offset": 3896660,
+        "duration": 2309580,
+        "text": "一",
+        "start_s": 0.389666,
+        "end_s": 0.620624
+      },
+      {
+        "type": "WordBoundary",
+        "offset": 6342500,
+        "duration": 2853330,
+        "text": "撇",
+        "start_s": 0.63425,
+        "end_s": 0.919583
+      },
+      {
+        "type": "WordBoundary",
+        "offset": 9195830,
+        "duration": 5027080,
+        "text": "x",
+        "start_s": 0.919583,
+        "end_s": 1.422291
+      }
+    ],
+    "changed_cache_keys": [
+      "probe_prime"
+    ],
+    "cache_hits": [
+      4,
+      3,
+      4,
+      4
+    ],
+    "shifted_utterance_start_samples": {
+      "probe_fraction": 4032,
+      "probe_root": 4032
+    },
+    "restored_original_timeline": true,
+    "alternate_audio": "probe_prime-alternate.wav"
+  },
+  {
+    "passed": true,
+    "project": "pages",
+    "utterance": "p4_07",
+    "board_revision": "ae2ce623a4211cd651ef6da2d629cdd283a5a1722ea2003a66ad5d75602f5e03",
+    "original": "y 除以二，小于等于 x，小于等于根号 y。",
+    "edited": "二分之 y，小于等于 x，小于等于根号 y。",
+    "baseline_samples": 112896,
+    "edited_samples": 158707,
+    "new_voice": "cmn",
+    "new_source": "local_tts",
+    "new_events": [],
+    "changed_cache_keys": [
+      "p4_07"
+    ],
+    "cache_hits": [
+      57,
+      56,
+      57,
+      57
+    ],
+    "shifted_utterance_start_samples": {
+      "p4_08": 45811,
+      "p4_09": 45811,
+      "p4_10": 45811,
+      "p4_11": 45120,
+      "p4_12": 45120
+    },
+    "restored_original_timeline": true,
+    "alternate_audio": "p4_07-alternate.wav"
+  }
+]

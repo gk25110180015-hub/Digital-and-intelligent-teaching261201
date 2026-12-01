@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "则称 D 为 y 型区域，相应的计算公式为。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "3adda9c0ae007f4fc9e0046a223c23b17a79133844475e288b24d5e44f578a41",
+    "source_event_hash": "6a28d6faf2f774e42df328f508d82a20877d6c7d425adce0623f0ce4bec6ad4c"
+  },
+  "cache_key": "9b8ce135c65a57ac77e83aa8664eb2f09bd20f1e1dc9efad0d2b989a3eb33f9f",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2309580,
+      "text": "则",
+      "start_s": 0.104333,
+      "end_s": 0.335291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3353330,
+      "duration": 3668330,
+      "text": "称",
+      "start_s": 0.335333,
+      "end_s": 0.702166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8108750,
+      "duration": 1902080,
+      "text": "D",
+      "start_s": 0.810875,
+      "end_s": 1.001083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10010830,
+      "duration": 2173750,
+      "text": "为",
+      "start_s": 1.001083,
+      "end_s": 1.218458
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12456660,
+      "duration": 2445410,
+      "text": "y",
+      "start_s": 1.245666,
+      "end_s": 1.490207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14902080,
+      "duration": 2445830,
+      "text": "型",
+      "start_s": 1.490208,
+      "end_s": 1.734791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17483750,
+      "duration": 4891250,
+      "text": "区域",
+      "start_s": 1.748375,
+      "end_s": 2.2375
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25228330,
+      "duration": 3940000,
+      "text": "相应",
+      "start_s": 2.522833,
+      "end_s": 2.916833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29168330,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 2.916833,
+      "end_s": 3.011958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30255410,
+      "duration": 3396660,
+      "text": "计算",
+      "start_s": 3.025541,
+      "end_s": 3.365207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33787910,
+      "duration": 4212080,
+      "text": "公式",
+      "start_s": 3.378791,
+      "end_s": 3.799999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38000000,
+      "duration": 2989160,
+      "text": "为",
+      "start_s": 3.8,
+      "end_s": 4.098916
+    }
+  ],
+  "events_sha256": "6a28d6faf2f774e42df328f508d82a20877d6c7d425adce0623f0ce4bec6ad4c",
+  "metrics": {
+    "audio_sha256": "aaedb98a32507d739dfb952b9898ecf876def46c5c3bf57e6128c76cdb13cd3d",
+    "pcm_sha256": "3adda9c0ae007f4fc9e0046a223c23b17a79133844475e288b24d5e44f578a41",
+    "sample_rate": 24000,
+    "sample_count": 113472,
+    "duration_s": 4.728,
+    "peak_dbfs": -3.0926,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,1072 @@
+{
+  "donor": {
+    "carrier": "scifi",
+    "model": "doubao-seed-tts-3.0",
+    "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+    "speed": 0.92,
+    "target_ipa": "faɪ",
+    "target_letter": "phi",
+    "source_pcm_sha256": "0d0dc47929a6b4828fbbdeec58617f1772e5b7a991c05e2b6c8d9b20dd8deffb",
+    "sample_rate": 24000,
+    "source_span_samples": [
+      25380,
+      37800
+    ],
+    "word_window_samples": [
+      17880,
+      41743
+    ],
+    "syllable_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+    "acoustic_landmarks": {
+      "voiced_frame_count": 17,
+      "fricative_frame_count": 23,
+      "vowel_center_span_ms": [
+        440.0,
+        520.0
+      ],
+      "fricative_center_span_ms": [
+        320.0,
+        430.0
+      ]
+    },
+    "seconds": 0.5175,
+    "method": "english_carrier_final_syllable",
+    "human_listening": "pending"
+  },
+  "affected_cues": [
+    {
+      "cue": "p1_07",
+      "edits": [
+        {
+          "spoken_span": [
+            9,
+            12
+          ],
+          "source_window_samples": [
+            37200,
+            50760
+          ],
+          "output_window_samples": [
+            37200,
+            50760
+          ],
+          "actual_inserted_syllable_samples": [
+            37200,
+            50760
+          ],
+          "realized_pcm_sha256": "789ac95f7ea19101551ddb592b3e0b6153627c5de747b473cd2b4fc204c7e273",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13560,
+            "donor_samples": 12420,
+            "output_samples": 13560,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 331.32352578713767,
+            "right_edge_f0_hz": 249.7122770512292,
+            "native_window_f0_hz": 246.30116129648627,
+            "target_register_hz": 259.9282045174434,
+            "output_f0_hz": 258.1226549047387,
+            "target_pitch_hz": [
+              263.38,
+              262.85,
+              260.46,
+              257.75,
+              259.12,
+              261.21,
+              256.89,
+              253.34,
+              253.67
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              -8.797693460532965,
+              1.690723712169996,
+              5.405172268131375
+            ],
+            "output_corrected_h1_h2_db": 7.328732691860275,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -23.84698720108496,
+            "output_voiced_rms_dbfs": -24.361260020564796,
+            "applied_vowel_tilt_db_per_octave": -1.8,
+            "core_gain_db": -2.6463472110992434,
+            "release_gain_db": 3.7980386835791418,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.12495997643734551,
+              0.29053215759438933
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                14,
+                15
+              ],
+              "samples": [
+                67560,
+                74760
+              ],
+              "pcm_sha256": "2aa1c5a85b185f809ddc02d4a55664b4031f398a6d992564e3e2a926bdc54f86",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 34,
+                "reference_voiced_center_range_ms": [
+                  105,
+                  280
+                ],
+                "source_vowel_starts_ms": 110,
+                "unchanged_prefix_samples": 2639,
+                "reference_word_pcm_sha256": "2aa1c5a85b185f809ddc02d4a55664b4031f398a6d992564e3e2a926bdc54f86",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.427,
+                  -0.954,
+                  2.092,
+                  2.549,
+                  -5.048,
+                  3.183,
+                  -2.133,
+                  -4.386,
+                  -4.0,
+                  5.0
+                ],
+                "same_vowel_gap_before_db": 6.326415520947031,
+                "same_vowel_gap_after_db": 3.5495943648400243,
+                "original_high_to_full_rms": 0.01062047935793239,
+                "reference_high_to_full_rms": 0.031786535436067145,
+                "filtered_high_to_full_rms": 0.018326448441367358,
+                "aspiration_rms_to_vowel": 0.016223373980593987,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        },
+        {
+          "spoken_span": [
+            38,
+            41
+          ],
+          "source_window_samples": [
+            174000,
+            187320
+          ],
+          "output_window_samples": [
+            174000,
+            187320
+          ],
+          "actual_inserted_syllable_samples": [
+            174000,
+            187320
+          ],
+          "realized_pcm_sha256": "4bebd604f3ff79b7709d97d0a188385b6de2c8a2b26b12c4bdfc86cbd6aa5423",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13320,
+            "donor_samples": 12420,
+            "output_samples": 13320,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 186.00367495665523,
+            "right_edge_f0_hz": 254.92556213230407,
+            "native_window_f0_hz": 249.03907826968356,
+            "target_register_hz": 238.37305134929005,
+            "output_f0_hz": 237.21257352523716,
+            "target_pitch_hz": [
+              216.48,
+              228.31,
+              231.02,
+              236.35,
+              237.36,
+              241.57,
+              244.44,
+              244.52,
+              249.08
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              11.273348989929534,
+              2.2490739582314454,
+              5.129356024209562
+            ],
+            "output_corrected_h1_h2_db": 8.162352461085,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -19.533089831689136,
+            "output_voiced_rms_dbfs": -20.108962332593325,
+            "applied_vowel_tilt_db_per_octave": -1.437607744857381,
+            "core_gain_db": 1.9215914426146279,
+            "release_gain_db": 8.365977337293014,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.12274829543845445,
+              0.2853899955130728
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                43,
+                44
+              ],
+              "samples": [
+                203400,
+                208680
+              ],
+              "pcm_sha256": "35eb953244fe91e2552abfeae599e7f5285d1dc78908c85051c4db58d2bdea0a",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 23,
+                "reference_voiced_center_range_ms": [
+                  75,
+                  185
+                ],
+                "source_vowel_starts_ms": 25,
+                "unchanged_prefix_samples": 1920,
+                "reference_word_pcm_sha256": "35eb953244fe91e2552abfeae599e7f5285d1dc78908c85051c4db58d2bdea0a",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.376,
+                  0.058,
+                  3.538,
+                  -1.197,
+                  -5.261,
+                  3.102,
+                  -3.597,
+                  -4.41,
+                  -2.853,
+                  5.064
+                ],
+                "same_vowel_gap_before_db": 7.855944257949156,
+                "same_vowel_gap_after_db": 4.0665812488893955,
+                "original_high_to_full_rms": 0.009749210583244395,
+                "reference_high_to_full_rms": 0.0438166569299806,
+                "filtered_high_to_full_rms": 0.019146939460825987,
+                "aspiration_rms_to_vowel": 0.02777954423818263,
+                "tract_shaped_residual_rms_to_vowel": 0.07699999999999999,
+                "human_listening": "pending"
+              }
+            }
+          }
+        }
+      ],
+      "previous_pcm_sha256": "633ebb1730df339777a9c67934c525d74171fbc1697fc20c5be6fbf70b093f90",
+      "output_pcm_sha256": "38c94a6d435660c242990d19759b2ab2891fa1abb27b1814cb4791c7bef7cb48",
+      "sample_count": 240200
+    },
+    {
+      "cue": "p1_09",
+      "edits": [
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "source_window_samples": [
+            158160,
+            171600
+          ],
+          "output_window_samples": [
+            158160,
+            171600
+          ],
+          "actual_inserted_syllable_samples": [
+            158160,
+            171600
+          ],
+          "realized_pcm_sha256": "50437c60548fad4fd412ff113283dfe001ba35a8129499dcb68940817d6ebb54",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13440,
+            "donor_samples": 12420,
+            "output_samples": 13440,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 224.03400223661507,
+            "right_edge_f0_hz": 242.9944785759367,
+            "native_window_f0_hz": 237.99275686724502,
+            "target_register_hz": 236.78786396481962,
+            "output_f0_hz": 238.25222615776966,
+            "target_pitch_hz": [
+              202.19,
+              223.15,
+              224.1,
+              230.97,
+              248.1,
+              245.28,
+              242.71,
+              238.75,
+              234.93
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              2.7956200379048664,
+              7.96382389768705,
+              5.261415216634101
+            ],
+            "output_corrected_h1_h2_db": 8.284986631715398,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -19.29724027189025,
+            "output_voiced_rms_dbfs": -19.873065198495883,
+            "applied_vowel_tilt_db_per_octave": -1.3979899871300192,
+            "core_gain_db": 2.0575978033734312,
+            "release_gain_db": 8.501983698051816,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.1238541359379,
+              0.28796107655373115
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                35,
+                36
+              ],
+              "samples": [
+                181560,
+                186600
+              ],
+              "pcm_sha256": "0189e93013b3f94426a47f1505ef7ed83fb6a86e4f8fc33c4590d41c34796b7e",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 20,
+                "reference_voiced_center_range_ms": [
+                  80,
+                  175
+                ],
+                "source_vowel_starts_ms": 25,
+                "unchanged_prefix_samples": 1920,
+                "reference_word_pcm_sha256": "0189e93013b3f94426a47f1505ef7ed83fb6a86e4f8fc33c4590d41c34796b7e",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.368,
+                  0.199,
+                  3.576,
+                  -0.659,
+                  -5.231,
+                  3.1,
+                  -3.498,
+                  -2.045,
+                  -1.178,
+                  5.15
+                ],
+                "same_vowel_gap_before_db": 6.2606721830109455,
+                "same_vowel_gap_after_db": 4.056672595933601,
+                "original_high_to_full_rms": 0.010914246768588843,
+                "reference_high_to_full_rms": 0.02477382599278171,
+                "filtered_high_to_full_rms": 0.021589328420197836,
+                "aspiration_rms_to_vowel": 0.0,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        },
+        {
+          "spoken_span": [
+            53,
+            56
+          ],
+          "source_window_samples": [
+            265440,
+            279600
+          ],
+          "output_window_samples": [
+            265440,
+            279600
+          ],
+          "actual_inserted_syllable_samples": [
+            265440,
+            279600
+          ],
+          "realized_pcm_sha256": "bdc31b89d29d556f5302b9e40e8a9fa38cc40317a443003d0d90222711e2dfb7",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 14160,
+            "donor_samples": 12420,
+            "output_samples": 14160,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 209.36847729477054,
+            "right_edge_f0_hz": 245.0514918010702,
+            "native_window_f0_hz": 223.2006179934599,
+            "target_register_hz": 226.00215772157716,
+            "output_f0_hz": 221.0282792859882,
+            "target_pitch_hz": [
+              219.5,
+              215.32,
+              218.57,
+              220.24,
+              221.64,
+              232.43,
+              232.08,
+              229.91,
+              230.84
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              0.8038123951918621,
+              8.229507345339313,
+              4.706149439021934
+            ],
+            "output_corrected_h1_h2_db": 8.484017097378372,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -19.98470748582121,
+            "output_voiced_rms_dbfs": -20.518224899425405,
+            "applied_vowel_tilt_db_per_octave": -1.5645697204136693,
+            "core_gain_db": 1.2888268261085742,
+            "release_gain_db": 7.733212720786959,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.13048917893457318,
+              0.303387562797681
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                58,
+                59
+              ],
+              "samples": [
+                294120,
+                298200
+              ],
+              "pcm_sha256": "b615903e8424ce473773cdafccdc740bef0357d72f161d39a9dd5734f685a6c1",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 12,
+                "reference_voiced_center_range_ms": [
+                  70,
+                  125
+                ],
+                "source_vowel_starts_ms": 115,
+                "unchanged_prefix_samples": 2759,
+                "reference_word_pcm_sha256": "b615903e8424ce473773cdafccdc740bef0357d72f161d39a9dd5734f685a6c1",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.2,
+                  3.225,
+                  3.55,
+                  -4.15,
+                  -5.425,
+                  3.152,
+                  -2.598,
+                  -2.829,
+                  -2.689,
+                  5.068
+                ],
+                "same_vowel_gap_before_db": 9.128184558594665,
+                "same_vowel_gap_after_db": 6.156238066041368,
+                "original_high_to_full_rms": 0.009955087842691657,
+                "reference_high_to_full_rms": 0.025280669328377064,
+                "filtered_high_to_full_rms": 0.021884789406865113,
+                "aspiration_rms_to_vowel": 0.0,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        }
+      ],
+      "previous_pcm_sha256": "72b9ead9ac48e5d96358f86e028b17cf3609d456290e13b13e30d2f6c11a5b40",
+      "output_pcm_sha256": "a54a41da9b754dec436f7d4e95ba5e33fa3b8f29ff9b06803b18d57d1f4e859f",
+      "sample_count": 328767
+    },
+    {
+      "cue": "p1_13",
+      "edits": [
+        {
+          "spoken_span": [
+            13,
+            16
+          ],
+          "source_window_samples": [
+            75600,
+            89400
+          ],
+          "output_window_samples": [
+            75600,
+            89400
+          ],
+          "actual_inserted_syllable_samples": [
+            75600,
+            89400
+          ],
+          "realized_pcm_sha256": "a745a7ecda61a4349ecb2e4144509de4bee0676557c466b59c2f809b0716b4b6",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13800,
+            "donor_samples": 12420,
+            "output_samples": 13800,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 221.40088387394138,
+            "right_edge_f0_hz": 243.3245130448713,
+            "native_window_f0_hz": 244.65609558479574,
+            "target_register_hz": 240.2091015552959,
+            "output_f0_hz": 235.68393906047697,
+            "target_pitch_hz": [
+              204.44,
+              209.24,
+              218.36,
+              236.33,
+              239.17,
+              248.48,
+              248.81,
+              246.16,
+              243.37
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              1.63922261100933,
+              7.731247310731688,
+              4.929033181641673
+            ],
+            "output_corrected_h1_h2_db": 7.133301311442119,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -21.764427367148997,
+            "output_voiced_rms_dbfs": -22.49112167247835,
+            "applied_vowel_tilt_db_per_octave": -1.4977045976277477,
+            "core_gain_db": -0.3023587174703928,
+            "release_gain_db": 6.142027177207994,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.12717165743623657,
+              0.295674319675706
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                18,
+                19
+              ],
+              "samples": [
+                103320,
+                108120
+              ],
+              "pcm_sha256": "6eb213f295284ebd72cce79da613f3777b12270a29932d089e7314f283c3ce6c",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 22,
+                "reference_voiced_center_range_ms": [
+                  20,
+                  125
+                ],
+                "source_vowel_starts_ms": 110,
+                "unchanged_prefix_samples": 2639,
+                "reference_word_pcm_sha256": "6eb213f295284ebd72cce79da613f3777b12270a29932d089e7314f283c3ce6c",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.367,
+                  0.215,
+                  3.539,
+                  -1.344,
+                  -5.386,
+                  0.993,
+                  -3.634,
+                  -2.457,
+                  -2.459,
+                  5.08
+                ],
+                "same_vowel_gap_before_db": 7.876265562641175,
+                "same_vowel_gap_after_db": 3.1770803574892614,
+                "original_high_to_full_rms": 0.010204152894270978,
+                "reference_high_to_full_rms": 0.05418243118340217,
+                "filtered_high_to_full_rms": 0.020466269344458173,
+                "aspiration_rms_to_vowel": 0.03635559934809294,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        },
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "source_window_samples": [
+            165720,
+            179160
+          ],
+          "output_window_samples": [
+            165720,
+            179160
+          ],
+          "actual_inserted_syllable_samples": [
+            165720,
+            179160
+          ],
+          "realized_pcm_sha256": "2010afde37e250c7a8e050f0dc5c39b696cf14a074bb8c3f4671492a1580e42d",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13440,
+            "donor_samples": 12420,
+            "output_samples": 13440,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 237.21170192986344,
+            "right_edge_f0_hz": 250.8077506883902,
+            "native_window_f0_hz": 253.65021182134078,
+            "target_register_hz": 250.07185171600383,
+            "output_f0_hz": 245.66567161852532,
+            "target_pitch_hz": [
+              214.15,
+              224.49,
+              223.54,
+              238.21,
+              249.02,
+              257.03,
+              257.03,
+              255.67,
+              252.78
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              1.0754128893396655,
+              8.283699891293326,
+              6.463092650046132
+            ],
+            "output_corrected_h1_h2_db": 8.00754257849033,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -22.010245987310967,
+            "output_voiced_rms_dbfs": -22.63418711255106,
+            "applied_vowel_tilt_db_per_octave": -1.03748675710641,
+            "core_gain_db": -0.6810333718933204,
+            "release_gain_db": 5.763352522785066,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.1238541359379,
+              0.28796107655373115
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                35,
+                36
+              ],
+              "samples": [
+                191160,
+                196200
+              ],
+              "pcm_sha256": "2700419d45370f634aeea486aa481d64fa63748103af606068e47a472feb198f",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 14,
+                "reference_voiced_center_range_ms": [
+                  15,
+                  180
+                ],
+                "source_vowel_starts_ms": 25,
+                "unchanged_prefix_samples": 1920,
+                "reference_word_pcm_sha256": "2700419d45370f634aeea486aa481d64fa63748103af606068e47a472feb198f",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.445,
+                  -1.193,
+                  3.305,
+                  -4.15,
+                  -5.444,
+                  2.764,
+                  -3.515,
+                  -1.828,
+                  1.963,
+                  5.324
+                ],
+                "same_vowel_gap_before_db": 8.35750430216539,
+                "same_vowel_gap_after_db": 3.4194553394009533,
+                "original_high_to_full_rms": 0.009528825891491894,
+                "reference_high_to_full_rms": 0.05044296399395929,
+                "filtered_high_to_full_rms": 0.02207752007396167,
+                "aspiration_rms_to_vowel": 0.03195642000763262,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        }
+      ],
+      "previous_pcm_sha256": "59485045f36c1db44f3eca5ce7d8863c328021c186678688bb8b2258a7735286",
+      "output_pcm_sha256": "dae7de0dfdb7de25fe1aeabb6d49de507852349b0dcec54d2e4a09b788229ecf",
+      "sample_count": 385884
+    },
+    {
+      "cue": "p1_16",
+      "edits": [
+        {
+          "spoken_span": [
+            44,
+            47
+          ],
+          "source_window_samples": [
+            234120,
+            247320
+          ],
+          "output_window_samples": [
+            234120,
+            247320
+          ],
+          "actual_inserted_syllable_samples": [
+            234120,
+            247320
+          ],
+          "realized_pcm_sha256": "1d90050fd6a76f13c4001ff0855e2fb1315b0a045d72958eb0784cc91e5ed739",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13200,
+            "donor_samples": 12420,
+            "output_samples": 13200,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 217.46962962787177,
+            "right_edge_f0_hz": 242.47513288357035,
+            "native_window_f0_hz": 257.09982299515707,
+            "target_register_hz": 246.25417204278187,
+            "output_f0_hz": 243.1402273998031,
+            "target_pitch_hz": [
+              209.32,
+              209.6,
+              209.39,
+              220.69,
+              246.46,
+              255.16,
+              256.57,
+              256.75,
+              249.5
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              3.694915814203161,
+              1.6971645831768827,
+              5.513162137538284
+            ],
+            "output_corrected_h1_h2_db": 7.571754983571246,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -20.299213312910783,
+            "output_voiced_rms_dbfs": -20.846599794242042,
+            "applied_vowel_tilt_db_per_octave": -1.8,
+            "core_gain_db": 1.3193257697507266,
+            "release_gain_db": 7.763711664429112,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.12164245493900891,
+              0.2828189144724145
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                49,
+                50
+              ],
+              "samples": [
+                264600,
+                270120
+              ],
+              "pcm_sha256": "b12eae5bc12f987264ec5c041610a4aed2a270900ce8014cfb1c836bdf5589a6",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 31,
+                "reference_voiced_center_range_ms": [
+                  35,
+                  195
+                ],
+                "source_vowel_starts_ms": 25,
+                "unchanged_prefix_samples": 1920,
+                "reference_word_pcm_sha256": "b12eae5bc12f987264ec5c041610a4aed2a270900ce8014cfb1c836bdf5589a6",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.423,
+                  -0.784,
+                  3.465,
+                  -1.675,
+                  -5.288,
+                  3.1,
+                  -3.524,
+                  -2.547,
+                  -1.859,
+                  5.113
+                ],
+                "same_vowel_gap_before_db": 7.460567517955904,
+                "same_vowel_gap_after_db": 4.224948929809014,
+                "original_high_to_full_rms": 0.010625594329059422,
+                "reference_high_to_full_rms": 0.033895587464455985,
+                "filtered_high_to_full_rms": 0.021693982714770098,
+                "aspiration_rms_to_vowel": 0.014510698007874316,
+                "tract_shaped_residual_rms_to_vowel": 0.07699999999999999,
+                "human_listening": "pending"
+              }
+            }
+          }
+        },
+        {
+          "spoken_span": [
+            61,
+            64
+          ],
+          "source_window_samples": [
+            328200,
+            342120
+          ],
+          "output_window_samples": [
+            328200,
+            342120
+          ],
+          "actual_inserted_syllable_samples": [
+            328200,
+            342120
+          ],
+          "realized_pcm_sha256": "da90f2802bd011f54566f75398ab09205bf1a8c8981c9f6396ca1f7a487cc264",
+          "context_match": {
+            "method": "Praat pitch-synchronous overlap-add; deterministic WSOLA duration; vowel-only spectral tilt",
+            "praat_version": "6.1.38",
+            "layout": "full_calibrated_window",
+            "sample_rate": 24000,
+            "onset_sample": 0,
+            "end_sample": 13920,
+            "donor_samples": 12420,
+            "output_samples": 13920,
+            "donor_f0_hz": 187.23689902057762,
+            "left_edge_f0_hz": 267.41420090622427,
+            "right_edge_f0_hz": 252.16498192440855,
+            "native_window_f0_hz": 246.00455661834124,
+            "target_register_hz": 251.06696989126115,
+            "output_f0_hz": 250.09219479204256,
+            "target_pitch_hz": [
+              227.88,
+              234.55,
+              233.16,
+              253.93,
+              253.75,
+              258.3,
+              256.44,
+              249.68,
+              243.9
+            ],
+            "donor_corrected_h1_h2_db": 9.921381840400832,
+            "context_corrected_h1_h2_db": [
+              -3.303823759166661,
+              4.343455822729836,
+              6.1072571797887765
+            ],
+            "output_corrected_h1_h2_db": 7.764830357357901,
+            "donor_voiced_rms_dbfs": -22.104255912628386,
+            "context_target_voiced_rms_dbfs": -20.525827533680435,
+            "output_voiced_rms_dbfs": -21.226208619410176,
+            "applied_vowel_tilt_db_per_octave": -1.6733778053012986,
+            "core_gain_db": 0.6071898968622992,
+            "release_gain_db": 7.051575791540684,
+            "source_core_s": [
+              0.13624999999999998,
+              0.21625
+            ],
+            "output_core_s": [
+              0.1282774979356821,
+              0.29824540071636435
+            ],
+            "human_listening": "pending",
+            "vowel_reference": {
+              "text": "在",
+              "spoken_span": [
+                66,
+                67
+              ],
+              "samples": [
+                359400,
+                364200
+              ],
+              "pcm_sha256": "12324c4e5910d4c72f85605e96d82e200010381eecda0fb87dacdfbb4904d683",
+              "analysis": {
+                "method": "broad voiced-band correction plus bounded same-speaker periodic-residual aspiration",
+                "reference": "Chinese /ai/ from a separate 在 word interval",
+                "selected_reference_frames": 20,
+                "reference_voiced_center_range_ms": [
+                  55,
+                  150
+                ],
+                "source_vowel_starts_ms": 25,
+                "unchanged_prefix_samples": 1920,
+                "reference_word_pcm_sha256": "12324c4e5910d4c72f85605e96d82e200010381eecda0fb87dacdfbb4904d683",
+                "band_edges_hz": [
+                  150,
+                  300,
+                  550,
+                  850,
+                  1250,
+                  1800,
+                  2550,
+                  3500,
+                  5000,
+                  7500,
+                  10500
+                ],
+                "band_gain_db": [
+                  -2.376,
+                  0.059,
+                  3.553,
+                  -0.935,
+                  -5.262,
+                  2.826,
+                  -3.534,
+                  -2.461,
+                  -2.197,
+                  5.094
+                ],
+                "same_vowel_gap_before_db": 6.860491845557412,
+                "same_vowel_gap_after_db": 3.5836995710131494,
+                "original_high_to_full_rms": 0.010849638130522398,
+                "reference_high_to_full_rms": 0.04007485622221948,
+                "filtered_high_to_full_rms": 0.022850124711340073,
+                "aspiration_rms_to_vowel": 0.02073802553996883,
+                "tract_shaped_residual_rms_to_vowel": 0.077,
+                "human_listening": "pending"
+              }
+            }
+          }
+        }
+      ],
+      "previous_pcm_sha256": "0ed57ad3547f89784685e36c88546444f01441ee44872702bffe0b159beef850",
+      "output_pcm_sha256": "40e46755cf9061379966ef21bb8d19a24e3d1d9c6cba60b8f08c8dccc9f0a7e8",
+      "sample_count": 511585
+    }
+  ],
+  "method": "context_matched_approved_syllable",
+  "human_listening": "pending"
+}

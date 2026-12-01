@@ -1,0 +1,924 @@
+{
+  "schema_version": "1.0",
+  "board_revision": "5d3b774309138d16ce114c7faa88038df66c84c957dd5bfcf9c5dc0363d3c7a0",
+  "plan_audio_hash": "4a3bbd78c9814fa660abb626474cc56a995f039ea767c9f0f87d2dcfce4a49ef",
+  "provider_mode": "qwen",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "capabilities": {
+    "supports_ssml": true,
+    "supports_bookmarks": false,
+    "supports_word_boundaries": false,
+    "supports_phoneme": true,
+    "supports_mathml": false,
+    "native_sentence": true,
+    "supports_pinyin": true
+  },
+  "cache_hits": 15,
+  "utterances": [
+    {
+      "audio_sha256": "3877e75ec01b31ced54244b8af8b7004a895db8a8351aa4485855aead369fda3",
+      "pcm_sha256": "adf6b81d5256f0eb689cbf86250b89748822c19747c3563ac698284e19e9495b",
+      "sample_rate": 24000,
+      "sample_count": 173218,
+      "duration_s": 7.217416666666667,
+      "peak_dbfs": -6.4777,
+      "clipped_samples": 0,
+      "utterance_id": "p1_01",
+      "tts_text": "累次积分。累次积分，是把二重积分，化成两个定积分，依次计算。",
+      "spoken_text": "累次积分。累次积分，是把二重积分化成两个定积分，依次计算。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "cd8c93c11e808919d3b7f5e2d64d39059df584341acac1c0ae53a31aa2cf3ce0",
+      "submitted_controls": [
+        {
+          "start": 12,
+          "end": 16,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        }
+      ],
+      "request_hash": "c49ac952458a2d3b6ede2bfdbb90c489c70e2c4437ad3e3d7fcf282b438565dd",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            12,
+            16
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            19,
+            81
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/54d234db8dcb622a04843ad6eb5f23c244c991d9e453223ce4630f4f595a4028.original",
+      "raw_sha256": "54d234db8dcb622a04843ad6eb5f23c244c991d9e453223ce4630f4f595a4028",
+      "audio_path": "narration/audio-cache/native/3877e75ec01b31ced54244b8af8b7004a895db8a8351aa4485855aead369fda3.wav",
+      "cache_key": "c49ac952458a2d3b6ede2bfdbb90c489c70e2c4437ad3e3d7fcf282b438565dd",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "78452234093d37efbd80275f887747a794dbc99e42ea14b43fd4418e796820a2",
+      "pcm_sha256": "749405c291ad4b237a88701e98bc5e4332effab367cbe701c209285cd1efc708",
+      "sample_rate": 24000,
+      "sample_count": 112696,
+      "duration_s": 4.695666666666667,
+      "peak_dbfs": -7.8817,
+      "clipped_samples": 0,
+      "utterance_id": "p1_03",
+      "tts_text": "关键是把积分区域，用不等式准确表示出来。",
+      "spoken_text": "关键是把积分区域，用不等式准确表示出来。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fb1ad766c10a2d32b798145ea1728d9f1d64baba004c786c0cedb30c37bc8359",
+      "submitted_controls": [],
+      "request_hash": "a702f21822e34e9c20c68ef8bfa93cadee689db6b2cb6c2fa17c7a62905d6544",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/6734cc0135f05db5566fac67d9394dba65d131e60ac79e806bce4ca2c70aa454.original",
+      "raw_sha256": "6734cc0135f05db5566fac67d9394dba65d131e60ac79e806bce4ca2c70aa454",
+      "audio_path": "narration/audio-cache/native/78452234093d37efbd80275f887747a794dbc99e42ea14b43fd4418e796820a2.wav",
+      "cache_key": "a702f21822e34e9c20c68ef8bfa93cadee689db6b2cb6c2fa17c7a62905d6544",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "4faf39ac959b48df552f762cd180d1aa0d0da4f8a6085a82c2756fa9fc3a3d86",
+      "pcm_sha256": "1237fe732fbc2f2ce2400a8c6a6670eac775fead58367f3653d6e1afbb97c9ef",
+      "sample_rate": 24000,
+      "sample_count": 58435,
+      "duration_s": 2.4347916666666665,
+      "peak_dbfs": -9.2091,
+      "clipped_samples": 0,
+      "utterance_id": "p1_04",
+      "tts_text": "先积 y，再积 x。",
+      "spoken_text": "先积 y，再积 x。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "3b75a638620fb0142138b8d1cdda91fd65af7873ae8b7cfd8325487eb1146787",
+      "submitted_controls": [],
+      "request_hash": "05f072b753751e848c9e5b31b1469ec4857ed6e773cc1b6c2726a460d5f04c04",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/54ae64a588985d8b46a7af29c6ce39f9c2d83be466706c2653d7645cf086c747.original",
+      "raw_sha256": "54ae64a588985d8b46a7af29c6ce39f9c2d83be466706c2653d7645cf086c747",
+      "audio_path": "narration/audio-cache/native/4faf39ac959b48df552f762cd180d1aa0d0da4f8a6085a82c2756fa9fc3a3d86.wav",
+      "cache_key": "05f072b753751e848c9e5b31b1469ec4857ed6e773cc1b6c2726a460d5f04c04",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "6e76169782ef45b44ed833441c7f8ed4c90fae9e1e381237174a853db599306e",
+      "pcm_sha256": "70d7d1adbcbca9bfae942a5b1a6e6148204668c565cd6cbf99290716ca7700c0",
+      "sample_rate": 24000,
+      "sample_count": 348522,
+      "duration_s": 14.52175,
+      "peak_dbfs": -5.8854,
+      "clipped_samples": 0,
+      "utterance_id": "p1_05",
+      "tts_text": "若 D 是满足下列条件的点 x，y 的集合：a 小于等于 x，小于等于 b，phi一 x 小于等于 y，小于等于phi二 x，则称 D 为 x 型区域。",
+      "spoken_text": "若 D 是满足下列条件的点 x，y 的集合：a 小于等于 x，小于等于 b，phi一 x 小于等于 y，小于等于phi二 x，则称 D 为 x 型区域。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fed6a3adaecc475b8e1d3c5958550cff4a70801f706f27096e59a50e2794c617",
+      "submitted_controls": [
+        {
+          "start": 38,
+          "end": 41,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        },
+        {
+          "start": 56,
+          "end": 59,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        }
+      ],
+      "request_hash": "d7ddab491687ef72d2ad1c3ad8a91ce9710202019f97e7f17c4153029d612942",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            38,
+            41
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            45,
+            93
+          ]
+        },
+        {
+          "spoken_span": [
+            56,
+            59
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            108,
+            156
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/42d19d6ee64f1a69256101ccbbb844b7932ca84eb015f92b51d842449e587939.original",
+      "raw_sha256": "42d19d6ee64f1a69256101ccbbb844b7932ca84eb015f92b51d842449e587939",
+      "audio_path": "narration/audio-cache/native/6e76169782ef45b44ed833441c7f8ed4c90fae9e1e381237174a853db599306e.wav",
+      "cache_key": "d7ddab491687ef72d2ad1c3ad8a91ce9710202019f97e7f17c4153029d612942",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "df09088de4479489ad70a6918cb46522d7cd5e50c1be190ffe414ab8c6150533",
+      "pcm_sha256": "886a888409efba31da800e84d07d43f30900a0633127c31f4bbe66da9c9a421c",
+      "sample_rate": 24000,
+      "sample_count": 162783,
+      "duration_s": 6.782625,
+      "peak_dbfs": -6.8675,
+      "clipped_samples": 0,
+      "utterance_id": "p1_09",
+      "tts_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "spoken_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "59f7f149eb9b4fcc886a050b98e1fe3a960371cc6be42945dec1d5b9fadce5d3",
+      "submitted_controls": [
+        {
+          "start": 13,
+          "end": 16,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        }
+      ],
+      "request_hash": "20da8ef6ccef10eacf1973525ab9dcb197f503584a60f85940292a35e8d98208",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            13,
+            16
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            20,
+            68
+          ]
+        },
+        {
+          "spoken_span": [
+            26,
+            29
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            78,
+            126
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/8cffaf740f618b3e0d0d64f6ecb7ef0fbe129e19a7d9420494c59a3a5b619b82.original",
+      "raw_sha256": "8cffaf740f618b3e0d0d64f6ecb7ef0fbe129e19a7d9420494c59a3a5b619b82",
+      "audio_path": "narration/audio-cache/native/df09088de4479489ad70a6918cb46522d7cd5e50c1be190ffe414ab8c6150533.wav",
+      "cache_key": "20da8ef6ccef10eacf1973525ab9dcb197f503584a60f85940292a35e8d98208",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "fc72cc21ad8a3d4164b3cbf95f3e58a072c166b060510b90a8f42ec07d507d86",
+      "pcm_sha256": "f4d9609b517ce31ae1b3c68c563a15ad075b232c11c9028e54647d61af1daf92",
+      "sample_rate": 24000,
+      "sample_count": 436174,
+      "duration_s": 18.173916666666667,
+      "peak_dbfs": -5.862,
+      "clipped_samples": 0,
+      "utterance_id": "p1_10",
+      "tts_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b 积分，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spoken_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b 积分，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "babed0bd61ca8f19d04bd1acf4334b88f7f1ac57686f4a88524d534843082e07",
+      "submitted_controls": [
+        {
+          "start": 46,
+          "end": 50,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        },
+        {
+          "start": 75,
+          "end": 78,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        },
+        {
+          "start": 83,
+          "end": 86,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        }
+      ],
+      "request_hash": "ad28f317b7ff69246e89496c3e07de13390ca9a336479dd73de3a83891cafbd4",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            46,
+            50
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            53,
+            115
+          ]
+        },
+        {
+          "spoken_span": [
+            75,
+            78
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            140,
+            188
+          ]
+        },
+        {
+          "spoken_span": [
+            83,
+            86
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            193,
+            241
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/c9d984f1f68f6628778d5cdd6989342a5d7d52fb94c1220f6d0d1aa36bcdb380.original",
+      "raw_sha256": "c9d984f1f68f6628778d5cdd6989342a5d7d52fb94c1220f6d0d1aa36bcdb380",
+      "audio_path": "narration/audio-cache/native/fc72cc21ad8a3d4164b3cbf95f3e58a072c166b060510b90a8f42ec07d507d86.wav",
+      "cache_key": "ad28f317b7ff69246e89496c3e07de13390ca9a336479dd73de3a83891cafbd4",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "deb41884195069c0866acf5958f4cf7c41eaaf995e6909be80a8765325fbad09",
+      "pcm_sha256": "2a2f486ca65d70ced68007bf8f3800bfc88f1553e6cd2d3cba810a488a3f87cb",
+      "sample_rate": 24000,
+      "sample_count": 350609,
+      "duration_s": 14.608708333333333,
+      "peak_dbfs": -4.0968,
+      "clipped_samples": 0,
+      "utterance_id": "p1_14",
+      "tts_text": "也常简写为：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spoken_text": "也常简写为：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "ffa496862504c02f2da78173f42e7049429bf30faaa70390bde2c08f58e906c3",
+      "submitted_controls": [
+        {
+          "start": 20,
+          "end": 24,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        },
+        {
+          "start": 46,
+          "end": 49,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        },
+        {
+          "start": 54,
+          "end": 57,
+          "text": "phi",
+          "kind": "cmu",
+          "value": "F AY1"
+        }
+      ],
+      "request_hash": "8bdfdf626e6ca0366e86731e7e99d6949ecc856cd3091648792930f7946083d1",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            20,
+            24
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            27,
+            89
+          ]
+        },
+        {
+          "spoken_span": [
+            46,
+            49
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            111,
+            159
+          ]
+        },
+        {
+          "spoken_span": [
+            54,
+            57
+          ],
+          "kind": "cmu",
+          "value": "F AY1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            164,
+            212
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/5ca3ccb435629f556c6e7ca33bd570fbebe412bdb66dc5326c4696cc9411ad77.original",
+      "raw_sha256": "5ca3ccb435629f556c6e7ca33bd570fbebe412bdb66dc5326c4696cc9411ad77",
+      "audio_path": "narration/audio-cache/native/deb41884195069c0866acf5958f4cf7c41eaaf995e6909be80a8765325fbad09.wav",
+      "cache_key": "8bdfdf626e6ca0366e86731e7e99d6949ecc856cd3091648792930f7946083d1",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "3b8d66c58d481cfbe513ae4ef3d0a32e2689e85954d00c431d7069fde0d7cc9b",
+      "pcm_sha256": "5da00300eda0ef20878e6ac14340329f18051e5fa77eb4ce06b2f9e16d3c9bca",
+      "sample_rate": 24000,
+      "sample_count": 158609,
+      "duration_s": 6.608708333333333,
+      "peak_dbfs": -3.8874,
+      "clipped_samples": 0,
+      "utterance_id": "p3_01",
+      "tts_text": "例题。计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "spoken_text": "例题。计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "d00bafce6943216bae32e23505f393ba1cabe9d7973839579618711982c42818",
+      "submitted_controls": [
+        {
+          "start": 27,
+          "end": 31,
+          "text": "二重积分",
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1"
+        }
+      ],
+      "request_hash": "b2b276f5e7fabef2b9835918a3f407a8e4290e6f86d29dbfb280111ae6c39d41",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            27,
+            31
+          ],
+          "kind": "pinyin",
+          "value": "er4 chong2 ji1 fen1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            34,
+            96
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/c6106b379cadbf75843dd821fb171f21bebc70f55a2dd35541b9dc00d1c68386.original",
+      "raw_sha256": "c6106b379cadbf75843dd821fb171f21bebc70f55a2dd35541b9dc00d1c68386",
+      "audio_path": "narration/audio-cache/native/3b8d66c58d481cfbe513ae4ef3d0a32e2689e85954d00c431d7069fde0d7cc9b.wav",
+      "cache_key": "b2b276f5e7fabef2b9835918a3f407a8e4290e6f86d29dbfb280111ae6c39d41",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "416426f57b0e36a72994f5c0909286d3b6ff55c92afd031e6aae4a4f044cac3d",
+      "pcm_sha256": "f5eac1842fd8544d480a21b4352ec2792ba039ad03fc3a764b96e84c3dceb8d7",
+      "sample_rate": 24000,
+      "sample_count": 171131,
+      "duration_s": 7.130458333333333,
+      "peak_dbfs": -6.9905,
+      "clipped_samples": 0,
+      "utterance_id": "p3_03",
+      "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "b9c6ec4fdde47fdadd60c94c542248b248fecadc70682314f810d3110c9f1132",
+      "submitted_controls": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "曲线",
+          "kind": "pinyin",
+          "value": "qu3 xian4"
+        }
+      ],
+      "request_hash": "092a72e6759224c64bb211cfe1785d937e754342dcc6862d01de4b1d1f5fc365",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            7,
+            9
+          ],
+          "kind": "pinyin",
+          "value": "qu3 xian4",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            14,
+            64
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/959f1f7fef0105f111e7eda2e1c93e1b593684bc59de7445ca9035ea84581bfa.original",
+      "raw_sha256": "959f1f7fef0105f111e7eda2e1c93e1b593684bc59de7445ca9035ea84581bfa",
+      "audio_path": "narration/audio-cache/native/416426f57b0e36a72994f5c0909286d3b6ff55c92afd031e6aae4a4f044cac3d.wav",
+      "cache_key": "092a72e6759224c64bb211cfe1785d937e754342dcc6862d01de4b1d1f5fc365",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "33e9a11ebf2e2aaf8bfa0bb4ea1fc3e7c71a6dde24ce1e089a06aca5be1fca0c",
+      "pcm_sha256": "d79e1b753fc402ad12740423be2841b4abab09da46f6e15c4ca2dd3e430c222e",
+      "sample_rate": 24000,
+      "sample_count": 73044,
+      "duration_s": 3.0435,
+      "peak_dbfs": -8.3064,
+      "clipped_samples": 0,
+      "utterance_id": "p3_04",
+      "tts_text": "解。先积 y，再积 x。",
+      "spoken_text": "解。先积 y，再积 x。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "527485cf3fb826c208a6cfaa1b7057c8f1e08108c18b38c3bc72472da8d02c28",
+      "submitted_controls": [],
+      "request_hash": "07ef0d83a2c640c31760c17253b68bf83b63454e102633519e86e6d7f16786a7",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/79e9c5c5ec7603a5d928e0365648644e656292b2234ad8f6c86973084972ffa7.original",
+      "raw_sha256": "79e9c5c5ec7603a5d928e0365648644e656292b2234ad8f6c86973084972ffa7",
+      "audio_path": "narration/audio-cache/native/33e9a11ebf2e2aaf8bfa0bb4ea1fc3e7c71a6dde24ce1e089a06aca5be1fca0c.wav",
+      "cache_key": "07ef0d83a2c640c31760c17253b68bf83b63454e102633519e86e6d7f16786a7",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "38496c07dd8c15bb7ed7ec1d342100efca7ec89924377aeb446bb6dab0bea350",
+      "pcm_sha256": "1fd2df13c6e2324fdde91ad403b46c9eef66109e753f0b8f13a81e47c696e9de",
+      "sample_rate": 24000,
+      "sample_count": 173218,
+      "duration_s": 7.217416666666667,
+      "peak_dbfs": -5.4259,
+      "clipped_samples": 0,
+      "utterance_id": "p3_05",
+      "tts_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "spoken_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "f88b414c49636676edcdbc087a7d65adec1c79059ae1f9a21a21c12920ad5e5d",
+      "submitted_controls": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "曲线",
+          "kind": "pinyin",
+          "value": "qu3 xian4"
+        }
+      ],
+      "request_hash": "36dbd666d01575b346fc0adb07ace959a54ea3f297be8e982b2b16f4ce147955",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            2,
+            4
+          ],
+          "kind": "pinyin",
+          "value": "qu3 xian4",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            9,
+            59
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/01caac5c01dce15a34d0c089eb89c16eb512f7a07be5a20627e60e2a3bfa1afd.original",
+      "raw_sha256": "01caac5c01dce15a34d0c089eb89c16eb512f7a07be5a20627e60e2a3bfa1afd",
+      "audio_path": "narration/audio-cache/native/38496c07dd8c15bb7ed7ec1d342100efca7ec89924377aeb446bb6dab0bea350.wav",
+      "cache_key": "36dbd666d01575b346fc0adb07ace959a54ea3f297be8e982b2b16f4ce147955",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "d321d9f47e09db42a93eb7c23a8e60ee32eb4ddaeedcc03d3e828cb20ddeedb1",
+      "pcm_sha256": "31efce2bbb2cab7b68667dc8696de5973c57a97d1edf22fef2767079008065e0",
+      "sample_rate": 24000,
+      "sample_count": 244174,
+      "duration_s": 10.173916666666667,
+      "peak_dbfs": -3.9862,
+      "clipped_samples": 0,
+      "utterance_id": "p3_06",
+      "tts_text": "区域可表示为：D 中的点满足零小于等于 x，小于等于二，x 平方小于等于 y，小于等于二 x。",
+      "spoken_text": "区域可表示为：D 中的点满足零小于等于 x，小于等于二，x 平方小于等于 y，小于等于二 x。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "36cbb4377c6e309794520e27e2c66aab0a2393adbb5427e2a07f038715f884d3",
+      "submitted_controls": [],
+      "request_hash": "6210804f063bcd1033519220bfdf29e03edebb5bb534a2677c0159355e01945a",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/b5884bf73c1868257ceb533c635e1b6cea35ba7b5ba08c87591915219970d7d2.original",
+      "raw_sha256": "b5884bf73c1868257ceb533c635e1b6cea35ba7b5ba08c87591915219970d7d2",
+      "audio_path": "narration/audio-cache/native/d321d9f47e09db42a93eb7c23a8e60ee32eb4ddaeedcc03d3e828cb20ddeedb1.wav",
+      "cache_key": "6210804f063bcd1033519220bfdf29e03edebb5bb534a2677c0159355e01945a",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "4cefacf4fdcbaa005a79574fed5f46505f701f171c0e55ee6df09251647e0803",
+      "pcm_sha256": "ced25aea0ce8355282bf07b049520e21942f4f4ceb42909dfd2043cb60266c96",
+      "sample_rate": 24000,
+      "sample_count": 235826,
+      "duration_s": 9.826083333333333,
+      "peak_dbfs": -4.1736,
+      "clipped_samples": 0,
+      "utterance_id": "p3_09",
+      "tts_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "spoken_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "cf85977d46f586c421ef805b22f27401329bbf5b7da55df982990130c4ba3c70",
+      "submitted_controls": [],
+      "request_hash": "512c044be523fb390a8bbbed52251faad19883e00185795b08f72e51ad6c0cc5",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/0f2110ab490aa4c378933fded9601b23e35bd3639ac78484aaf7de00b62457b5.original",
+      "raw_sha256": "0f2110ab490aa4c378933fded9601b23e35bd3639ac78484aaf7de00b62457b5",
+      "audio_path": "narration/audio-cache/native/4cefacf4fdcbaa005a79574fed5f46505f701f171c0e55ee6df09251647e0803.wav",
+      "cache_key": "512c044be523fb390a8bbbed52251faad19883e00185795b08f72e51ad6c0cc5",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "1e044a3ca690a10a6159c753972fdd429d861c0a9654926eaecb44c16b219ade",
+      "pcm_sha256": "cd318cba6b422d274f307ce7cf95567fa7f2eaf1684e72e5c29d5d5e4183e744",
+      "sample_rate": 24000,
+      "sample_count": 298435,
+      "duration_s": 12.434791666666667,
+      "peak_dbfs": -6.2827,
+      "clipped_samples": 0,
+      "utterance_id": "p3_10",
+      "tts_text": "等于从零到二对 x 积分，方括号内是 x y 加二分之 y 平方。取上限二 x，下限 x 平方，作差。",
+      "spoken_text": "等于从零到二对 x 积分，方括号内是 x y 加二分之 y 平方。取上限二 x，下限 x 平方，作差。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "fb75c3c33d1eebf84ff9df2cc83d097c5cffaeb90c97bc7ed98439c4effe77dc",
+      "submitted_controls": [
+        {
+          "start": 48,
+          "end": 50,
+          "text": "作差",
+          "kind": "pinyin",
+          "value": "zuo4 cha1"
+        }
+      ],
+      "request_hash": "92ece64e562055683ddea9921b58158b4df5500e4ae64cd68b1d60511692c003",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            48,
+            50
+          ],
+          "kind": "pinyin",
+          "value": "zuo4 cha1",
+          "returned_normalized_span": null,
+          "request_field": "input.text",
+          "request_span": [
+            55,
+            105
+          ]
+        }
+      ],
+      "raw_audio_path": "narration/audio-cache/native/853e2bbdce21fbbd6cffef4dcbd45c428daabbce0da2879c3df65a9af138a96f.original",
+      "raw_sha256": "853e2bbdce21fbbd6cffef4dcbd45c428daabbce0da2879c3df65a9af138a96f",
+      "audio_path": "narration/audio-cache/native/1e044a3ca690a10a6159c753972fdd429d861c0a9654926eaecb44c16b219ade.wav",
+      "cache_key": "92ece64e562055683ddea9921b58158b4df5500e4ae64cd68b1d60511692c003",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    },
+    {
+      "audio_sha256": "b83d94cfbd1c6d2a0aff3a99984a5ed249f1bf2067749f12d8dcb0eb05145a1d",
+      "pcm_sha256": "c14a4565a2f2dd71b27ff57eb222b68e541f3479991eac6c4051f0491eb88ba4",
+      "sample_rate": 24000,
+      "sample_count": 317218,
+      "duration_s": 13.217416666666667,
+      "peak_dbfs": -4.7945,
+      "clipped_samples": 0,
+      "utterance_id": "p3_13",
+      "tts_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。等于，十五分之五十二。",
+      "spoken_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。等于，十五分之五十二。",
+      "voice": "longanlingxin",
+      "rate": "-8%",
+      "reading_profile": "zh-classroom-v1",
+      "model": "qwen-audio-3.0-tts-plus",
+      "provider": "qwen",
+      "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+      "pronunciation_strategy": "native_sentence",
+      "reading_hash": "e1c644e748e15128cdc83d88271f8bbf9cf515da6d883bdfec9380bf5a005d32",
+      "submitted_controls": [],
+      "request_hash": "baec0b5365ac8bb9948f9abced765e7e4bcda64785822b287eaaad6266a8cdd4",
+      "provider_text_check": {
+        "status": "not_returned",
+        "text": null
+      },
+      "pronunciation_mappings": [],
+      "raw_audio_path": "narration/audio-cache/native/62b65773de6fcb68b3f2a2e6fdf3538c6b38b6613af4acca0b48042ec590fdce.original",
+      "raw_sha256": "62b65773de6fcb68b3f2a2e6fdf3538c6b38b6613af4acca0b48042ec590fdce",
+      "audio_path": "narration/audio-cache/native/b83d94cfbd1c6d2a0aff3a99984a5ed249f1bf2067749f12d8dcb0eb05145a1d.wav",
+      "cache_key": "baec0b5365ac8bb9948f9abced765e7e4bcda64785822b287eaaad6266a8cdd4",
+      "cache_hit": true,
+      "events": [],
+      "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bookmarks": [],
+      "alignment_status": "unavailable",
+      "alignment_granularity": "measured_utterance",
+      "audio_anchor_source": "measured_pcm"
+    }
+  ]
+}

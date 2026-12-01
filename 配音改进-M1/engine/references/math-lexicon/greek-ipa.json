@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "course-chart": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+    "hmc-math": "https://www.cs.hmc.edu/~rhodes/cs152/handouts/GreekSymbols.pdf",
+    "cambridge-omicron": "https://dictionary.cambridge.org/dictionary/english/omicron"
+  },
+  "letters": [
+    {"name":"alpha","glyph":"α","ipa":"ˈælfə","cmu":"AE1 L F AH0","source_id":"course-chart"},
+    {"name":"beta","glyph":"β","ipa":"ˈbiːtə","cmu":"B IY1 T AH0","source_id":"course-chart"},
+    {"name":"gamma","glyph":"γ","ipa":"ˈɡæmə","cmu":"G AE1 M AH0","source_id":"course-chart"},
+    {"name":"delta","glyph":"δ","ipa":"ˈdeltə","cmu":"D EH1 L T AH0","source_id":"course-chart"},
+    {"name":"epsilon","glyph":"ε","ipa":"ˈɛpsəˌlɑːn","cmu":"EH1 P S AH0 L AA2 N","source_id":"hmc-math"},
+    {"name":"zeta","glyph":"ζ","ipa":"ˈzeɪtə","cmu":"Z EY1 T AH0","source_id":"hmc-math"},
+    {"name":"eta","glyph":"η","ipa":"ˈeɪtə","cmu":"EY1 T AH0","source_id":"hmc-math"},
+    {"name":"theta","glyph":"θ","ipa":"ˈθiːtə","cmu":"TH IY1 T AH0","source_id":"course-chart"},
+    {"name":"iota","glyph":"ι","ipa":"ˌaɪˈoʊtə","cmu":"AY2 OW1 T AH0","source_id":"hmc-math"},
+    {"name":"kappa","glyph":"κ","ipa":"ˈkæpə","cmu":"K AE1 P AH0","source_id":"hmc-math"},
+    {"name":"lambda","glyph":"λ","ipa":"ˈlæmdə","cmu":"L AE1 M D AH0","source_id":"course-chart"},
+    {"name":"mu","glyph":"μ","ipa":"mjuː","cmu":"M Y UW1","source_id":"hmc-math"},
+    {"name":"nu","glyph":"ν","ipa":"nuː","cmu":"N UW1","source_id":"hmc-math"},
+    {"name":"xi","glyph":"ξ","ipa":"zaɪ","cmu":"Z AY1","source_id":"hmc-math"},
+    {"name":"omicron","glyph":"ο","ipa":"ˈoʊmɪkrɑːn","cmu":"OW1 M IH0 K R AA2 N","source_id":"cambridge-omicron"},
+    {"name":"pi","glyph":"π","ipa":"paɪ","cmu":"P AY1","source_id":"course-chart"},
+    {"name":"rho","glyph":"ρ","ipa":"roʊ","cmu":"R OW1","source_id":"hmc-math"},
+    {"name":"sigma","glyph":"σ","ipa":"ˈsɪɡmə","cmu":"S IH1 G M AH0","source_id":"course-chart"},
+    {"name":"tau","glyph":"τ","ipa":"taʊ","cmu":"T AW1","source_id":"hmc-math"},
+    {"name":"upsilon","glyph":"υ","ipa":"ˈʌpsəˌlɑːn","cmu":"AH1 P S AH0 L AA2 N","source_id":"hmc-math"},
+    {"name":"phi","glyph":"φ","ipa":"faɪ","cmu":"F AY1","source_id":"course-chart"},
+    {"name":"chi","glyph":"χ","ipa":"kaɪ","cmu":"K AY1","source_id":"hmc-math"},
+    {"name":"psi","glyph":"ψ","ipa":"saɪ","cmu":"S AY1","source_id":"hmc-math"},
+    {"name":"omega","glyph":"ω","ipa":"ˈəʊmɪɡə","cmu":"OW1 M IH0 G AH0","source_id":"course-chart"}
+  ]
+}

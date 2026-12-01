@@ -1,0 +1,18 @@
+{
+  "name": "omicron",
+  "source_text": "omicron.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 7744580,
+      "text": "omicron",
+      "start_s": 0.104333,
+      "end_s": 0.878791
+    }
+  ],
+  "pcm_sha256": "4833770fb0e313bb4abfafe750e697571b376a97d78d1afb4d818a6afbc6b259",
+  "samples": 44928
+}

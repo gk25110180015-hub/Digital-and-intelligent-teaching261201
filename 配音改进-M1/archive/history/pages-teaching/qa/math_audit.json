@@ -1,0 +1,3848 @@
+{
+  "status": "passed",
+  "reference": "sample_integrals.json",
+  "reference_sha256": "66b282be1ce51183bf7d040cd88ca74993a0ad67c447b050bfc650bee2c07e22",
+  "compiler": "~/codex-workspace/teaching_agent/.tools/bin/tectonic",
+  "offline": true,
+  "pages": [
+    {
+      "source": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_sha256": "9f88f48817d99ee1846313a4cce0608506229bcbd4c4649bcf415f1e4cd2c670",
+      "page": 1,
+      "formulae": [
+        {
+          "tex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "svg": "qa/formulas/page01-block06.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "D",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "{",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "|",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "a",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "b",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": " ",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "φ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "1",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "φ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "}",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "D": 1,
+            "=": 1,
+            "{": 1,
+            "(": 3,
+            "x": 4,
+            ",": 3,
+            "y": 2,
+            ")": 3,
+            "|": 1,
+            "a": 1,
+            "≤": 4,
+            "b": 1,
+            "φ": 2,
+            "1": 1,
+            "2": 1,
+            "}": 1
+          },
+          "objects": 30,
+          "strokes": 40,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 6164
+          },
+          "block": 6,
+          "role": "display"
+        },
+        {
+          "tex": "\\varphi_1(x)",
+          "svg": "qa/formulas/page01-block07-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "φ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "1",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "φ": 1,
+            "1": 1,
+            "(": 1,
+            "x": 1,
+            ")": 1
+          },
+          "objects": 5,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3843
+          },
+          "block": 7,
+          "role": "inline"
+        },
+        {
+          "tex": "\\varphi_2(x)",
+          "svg": "qa/formulas/page01-block07-inline02.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "φ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "φ": 1,
+            "2": 1,
+            "(": 1,
+            "x": 1,
+            ")": 1
+          },
+          "objects": 5,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3886
+          },
+          "block": 7,
+          "role": "inline"
+        },
+        {
+          "tex": "[a,b]",
+          "svg": "qa/formulas/page01-block08-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "[",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "a",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "b",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "]",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "[": 1,
+            "a": 1,
+            ",": 1,
+            "b": 1,
+            "]": 1
+          },
+          "objects": 5,
+          "strokes": 5,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 2909
+          },
+          "block": 8,
+          "role": "inline"
+        },
+        {
+          "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "svg": "qa/formulas/page01-block09.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "a",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "b",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "delimited",
+                "value": "[]",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "∫",
+                            "children": []
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "script",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "glyph",
+                                    "value": "φ",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "glyph",
+                                    "value": "1",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "empty",
+                                    "value": "",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "(",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "x",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": ")",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "script",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "glyph",
+                                    "value": "φ",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "glyph",
+                                    "value": "2",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "empty",
+                                    "value": "",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "(",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "x",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": ")",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "f",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "(",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ")",
+                        "children": []
+                      },
+                      {
+                        "kind": "space",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "font",
+                        "value": "mathrm",
+                        "children": [
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "d",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "∬": 1,
+            "D": 1,
+            "f": 2,
+            "(": 4,
+            "x": 5,
+            ",": 2,
+            "y": 3,
+            ")": 4,
+            "d": 3,
+            "σ": 1,
+            "=": 1,
+            "∫": 2,
+            "a": 1,
+            "b": 1,
+            "φ": 2,
+            "1": 1,
+            "2": 1,
+            ".": 1
+          },
+          "objects": 38,
+          "strokes": 48,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 8486
+          },
+          "block": 9,
+          "role": "display"
+        },
+        {
+          "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+          "svg": "qa/formulas/page01-block11.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "a",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "b",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "φ",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "1",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "(",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ")",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "φ",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "2",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "(",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ")",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "∬": 1,
+            "D": 1,
+            "f": 2,
+            "(": 4,
+            "x": 5,
+            ",": 2,
+            "y": 3,
+            ")": 4,
+            "d": 3,
+            "σ": 1,
+            "=": 1,
+            "∫": 2,
+            "a": 1,
+            "b": 1,
+            "φ": 2,
+            "1": 1,
+            "2": 1,
+            ".": 1
+          },
+          "objects": 36,
+          "strokes": 46,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 8322
+          },
+          "block": 11,
+          "role": "display"
+        }
+      ],
+      "errors": [],
+      "reference_page": 1,
+      "blocks_checked": 11
+    },
+    {
+      "source": "input/002/3d7cb0f67a1183ab2b42bdd8b9b42808.png",
+      "source_sha256": "a5ab5b17625f2f8de2fc8ab7b29a7a8dd6389bda0fd3acf4ee634bea07abd1a9",
+      "page": 2,
+      "formulae": [
+        {
+          "tex": "D=\\{(x,y)\\mid c\\leq y\\leq d,\\ \\psi_1(y)\\leq x\\leq\\psi_2(y)\\},",
+          "svg": "qa/formulas/page02-block04.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "D",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "{",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "|",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "c",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "d",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": " ",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "ψ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "1",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "ψ",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "}",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "D": 1,
+            "=": 1,
+            "{": 1,
+            "(": 3,
+            "x": 2,
+            ",": 3,
+            "y": 4,
+            ")": 3,
+            "|": 1,
+            "c": 1,
+            "≤": 4,
+            "d": 1,
+            "ψ": 2,
+            "1": 1,
+            "2": 1,
+            "}": 1
+          },
+          "objects": 30,
+          "strokes": 40,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 6174
+          },
+          "block": 4,
+          "role": "display"
+        },
+        {
+          "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_c^d\\left[\\int_{\\psi_1(y)}^{\\psi_2(y)}f(x,y)\\,\\mathrm{d}x\\right]\\mathrm{d}y.",
+          "svg": "qa/formulas/page02-block06.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "c",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "d",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "delimited",
+                "value": "[]",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "∫",
+                            "children": []
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "script",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "glyph",
+                                    "value": "ψ",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "glyph",
+                                    "value": "1",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "empty",
+                                    "value": "",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "(",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "y",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": ")",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "script",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "glyph",
+                                    "value": "ψ",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "glyph",
+                                    "value": "2",
+                                    "children": []
+                                  },
+                                  {
+                                    "kind": "empty",
+                                    "value": "",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "(",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": "y",
+                                "children": []
+                              },
+                              {
+                                "kind": "glyph",
+                                "value": ")",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "f",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "(",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ")",
+                        "children": []
+                      },
+                      {
+                        "kind": "space",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "font",
+                        "value": "mathrm",
+                        "children": [
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "d",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "∬": 1,
+            "D": 1,
+            "f": 2,
+            "(": 4,
+            "x": 3,
+            ",": 2,
+            "y": 5,
+            ")": 4,
+            "d": 4,
+            "σ": 1,
+            "=": 1,
+            "∫": 2,
+            "c": 1,
+            "ψ": 2,
+            "1": 1,
+            "2": 1,
+            ".": 1
+          },
+          "objects": 38,
+          "strokes": 48,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 8479
+          },
+          "block": 6,
+          "role": "display"
+        },
+        {
+          "tex": "D=[a,b]\\times[c,d]",
+          "svg": "qa/formulas/page02-block07-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "D",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "[",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "a",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "b",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "]",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "×",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "[",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "c",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "d",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "]",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "D": 1,
+            "=": 1,
+            "[": 2,
+            "a": 1,
+            ",": 2,
+            "b": 1,
+            "]": 2,
+            "×": 1,
+            "c": 1,
+            "d": 1
+          },
+          "objects": 13,
+          "strokes": 16,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 4268
+          },
+          "block": 7,
+          "role": "inline"
+        },
+        {
+          "tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_c^d f(x,y)\\,\\mathrm{d}y=\\int_c^d\\mathrm{d}y\\int_a^b f(x,y)\\,\\mathrm{d}x.",
+          "svg": "qa/formulas/page02-block08.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "a",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "b",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "c",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "d",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "c",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "d",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "a",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "b",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "f",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "∬": 1,
+            "D": 1,
+            "f": 3,
+            "(": 3,
+            "x": 5,
+            ",": 3,
+            "y": 5,
+            ")": 3,
+            "d": 7,
+            "σ": 1,
+            "=": 2,
+            "∫": 4,
+            "a": 2,
+            "b": 2,
+            "c": 2,
+            ".": 1
+          },
+          "objects": 45,
+          "strokes": 57,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 6212
+          },
+          "block": 8,
+          "role": "display"
+        }
+      ],
+      "errors": [],
+      "reference_page": 2,
+      "blocks_checked": 8
+    },
+    {
+      "source": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_sha256": "dc2c88b0bc77bd23395fa60567cfd892882c1a7caa8d99de24c9a10dd842be53",
+      "page": 3,
+      "formulae": [
+        {
+          "tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "svg": "qa/formulas/page03-block03.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "I",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "+",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "I": 1,
+            "=": 1,
+            "∬": 1,
+            "D": 1,
+            "(": 1,
+            "x": 1,
+            "+": 1,
+            "y": 1,
+            ")": 1,
+            "d": 1,
+            "σ": 1,
+            ",": 1
+          },
+          "objects": 12,
+          "strokes": 19,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 5590
+          },
+          "block": 3,
+          "role": "display"
+        },
+        {
+          "tex": "y=x^2",
+          "svg": "qa/formulas/page03-block04-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "x",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          "required_objects": {
+            "y": 1,
+            "=": 1,
+            "x": 1,
+            "2": 1
+          },
+          "objects": 4,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3738
+          },
+          "block": 4,
+          "role": "inline"
+        },
+        {
+          "tex": "y=2x",
+          "svg": "qa/formulas/page03-block04-inline02.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "y": 1,
+            "=": 1,
+            "2": 1,
+            "x": 1
+          },
+          "objects": 4,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3015
+          },
+          "block": 4,
+          "role": "inline"
+        },
+        {
+          "tex": "x^2=2x",
+          "svg": "qa/formulas/page03-block05-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "x",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "x": 2,
+            "2": 2,
+            "=": 1
+          },
+          "objects": 5,
+          "strokes": 8,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3672
+          },
+          "block": 5,
+          "role": "inline"
+        },
+        {
+          "tex": "x=0,2",
+          "svg": "qa/formulas/page03-block05-inline02.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "0",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "x": 1,
+            "=": 1,
+            "0": 1,
+            ",": 1,
+            "2": 1
+          },
+          "objects": 5,
+          "strokes": 7,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3078
+          },
+          "block": 5,
+          "role": "inline"
+        },
+        {
+          "tex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+          "svg": "qa/formulas/page03-block06.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "D",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "{",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "|",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "0",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": " ",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "x",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "≤",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "}",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "D": 1,
+            "=": 1,
+            "{": 1,
+            "(": 1,
+            "x": 4,
+            ",": 2,
+            "y": 2,
+            ")": 1,
+            "|": 1,
+            "0": 1,
+            "≤": 4,
+            "2": 3,
+            "}": 1,
+            ".": 1
+          },
+          "objects": 24,
+          "strokes": 34,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 5898
+          },
+          "block": 6,
+          "role": "display"
+        },
+        {
+          "tex": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+          "svg": "qa/formulas/page03-block08.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "I",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "0",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "2",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "2",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "+",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "I": 1,
+            "=": 1,
+            "∫": 2,
+            "0": 1,
+            "2": 3,
+            "d": 2,
+            "x": 4,
+            "(": 1,
+            "+": 1,
+            "y": 2,
+            ")": 1
+          },
+          "objects": 19,
+          "strokes": 27,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 7340
+          },
+          "block": 8,
+          "role": "display"
+        },
+        {
+          "tex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "svg": "qa/formulas/page03-block09.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "0",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "delimited",
+                    "value": "[]",
+                    "children": [
+                      {
+                        "kind": "row",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "y",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "+",
+                            "children": []
+                          },
+                          {
+                            "kind": "fraction",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "row",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "script",
+                                    "value": "",
+                                    "children": [
+                                      {
+                                        "kind": "glyph",
+                                        "value": "y",
+                                        "children": []
+                                      },
+                                      {
+                                        "kind": "empty",
+                                        "value": "",
+                                        "children": []
+                                      },
+                                      {
+                                        "kind": "glyph",
+                                        "value": "2",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "kind": "row",
+                                "value": "",
+                                "children": [
+                                  {
+                                    "kind": "glyph",
+                                    "value": "2",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "2",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "2",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "=": 1,
+            "∫": 1,
+            "0": 1,
+            "2": 5,
+            "x": 4,
+            "y": 2,
+            "+": 1,
+            "fraction_bar": 1,
+            "d": 1
+          },
+          "objects": 19,
+          "strokes": 25,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 7343
+          },
+          "block": 9,
+          "role": "display"
+        },
+        {
+          "tex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+          "svg": "qa/formulas/page03-block10.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "0",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "delimited",
+                "value": "()",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "4",
+                        "children": []
+                      },
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "2",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "-",
+                        "children": []
+                      },
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "3",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "-",
+                        "children": []
+                      },
+                      {
+                        "kind": "fraction",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "1",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "2",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "script",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "glyph",
+                            "value": "x",
+                            "children": []
+                          },
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "glyph",
+                            "value": "4",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "fraction",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "5",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "2",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "1",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "5",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "=": 2,
+            "∫": 1,
+            "0": 1,
+            "2": 4,
+            "4": 2,
+            "x": 4,
+            "-": 2,
+            "3": 1,
+            "fraction_bar": 2,
+            "1": 2,
+            "d": 1,
+            "5": 2,
+            ".": 1
+          },
+          "objects": 27,
+          "strokes": 35,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 6912
+          },
+          "block": 10,
+          "role": "display"
+        }
+      ],
+      "errors": [],
+      "reference_page": 3,
+      "blocks_checked": 10
+    },
+    {
+      "source": "input/004/b0b167a25f37a17fb7c1593d7378dea3.png",
+      "source_sha256": "f80cd521c682754125f42f70e039181ac24d6b6b43445a4565b140397f986197",
+      "page": 4,
+      "formulae": [
+        {
+          "tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "svg": "qa/formulas/page04-block03.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "I",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∬",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "D",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "+",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "σ",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "I": 1,
+            "=": 1,
+            "∬": 1,
+            "D": 1,
+            "(": 1,
+            "x": 1,
+            "+": 1,
+            "y": 1,
+            ")": 1,
+            "d": 1,
+            "σ": 1,
+            ",": 1
+          },
+          "objects": 12,
+          "strokes": 19,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 5590
+          },
+          "block": 3,
+          "role": "display"
+        },
+        {
+          "tex": "y=x^2",
+          "svg": "qa/formulas/page04-block04-inline01.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "x",
+                    "children": []
+                  },
+                  {
+                    "kind": "empty",
+                    "value": "",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "2",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          "required_objects": {
+            "y": 1,
+            "=": 1,
+            "x": 1,
+            "2": 1
+          },
+          "objects": 4,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3738
+          },
+          "block": 4,
+          "role": "inline"
+        },
+        {
+          "tex": "y=2x",
+          "svg": "qa/formulas/page04-block04-inline02.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "2",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "y": 1,
+            "=": 1,
+            "2": 1,
+            "x": 1
+          },
+          "objects": 4,
+          "strokes": 6,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 3016
+          },
+          "block": 4,
+          "role": "inline"
+        },
+        {
+          "tex": "D=\\left\\{(x,y)\\mid 0\\leq y\\leq 4,\\ \\frac{y}{2}\\leq x\\leq\\sqrt{y}\\right\\}.",
+          "svg": "qa/formulas/page04-block07.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "D",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "delimited",
+                "value": "{}",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "(",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ")",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "|",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "0",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "≤",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "≤",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "4",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": ",",
+                        "children": []
+                      },
+                      {
+                        "kind": "space",
+                        "value": " ",
+                        "children": []
+                      },
+                      {
+                        "kind": "fraction",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "y",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "2",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "≤",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "x",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "≤",
+                        "children": []
+                      },
+                      {
+                        "kind": "radical",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "y",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": ".",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "D": 1,
+            "=": 1,
+            "(": 1,
+            "x": 2,
+            ",": 2,
+            "y": 4,
+            ")": 1,
+            "|": 1,
+            "0": 1,
+            "≤": 4,
+            "4": 1,
+            "fraction_bar": 1,
+            "2": 1,
+            "radical": 1,
+            ".": 1
+          },
+          "objects": 25,
+          "strokes": 34,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 6222
+          },
+          "block": 7,
+          "role": "display"
+        },
+        {
+          "tex": "I=\\int_0^4\\mathrm{d}y\\int_{y/2}^{\\sqrt{y}}(x+y)\\,\\mathrm{d}x,",
+          "svg": "qa/formulas/page04-block09.svg",
+          "ast": {
+            "kind": "row",
+            "value": "",
+            "children": [
+              {
+                "kind": "glyph",
+                "value": "I",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "=",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "0",
+                    "children": []
+                  },
+                  {
+                    "kind": "glyph",
+                    "value": "4",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "script",
+                "value": "",
+                "children": [
+                  {
+                    "kind": "glyph",
+                    "value": "∫",
+                    "children": []
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "y",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "/",
+                        "children": []
+                      },
+                      {
+                        "kind": "glyph",
+                        "value": "2",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "radical",
+                        "value": "",
+                        "children": [
+                          {
+                            "kind": "empty",
+                            "value": "",
+                            "children": []
+                          },
+                          {
+                            "kind": "row",
+                            "value": "",
+                            "children": [
+                              {
+                                "kind": "glyph",
+                                "value": "y",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "(",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "+",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": "y",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ")",
+                "children": []
+              },
+              {
+                "kind": "space",
+                "value": ",",
+                "children": []
+              },
+              {
+                "kind": "font",
+                "value": "mathrm",
+                "children": [
+                  {
+                    "kind": "row",
+                    "value": "",
+                    "children": [
+                      {
+                        "kind": "glyph",
+                        "value": "d",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "glyph",
+                "value": "x",
+                "children": []
+              },
+              {
+                "kind": "glyph",
+                "value": ",",
+                "children": []
+              }
+            ]
+          },
+          "required_objects": {
+            "I": 1,
+            "=": 1,
+            "∫": 2,
+            "0": 1,
+            "4": 1,
+            "d": 2,
+            "y": 4,
+            "/": 1,
+            "2": 1,
+            "radical": 1,
+            "(": 1,
+            "x": 2,
+            "+": 1,
+            ")": 1,
+            ",": 1
+          },
+          "objects": 21,
+          "strokes": 28,
+          "compiler": {
+            "status": "compiled",
+            "pdf_bytes": 7705
+          },
+          "block": 9,
+          "role": "display"
+        }
+      ],
+      "errors": [],
+      "reference_page": 4,
+      "blocks_checked": 12
+    }
+  ],
+  "errors": []
+}

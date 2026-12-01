@@ -1,0 +1,8 @@
+test_every_step_covers_current_writing_in_order (examples.m1.test_revise_lesson.RevisedLessonTest.test_every_step_covers_current_writing_in_order) ... ok
+test_native_compilers_cover_pronunciation_and_abbreviations (examples.m1.test_revise_lesson.RevisedLessonTest.test_native_compilers_cover_pronunciation_and_abbreviations) ... ok
+test_observation_uses_previously_written_objects (examples.m1.test_revise_lesson.RevisedLessonTest.test_observation_uses_previously_written_objects) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.330s
+
+OK

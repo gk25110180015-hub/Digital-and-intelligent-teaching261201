@@ -1,0 +1,549 @@
+{
+  "movies": [
+    {
+      "filename": "page_01.mp4",
+      "sha256": "d672ffb51b7f649acd01995855240c02c64a3aa5bc137656ff2964c0fb3313ed",
+      "decoded_samples": 3376128
+    }
+  ],
+  "sample_rate": 24000,
+  "method": "32 ms LPC-14 log spectral envelopes, 5 ms hop, periodic high-energy frames, three relative time bins, 19 triangular bands; RMS dB distance to two AY vs two IY controls. This measures acoustic resemblance, not phonetic correctness. No human rating.",
+  "controls": {
+    "reference-feed": {
+      "voiced_frames": 38,
+      "formants_hz": [
+        [
+          327.0,
+          1349.0
+        ],
+        [
+          320.0,
+          2799.0
+        ],
+        [
+          324.0,
+          2214.0
+        ]
+      ],
+      "ay_rms_db": 11.13,
+      "iy_rms_db": 3.5
+    },
+    "reference-feet": {
+      "voiced_frames": 34,
+      "formants_hz": [
+        [
+          352.0,
+          2042.0
+        ],
+        [
+          324.0,
+          2731.0
+        ],
+        [
+          297.0,
+          3003.0
+        ]
+      ],
+      "ay_rms_db": 11.69,
+      "iy_rms_db": 3.5
+    },
+    "reference-fight": {
+      "voiced_frames": 44,
+      "formants_hz": [
+        [
+          631.0,
+          1146.0
+        ],
+        [
+          620.0,
+          1221.0
+        ],
+        [
+          473.0,
+          2506.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.45
+    },
+    "reference-five": {
+      "voiced_frames": 54,
+      "formants_hz": [
+        [
+          689.0,
+          1020.0
+        ],
+        [
+          641.0,
+          1106.0
+        ],
+        [
+          557.0,
+          2259.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.38
+    }
+  },
+  "windows": [
+    {
+      "id": "p1_07-9",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        9,
+        12
+      ],
+      "rule": {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "6378dab2b5065d2dfd7cb69e61ed0da89ab6daa6cbdac1d34da9429fa7fef47e",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        936606,
+        943086
+      ],
+      "correlation": 0.99997,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 25,
+        "formants_hz": [
+          [
+            908.0,
+            1711.0
+          ],
+          [
+            1006.0,
+            1818.0
+          ],
+          [
+            958.0,
+            2204.0
+          ]
+        ],
+        "ay_rms_db": 6.87,
+        "iy_rms_db": 13.51
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_07-38",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        38,
+        41
+      ],
+      "rule": {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "6378dab2b5065d2dfd7cb69e61ed0da89ab6daa6cbdac1d34da9429fa7fef47e",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1065006,
+        1071246
+      ],
+      "correlation": 0.99997,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 30,
+        "formants_hz": [
+          [
+            941.0,
+            3139.0
+          ],
+          [
+            1032.0,
+            2671.0
+          ],
+          [
+            1001.0,
+            2069.0
+          ]
+        ],
+        "ay_rms_db": 6.04,
+        "iy_rms_db": 11.18
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-30",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "75b20d1b4dac5a876587a4f720d73524794f13996aa99db53bde38c0d97a7c1a",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1423505,
+        1427585
+      ],
+      "correlation": 0.99996,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 11,
+        "formants_hz": [
+          [
+            2120.0,
+            1660.0
+          ],
+          [
+            947.0,
+            1717.0
+          ],
+          [
+            955.0,
+            1811.0
+          ]
+        ],
+        "ay_rms_db": 7.39,
+        "iy_rms_db": 12.75
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-53",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        53,
+        56
+      ],
+      "rule": {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "75b20d1b4dac5a876587a4f720d73524794f13996aa99db53bde38c0d97a7c1a",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1539425,
+        1542545
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 8,
+        "formants_hz": [
+          [
+            867.0,
+            1732.0
+          ],
+          [
+            877.0,
+            1804.0
+          ],
+          [
+            925.0,
+            1880.0
+          ]
+        ],
+        "ay_rms_db": 7.24,
+        "iy_rms_db": 12.86
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-13",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        13,
+        16
+      ],
+      "rule": {
+        "start": 13,
+        "end": 16,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0a470bd23c327ccc14c5adb45295e6788411dbdb01d4499f4ba4782114576517",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        2219239,
+        2223799
+      ],
+      "correlation": 0.99997,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 11,
+        "formants_hz": [
+          [
+            378.0,
+            1502.0
+          ],
+          [
+            492.0,
+            1656.0
+          ],
+          [
+            549.0,
+            1832.0
+          ]
+        ],
+        "ay_rms_db": 7.04,
+        "iy_rms_db": 9.66
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-30",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0a470bd23c327ccc14c5adb45295e6788411dbdb01d4499f4ba4782114576517",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        2291479,
+        2295559
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 10,
+        "formants_hz": [
+          [
+            483.0,
+            1656.0
+          ],
+          [
+            553.0,
+            1822.0
+          ],
+          [
+            553.0,
+            2031.0
+          ]
+        ],
+        "ay_rms_db": 6.75,
+        "iy_rms_db": 10.55
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-44",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        44,
+        47
+      ],
+      "rule": {
+        "start": 44,
+        "end": 47,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "cce221b6cd86f90ca56818147bff384d9fb9a3c3f9d40154de2a8a7512a7a831",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        3117892,
+        3122452
+      ],
+      "correlation": 0.99995,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 15,
+        "formants_hz": [
+          [
+            914.0,
+            1801.0
+          ],
+          [
+            951.0,
+            1806.0
+          ],
+          [
+            1032.0,
+            1816.0
+          ]
+        ],
+        "ay_rms_db": 6.11,
+        "iy_rms_db": 11.21
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-61",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        61,
+        64
+      ],
+      "rule": {
+        "start": 61,
+        "end": 64,
+        "text": "phi",
+        "kind": "ipa",
+        "value": "faɪ",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "cce221b6cd86f90ca56818147bff384d9fb9a3c3f9d40154de2a8a7512a7a831",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        3186052,
+        3190612
+      ],
+      "correlation": 0.99997,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 21,
+        "formants_hz": [
+          [
+            942.0,
+            1796.0
+          ],
+          [
+            1076.0,
+            1880.0
+          ],
+          [
+            1036.0,
+            2146.0
+          ]
+        ],
+        "ay_rms_db": 5.79,
+        "iy_rms_db": 11.39
+      },
+      "nearer_vowel": "AY"
+    }
+  ],
+  "occurrences": 8,
+  "human_listening": "pending"
+}

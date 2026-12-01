@@ -1,0 +1,576 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "计算时先抄下外层零到二的积分号，方括号里来算内层。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "33548a47688495d56d1d5602782a9c59dff23ce233d907613f9e4e003ae92381",
+    "pcm_sha256": "770d472d82f888ec3612cb100dcc2d3b413ee650a3676d371a2ad3d2a07c9f48",
+    "sample_rate": 24000,
+    "sample_count": 130950,
+    "duration_s": 5.45625,
+    "peak_dbfs": -4.1002,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "计",
+        "start_ms": 65,
+        "end_ms": 295,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 295,
+        "end_ms": 515,
+        "source": "provider"
+      },
+      {
+        "text": "时",
+        "start_ms": 515,
+        "end_ms": 835,
+        "source": "provider"
+      },
+      {
+        "text": "先",
+        "start_ms": 835,
+        "end_ms": 1075,
+        "source": "provider"
+      },
+      {
+        "text": "抄",
+        "start_ms": 1075,
+        "end_ms": 1285,
+        "source": "provider"
+      },
+      {
+        "text": "下",
+        "start_ms": 1285,
+        "end_ms": 1485,
+        "source": "provider"
+      },
+      {
+        "text": "外",
+        "start_ms": 1485,
+        "end_ms": 1695,
+        "source": "provider"
+      },
+      {
+        "text": "层",
+        "start_ms": 1695,
+        "end_ms": 1955,
+        "source": "provider"
+      },
+      {
+        "text": "零",
+        "start_ms": 1955,
+        "end_ms": 2145,
+        "source": "provider"
+      },
+      {
+        "text": "到",
+        "start_ms": 2145,
+        "end_ms": 2275,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 2275,
+        "end_ms": 2445,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 2445,
+        "end_ms": 2555,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 2555,
+        "end_ms": 2735,
+        "source": "provider"
+      },
+      {
+        "text": "分",
+        "start_ms": 2735,
+        "end_ms": 2945,
+        "source": "provider"
+      },
+      {
+        "text": "号，",
+        "start_ms": 2945,
+        "end_ms": 3245,
+        "source": "provider"
+      },
+      {
+        "text": "方",
+        "start_ms": 3515,
+        "end_ms": 3745,
+        "source": "provider"
+      },
+      {
+        "text": "括",
+        "start_ms": 3745,
+        "end_ms": 3935,
+        "source": "provider"
+      },
+      {
+        "text": "号",
+        "start_ms": 3935,
+        "end_ms": 4125,
+        "source": "provider"
+      },
+      {
+        "text": "里",
+        "start_ms": 4125,
+        "end_ms": 4275,
+        "source": "provider"
+      },
+      {
+        "text": "来",
+        "start_ms": 4275,
+        "end_ms": 4425,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 4425,
+        "end_ms": 4585,
+        "source": "provider"
+      },
+      {
+        "text": "内",
+        "start_ms": 4585,
+        "end_ms": 4775,
+        "source": "provider"
+      },
+      {
+        "text": "层。",
+        "start_ms": 4775,
+        "end_ms": 5075,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "770d472d82f888ec3612cb100dcc2d3b413ee650a3676d371a2ad3d2a07c9f48",
+  "events": [
+    {
+      "text": "计",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.065,
+      "end_s": 0.295
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.295,
+      "end_s": 0.515
+    },
+    {
+      "text": "时",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.515,
+      "end_s": 0.835
+    },
+    {
+      "text": "先",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.835,
+      "end_s": 1.075
+    },
+    {
+      "text": "抄",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 1.075,
+      "end_s": 1.285
+    },
+    {
+      "text": "下",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.285,
+      "end_s": 1.485
+    },
+    {
+      "text": "外",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.485,
+      "end_s": 1.695
+    },
+    {
+      "text": "层",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.695,
+      "end_s": 1.955
+    },
+    {
+      "text": "零",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.955,
+      "end_s": 2.145
+    },
+    {
+      "text": "到",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.145,
+      "end_s": 2.275
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.275,
+      "end_s": 2.445
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.445,
+      "end_s": 2.555
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.555,
+      "end_s": 2.735
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 2.735,
+      "end_s": 2.945
+    },
+    {
+      "text": "号",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 2.945,
+      "end_s": 3.245
+    },
+    {
+      "text": "方",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.515,
+      "end_s": 3.745
+    },
+    {
+      "text": "括",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.745,
+      "end_s": 3.935
+    },
+    {
+      "text": "号",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 3.935,
+      "end_s": 4.125
+    },
+    {
+      "text": "里",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.125,
+      "end_s": 4.275
+    },
+    {
+      "text": "来",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.275,
+      "end_s": 4.425
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 4.425,
+      "end_s": 4.585
+    },
+    {
+      "text": "内",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 4.585,
+      "end_s": 4.775
+    },
+    {
+      "text": "层",
+      "spoken_span": [
+        23,
+        24
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 4.775,
+      "end_s": 5.075
+    }
+  ],
+  "events_sha256": "a082d6e4a5767718bf63a36c6ba7320fb11d9f2dfc991dcbe2f4dc4352253384",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "31a81c9056c68d55c2e06e1f17082915a6754d5f3c4d9b2a166e9ff8b1e3cebf"
+}

@@ -1,0 +1,358 @@
+{
+  "provider": "doubao",
+  "changed": [
+    "p3_03"
+  ],
+  "unchanged": 14,
+  "cache_hits": 14,
+  "previous": {
+    "audio_sha256": "f74cd737022e1d01741170dab1faf53e5086420b9e636e9d38d64520d7a8051a",
+    "pcm_sha256": "e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83",
+    "sample_rate": 24000,
+    "sample_count": 182636,
+    "duration_s": 7.6098333333333334,
+    "peak_dbfs": -8.6576,
+    "clipped_samples": 0,
+    "utterance_id": "p3_03",
+    "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+    "rate": "-8%",
+    "reading_profile": "zh-classroom-v1",
+    "model": "doubao-seed-tts-3.0",
+    "provider": "doubao",
+    "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+    "pronunciation_strategy": "native_sentence",
+    "reading_hash": "b9c6ec4fdde47fdadd60c94c542248b248fecadc70682314f810d3110c9f1132",
+    "submitted_controls": [
+      {
+        "start": 7,
+        "end": 9,
+        "text": "曲线",
+        "kind": "pinyin",
+        "value": "qu3 xian4"
+      }
+    ],
+    "request_hash": "54e1980ab62859389accb589607e3d0c16c0b9ef820875a15c6f165c79610b45",
+    "provider_text_check": {
+      "status": "matched",
+      "text": "其中，D是由曲线y等于x平方，与y等于二x，所围成的区域。"
+    },
+    "raw_audio_path": "narration/audio-cache/native/e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83.original",
+    "raw_sha256": "e5d897b0ce15f663453b9f6f30b65a3ac6ea4c3f221cde11033847ef5a9edd83",
+    "audio_path": "narration/audio-cache/native/f74cd737022e1d01741170dab1faf53e5086420b9e636e9d38d64520d7a8051a.wav",
+    "cache_key": "54e1980ab62859389accb589607e3d0c16c0b9ef820875a15c6f165c79610b45",
+    "cache_hit": true,
+    "events": [
+      {
+        "text": "其",
+        "start_s": 0.065,
+        "end_s": 0.315
+      },
+      {
+        "text": "中，",
+        "start_s": 0.315,
+        "end_s": 0.575
+      },
+      {
+        "text": "D",
+        "start_s": 0.865,
+        "end_s": 1.115
+      },
+      {
+        "text": "是",
+        "start_s": 1.115,
+        "end_s": 1.365
+      },
+      {
+        "text": "由",
+        "start_s": 1.365,
+        "end_s": 1.535
+      },
+      {
+        "text": "曲",
+        "start_s": 1.535,
+        "end_s": 1.805
+      },
+      {
+        "text": "线",
+        "start_s": 1.805,
+        "end_s": 2.215
+      },
+      {
+        "text": "y",
+        "start_s": 2.475,
+        "end_s": 2.535
+      },
+      {
+        "text": "等",
+        "start_s": 2.645,
+        "end_s": 2.845
+      },
+      {
+        "text": "于",
+        "start_s": 2.845,
+        "end_s": 3.035
+      },
+      {
+        "text": "x",
+        "start_s": 3.035,
+        "end_s": 3.385
+      },
+      {
+        "text": "平",
+        "start_s": 3.385,
+        "end_s": 3.655
+      },
+      {
+        "text": "方，",
+        "start_s": 3.655,
+        "end_s": 3.955
+      },
+      {
+        "text": "与",
+        "start_s": 4.225,
+        "end_s": 4.425
+      },
+      {
+        "text": "y",
+        "start_s": 4.555,
+        "end_s": 4.795
+      },
+      {
+        "text": "等",
+        "start_s": 4.795,
+        "end_s": 5.025
+      },
+      {
+        "text": "于",
+        "start_s": 5.025,
+        "end_s": 5.195
+      },
+      {
+        "text": "二",
+        "start_s": 5.255,
+        "end_s": 5.465
+      },
+      {
+        "text": "x，",
+        "start_s": 5.525,
+        "end_s": 6.015
+      },
+      {
+        "text": "所",
+        "start_s": 6.015,
+        "end_s": 6.265
+      },
+      {
+        "text": "围",
+        "start_s": 6.265,
+        "end_s": 6.385
+      },
+      {
+        "text": "成",
+        "start_s": 6.385,
+        "end_s": 6.605
+      },
+      {
+        "text": "的",
+        "start_s": 6.605,
+        "end_s": 6.715
+      },
+      {
+        "text": "区",
+        "start_s": 6.715,
+        "end_s": 7.125
+      },
+      {
+        "text": "域。",
+        "start_s": 7.125,
+        "end_s": 7.155
+      }
+    ],
+    "events_sha256": "0eca7caea87d2da094c966edda530c9fa1ffa97f32699c49a0f8884eea797571",
+    "bookmarks": [],
+    "alignment_status": "provider_events",
+    "alignment_granularity": "provider_word_or_character",
+    "audio_anchor_source": "provider_boundary"
+  },
+  "current": {
+    "audio_sha256": "0b05a34839aae18a779adcdefdbec31addb4644fb27553fee18f7bf9af94686a",
+    "pcm_sha256": "9300404665e6d27faa8fc4912084119b6a601e13c8af502a25737cecdbe2e5f3",
+    "sample_rate": 24000,
+    "sample_count": 177763,
+    "duration_s": 7.406791666666667,
+    "peak_dbfs": -8.6583,
+    "clipped_samples": 0,
+    "utterance_id": "p3_03",
+    "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+    "rate": "-8%",
+    "reading_profile": "zh-classroom-v1",
+    "model": "doubao-seed-tts-3.0",
+    "provider": "doubao",
+    "voice_profile_id": "doubao/multi_female_tuanzi_v3_uranus_bigtts/zh-classroom-v1",
+    "pronunciation_strategy": "contextual_sentence_retry",
+    "reading_hash": "37cec09470eb0408c3f54e08f7fa45d760deedd9cbe527cb6d16026578bdd33a",
+    "submitted_controls": [
+      {
+        "text": "曲线",
+        "start": 7,
+        "end": 9,
+        "kind": "pinyin",
+        "value": "qu1 xian4"
+      }
+    ],
+    "request_hash": "84b151b6860cd1b3c37c609f1c346551bfc9c8f9b81eb0f25e88403131c0f4d0",
+    "provider_text_check": {
+      "status": "matched",
+      "text": "其中，D是由曲线y等于x平方，与y等于二x，所围成的区域。"
+    },
+    "raw_audio_path": "narration/audio-cache/native/9300404665e6d27faa8fc4912084119b6a601e13c8af502a25737cecdbe2e5f3.original",
+    "raw_sha256": "9300404665e6d27faa8fc4912084119b6a601e13c8af502a25737cecdbe2e5f3",
+    "audio_path": "narration/audio-cache/native/0b05a34839aae18a779adcdefdbec31addb4644fb27553fee18f7bf9af94686a.wav",
+    "cache_key": "84b151b6860cd1b3c37c609f1c346551bfc9c8f9b81eb0f25e88403131c0f4d0",
+    "cache_hit": false,
+    "events": [
+      {
+        "text": "其",
+        "start_s": 0.065,
+        "end_s": 0.315
+      },
+      {
+        "text": "中，",
+        "start_s": 0.315,
+        "end_s": 0.635
+      },
+      {
+        "text": "D",
+        "start_s": 0.955,
+        "end_s": 1.165
+      },
+      {
+        "text": "是",
+        "start_s": 1.165,
+        "end_s": 1.415
+      },
+      {
+        "text": "由",
+        "start_s": 1.415,
+        "end_s": 1.625
+      },
+      {
+        "text": "曲",
+        "start_s": 1.625,
+        "end_s": 1.925
+      },
+      {
+        "text": "线",
+        "start_s": 1.925,
+        "end_s": 2.285
+      },
+      {
+        "text": "y",
+        "start_s": 2.405,
+        "end_s": 2.695
+      },
+      {
+        "text": "等",
+        "start_s": 2.695,
+        "end_s": 2.915
+      },
+      {
+        "text": "于",
+        "start_s": 2.915,
+        "end_s": 3.075
+      },
+      {
+        "text": "x",
+        "start_s": 3.075,
+        "end_s": 3.385
+      },
+      {
+        "text": "平",
+        "start_s": 3.385,
+        "end_s": 3.635
+      },
+      {
+        "text": "方，",
+        "start_s": 3.635,
+        "end_s": 3.945
+      },
+      {
+        "text": "与",
+        "start_s": 4.215,
+        "end_s": 4.415
+      },
+      {
+        "text": "y",
+        "start_s": 4.415,
+        "end_s": 4.655
+      },
+      {
+        "text": "等",
+        "start_s": 4.655,
+        "end_s": 4.855
+      },
+      {
+        "text": "于",
+        "start_s": 4.855,
+        "end_s": 5.005
+      },
+      {
+        "text": "二",
+        "start_s": 5.055,
+        "end_s": 5.345
+      },
+      {
+        "text": "x，",
+        "start_s": 5.345,
+        "end_s": 5.665
+      },
+      {
+        "text": "所",
+        "start_s": 5.825,
+        "end_s": 6.135
+      },
+      {
+        "text": "围",
+        "start_s": 6.135,
+        "end_s": 6.245
+      },
+      {
+        "text": "成",
+        "start_s": 6.245,
+        "end_s": 6.455
+      },
+      {
+        "text": "的",
+        "start_s": 6.455,
+        "end_s": 6.555
+      },
+      {
+        "text": "区",
+        "start_s": 6.555,
+        "end_s": 6.925
+      },
+      {
+        "text": "域。",
+        "start_s": 6.925,
+        "end_s": 7.035
+      }
+    ],
+    "events_sha256": "2c1558ce76c7c50b9207d07409784c7fa32e5626bd72c3ccda540bb2351ebf4a",
+    "bookmarks": [],
+    "alignment_status": "provider_events",
+    "alignment_granularity": "provider_word_or_character",
+    "audio_anchor_source": "provider_boundary"
+  },
+  "purpose": "隔离试验：曲线由课程读音 qǔ 切为通用 qū。盲听包沿用课程读音。",
+  "neighbors": [
+    "p3_01",
+    "p3_03",
+    "p3_04"
+  ],
+  "regenerated_timeline": "narration/timeline-preview.json",
+  "pronunciation_review": "pending_listener"
+}

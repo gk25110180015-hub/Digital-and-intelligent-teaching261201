@@ -1,0 +1,423 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "narration_timeline",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "board_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "quality": {
+      "enum": [
+        "preview",
+        "final"
+      ]
+    },
+    "sample_rate": {
+      "const": 24000
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 120
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/group"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "version",
+    "board_revision",
+    "quality",
+    "sample_rate",
+    "fps",
+    "groups"
+  ],
+  "$defs": {
+    "group": {
+      "type": "object",
+      "properties": {
+        "filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/page"
+          },
+          "minItems": 1
+        },
+        "utterances": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/utterance"
+          },
+          "minItems": 1
+        },
+        "audio_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sample_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "filename",
+        "pages",
+        "utterances",
+        "audio_path",
+        "frames",
+        "sample_count"
+      ]
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "page_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "strokes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stroke"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "page_id",
+        "start_frame",
+        "end_frame",
+        "strokes"
+      ]
+    },
+    "stroke": {
+      "type": "object",
+      "properties": {
+        "stroke_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "utterance_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audio_sample_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_sample_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "policy": {
+          "enum": [
+            "semantic_group",
+            "semantic_paraphrase",
+            "silent_attached",
+            "word_anchor",
+            "compound_phrase"
+          ]
+        },
+        "alignment_granularity": {
+          "enum": [
+            "word_anchor",
+            "provider_word_or_character",
+            "provider_word_or_phrase",
+            "measured_utterance"
+          ]
+        },
+        "pause_after_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lead_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "timing_source": {
+          "enum": [
+            "provider_word_boundary",
+            "provider_phrase_boundary",
+            "measured_splice_and_provider",
+            "shifted_provider_boundary",
+            "term_pcm_splice",
+            "semantic_step_window",
+            "phrase_estimate",
+            "measured_pcm"
+          ]
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stroke_start_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stroke_end_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stroke_schedule_method": {
+          "enum": [
+            "page_entry",
+            "bounded_phasec_frame_budgets"
+          ]
+        },
+        "anchor_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchor_local_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "anchor_adjustment_frames": {
+          "type": "integer"
+        },
+        "attach_to": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_on_entry": {
+          "const": true
+        },
+        "baseline_frames": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "stroke_id",
+        "object_id",
+        "element_id",
+        "utterance_id",
+        "page_id",
+        "audio_sample_start",
+        "audio_sample_count",
+        "policy",
+        "alignment_granularity",
+        "pause_after_ms",
+        "lead_ms",
+        "timing_source",
+        "start_frame",
+        "end_frame",
+        "stroke_start_s",
+        "stroke_end_s",
+        "stroke_schedule_method"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "timing_source": {
+                "enum": ["provider_word_boundary", "shifted_provider_boundary", "term_pcm_splice"]
+              }
+            },
+            "required": [
+              "timing_source"
+            ]
+          },
+          "then": {
+            "required": [
+              "anchor_text",
+              "anchor_local_s"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stroke_schedule_method": {
+                "const": "page_entry"
+              }
+            },
+            "required": [
+              "stroke_schedule_method"
+            ]
+          },
+          "then": {
+            "required": [
+              "display_on_entry"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stroke_schedule_method": {
+                "const": "bounded_phasec_frame_budgets"
+              }
+            },
+            "required": [
+              "stroke_schedule_method"
+            ]
+          },
+          "then": {
+            "required": [
+              "baseline_frames"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "policy": {
+                "const": "silent_attached"
+              }
+            },
+            "required": [
+              "policy"
+            ]
+          },
+          "then": {
+            "required": [
+              "attach_to"
+            ]
+          }
+        }
+      ]
+    },
+    "utterance": {
+      "type": "object",
+      "properties": {
+        "utterance_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audio_sample_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "audio_sample_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "audio_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          },
+          "minItems": 0
+        },
+        "subtitle_text": {
+          "type": "string"
+        },
+        "alignment_granularity": {
+          "enum": [
+            "provider_word_or_character",
+            "provider_word_or_phrase",
+            "measured_utterance"
+          ]
+        },
+        "writing_tail_samples": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pause_after_ms": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "utterance_id",
+        "page_id",
+        "audio_sample_start",
+        "audio_sample_count",
+        "audio_path",
+        "events",
+        "subtitle_text",
+        "alignment_granularity",
+        "writing_tail_samples",
+        "pause_after_ms"
+      ]
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "WordBoundary"
+          ]
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_s": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "anyOf": [
+        {"required": ["offset", "duration"]},
+        {"required": ["spoken_span", "provider_event_span", "provider_normalized_span"]}
+      ],
+      "required": [
+        "text",
+        "start_s",
+        "end_s"
+      ]
+    }
+  }
+}

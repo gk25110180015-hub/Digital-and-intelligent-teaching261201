@@ -1,0 +1,58 @@
+{
+  "phi": {
+    "previous_recording": "phi",
+    "recording": "phi-187975886dffeb45",
+    "target_ipa": "faɪ",
+    "intended_language": "en-US",
+    "synthesis_voice": "zh-CN-XiaoxiaoNeural",
+    "public_recorded_word": "fie",
+    "source": {
+      "source": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "public_carrier": "读作 fie，接下来。",
+      "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+      "crossfade_start_sample": 2280,
+      "crossfade_end_sample": 2856,
+      "normalized_rms_requested_db": -18.3,
+      "pitch_ratio": 0.81,
+      "final_level_trim_db": 0.0,
+      "metrics": {
+        "duration_s": 0.355,
+        "f0_median_hz": 255.3,
+        "active_rms_db": -17.5
+      },
+      "source_file": "phi-carrier/speech.wav"
+    },
+    "raw_pcm_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97",
+    "inserted_samples": 8520,
+    "effective_unit_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97"
+  },
+  "psi": {
+    "previous_recording": "psi",
+    "recording": "psi-9762f01fe78119ce",
+    "target_ipa": "saɪ",
+    "intended_language": "en-US",
+    "synthesis_voice": "zh-CN-XiaoxiaoNeural",
+    "public_recorded_word": "sigh",
+    "source": {
+      "source": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "public_carrier": "读作 sigh，接下来。",
+      "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+      "crossfade_start_sample": 2952,
+      "crossfade_end_sample": 3528,
+      "normalized_rms_requested_db": -18.3,
+      "pitch_ratio": 0.745,
+      "final_level_trim_db": 1.29,
+      "metrics": {
+        "duration_s": 0.391,
+        "f0_median_hz": 228.6,
+        "active_rms_db": -17.7
+      },
+      "source_file": "psi-carrier/speech.wav"
+    },
+    "raw_pcm_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951",
+    "inserted_samples": 9384,
+    "effective_unit_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "provider": "qwen",
+  "changed": [
+    "p3_03"
+  ],
+  "unchanged": 14,
+  "cache_hits": 14,
+  "previous": {
+    "audio_sha256": "416426f57b0e36a72994f5c0909286d3b6ff55c92afd031e6aae4a4f044cac3d",
+    "pcm_sha256": "f5eac1842fd8544d480a21b4352ec2792ba039ad03fc3a764b96e84c3dceb8d7",
+    "sample_rate": 24000,
+    "sample_count": 171131,
+    "duration_s": 7.130458333333333,
+    "peak_dbfs": -6.9905,
+    "clipped_samples": 0,
+    "utterance_id": "p3_03",
+    "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "longanlingxin",
+    "rate": "-8%",
+    "reading_profile": "zh-classroom-v1",
+    "model": "qwen-audio-3.0-tts-plus",
+    "provider": "qwen",
+    "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+    "pronunciation_strategy": "native_sentence",
+    "reading_hash": "b9c6ec4fdde47fdadd60c94c542248b248fecadc70682314f810d3110c9f1132",
+    "submitted_controls": [
+      {
+        "start": 7,
+        "end": 9,
+        "text": "曲线",
+        "kind": "pinyin",
+        "value": "qu3 xian4"
+      }
+    ],
+    "request_hash": "092a72e6759224c64bb211cfe1785d937e754342dcc6862d01de4b1d1f5fc365",
+    "provider_text_check": {
+      "status": "not_returned",
+      "text": null
+    },
+    "raw_audio_path": "narration/audio-cache/native/959f1f7fef0105f111e7eda2e1c93e1b593684bc59de7445ca9035ea84581bfa.original",
+    "raw_sha256": "959f1f7fef0105f111e7eda2e1c93e1b593684bc59de7445ca9035ea84581bfa",
+    "audio_path": "narration/audio-cache/native/416426f57b0e36a72994f5c0909286d3b6ff55c92afd031e6aae4a4f044cac3d.wav",
+    "cache_key": "092a72e6759224c64bb211cfe1785d937e754342dcc6862d01de4b1d1f5fc365",
+    "cache_hit": true,
+    "events": [],
+    "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bookmarks": [],
+    "alignment_status": "unavailable",
+    "alignment_granularity": "measured_utterance",
+    "audio_anchor_source": "measured_pcm"
+  },
+  "current": {
+    "audio_sha256": "43079b79022b34bab1aa61152a540bc2bd028dbeaac34960d23c2c765fd4699c",
+    "pcm_sha256": "2b05d7d4453ff387e2eeefbf72a10535e9dc654e272d270a8b43d7dbcc3b94e5",
+    "sample_rate": 24000,
+    "sample_count": 171131,
+    "duration_s": 7.130458333333333,
+    "peak_dbfs": -7.4475,
+    "clipped_samples": 0,
+    "utterance_id": "p3_03",
+    "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "longanlingxin",
+    "rate": "-8%",
+    "reading_profile": "zh-classroom-v1",
+    "model": "qwen-audio-3.0-tts-plus",
+    "provider": "qwen",
+    "voice_profile_id": "qwen/longanlingxin/zh-classroom-v1",
+    "pronunciation_strategy": "contextual_sentence_retry",
+    "reading_hash": "37cec09470eb0408c3f54e08f7fa45d760deedd9cbe527cb6d16026578bdd33a",
+    "submitted_controls": [
+      {
+        "text": "曲线",
+        "start": 7,
+        "end": 9,
+        "kind": "pinyin",
+        "value": "qu1 xian4"
+      }
+    ],
+    "request_hash": "99b1191f6a640c469df214b4d838ad1f60de1b087aa7ff35a826173b8f7ac774",
+    "provider_text_check": {
+      "status": "not_returned",
+      "text": null
+    },
+    "raw_audio_path": "narration/audio-cache/native/b08710714459abd991732bd48a723f428a83a10b6c83b125068b247b8e7e47f0.original",
+    "raw_sha256": "b08710714459abd991732bd48a723f428a83a10b6c83b125068b247b8e7e47f0",
+    "audio_path": "narration/audio-cache/native/43079b79022b34bab1aa61152a540bc2bd028dbeaac34960d23c2c765fd4699c.wav",
+    "cache_key": "99b1191f6a640c469df214b4d838ad1f60de1b087aa7ff35a826173b8f7ac774",
+    "cache_hit": false,
+    "events": [],
+    "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bookmarks": [],
+    "alignment_status": "unavailable",
+    "alignment_granularity": "measured_utterance",
+    "audio_anchor_source": "measured_pcm"
+  },
+  "purpose": "隔离试验：曲线由课程读音 qǔ 切为通用 qū。盲听包沿用课程读音。",
+  "neighbors": [
+    "p3_01",
+    "p3_03",
+    "p3_04"
+  ],
+  "regenerated_timeline": "narration/timeline-preview.json",
+  "pronunciation_review": "pending_listener"
+}

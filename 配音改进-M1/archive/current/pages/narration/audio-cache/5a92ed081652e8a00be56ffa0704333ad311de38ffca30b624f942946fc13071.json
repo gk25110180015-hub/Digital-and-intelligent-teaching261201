@@ -1,0 +1,129 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "reviewed-term-splice",
+    "provider_version": "1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "measured_term_splice",
+    "source_pcm_sha256": "773c46fe209f05e0f08a004dd6b07b7faa3ba7157c3d7502ec7becd0d28841e0",
+    "source_event_hash": "b0d9544de35b2fcb5a94e28830792fb3b0718368cf377d7d990a838ea43df9c2"
+  },
+  "cache_key": "5a92ed081652e8a00be56ffa0704333ad311de38ffca30b624f942946fc13071",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "计算",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.5934583333333333,
+      "offset": 1043333,
+      "duration": 4891250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.593458
+    },
+    {
+      "type": "WordBoundary",
+      "text": "I",
+      "start_s": 0.5934583333333333,
+      "end_s": 0.933125,
+      "offset": 5934583,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.593458,
+      "original_end_s": 0.933124
+    },
+    {
+      "type": "WordBoundary",
+      "text": "I 等于 x 加 y",
+      "start_s": 1.5489166666666667,
+      "end_s": 3.1385833333333335,
+      "offset": 15489167,
+      "duration": 15896667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.548916,
+      "original_end_s": 3.138583
+    },
+    {
+      "type": "WordBoundary",
+      "text": "在",
+      "start_s": 3.4103333333333334,
+      "end_s": 3.6277083333333335,
+      "offset": 34103333,
+      "duration": 2173750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.410333,
+      "original_end_s": 3.627708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "区域",
+      "start_s": 3.6412916666666666,
+      "end_s": 3.9945416666666667,
+      "offset": 36412917,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.641291,
+      "original_end_s": 3.994541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "D",
+      "start_s": 4.008166666666667,
+      "end_s": 4.198375,
+      "offset": 40081667,
+      "duration": 1902083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.008166,
+      "original_end_s": 4.198374
+    },
+    {
+      "type": "WordBoundary",
+      "text": "上",
+      "start_s": 4.198375,
+      "end_s": 4.402166666666667,
+      "offset": 41983750,
+      "duration": 2037917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.198375,
+      "original_end_s": 4.402166
+    },
+    {
+      "type": "WordBoundary",
+      "text": "的",
+      "start_s": 4.402166666666667,
+      "end_s": 4.4972916666666665,
+      "offset": 44021667,
+      "duration": 951250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.402166,
+      "original_end_s": 4.497291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二重积分",
+      "start_s": 4.586458333333334,
+      "end_s": 5.6414583333333335,
+      "offset": 45864583,
+      "duration": 10550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二虫积分。",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "bank_token": "double-integral"
+    }
+  ],
+  "events_sha256": "b0d9544de35b2fcb5a94e28830792fb3b0718368cf377d7d990a838ea43df9c2",
+  "metrics": {
+    "audio_sha256": "fe34ee13cb06cd6394425f732542a01aecbeaae3fdad6f1000303b6546ec8f38",
+    "pcm_sha256": "773c46fe209f05e0f08a004dd6b07b7faa3ba7157c3d7502ec7becd0d28841e0",
+    "sample_rate": 24000,
+    "sample_count": 148796,
+    "duration_s": 6.199833333333333,
+    "peak_dbfs": -4.1036,
+    "clipped_samples": 0
+  }
+}

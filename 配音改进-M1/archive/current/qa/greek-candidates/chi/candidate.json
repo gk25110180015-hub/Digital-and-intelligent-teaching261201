@@ -1,0 +1,18 @@
+{
+  "name": "chi",
+  "source_text": "chi.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4483750,
+      "text": "chi",
+      "start_s": 0.104333,
+      "end_s": 0.552708
+    }
+  ],
+  "pcm_sha256": "4b28f21dad6e3aec4aa13186078a92977e67dcd988c5ab1c3d9e651c757ebc35",
+  "samples": 44928
+}

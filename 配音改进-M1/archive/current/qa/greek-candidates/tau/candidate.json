@@ -1,0 +1,18 @@
+{
+  "name": "tau",
+  "source_text": "tau.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4212080,
+      "text": "tau",
+      "start_s": 0.104333,
+      "end_s": 0.525541
+    }
+  ],
+  "pcm_sha256": "62857fd5e8ac191d56fa52ced345dbc0a4253768ade4401fa47674e5b8cb5aa4",
+  "samples": 44928
+}

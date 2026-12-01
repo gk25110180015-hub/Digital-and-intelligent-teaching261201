@@ -1,0 +1,112 @@
+{
+  "phi-isolate": {
+    "duration_s": 0.44,
+    "f0_median_hz": 311.7,
+    "active_rms_db": -17.6,
+    "raw_gain_db": -0.21,
+    "raw_active_rms": -18.09,
+    "carrier_start_sample": 3600,
+    "carrier_end_sample": 14160,
+    "source_file": "phi-isolate/speech.wav",
+    "pitch_method": "isolate"
+  },
+  "phi-carrier": {
+    "duration_s": 0.355,
+    "f0_median_hz": 315.8,
+    "active_rms_db": -17.5,
+    "raw_gain_db": -1.1,
+    "raw_active_rms": -17.2,
+    "carrier_start_sample": 13368,
+    "carrier_end_sample": 21888,
+    "source_file": "phi-carrier/speech.wav",
+    "pitch_method": "carrier"
+  },
+  "phi-native44": {
+    "duration_s": 0.355,
+    "f0_median_hz": 224.3,
+    "active_rms_db": -17.6,
+    "raw_gain_db": -1.36,
+    "raw_active_rms": -16.94,
+    "carrier_start_sample": 13368,
+    "carrier_end_sample": 21888,
+    "source_file": "phi-native44/speech.wav",
+    "pitch_method": "native44"
+  },
+  "phi-native64": {
+    "duration_s": 0.355,
+    "f0_median_hz": 181.8,
+    "active_rms_db": -17.4,
+    "raw_gain_db": -1.18,
+    "raw_active_rms": -17.12,
+    "carrier_start_sample": 13368,
+    "carrier_end_sample": 21888,
+    "source_file": "phi-native64/speech.wav",
+    "pitch_method": "native64"
+  },
+  "phi-preserved": {
+    "duration_s": 0.355,
+    "f0_median_hz": 255.3,
+    "active_rms_db": -17.4,
+    "raw_gain_db": 0.15,
+    "raw_active_rms": -18.45,
+    "carrier_start_sample": 13368,
+    "carrier_end_sample": 21888,
+    "source_file": "phi-carrier/speech.wav",
+    "pitch_method": "preserved"
+  },
+  "psi-isolate": {
+    "duration_s": 0.485,
+    "f0_median_hz": 296.3,
+    "active_rms_db": -17.8,
+    "raw_gain_db": 2.65,
+    "raw_active_rms": -20.95,
+    "carrier_start_sample": 3480,
+    "carrier_end_sample": 15120,
+    "source_file": "psi-isolate/speech.wav",
+    "pitch_method": "isolate"
+  },
+  "psi-carrier": {
+    "duration_s": 0.391,
+    "f0_median_hz": 307.7,
+    "active_rms_db": -17.6,
+    "raw_gain_db": 2.07,
+    "raw_active_rms": -20.37,
+    "carrier_start_sample": 13272,
+    "carrier_end_sample": 22656,
+    "source_file": "psi-carrier/speech.wav",
+    "pitch_method": "carrier"
+  },
+  "psi-native44": {
+    "duration_s": 0.391,
+    "f0_median_hz": 218.2,
+    "active_rms_db": -17.6,
+    "raw_gain_db": 1.95,
+    "raw_active_rms": -20.25,
+    "carrier_start_sample": 13272,
+    "carrier_end_sample": 22656,
+    "source_file": "psi-native44/speech.wav",
+    "pitch_method": "native44"
+  },
+  "psi-native64": {
+    "duration_s": 0.391,
+    "f0_median_hz": 176.5,
+    "active_rms_db": -17.5,
+    "raw_gain_db": 2.26,
+    "raw_active_rms": -20.56,
+    "carrier_start_sample": 13272,
+    "carrier_end_sample": 22656,
+    "source_file": "psi-native64/speech.wav",
+    "pitch_method": "native64"
+  },
+  "psi-preserved": {
+    "duration_s": 0.391,
+    "f0_median_hz": 228.6,
+    "active_rms_db": -18.7,
+    "raw_gain_db": 3.0,
+    "raw_active_rms": -22.59,
+    "carrier_start_sample": 13272,
+    "carrier_end_sample": 22656,
+    "source_file": "psi-carrier/speech.wav",
+    "pitch_method": "preserved"
+  }
+}

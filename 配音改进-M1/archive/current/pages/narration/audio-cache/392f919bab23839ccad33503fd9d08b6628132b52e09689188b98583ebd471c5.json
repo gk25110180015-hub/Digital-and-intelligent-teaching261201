@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "内层 x 从 y 除以二，到根号 y，对 x 加 y 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "3c26ea2d37b07b49d2f7926df637dc08b8b062f9398a5ab1bcd34ebe4a99b9b4",
+    "source_event_hash": "05c5930e77b1522ee507418fa9f99628eaa7b5feacdf62d9a506fbb319461e3c"
+  },
+  "cache_key": "392f919bab23839ccad33503fd9d08b6628132b52e09689188b98583ebd471c5",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5978330,
+      "text": "内层",
+      "start_s": 0.104333,
+      "end_s": 0.702166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7021660,
+      "duration": 4212080,
+      "text": "x",
+      "start_s": 0.702166,
+      "end_s": 1.123374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11505410,
+      "duration": 2309580,
+      "text": "从",
+      "start_s": 1.150541,
+      "end_s": 1.381499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13815410,
+      "duration": 2037910,
+      "text": "y",
+      "start_s": 1.381541,
+      "end_s": 1.585332
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15989160,
+      "duration": 1902080,
+      "text": "除",
+      "start_s": 1.598916,
+      "end_s": 1.789124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17891250,
+      "duration": 1494580,
+      "text": "以",
+      "start_s": 1.789125,
+      "end_s": 1.938583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19385830,
+      "duration": 2717500,
+      "text": "二",
+      "start_s": 1.938583,
+      "end_s": 2.210333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24820830,
+      "duration": 1766250,
+      "text": "到",
+      "start_s": 2.482083,
+      "end_s": 2.658708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26722910,
+      "duration": 4211660,
+      "text": "根号",
+      "start_s": 2.672291,
+      "end_s": 3.093457
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30934580,
+      "duration": 2853330,
+      "text": "y",
+      "start_s": 3.093458,
+      "end_s": 3.378791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36097910,
+      "duration": 2581250,
+      "text": "对",
+      "start_s": 3.609791,
+      "end_s": 3.867916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38679160,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 3.867916,
+      "end_s": 4.234749
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42619580,
+      "duration": 2173750,
+      "text": "加",
+      "start_s": 4.261958,
+      "end_s": 4.479333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44793330,
+      "duration": 2037910,
+      "text": "y",
+      "start_s": 4.479333,
+      "end_s": 4.683124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46967500,
+      "duration": 5298750,
+      "text": "积分",
+      "start_s": 4.69675,
+      "end_s": 5.226625
+    }
+  ],
+  "events_sha256": "05c5930e77b1522ee507418fa9f99628eaa7b5feacdf62d9a506fbb319461e3c",
+  "metrics": {
+    "audio_sha256": "9de926346d3fed68661af19a3dc4207f859f95bc855de319a3cd91e695c70dde",
+    "pcm_sha256": "3c26ea2d37b07b49d2f7926df637dc08b8b062f9398a5ab1bcd34ebe4a99b9b4",
+    "sample_rate": 24000,
+    "sample_count": 140544,
+    "duration_s": 5.856,
+    "peak_dbfs": -4.2529,
+    "clipped_samples": 0
+  }
+}

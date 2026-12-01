@@ -1,0 +1,209 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "reviewed-term-splice",
+    "provider_version": "1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "measured_term_splice",
+    "source_pcm_sha256": "7892a3d7f241974799e18d6882f13573d563d3e61e9163fecccf81a0c8e68990",
+    "source_event_hash": "b74175070e81d21744d8e6c61ae63933ab0afc75c6a6a17fd4e48619fd526038"
+  },
+  "cache_key": "14c8b407ec942c7c3b75344d89031d782c105316b3e22758813fb78cf8736c2a",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "固定",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.5527083333333334,
+      "offset": 1043333,
+      "duration": 4483750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.552708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 0.5527083333333334,
+      "end_s": 0.9195416666666667,
+      "offset": 5527083,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.552708,
+      "original_end_s": 0.919541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "后",
+      "start_s": 0.9195833333333333,
+      "end_s": 1.2728333333333333,
+      "offset": 9195833,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.919583,
+      "original_end_s": 1.272833
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 1.517375,
+      "end_s": 1.8027083333333334,
+      "offset": 15173750,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.517375,
+      "original_end_s": 1.802708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "从下",
+      "start_s": 1.8027083333333334,
+      "end_s": 2.264666666666667,
+      "offset": 18027083,
+      "duration": 4619583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.802708,
+      "original_end_s": 2.264666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "边界",
+      "start_s": 2.27825,
+      "end_s": 2.6586666666666665,
+      "offset": 22782500,
+      "duration": 3804167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.27825,
+      "original_end_s": 2.658666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "phi",
+      "start_s": 2.759875,
+      "end_s": 3.114875,
+      "offset": 27598750,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "fie",
+      "phonemes": "faɪ",
+      "bank_token": "phi-187975886dffeb45"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "一",
+      "start_s": 3.114875,
+      "end_s": 3.469875,
+      "offset": 31148750,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "一。",
+      "phonemes": "yi1",
+      "bank_token": "one"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 3.469875,
+      "end_s": 3.854833333333333,
+      "offset": 34698750,
+      "duration": 3849583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.093458,
+      "original_end_s": 3.555416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "变化",
+      "start_s": 4.0994166666666665,
+      "end_s": 4.46625,
+      "offset": 40994167,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.8,
+      "original_end_s": 4.166833
+    },
+    {
+      "type": "WordBoundary",
+      "text": "到",
+      "start_s": 4.479833333333334,
+      "end_s": 4.656458333333333,
+      "offset": 44798333,
+      "duration": 1766250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.180416,
+      "original_end_s": 4.357041
+    },
+    {
+      "type": "WordBoundary",
+      "text": "上",
+      "start_s": 4.6565,
+      "end_s": 4.941833333333333,
+      "offset": 46565000,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.357083,
+      "original_end_s": 4.642416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "边界",
+      "start_s": 4.955375,
+      "end_s": 5.322208333333333,
+      "offset": 49553750,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.655958,
+      "original_end_s": 5.022791
+    },
+    {
+      "type": "WordBoundary",
+      "text": "phi",
+      "start_s": 5.420416666666667,
+      "end_s": 5.775416666666667,
+      "offset": 54204167,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "fie",
+      "phonemes": "faɪ",
+      "bank_token": "phi-187975886dffeb45"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 5.775416666666667,
+      "end_s": 6.175416666666667,
+      "offset": 57754167,
+      "duration": 4000000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二。",
+      "phonemes": "er4",
+      "bank_token": "two"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 6.175416666666667,
+      "end_s": 6.5845416666666665,
+      "offset": 61754167,
+      "duration": 4091250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.484791,
+      "original_end_s": 5.973916
+    }
+  ],
+  "events_sha256": "b74175070e81d21744d8e6c61ae63933ab0afc75c6a6a17fd4e48619fd526038",
+  "metrics": {
+    "audio_sha256": "c57e1a661b3f7885396f7359e6b04c7ea8de33f0e989867171c841c9702ff174",
+    "pcm_sha256": "7892a3d7f241974799e18d6882f13573d563d3e61e9163fecccf81a0c8e68990",
+    "sample_rate": 24000,
+    "sample_count": 173055,
+    "duration_s": 7.210625,
+    "peak_dbfs": -3.8832,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "board_revision": "b9f100b3570d59e977119264010647d6ce12251af49d1b776a7edc25524ad434",
+  "plan_audio_hash": "a134cdf041de6ef15a1f4406b39e9b170e5cbddf4676cccb93ac2d53aeeb1a10",
+  "provider_mode": "reference",
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "capabilities": {
+    "supports_ssml": false,
+    "supports_bookmarks": false,
+    "supports_word_boundaries": true,
+    "supports_phoneme": false,
+    "supports_mathml": false
+  },
+  "cache_hits": 0,
+  "utterances": [
+    {
+      "cache_schema": 1,
+      "tts_text": "f x。",
+      "rate": "-8%",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "provider": "edge-tts",
+      "provider_version": "7.3.1",
+      "language": "zh-CN",
+      "reading_profile": "zh-classroom-v1",
+      "source": "reference_pcm",
+      "source_pcm_sha256": "6fa2b65d03b1f83af724159ec41cdeef6a97c45865dd8651abfde075dc51a726",
+      "source_event_hash": "185f60356c42a49fceacf1e4cd7322ed0dcbd4e50fb384b70771c8f24d6efd19",
+      "audio_sha256": "8aec8d07cba6a3c9c38ae1fc1083021ce5df0148e32d580cbe84034feb3e4497",
+      "pcm_sha256": "6fa2b65d03b1f83af724159ec41cdeef6a97c45865dd8651abfde075dc51a726",
+      "sample_rate": 24000,
+      "sample_count": 44928,
+      "duration_s": 1.872,
+      "peak_dbfs": -6.0615,
+      "clipped_samples": 0,
+      "utterance_id": "probe_fx",
+      "audio_path": "narration/audio-cache/c6816bbe352c7c53b977b9479a5bb19b11c34639bc815d2197950a975b953445.wav",
+      "cache_key": "c6816bbe352c7c53b977b9479a5bb19b11c34639bc815d2197950a975b953445",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2989160,
+          "text": "f",
+          "start_s": 0.104333,
+          "end_s": 0.403249
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4168330,
+          "duration": 5027080,
+          "text": "x",
+          "start_s": 0.416833,
+          "end_s": 0.919541
+        }
+      ],
+      "events_sha256": "185f60356c42a49fceacf1e4cd7322ed0dcbd4e50fb384b70771c8f24d6efd19",
+      "bookmarks": [],
+      "cache_hit": false,
+      "alignment_granularity": "provider_word_or_phrase",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "cache_schema": 1,
+      "tts_text": "f 撇 x。",
+      "rate": "-8%",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "provider": "reviewed-term-splice",
+      "provider_version": "1",
+      "language": "zh-CN",
+      "reading_profile": "zh-classroom-v1",
+      "source": "measured_term_splice",
+      "source_pcm_sha256": "f438e7669ab4693e5f6ea79b57c40bf3a90e8fe654eac5c93b646a113dfb7400",
+      "source_event_hash": "2bd6011db89fb38b351dfd78641ce93612f59f72d75bb668155768f3d4d85450",
+      "audio_sha256": "12c7869f33df8935a53afbbf3af7a43241a48700004158677c592f130d37660a",
+      "pcm_sha256": "f438e7669ab4693e5f6ea79b57c40bf3a90e8fe654eac5c93b646a113dfb7400",
+      "sample_rate": 24000,
+      "sample_count": 48016,
+      "duration_s": 2.0006666666666666,
+      "peak_dbfs": -4.5257,
+      "clipped_samples": 0,
+      "utterance_id": "probe_prime",
+      "audio_path": "narration/audio-cache/8e04fc2d8e6a094e92403bdc9ff807ec664e8250bb1a2ad6873d323f0f55f2e4.wav",
+      "cache_key": "8e04fc2d8e6a094e92403bdc9ff807ec664e8250bb1a2ad6873d323f0f55f2e4",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "text": "f",
+          "start_s": 0.10433333333333333,
+          "end_s": 0.41683333333333333,
+          "offset": 1043333,
+          "duration": 3125000,
+          "timing_source": "shifted_provider_boundary",
+          "original_start_s": 0.104333,
+          "original_end_s": 0.416833
+        },
+        {
+          "type": "WordBoundary",
+          "text": "撇",
+          "start_s": 0.48383333333333334,
+          "end_s": 0.9138333333333334,
+          "offset": 4838333,
+          "duration": 4300000,
+          "timing_source": "term_pcm_splice",
+          "raw_text": "苤。",
+          "phonemes": "pie3",
+          "bank_token": "prime"
+        },
+        {
+          "type": "WordBoundary",
+          "text": "x",
+          "start_s": 0.9138333333333334,
+          "end_s": 1.3335416666666666,
+          "offset": 9138333,
+          "duration": 4197083,
+          "timing_source": "shifted_provider_boundary",
+          "original_start_s": 0.702166,
+          "original_end_s": 1.204874
+        }
+      ],
+      "events_sha256": "2bd6011db89fb38b351dfd78641ce93612f59f72d75bb668155768f3d4d85450",
+      "bookmarks": [],
+      "cache_hit": false,
+      "alignment_granularity": "provider_word_or_phrase",
+      "audio_anchor_source": "measured_splice_and_provider"
+    },
+    {
+      "cache_schema": 1,
+      "tts_text": "十五分之五十二。",
+      "rate": "-8%",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "provider": "edge-tts",
+      "provider_version": "7.3.1",
+      "language": "zh-CN",
+      "reading_profile": "zh-classroom-v1",
+      "source": "reference_pcm",
+      "source_pcm_sha256": "37de1ee1cb28d49c6bdb673d2d21099f403c5451dc8248a57e343b09595faaa6",
+      "source_event_hash": "f2f2e286ba4e3bcb12a56f28254c7d79ab330c0db9e76eebd0838f32999b1ab2",
+      "audio_sha256": "a0de849f2eebc55af1762f269a78bcad15119ae81611efa6c50b011ca28efb8b",
+      "pcm_sha256": "37de1ee1cb28d49c6bdb673d2d21099f403c5451dc8248a57e343b09595faaa6",
+      "sample_rate": 24000,
+      "sample_count": 52416,
+      "duration_s": 2.184,
+      "peak_dbfs": -4.8782,
+      "clipped_samples": 0,
+      "utterance_id": "probe_fraction",
+      "audio_path": "narration/audio-cache/ffeb39332c0b9505742b1de3ecb1f15d64088ae551c064b388270054f54cf0bb.wav",
+      "cache_key": "ffeb39332c0b9505742b1de3ecb1f15d64088ae551c064b388270054f54cf0bb",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 4619580,
+          "text": "十五",
+          "start_s": 0.104333,
+          "end_s": 0.566291
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 5662910,
+          "duration": 2309580,
+          "text": "分",
+          "start_s": 0.566291,
+          "end_s": 0.797249
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 8108750,
+          "duration": 1494580,
+          "text": "之",
+          "start_s": 0.810875,
+          "end_s": 0.960333
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 9603330,
+          "duration": 5978330,
+          "text": "五十二",
+          "start_s": 0.960333,
+          "end_s": 1.558166
+        }
+      ],
+      "events_sha256": "f2f2e286ba4e3bcb12a56f28254c7d79ab330c0db9e76eebd0838f32999b1ab2",
+      "bookmarks": [],
+      "cache_hit": false,
+      "alignment_granularity": "provider_word_or_phrase",
+      "audio_anchor_source": "provider_boundary"
+    },
+    {
+      "cache_schema": 1,
+      "tts_text": "x 加一，整体开平方。",
+      "rate": "-8%",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "provider": "edge-tts",
+      "provider_version": "7.3.1",
+      "language": "zh-CN",
+      "reading_profile": "zh-classroom-v1",
+      "source": "reference_pcm",
+      "source_pcm_sha256": "3fb04ffa42580c4e42fe0b7914dbe41bc27e86538ea669ace19e4b830d78a047",
+      "source_event_hash": "88b04568775a25384a635d219dfac9d23ac0e534a016afda7dcb143dab954c1f",
+      "audio_sha256": "11d2cfff3da12d9f5f4e0d31ab5f193c72a22ee7a2b852b7e774ee60c0dd2656",
+      "pcm_sha256": "3fb04ffa42580c4e42fe0b7914dbe41bc27e86538ea669ace19e4b830d78a047",
+      "sample_rate": 24000,
+      "sample_count": 73728,
+      "duration_s": 3.072,
+      "peak_dbfs": -5.3918,
+      "clipped_samples": 0,
+      "utterance_id": "probe_root",
+      "audio_path": "narration/audio-cache/a90a4f84a68d212e69003e10405865042c1e94fe8a30dde08581a735d3a9b4c2.wav",
+      "cache_key": "a90a4f84a68d212e69003e10405865042c1e94fe8a30dde08581a735d3a9b4c2",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 3940410,
+          "text": "x",
+          "start_s": 0.104333,
+          "end_s": 0.498374
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 4983750,
+          "duration": 2581660,
+          "text": "加",
+          "start_s": 0.498375,
+          "end_s": 0.756541
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 7565410,
+          "duration": 2989160,
+          "text": "一",
+          "start_s": 0.756541,
+          "end_s": 1.055457
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 12864160,
+          "duration": 4347910,
+          "text": "整体",
+          "start_s": 1.286416,
+          "end_s": 1.721207
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 17347910,
+          "duration": 6929160,
+          "text": "开平方",
+          "start_s": 1.734791,
+          "end_s": 2.427707
+        }
+      ],
+      "events_sha256": "88b04568775a25384a635d219dfac9d23ac0e534a016afda7dcb143dab954c1f",
+      "bookmarks": [],
+      "cache_hit": false,
+      "alignment_granularity": "provider_word_or_phrase",
+      "audio_anchor_source": "provider_boundary"
+    }
+  ],
+  "term_library": {
+    "version": "zh-classroom-greek-20261125",
+    "registry_sha256": "974082f4f92463235440e0946ba088b9c8092798aa5f25f918433b34b01a0b19"
+  }
+}

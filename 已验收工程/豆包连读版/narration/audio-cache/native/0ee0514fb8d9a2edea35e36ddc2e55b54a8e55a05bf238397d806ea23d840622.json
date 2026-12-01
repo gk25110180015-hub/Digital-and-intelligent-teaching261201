@@ -1,0 +1,2027 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+            "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 一在 x 处的值，上限是 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。</speak>"
+      }
+    },
+    "greek_ssml_evidence_sha256": "4eade8013f66ea257177c330fa0f826a2a25eced1f2e0635cedfdbcd408b1400"
+  },
+  "metrics": {
+    "audio_sha256": "ea4a96030db69e1c73655ce3f605c9527c7c4c4b7837cb20724a8371cc522de9",
+    "pcm_sha256": "3d13251aa7e9dd88844c30686e85fd6e94fe7dbdaadd3025398f0420a7f27c2e",
+    "sample_rate": 24000,
+    "sample_count": 423174,
+    "duration_s": 17.63225,
+    "peak_dbfs": -4.3215,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "original_format": "s16le",
+    "alignment_events": [
+      {
+        "text": "右",
+        "start_ms": 65,
+        "end_ms": 295,
+        "source": "provider"
+      },
+      {
+        "text": "边",
+        "start_ms": 295,
+        "end_ms": 495,
+        "source": "provider"
+      },
+      {
+        "text": "先",
+        "start_ms": 495,
+        "end_ms": 715,
+        "source": "provider"
+      },
+      {
+        "text": "写",
+        "start_ms": 715,
+        "end_ms": 935,
+        "source": "provider"
+      },
+      {
+        "text": "从",
+        "start_ms": 935,
+        "end_ms": 1155,
+        "source": "provider"
+      },
+      {
+        "text": "a",
+        "start_ms": 1245,
+        "end_ms": 1445,
+        "source": "provider"
+      },
+      {
+        "text": "到",
+        "start_ms": 1445,
+        "end_ms": 1625,
+        "source": "provider"
+      },
+      {
+        "text": "b",
+        "start_ms": 1625,
+        "end_ms": 1795,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 1795,
+        "end_ms": 1915,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 1915,
+        "end_ms": 2115,
+        "source": "provider"
+      },
+      {
+        "text": "分，",
+        "start_ms": 2115,
+        "end_ms": 2425,
+        "source": "provider"
+      },
+      {
+        "text": "把",
+        "start_ms": 2855,
+        "end_ms": 3045,
+        "source": "provider"
+      },
+      {
+        "text": "外",
+        "start_ms": 3045,
+        "end_ms": 3265,
+        "source": "provider"
+      },
+      {
+        "text": "层",
+        "start_ms": 3265,
+        "end_ms": 3465,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 3465,
+        "end_ms": 3605,
+        "source": "provider"
+      },
+      {
+        "text": "微",
+        "start_ms": 3605,
+        "end_ms": 3785,
+        "source": "provider"
+      },
+      {
+        "text": "分",
+        "start_ms": 3785,
+        "end_ms": 4075,
+        "source": "provider"
+      },
+      {
+        "text": "d",
+        "start_ms": 4115,
+        "end_ms": 4345,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 4345,
+        "end_ms": 4715,
+        "source": "provider"
+      },
+      {
+        "text": "写",
+        "start_ms": 4765,
+        "end_ms": 4985,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 4985,
+        "end_ms": 5115,
+        "source": "provider"
+      },
+      {
+        "text": "前",
+        "start_ms": 5115,
+        "end_ms": 5395,
+        "source": "provider"
+      },
+      {
+        "text": "面。",
+        "start_ms": 5395,
+        "end_ms": 5645,
+        "source": "provider"
+      },
+      {
+        "text": "接",
+        "start_ms": 6255,
+        "end_ms": 6465,
+        "source": "provider"
+      },
+      {
+        "text": "着",
+        "start_ms": 6465,
+        "end_ms": 6575,
+        "source": "provider"
+      },
+      {
+        "text": "写",
+        "start_ms": 6575,
+        "end_ms": 6775,
+        "source": "provider"
+      },
+      {
+        "text": "内",
+        "start_ms": 6775,
+        "end_ms": 6985,
+        "source": "provider"
+      },
+      {
+        "text": "层",
+        "start_ms": 6985,
+        "end_ms": 7225,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 7225,
+        "end_ms": 7435,
+        "source": "provider"
+      },
+      {
+        "text": "分，",
+        "start_ms": 7435,
+        "end_ms": 7745,
+        "source": "provider"
+      },
+      {
+        "text": "下",
+        "start_ms": 8055,
+        "end_ms": 8315,
+        "source": "provider"
+      },
+      {
+        "text": "限",
+        "start_ms": 8315,
+        "end_ms": 8525,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 8525,
+        "end_ms": 8725,
+        "source": "provider"
+      },
+      {
+        "text": "phi",
+        "start_ms": 8725,
+        "end_ms": 8925,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 8925,
+        "end_ms": 9185,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 9185,
+        "end_ms": 9335,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 9335,
+        "end_ms": 9745,
+        "source": "provider"
+      },
+      {
+        "text": "处",
+        "start_ms": 9745,
+        "end_ms": 9915,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 9915,
+        "end_ms": 10035,
+        "source": "provider"
+      },
+      {
+        "text": "值，",
+        "start_ms": 10035,
+        "end_ms": 10445,
+        "source": "provider"
+      },
+      {
+        "text": "上",
+        "start_ms": 10785,
+        "end_ms": 11095,
+        "source": "provider"
+      },
+      {
+        "text": "限",
+        "start_ms": 11095,
+        "end_ms": 11305,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 11305,
+        "end_ms": 11455,
+        "source": "provider"
+      },
+      {
+        "text": "phi",
+        "start_ms": 11455,
+        "end_ms": 11645,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 11645,
+        "end_ms": 11895,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 11895,
+        "end_ms": 12055,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 12055,
+        "end_ms": 12455,
+        "source": "provider"
+      },
+      {
+        "text": "处",
+        "start_ms": 12455,
+        "end_ms": 12515,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 12515,
+        "end_ms": 12575,
+        "source": "provider"
+      },
+      {
+        "text": "值。",
+        "start_ms": 12575,
+        "end_ms": 12635,
+        "source": "provider"
+      },
+      {
+        "text": "对",
+        "start_ms": 13545,
+        "end_ms": 13735,
+        "source": "provider"
+      },
+      {
+        "text": "f",
+        "start_ms": 13735,
+        "end_ms": 14035,
+        "source": "provider"
+      },
+      {
+        "text": "先",
+        "start_ms": 14035,
+        "end_ms": 14305,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 14305,
+        "end_ms": 14565,
+        "source": "provider"
+      },
+      {
+        "text": "y，",
+        "start_ms": 14565,
+        "end_ms": 14835,
+        "source": "provider"
+      },
+      {
+        "text": "这",
+        "start_ms": 15195,
+        "end_ms": 15355,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 15355,
+        "end_ms": 15435,
+        "source": "provider"
+      },
+      {
+        "text": "计",
+        "start_ms": 15435,
+        "end_ms": 15625,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 15625,
+        "end_ms": 15795,
+        "source": "provider"
+      },
+      {
+        "text": "次",
+        "start_ms": 15795,
+        "end_ms": 16015,
+        "source": "provider"
+      },
+      {
+        "text": "序",
+        "start_ms": 16015,
+        "end_ms": 16225,
+        "source": "provider"
+      },
+      {
+        "text": "和",
+        "start_ms": 16225,
+        "end_ms": 16365,
+        "source": "provider"
+      },
+      {
+        "text": "上",
+        "start_ms": 16365,
+        "end_ms": 16585,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 16585,
+        "end_ms": 16655,
+        "source": "provider"
+      },
+      {
+        "text": "行",
+        "start_ms": 16655,
+        "end_ms": 16855,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 16855,
+        "end_ms": 17095,
+        "source": "provider"
+      },
+      {
+        "text": "样。",
+        "start_ms": 17095,
+        "end_ms": 17315,
+        "source": "provider"
+      }
+    ],
+    "alignment_segments": [
+      {
+        "text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。",
+        "words": [
+          {
+            "confidence": 0.9163455,
+            "word": "右",
+            "startTime": 0.065,
+            "endTime": 0.295
+          },
+          {
+            "word": "边",
+            "startTime": 0.295,
+            "endTime": 0.495,
+            "confidence": 0.87658817
+          },
+          {
+            "word": "先",
+            "startTime": 0.495,
+            "endTime": 0.715,
+            "confidence": 0.92919546
+          },
+          {
+            "word": "写",
+            "startTime": 0.715,
+            "endTime": 0.935,
+            "confidence": 0.9034908
+          },
+          {
+            "confidence": 0.95618963,
+            "word": "从",
+            "startTime": 0.935,
+            "endTime": 1.155
+          },
+          {
+            "word": "a",
+            "startTime": 1.245,
+            "endTime": 1.445,
+            "confidence": 0.9394436
+          },
+          {
+            "word": "到",
+            "startTime": 1.445,
+            "endTime": 1.625,
+            "confidence": 0.9444497
+          },
+          {
+            "endTime": 1.795,
+            "confidence": 0.83770674,
+            "word": "b",
+            "startTime": 1.625
+          },
+          {
+            "word": "的",
+            "startTime": 1.795,
+            "endTime": 1.915,
+            "confidence": 0.9580999
+          },
+          {
+            "startTime": 1.915,
+            "endTime": 2.115,
+            "confidence": 0.94148856,
+            "word": "积"
+          },
+          {
+            "confidence": 0.969893,
+            "word": "分，",
+            "startTime": 2.115,
+            "endTime": 2.425
+          },
+          {
+            "word": "把",
+            "startTime": 2.855,
+            "endTime": 3.045,
+            "confidence": 0.8210416
+          },
+          {
+            "word": "外",
+            "startTime": 3.045,
+            "endTime": 3.265,
+            "confidence": 0.9454396
+          },
+          {
+            "word": "层",
+            "startTime": 3.265,
+            "endTime": 3.465,
+            "confidence": 0.92414916
+          },
+          {
+            "endTime": 3.605,
+            "confidence": 0.91186184,
+            "word": "的",
+            "startTime": 3.465
+          },
+          {
+            "word": "微",
+            "startTime": 3.605,
+            "endTime": 3.785,
+            "confidence": 0.93641925
+          },
+          {
+            "word": "分",
+            "startTime": 3.785,
+            "endTime": 4.075,
+            "confidence": 0.928182
+          },
+          {
+            "word": "d",
+            "startTime": 4.115,
+            "endTime": 4.345,
+            "confidence": 0.82474
+          },
+          {
+            "endTime": 4.715,
+            "confidence": 0.8649913,
+            "word": "x",
+            "startTime": 4.345
+          },
+          {
+            "endTime": 4.985,
+            "confidence": 0.85549,
+            "word": "写",
+            "startTime": 4.765
+          },
+          {
+            "endTime": 5.115,
+            "confidence": 0.9660471,
+            "word": "在",
+            "startTime": 4.985
+          },
+          {
+            "word": "前",
+            "startTime": 5.115,
+            "endTime": 5.395,
+            "confidence": 0.9363802
+          },
+          {
+            "endTime": 5.645,
+            "confidence": 0.94986206,
+            "word": "面。",
+            "startTime": 5.395
+          }
+        ],
+        "phonemes": []
+      },
+      {
+        "text": "接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。",
+        "words": [
+          {
+            "endTime": 6.4650416,
+            "confidence": 0.95854586,
+            "word": "接",
+            "startTime": 6.2550416
+          },
+          {
+            "word": "着",
+            "startTime": 6.4650416,
+            "endTime": 6.575042,
+            "confidence": 0.98925334
+          },
+          {
+            "word": "写",
+            "startTime": 6.575042,
+            "endTime": 6.7750416,
+            "confidence": 0.88246375
+          },
+          {
+            "word": "内",
+            "startTime": 6.7750416,
+            "endTime": 6.9850416,
+            "confidence": 0.6858308
+          },
+          {
+            "word": "层",
+            "startTime": 6.9850416,
+            "endTime": 7.225042,
+            "confidence": 0.9290968
+          },
+          {
+            "startTime": 7.225042,
+            "endTime": 7.435042,
+            "confidence": 0.9259144,
+            "word": "积"
+          },
+          {
+            "endTime": 7.745042,
+            "confidence": 0.9600475,
+            "word": "分，",
+            "startTime": 7.435042
+          },
+          {
+            "word": "下",
+            "startTime": 8.055042,
+            "endTime": 8.315042,
+            "confidence": 0.95898867
+          },
+          {
+            "word": "限",
+            "startTime": 8.315042,
+            "endTime": 8.525042,
+            "confidence": 0.95347404
+          },
+          {
+            "word": "是",
+            "startTime": 8.525042,
+            "endTime": 8.725042,
+            "confidence": 0.9153836
+          },
+          {
+            "startTime": 8.725042,
+            "endTime": 8.925042,
+            "confidence": 0.5606501,
+            "word": "phi"
+          },
+          {
+            "startTime": 8.925042,
+            "endTime": 9.185041,
+            "confidence": 0.76395774,
+            "word": "一"
+          },
+          {
+            "word": "在",
+            "startTime": 9.185041,
+            "endTime": 9.335042,
+            "confidence": 0.8187428
+          },
+          {
+            "word": "x",
+            "startTime": 9.335042,
+            "endTime": 9.745042,
+            "confidence": 0.8875474
+          },
+          {
+            "word": "处",
+            "startTime": 9.745042,
+            "endTime": 9.915042,
+            "confidence": 0.9572574
+          },
+          {
+            "endTime": 10.035042,
+            "confidence": 0.8872506,
+            "word": "的",
+            "startTime": 9.915042
+          },
+          {
+            "word": "值，",
+            "startTime": 10.035042,
+            "endTime": 10.445042,
+            "confidence": 0.90658647
+          },
+          {
+            "word": "上",
+            "startTime": 10.785042,
+            "endTime": 11.095041,
+            "confidence": 0.96572477
+          },
+          {
+            "word": "限",
+            "startTime": 11.095041,
+            "endTime": 11.305042,
+            "confidence": 0.93003047
+          },
+          {
+            "word": "是",
+            "startTime": 11.305042,
+            "endTime": 11.455042,
+            "confidence": 0.93628913
+          },
+          {
+            "word": "phi",
+            "startTime": 11.455042,
+            "endTime": 11.645042,
+            "confidence": 0.56405026
+          },
+          {
+            "endTime": 11.895042,
+            "confidence": 0.9516948,
+            "word": "二",
+            "startTime": 11.645042
+          },
+          {
+            "word": "在",
+            "startTime": 11.895042,
+            "endTime": 12.055042,
+            "confidence": 0.8895188
+          },
+          {
+            "word": "x",
+            "startTime": 12.055042,
+            "endTime": 12.455042,
+            "confidence": 0.85721767
+          },
+          {
+            "endTime": 12.515041,
+            "confidence": 0.26105198,
+            "word": "处",
+            "startTime": 12.455042
+          },
+          {
+            "word": "的",
+            "startTime": 12.515041,
+            "endTime": 12.575042,
+            "confidence": 0.16069631
+          },
+          {
+            "word": "值。",
+            "startTime": 12.575042,
+            "endTime": 12.635042,
+            "confidence": 0.1522413
+          }
+        ],
+        "phonemes": []
+      },
+      {
+        "text": "对 f 先积 y，这个计算次序和上一行一样。",
+        "words": [
+          {
+            "word": "对",
+            "startTime": 13.545083,
+            "endTime": 13.735084,
+            "confidence": 0.9522367
+          },
+          {
+            "word": "f",
+            "startTime": 13.735084,
+            "endTime": 14.035084,
+            "confidence": 0.8040045
+          },
+          {
+            "word": "先",
+            "startTime": 14.035084,
+            "endTime": 14.305083,
+            "confidence": 0.8258805
+          },
+          {
+            "word": "积",
+            "startTime": 14.305083,
+            "endTime": 14.5650835,
+            "confidence": 0.90099347
+          },
+          {
+            "word": "y，",
+            "startTime": 14.5650835,
+            "endTime": 14.835083,
+            "confidence": 0.5923348
+          },
+          {
+            "word": "这",
+            "startTime": 15.195084,
+            "endTime": 15.355083,
+            "confidence": 0.9534715
+          },
+          {
+            "word": "个",
+            "startTime": 15.355083,
+            "endTime": 15.435083,
+            "confidence": 0.49040362
+          },
+          {
+            "word": "计",
+            "startTime": 15.435083,
+            "endTime": 15.625083,
+            "confidence": 0.7468707
+          },
+          {
+            "confidence": 0.8855509,
+            "word": "算",
+            "startTime": 15.625083,
+            "endTime": 15.795083
+          },
+          {
+            "word": "次",
+            "startTime": 15.795083,
+            "endTime": 16.015083,
+            "confidence": 0.91361076
+          },
+          {
+            "word": "序",
+            "startTime": 16.015083,
+            "endTime": 16.225082,
+            "confidence": 0.7463273
+          },
+          {
+            "startTime": 16.225082,
+            "endTime": 16.365084,
+            "confidence": 0.91640043,
+            "word": "和"
+          },
+          {
+            "startTime": 16.365084,
+            "endTime": 16.585083,
+            "confidence": 0.94997066,
+            "word": "上"
+          },
+          {
+            "word": "一",
+            "startTime": 16.585083,
+            "endTime": 16.655083,
+            "confidence": 0.83376884
+          },
+          {
+            "word": "行",
+            "startTime": 16.655083,
+            "endTime": 16.855083,
+            "confidence": 0.7737314
+          },
+          {
+            "startTime": 16.855083,
+            "endTime": 17.095083,
+            "confidence": 0.8307838,
+            "word": "一"
+          },
+          {
+            "endTime": 17.315083,
+            "confidence": 0.98789877,
+            "word": "样。",
+            "startTime": 17.095083
+          }
+        ],
+        "phonemes": []
+      }
+    ],
+    "provider_normalized_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。"
+  },
+  "raw_sha256": "3d13251aa7e9dd88844c30686e85fd6e94fe7dbdaadd3025398f0420a7f27c2e",
+  "metadata_sha256": "17ac7429c5aab437d31c4796008bef00c011a00d9663ca96ccb65f3f6011c03e",
+  "events": [
+    {
+      "text": "右",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.065,
+      "end_s": 0.295
+    },
+    {
+      "text": "边",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.295,
+      "end_s": 0.495
+    },
+    {
+      "text": "先",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.495,
+      "end_s": 0.715
+    },
+    {
+      "text": "写",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.715,
+      "end_s": 0.935
+    },
+    {
+      "text": "从",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.935,
+      "end_s": 1.155
+    },
+    {
+      "text": "a",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.245,
+      "end_s": 1.445
+    },
+    {
+      "text": "到",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.445,
+      "end_s": 1.625
+    },
+    {
+      "text": "b",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.625,
+      "end_s": 1.795
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.795,
+      "end_s": 1.915
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 1.915,
+      "end_s": 2.115
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.115,
+      "end_s": 2.425
+    },
+    {
+      "text": "把",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.855,
+      "end_s": 3.045
+    },
+    {
+      "text": "外",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 3.045,
+      "end_s": 3.265
+    },
+    {
+      "text": "层",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 3.265,
+      "end_s": 3.465
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.465,
+      "end_s": 3.605
+    },
+    {
+      "text": "微",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.605,
+      "end_s": 3.785
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.785,
+      "end_s": 4.075
+    },
+    {
+      "text": "d",
+      "spoken_span": [
+        23,
+        24
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.115,
+      "end_s": 4.345
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        25,
+        26
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.345,
+      "end_s": 4.715
+    },
+    {
+      "text": "写",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.765,
+      "end_s": 4.985
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        28,
+        29
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 4.985,
+      "end_s": 5.115
+    },
+    {
+      "text": "前",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.115,
+      "end_s": 5.395
+    },
+    {
+      "text": "面",
+      "spoken_span": [
+        30,
+        31
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 5.395,
+      "end_s": 5.645
+    },
+    {
+      "text": "接",
+      "spoken_span": [
+        32,
+        33
+      ],
+      "provider_event_span": [
+        23,
+        24
+      ],
+      "provider_normalized_span": [
+        23,
+        24
+      ],
+      "start_s": 6.255,
+      "end_s": 6.465
+    },
+    {
+      "text": "着",
+      "spoken_span": [
+        33,
+        34
+      ],
+      "provider_event_span": [
+        24,
+        25
+      ],
+      "provider_normalized_span": [
+        24,
+        25
+      ],
+      "start_s": 6.465,
+      "end_s": 6.575
+    },
+    {
+      "text": "写",
+      "spoken_span": [
+        34,
+        35
+      ],
+      "provider_event_span": [
+        25,
+        26
+      ],
+      "provider_normalized_span": [
+        25,
+        26
+      ],
+      "start_s": 6.575,
+      "end_s": 6.775
+    },
+    {
+      "text": "内",
+      "spoken_span": [
+        35,
+        36
+      ],
+      "provider_event_span": [
+        26,
+        27
+      ],
+      "provider_normalized_span": [
+        26,
+        27
+      ],
+      "start_s": 6.775,
+      "end_s": 6.985
+    },
+    {
+      "text": "层",
+      "spoken_span": [
+        36,
+        37
+      ],
+      "provider_event_span": [
+        27,
+        28
+      ],
+      "provider_normalized_span": [
+        27,
+        28
+      ],
+      "start_s": 6.985,
+      "end_s": 7.225
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        37,
+        38
+      ],
+      "provider_event_span": [
+        28,
+        29
+      ],
+      "provider_normalized_span": [
+        28,
+        29
+      ],
+      "start_s": 7.225,
+      "end_s": 7.435
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        38,
+        39
+      ],
+      "provider_event_span": [
+        29,
+        30
+      ],
+      "provider_normalized_span": [
+        29,
+        30
+      ],
+      "start_s": 7.435,
+      "end_s": 7.745
+    },
+    {
+      "text": "下",
+      "spoken_span": [
+        40,
+        41
+      ],
+      "provider_event_span": [
+        30,
+        31
+      ],
+      "provider_normalized_span": [
+        30,
+        31
+      ],
+      "start_s": 8.055,
+      "end_s": 8.315
+    },
+    {
+      "text": "限",
+      "spoken_span": [
+        41,
+        42
+      ],
+      "provider_event_span": [
+        31,
+        32
+      ],
+      "provider_normalized_span": [
+        31,
+        32
+      ],
+      "start_s": 8.315,
+      "end_s": 8.525
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        42,
+        43
+      ],
+      "provider_event_span": [
+        32,
+        33
+      ],
+      "provider_normalized_span": [
+        32,
+        33
+      ],
+      "start_s": 8.525,
+      "end_s": 8.725
+    },
+    {
+      "text": "phi",
+      "spoken_span": [
+        44,
+        47
+      ],
+      "provider_event_span": [
+        33,
+        34
+      ],
+      "provider_normalized_span": [
+        33,
+        36
+      ],
+      "start_s": 8.725,
+      "end_s": 8.925
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        48,
+        49
+      ],
+      "provider_event_span": [
+        34,
+        35
+      ],
+      "provider_normalized_span": [
+        36,
+        37
+      ],
+      "start_s": 8.925,
+      "end_s": 9.185
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        49,
+        50
+      ],
+      "provider_event_span": [
+        35,
+        36
+      ],
+      "provider_normalized_span": [
+        37,
+        38
+      ],
+      "start_s": 9.185,
+      "end_s": 9.335
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        51,
+        52
+      ],
+      "provider_event_span": [
+        36,
+        37
+      ],
+      "provider_normalized_span": [
+        38,
+        39
+      ],
+      "start_s": 9.335,
+      "end_s": 9.745
+    },
+    {
+      "text": "处",
+      "spoken_span": [
+        53,
+        54
+      ],
+      "provider_event_span": [
+        37,
+        38
+      ],
+      "provider_normalized_span": [
+        39,
+        40
+      ],
+      "start_s": 9.745,
+      "end_s": 9.915
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        54,
+        55
+      ],
+      "provider_event_span": [
+        38,
+        39
+      ],
+      "provider_normalized_span": [
+        40,
+        41
+      ],
+      "start_s": 9.915,
+      "end_s": 10.035
+    },
+    {
+      "text": "值",
+      "spoken_span": [
+        55,
+        56
+      ],
+      "provider_event_span": [
+        39,
+        40
+      ],
+      "provider_normalized_span": [
+        41,
+        42
+      ],
+      "start_s": 10.035,
+      "end_s": 10.445
+    },
+    {
+      "text": "上",
+      "spoken_span": [
+        57,
+        58
+      ],
+      "provider_event_span": [
+        40,
+        41
+      ],
+      "provider_normalized_span": [
+        42,
+        43
+      ],
+      "start_s": 10.785,
+      "end_s": 11.095
+    },
+    {
+      "text": "限",
+      "spoken_span": [
+        58,
+        59
+      ],
+      "provider_event_span": [
+        41,
+        42
+      ],
+      "provider_normalized_span": [
+        43,
+        44
+      ],
+      "start_s": 11.095,
+      "end_s": 11.305
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        59,
+        60
+      ],
+      "provider_event_span": [
+        42,
+        43
+      ],
+      "provider_normalized_span": [
+        44,
+        45
+      ],
+      "start_s": 11.305,
+      "end_s": 11.455
+    },
+    {
+      "text": "phi",
+      "spoken_span": [
+        61,
+        64
+      ],
+      "provider_event_span": [
+        43,
+        44
+      ],
+      "provider_normalized_span": [
+        45,
+        48
+      ],
+      "start_s": 11.455,
+      "end_s": 11.645
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        65,
+        66
+      ],
+      "provider_event_span": [
+        44,
+        45
+      ],
+      "provider_normalized_span": [
+        48,
+        49
+      ],
+      "start_s": 11.645,
+      "end_s": 11.895
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        66,
+        67
+      ],
+      "provider_event_span": [
+        45,
+        46
+      ],
+      "provider_normalized_span": [
+        49,
+        50
+      ],
+      "start_s": 11.895,
+      "end_s": 12.055
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        68,
+        69
+      ],
+      "provider_event_span": [
+        46,
+        47
+      ],
+      "provider_normalized_span": [
+        50,
+        51
+      ],
+      "start_s": 12.055,
+      "end_s": 12.455
+    },
+    {
+      "text": "处",
+      "spoken_span": [
+        70,
+        71
+      ],
+      "provider_event_span": [
+        47,
+        48
+      ],
+      "provider_normalized_span": [
+        51,
+        52
+      ],
+      "start_s": 12.455,
+      "end_s": 12.515
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        71,
+        72
+      ],
+      "provider_event_span": [
+        48,
+        49
+      ],
+      "provider_normalized_span": [
+        52,
+        53
+      ],
+      "start_s": 12.515,
+      "end_s": 12.575
+    },
+    {
+      "text": "值",
+      "spoken_span": [
+        72,
+        73
+      ],
+      "provider_event_span": [
+        49,
+        50
+      ],
+      "provider_normalized_span": [
+        53,
+        54
+      ],
+      "start_s": 12.575,
+      "end_s": 12.635
+    },
+    {
+      "text": "对",
+      "spoken_span": [
+        74,
+        75
+      ],
+      "provider_event_span": [
+        50,
+        51
+      ],
+      "provider_normalized_span": [
+        54,
+        55
+      ],
+      "start_s": 13.545,
+      "end_s": 13.735
+    },
+    {
+      "text": "f",
+      "spoken_span": [
+        76,
+        77
+      ],
+      "provider_event_span": [
+        51,
+        52
+      ],
+      "provider_normalized_span": [
+        55,
+        56
+      ],
+      "start_s": 13.735,
+      "end_s": 14.035
+    },
+    {
+      "text": "先",
+      "spoken_span": [
+        78,
+        79
+      ],
+      "provider_event_span": [
+        52,
+        53
+      ],
+      "provider_normalized_span": [
+        56,
+        57
+      ],
+      "start_s": 14.035,
+      "end_s": 14.305
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        79,
+        80
+      ],
+      "provider_event_span": [
+        53,
+        54
+      ],
+      "provider_normalized_span": [
+        57,
+        58
+      ],
+      "start_s": 14.305,
+      "end_s": 14.565
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        81,
+        82
+      ],
+      "provider_event_span": [
+        54,
+        55
+      ],
+      "provider_normalized_span": [
+        58,
+        59
+      ],
+      "start_s": 14.565,
+      "end_s": 14.835
+    },
+    {
+      "text": "这",
+      "spoken_span": [
+        83,
+        84
+      ],
+      "provider_event_span": [
+        55,
+        56
+      ],
+      "provider_normalized_span": [
+        59,
+        60
+      ],
+      "start_s": 15.195,
+      "end_s": 15.355
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        84,
+        85
+      ],
+      "provider_event_span": [
+        56,
+        57
+      ],
+      "provider_normalized_span": [
+        60,
+        61
+      ],
+      "start_s": 15.355,
+      "end_s": 15.435
+    },
+    {
+      "text": "计",
+      "spoken_span": [
+        85,
+        86
+      ],
+      "provider_event_span": [
+        57,
+        58
+      ],
+      "provider_normalized_span": [
+        61,
+        62
+      ],
+      "start_s": 15.435,
+      "end_s": 15.625
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        86,
+        87
+      ],
+      "provider_event_span": [
+        58,
+        59
+      ],
+      "provider_normalized_span": [
+        62,
+        63
+      ],
+      "start_s": 15.625,
+      "end_s": 15.795
+    },
+    {
+      "text": "次",
+      "spoken_span": [
+        87,
+        88
+      ],
+      "provider_event_span": [
+        59,
+        60
+      ],
+      "provider_normalized_span": [
+        63,
+        64
+      ],
+      "start_s": 15.795,
+      "end_s": 16.015
+    },
+    {
+      "text": "序",
+      "spoken_span": [
+        88,
+        89
+      ],
+      "provider_event_span": [
+        60,
+        61
+      ],
+      "provider_normalized_span": [
+        64,
+        65
+      ],
+      "start_s": 16.015,
+      "end_s": 16.225
+    },
+    {
+      "text": "和",
+      "spoken_span": [
+        89,
+        90
+      ],
+      "provider_event_span": [
+        61,
+        62
+      ],
+      "provider_normalized_span": [
+        65,
+        66
+      ],
+      "start_s": 16.225,
+      "end_s": 16.365
+    },
+    {
+      "text": "上",
+      "spoken_span": [
+        90,
+        91
+      ],
+      "provider_event_span": [
+        62,
+        63
+      ],
+      "provider_normalized_span": [
+        66,
+        67
+      ],
+      "start_s": 16.365,
+      "end_s": 16.585
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        91,
+        92
+      ],
+      "provider_event_span": [
+        63,
+        64
+      ],
+      "provider_normalized_span": [
+        67,
+        68
+      ],
+      "start_s": 16.585,
+      "end_s": 16.655
+    },
+    {
+      "text": "行",
+      "spoken_span": [
+        92,
+        93
+      ],
+      "provider_event_span": [
+        64,
+        65
+      ],
+      "provider_normalized_span": [
+        68,
+        69
+      ],
+      "start_s": 16.655,
+      "end_s": 16.855
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        93,
+        94
+      ],
+      "provider_event_span": [
+        65,
+        66
+      ],
+      "provider_normalized_span": [
+        69,
+        70
+      ],
+      "start_s": 16.855,
+      "end_s": 17.095
+    },
+    {
+      "text": "样",
+      "spoken_span": [
+        94,
+        95
+      ],
+      "provider_event_span": [
+        66,
+        67
+      ],
+      "provider_normalized_span": [
+        70,
+        71
+      ],
+      "start_s": 17.095,
+      "end_s": 17.315
+    }
+  ],
+  "events_sha256": "c214db1a82de5b752ae6ff560058d40191a80c91b077b30266cbc3f646245623",
+  "alignment_status": "provider_events",
+  "imported_receipt": {
+    "cue": "p1_16",
+    "request_hash": "0ee0514fb8d9a2edea35e36ddc2e55b54a8e55a05bf238397d806ea23d840622",
+    "archived_receipt": "p1_16.json",
+    "receipt_json_sha256": "12aa2a9957e13f48cddf077e46a0d69d139948428aab6b60d51549f8e18a9001",
+    "receipt_file_sha256": "4bcde590550702b0141f638f51b02bdb0ea87304d858e16efb1b7c8e48a60f6a",
+    "request_id": "2a48b4f3-e796-4d6b-849d-c683069cde86",
+    "provider_log_id": "2026120113224272E25EFBB0186FB2776E",
+    "original_source_plan_sha256": "06528b280faee6b3d363f163d6f4c316f8bd2e29696b6187607f62a39033fb93",
+    "raw_pcm_sha256": "3d13251aa7e9dd88844c30686e85fd6e94fe7dbdaadd3025398f0420a7f27c2e",
+    "wav_sha256": "ea4a96030db69e1c73655ce3f605c9527c7c4c4b7837cb20724a8371cc522de9",
+    "samples": 423174,
+    "native_metadata_sha256": "17ac7429c5aab437d31c4796008bef00c011a00d9663ca96ccb65f3f6011c03e"
+  }
+}

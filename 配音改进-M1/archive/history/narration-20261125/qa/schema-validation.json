@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "validator": "jsonschema.Draft202012Validator",
+  "files": [
+    {
+      "project": "pages",
+      "file": "pages/narration/plan.json",
+      "sha256": "698142c0aef82658e3c1eaebf26b9663719c59b5061d2e20ca0fad21376c99c9",
+      "schema": "narration_plan.json",
+      "result": "passed"
+    },
+    {
+      "project": "probe",
+      "file": "probe/narration/plan.json",
+      "sha256": "cd498ea653ffe005572163b8ffe549418ebb49fdab87877f327d75ea3fdc0dba",
+      "schema": "narration_plan.json",
+      "result": "passed"
+    },
+    {
+      "project": "pages",
+      "file": "pages/narration/audio_bundle.json",
+      "sha256": "2154018f4bd95ec70e0cc70bb6603922fdfba4c19d743e0ad84896751c1ed97e",
+      "schema": "narration_audio.json",
+      "result": "passed"
+    },
+    {
+      "project": "probe",
+      "file": "probe/narration/audio_bundle.json",
+      "sha256": "122e1c3e6fd22aaacd9a3cb89799ef7daf967cabf554465e66eb3c58c374e05b",
+      "schema": "narration_audio.json",
+      "result": "passed"
+    },
+    {
+      "project": "pages",
+      "file": "pages/narration/timeline-final.json",
+      "sha256": "bba9656888bc5e06202c1a4674ce9d7cc13b9a589691334d5f9c2da1efcf5fe1",
+      "schema": "narration_timeline.json",
+      "result": "passed"
+    },
+    {
+      "project": "probe",
+      "file": "probe/narration/timeline-final.json",
+      "sha256": "faac9c2b8451beef032698a01c4a35c3daed108fa7cc2cbcaba38050e736bdf6",
+      "schema": "narration_timeline.json",
+      "result": "passed"
+    }
+  ]
+}

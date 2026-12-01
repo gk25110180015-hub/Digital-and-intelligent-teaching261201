@@ -1,0 +1,271 @@
+{
+  "donor": {
+    "carrier": "scifi",
+    "model": "doubao-seed-tts-3.0",
+    "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+    "speed": 0.92,
+    "target_ipa": "faɪ",
+    "target_letter": "phi",
+    "source_pcm_sha256": "0d0dc47929a6b4828fbbdeec58617f1772e5b7a991c05e2b6c8d9b20dd8deffb",
+    "sample_rate": 24000,
+    "source_span_samples": [
+      25380,
+      37800
+    ],
+    "word_window_samples": [
+      17880,
+      41743
+    ],
+    "syllable_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+    "acoustic_landmarks": {
+      "voiced_frame_count": 17,
+      "fricative_frame_count": 23,
+      "vowel_center_span_ms": [
+        440.0,
+        520.0
+      ],
+      "fricative_center_span_ms": [
+        320.0,
+        430.0
+      ]
+    },
+    "seconds": 0.5175,
+    "method": "english_carrier_final_syllable",
+    "human_listening": "pending"
+  },
+  "affected_cues": [
+    {
+      "cue": "p1_07",
+      "source_samples": 240200,
+      "output_samples": 240200,
+      "edits": [
+        {
+          "spoken_span": [
+            9,
+            12
+          ],
+          "source_window_samples": [
+            37200,
+            50760
+          ],
+          "origin_provider_interval_s": [
+            1.885,
+            2.115
+          ],
+          "output_window_samples": [
+            37200,
+            50760
+          ],
+          "actual_inserted_syllable_samples": [
+            37200,
+            49620
+          ],
+          "donor_gain_db": 3.493,
+          "crossfade_samples": 96,
+          "pad_samples": 1140
+        },
+        {
+          "spoken_span": [
+            38,
+            41
+          ],
+          "source_window_samples": [
+            174000,
+            187320
+          ],
+          "origin_provider_interval_s": [
+            7.625,
+            7.805
+          ],
+          "output_window_samples": [
+            174000,
+            187320
+          ],
+          "actual_inserted_syllable_samples": [
+            174000,
+            186420
+          ],
+          "donor_gain_db": 4.861,
+          "crossfade_samples": 96,
+          "pad_samples": 900
+        }
+      ],
+      "selected_reading": "phi/en-fai"
+    },
+    {
+      "cue": "p1_09",
+      "source_samples": 328767,
+      "output_samples": 328767,
+      "edits": [
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "source_window_samples": [
+            158160,
+            171600
+          ],
+          "origin_provider_interval_s": [
+            6.915,
+            7.155
+          ],
+          "output_window_samples": [
+            158160,
+            171600
+          ],
+          "actual_inserted_syllable_samples": [
+            158160,
+            170580
+          ],
+          "donor_gain_db": 4.861,
+          "crossfade_samples": 96,
+          "pad_samples": 1020
+        },
+        {
+          "spoken_span": [
+            53,
+            56
+          ],
+          "source_window_samples": [
+            265440,
+            279600
+          ],
+          "origin_provider_interval_s": [
+            11.475,
+            11.645
+          ],
+          "output_window_samples": [
+            265440,
+            279600
+          ],
+          "actual_inserted_syllable_samples": [
+            265440,
+            277860
+          ],
+          "donor_gain_db": 4.861,
+          "crossfade_samples": 96,
+          "pad_samples": 1740
+        }
+      ],
+      "selected_reading": "phi/en-fai"
+    },
+    {
+      "cue": "p1_13",
+      "source_samples": 385884,
+      "output_samples": 385884,
+      "edits": [
+        {
+          "spoken_span": [
+            13,
+            16
+          ],
+          "source_window_samples": [
+            75600,
+            89400
+          ],
+          "origin_provider_interval_s": [
+            3.415,
+            3.725
+          ],
+          "output_window_samples": [
+            75600,
+            89400
+          ],
+          "actual_inserted_syllable_samples": [
+            75600,
+            88020
+          ],
+          "donor_gain_db": 4.506,
+          "crossfade_samples": 96,
+          "pad_samples": 1380
+        },
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "source_window_samples": [
+            165720,
+            179160
+          ],
+          "origin_provider_interval_s": [
+            7.295,
+            7.465
+          ],
+          "output_window_samples": [
+            165720,
+            179160
+          ],
+          "actual_inserted_syllable_samples": [
+            165720,
+            178140
+          ],
+          "donor_gain_db": 4.106,
+          "crossfade_samples": 96,
+          "pad_samples": 1020
+        }
+      ],
+      "selected_reading": "phi/en-fai"
+    },
+    {
+      "cue": "p1_16",
+      "source_samples": 511585,
+      "output_samples": 511585,
+      "edits": [
+        {
+          "spoken_span": [
+            44,
+            47
+          ],
+          "source_window_samples": [
+            234120,
+            247320
+          ],
+          "origin_provider_interval_s": [
+            10.155,
+            10.305
+          ],
+          "output_window_samples": [
+            234120,
+            247320
+          ],
+          "actual_inserted_syllable_samples": [
+            234120,
+            246540
+          ],
+          "donor_gain_db": 4.861,
+          "crossfade_samples": 96,
+          "pad_samples": 780
+        },
+        {
+          "spoken_span": [
+            61,
+            64
+          ],
+          "source_window_samples": [
+            328200,
+            342120
+          ],
+          "origin_provider_interval_s": [
+            13.865,
+            13.975
+          ],
+          "output_window_samples": [
+            328200,
+            342120
+          ],
+          "actual_inserted_syllable_samples": [
+            328200,
+            340620
+          ],
+          "donor_gain_db": 4.861,
+          "crossfade_samples": 96,
+          "pad_samples": 1500
+        }
+      ],
+      "selected_reading": "phi/en-fai"
+    }
+  ],
+  "human_listening": "pending"
+}

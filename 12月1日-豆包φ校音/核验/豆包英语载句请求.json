@@ -1,0 +1,49 @@
+{
+  "model": "doubao-seed-tts-3.0",
+  "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+  "speed": 0.92,
+  "carrier": "scifi",
+  "script": "She reads sci-fi.",
+  "request": {
+    "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+    "body": {
+      "model_id": "doubao-seed-tts-3.0",
+      "text": "She reads sci-fi.",
+      "language_code": "en",
+      "output_format": {
+        "format": "pcm",
+        "sample_rate": 24000
+      },
+      "voice_settings": {
+        "instructions": [
+          "Speak the complete English sentence in a clear, natural classroom voice."
+        ],
+        "speed": 0.92
+      },
+      "enable_subtitle": true
+    }
+  },
+  "words": [
+    {
+      "text": "She",
+      "start_ms": 0,
+      "end_ms": 335,
+      "source": "provider"
+    },
+    {
+      "text": "reads",
+      "start_ms": 335,
+      "end_ms": 895,
+      "source": "provider"
+    },
+    {
+      "text": "sci-fi.",
+      "start_ms": 1215,
+      "end_ms": 1245,
+      "source": "provider"
+    }
+  ],
+  "pcm_sha256": "0d0dc47929a6b4828fbbdeec58617f1772e5b7a991c05e2b6c8d9b20dd8deffb",
+  "samples": 41743,
+  "human_listening": "pending"
+}

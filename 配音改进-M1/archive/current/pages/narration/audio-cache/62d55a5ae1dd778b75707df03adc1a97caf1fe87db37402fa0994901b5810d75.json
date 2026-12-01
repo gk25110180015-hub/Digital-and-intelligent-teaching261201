@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "累次积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "694a55914da1da3f7b67b6f38c5d9b030641392dd957144c2eb791dcdbe5875e",
+    "source_event_hash": "c6bb2148835e0ce51e3e6c98ad69c12787841f9c01199e672c3d2f678aa326e0"
+  },
+  "cache_key": "62d55a5ae1dd778b75707df03adc1a97caf1fe87db37402fa0994901b5810d75",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5027080,
+      "text": "累次",
+      "start_s": 0.104333,
+      "end_s": 0.607041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6206660,
+      "duration": 5162910,
+      "text": "积分",
+      "start_s": 0.620666,
+      "end_s": 1.136957
+    }
+  ],
+  "events_sha256": "c6bb2148835e0ce51e3e6c98ad69c12787841f9c01199e672c3d2f678aa326e0",
+  "metrics": {
+    "audio_sha256": "30b6939072c8fa9d68abd162b62c74f6653e3e09b8b74bd2bb8db15ebc5303bf",
+    "pcm_sha256": "694a55914da1da3f7b67b6f38c5d9b030641392dd957144c2eb791dcdbe5875e",
+    "sample_rate": 24000,
+    "sample_count": 44928,
+    "duration_s": 1.872,
+    "peak_dbfs": -4.4404,
+    "clipped_samples": 0
+  }
+}

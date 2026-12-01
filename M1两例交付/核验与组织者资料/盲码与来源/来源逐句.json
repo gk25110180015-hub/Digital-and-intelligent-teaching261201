@@ -1,0 +1,771 @@
+{
+  "formula": [
+    {
+      "case": "formula",
+      "id": "p1_01",
+      "cue_ids": [
+        "p1_01",
+        "p1_02"
+      ],
+      "text": "累次积分。累次积分，是把二重积分化成两个定积分，依次计算。",
+      "source_cues": [
+        {
+          "cue_id": "p1_01",
+          "source_text": "累次积分。",
+          "start_sample": 0,
+          "pause_after_ms": 240,
+          "audio_sha256": "30b6939072c8fa9d68abd162b62c74f6653e3e09b8b74bd2bb8db15ebc5303bf",
+          "sample_count": 44928,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/62d55a5ae1dd778b75707df03adc1a97caf1fe87db37402fa0994901b5810d75.wav"
+        },
+        {
+          "cue_id": "p1_02",
+          "source_text": "累次积分，是把二重积分化成两个定积分，依次计算。",
+          "start_sample": 50688,
+          "pause_after_ms": 240,
+          "audio_sha256": "1cb80d9ff9eeb8b5142d02e365ac905c16178846bb02fb5aa52e756a52019728",
+          "sample_count": 157709,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/ab29de2cd0380c030e3c544fbf424f8ceed49dd8c37f044d6d880690d7f3e1b2.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "d5d1de67172894a56ebdf258ac6ce5f4c8ec2973a0f10132b265e6bc75b74edf",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 0,
+          "sample_count": 177284,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "3877e75ec01b31ced54244b8af8b7004a895db8a8351aa4485855aead369fda3",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 0,
+          "sample_count": 173218,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_03",
+      "cue_ids": [
+        "p1_03"
+      ],
+      "text": "关键是把积分区域，用不等式准确表示出来。",
+      "source_cues": [
+        {
+          "cue_id": "p1_03",
+          "source_text": "关键是把积分区域，用不等式准确表示出来。",
+          "start_sample": 214157,
+          "pause_after_ms": 240,
+          "audio_sha256": "5913be908788666da4141159d8f62dcabcd6c47b2215aa8d784d13ab3bd89d35",
+          "sample_count": 115200,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/dd36bba42d9fa1c87c6f6e9f4b0da87e10c940c0e1af0cd0def1e3462a1df6f6.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "3b135707177d9137cde7cb561b2d1b5c102e411832f6b45cd76d2c8721e9661e",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 183044,
+          "sample_count": 104915,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "78452234093d37efbd80275f887747a794dbc99e42ea14b43fd4418e796820a2",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 178978,
+          "sample_count": 112696,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_04",
+      "cue_ids": [
+        "p1_04"
+      ],
+      "text": "先积 y，再积 x。",
+      "source_cues": [
+        {
+          "cue_id": "p1_04",
+          "source_text": "先积 y，再积 x。",
+          "start_sample": 335117,
+          "pause_after_ms": 240,
+          "audio_sha256": "91ad1ff433037fcb0f8fc37a53b85179d2bf4e375a05cb7d8d9512082ed53e32",
+          "sample_count": 66240,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/5edb5e168ddca345d71528c1dd9c7f544a7131fd480934eeef97f8bd2b9abf2c.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "9af30d52da4b42663389fe743792a36611f8748a4eb8469cb98e390da9f5f9ea",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 293719,
+          "sample_count": 57461,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "4faf39ac959b48df552f762cd180d1aa0d0da4f8a6085a82c2756fa9fc3a3d86",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 297434,
+          "sample_count": 58435,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_05",
+      "cue_ids": [
+        "p1_05",
+        "p1_06",
+        "p1_07",
+        "p1_08"
+      ],
+      "text": "若 D 是满足下列条件的点 x，y 的集合：a 小于等于 x，小于等于 b，phi一 x 小于等于 y，小于等于phi二 x，则称 D 为 x 型区域。",
+      "source_cues": [
+        {
+          "cue_id": "p1_05",
+          "source_text": "若，D 是满足下列条件的点 x，y 的集合。",
+          "start_sample": 407117,
+          "pause_after_ms": 240,
+          "audio_sha256": "bf8bc6bee027de31ac526eb1696f25796db9680346d4748fb5e22c8cd0ca6f7d",
+          "sample_count": 118656,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/e2c0a02b9d7a99b8236d85ab95510f1296f8a924d3c19321eb358709a07947cc.wav"
+        },
+        {
+          "cue_id": "p1_06",
+          "source_text": "a 小于等于 x，小于等于 b。",
+          "start_sample": 531533,
+          "pause_after_ms": 240,
+          "audio_sha256": "6daa96b7bbbb438c973f9804f52e37261c55c479e419fafc892db8885f5ab708",
+          "sample_count": 82368,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/cb4355899ff7fed5885eaa39aec1147dbb4221ac8a067b2f251d15ca8fca6cb5.wav"
+        },
+        {
+          "cue_id": "p1_07",
+          "source_text": "phi一 x，小于等于 y，小于等于phi二 x。",
+          "start_sample": 619661,
+          "pause_after_ms": 240,
+          "audio_sha256": "b799683737f64f42ed1a05e96693c5c4a86c7757f4ba7aaa035e24622378e98f",
+          "sample_count": 125992,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/ce3033650b0e183bbcfe8700fb37ef0a5b3dfb38cf48bf0ec30b8ee779fd97df.wav"
+        },
+        {
+          "cue_id": "p1_08",
+          "source_text": "则称 D 为 x 型区域。",
+          "start_sample": 751413,
+          "pause_after_ms": 240,
+          "audio_sha256": "856149b803634fd068a78ed84198765197b089ee72af4173afd26eabd6f16cb8",
+          "sample_count": 67392,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/0305f36aa62d075c6a24643f40c039496657cc6a28ecb9e7caa80e1e1ffeed10.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "9b6d0288191c9ffbc9286fc19bb2b58bb53954c6f8e18462bdef6df7fcab755f",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 356940,
+          "sample_count": 381103,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "6e76169782ef45b44ed833441c7f8ed4c90fae9e1e381237174a853db599306e",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 361629,
+          "sample_count": 348522,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_09",
+      "cue_ids": [
+        "p1_09"
+      ],
+      "text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "source_cues": [
+        {
+          "cue_id": "p1_09",
+          "source_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+          "start_sample": 824565,
+          "pause_after_ms": 240,
+          "audio_sha256": "c57e1a661b3f7885396f7359e6b04c7ea8de33f0e989867171c841c9702ff174",
+          "sample_count": 173055,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/14c8b407ec942c7c3b75344d89031d782c105316b3e22758813fb78cf8736c2a.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "5beba130c2822ff908968d2b24859b2f1e7a834911b69556764c5c3ef279cd56",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 743803,
+          "sample_count": 182299,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "df09088de4479489ad70a6918cb46522d7cd5e50c1be190ffe414ab8c6150533",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 715911,
+          "sample_count": 162783,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_10",
+      "cue_ids": [
+        "p1_10",
+        "p1_11",
+        "p1_12",
+        "p1_13"
+      ],
+      "text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b 积分，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "source_cues": [
+        {
+          "cue_id": "p1_10",
+          "source_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到。",
+          "start_sample": 1003380,
+          "pause_after_ms": 240,
+          "audio_sha256": "f1ebed849c7979ec683d732c2805d5789e117f02b2802d78cdaafc82ae297b68",
+          "sample_count": 150912,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/5353c90640ce731abd5036fb5ac8313a771d8270ffa3014a4e5862a07d9b4678.wav"
+        },
+        {
+          "cue_id": "p1_11",
+          "source_text": "f x y，在区域 D 上的二重积分，等于。",
+          "start_sample": 1160052,
+          "pause_after_ms": 240,
+          "audio_sha256": "3efc721d8847f61983ca68a1c761a83f81809101232bac148d73cd719ef71d91",
+          "sample_count": 117276,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/ce5f6cf4acd47ae7ce7616e473e508548b6ee5d72456b3cfdcfb633df8047304.wav"
+        },
+        {
+          "cue_id": "p1_12",
+          "source_text": "外层，x 从 a 到 b 积分。",
+          "start_sample": 1283088,
+          "pause_after_ms": 240,
+          "audio_sha256": "f07d9ec4ab1439ba91f8fb24d59db3492ca4c6a65867b5a2949b0055cb729f8a",
+          "sample_count": 81792,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/2d801085bdac4ca2dc8c1293742131616081a88d91a312cf4beed00b3a9bac8e.wav"
+        },
+        {
+          "cue_id": "p1_13",
+          "source_text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+          "start_sample": 1370640,
+          "pause_after_ms": 240,
+          "audio_sha256": "fbfb9cb7ab0e978f26552d34fb86a7379394be165c7f1ba71eb708efd7c441b1",
+          "sample_count": 159923,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/40f03882f271b2bf2795d8e964a4ff398decc5b1e97606d7a49a0af7107414cd.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "04507c6f08cfaf6c27e2ca3c3bff02f8588596be29f1fb953c5942ce8345b6d5",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 931862,
+          "sample_count": 454697,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "fc72cc21ad8a3d4164b3cbf95f3e58a072c166b060510b90a8f42ec07d507d86",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 884454,
+          "sample_count": 436174,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "formula",
+      "id": "p1_14",
+      "cue_ids": [
+        "p1_14",
+        "p1_15",
+        "p1_16"
+      ],
+      "text": "也常简写为：f x y 在区域 D 上的二重积分，等于外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "source_cues": [
+        {
+          "cue_id": "p1_14",
+          "source_text": "也常简写为。",
+          "start_sample": 1536323,
+          "pause_after_ms": 240,
+          "audio_sha256": "8f0cd38b641835e687af55195f420f83cc0b579069f9eae06c68083408c3106b",
+          "sample_count": 47232,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/028c1a75551a19ed2ea7f9a0cf28653e7dbad1450888d4365bd6909bf2c868c4.wav"
+        },
+        {
+          "cue_id": "p1_15",
+          "source_text": "f x y 在区域 D 上的二重积分，等于。",
+          "start_sample": 1589315,
+          "pause_after_ms": 240,
+          "audio_sha256": "b0c5740710df89d212304676d49d908e29b3b96d96a4d9b1de05f5dfc43e007f",
+          "sample_count": 115299,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/52c80740a539a61c9e397f4c7cba20c5143cff39052a5f792677334c1b4fd8a8.wav"
+        },
+        {
+          "cue_id": "p1_16",
+          "source_text": "外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+          "start_sample": 1710374,
+          "pause_after_ms": 0,
+          "audio_sha256": "9e2c174de51370af36bbe6ed5f223a491ad54ee3d2e24d52e893c1dba6e4117e",
+          "sample_count": 206593,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/25853468b6ee7d0bffceba2f2e76eddeebc19ce96bc381023624348599dcf6e0.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "0cdb80647d46d429429b6979f9833e5c8cb86dc0f7e2e20a69872bd46b416877",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 1392319,
+          "sample_count": 354897,
+          "pause_after_ms": 0
+        },
+        "qwen": {
+          "audio_sha256": "deb41884195069c0866acf5958f4cf7c41eaaf995e6909be80a8765325fbad09",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 1326388,
+          "sample_count": 350609,
+          "pause_after_ms": 0
+        }
+      }
+    }
+  ],
+  "example": [
+    {
+      "case": "example",
+      "id": "p3_01",
+      "cue_ids": [
+        "p3_01",
+        "p3_02"
+      ],
+      "text": "例题。计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "source_cues": [
+        {
+          "cue_id": "p3_01",
+          "source_text": "例题。",
+          "start_sample": 0,
+          "pause_after_ms": 240,
+          "audio_sha256": "62d7120ca6c495b5638154d71842420cb24cc0e083e3a74e315081aef2d807ed",
+          "sample_count": 44928,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/3b113e6f6b412e5ddb9213dcd3eeb5de933e5796ade856f44aaaeecde030395a.wav"
+        },
+        {
+          "cue_id": "p3_02",
+          "source_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+          "start_sample": 50688,
+          "pause_after_ms": 240,
+          "audio_sha256": "fe34ee13cb06cd6394425f732542a01aecbeaae3fdad6f1000303b6546ec8f38",
+          "sample_count": 148796,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/5a92ed081652e8a00be56ffa0704333ad311de38ffca30b624f942946fc13071.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "03a4c9bf100739082d5d623b18be0337f4db043414847c25708145008caa7b46",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 0,
+          "sample_count": 229486,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "3b8d66c58d481cfbe513ae4ef3d0a32e2689e85954d00c431d7069fde0d7cc9b",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 0,
+          "sample_count": 158609,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_03",
+      "cue_ids": [
+        "p3_03"
+      ],
+      "text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "source_cues": [
+        {
+          "cue_id": "p3_03",
+          "source_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+          "start_sample": 205244,
+          "pause_after_ms": 240,
+          "audio_sha256": "4418bf0520b25c5fa7d6d8e8822d3a122c89db5e9c8dae902eaad730c8e420a4",
+          "sample_count": 181529,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/deef05d20f437402e3d1aa852e5cad23ba9c4d1676ea86d979944dd97ec2a67e.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "f74cd737022e1d01741170dab1faf53e5086420b9e636e9d38d64520d7a8051a",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 235246,
+          "sample_count": 182636,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "416426f57b0e36a72994f5c0909286d3b6ff55c92afd031e6aae4a4f044cac3d",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 164369,
+          "sample_count": 171131,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_04",
+      "cue_ids": [
+        "p3_04"
+      ],
+      "text": "解。先积 y，再积 x。",
+      "source_cues": [
+        {
+          "cue_id": "p3_04",
+          "source_text": "解。先积 y，再积 x。",
+          "start_sample": 392533,
+          "pause_after_ms": 240,
+          "audio_sha256": "0dbf69d74c67e3d027e5c72c28edada038a5df871203addbb5f8d99a50012465",
+          "sample_count": 91008,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/eb839f0b28edfca60d335ccc3973619db814fb9e2a63c4b719a1a855b6fdd76a.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "00522af48155272ac3f13712a6862a61b33534c87f6dde23a2bf9b3dede6df4f",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 423642,
+          "sample_count": 94036,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "33e9a11ebf2e2aaf8bfa0bb4ea1fc3e7c71a6dde24ce1e089a06aca5be1fca0c",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 341260,
+          "sample_count": 73044,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_05",
+      "cue_ids": [
+        "p3_05"
+      ],
+      "text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "source_cues": [
+        {
+          "cue_id": "p3_05",
+          "source_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+          "start_sample": 489301,
+          "pause_after_ms": 240,
+          "audio_sha256": "a3765e2dece79a257bf69203b548c0e6e79d019c4f924dc67325c780604b2ead",
+          "sample_count": 179385,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/26f0f9137ff111d8fe57908b1159f07e3a9b621bd9b5d1862d4117d61fb62b11.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "efdbad0416ada10bbaa95d87ce788c0a00681d5d7c002f745ebca55c9f672a99",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 523438,
+          "sample_count": 172589,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "38496c07dd8c15bb7ed7ec1d342100efca7ec89924377aeb446bb6dab0bea350",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 420064,
+          "sample_count": 173218,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_06",
+      "cue_ids": [
+        "p3_06",
+        "p3_07",
+        "p3_08"
+      ],
+      "text": "区域可表示为：D 中的点满足零小于等于 x，小于等于二，x 平方小于等于 y，小于等于二 x。",
+      "source_cues": [
+        {
+          "cue_id": "p3_06",
+          "source_text": "区域可表示为。",
+          "start_sample": 674446,
+          "pause_after_ms": 240,
+          "audio_sha256": "c7db1da5512271e078b5091dada87fd05d76330d2a6e47aded7623a6c780c9e2",
+          "sample_count": 52416,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/e4b5b10a15bfba7f42374223d9598b17f2ad0b4b1bdc25e1d339aab81486811d.wav"
+        },
+        {
+          "cue_id": "p3_07",
+          "source_text": "D 中的点满足，零小于等于 x，小于等于二。",
+          "start_sample": 732622,
+          "pause_after_ms": 240,
+          "audio_sha256": "b65b9447a695f1511da8f303bcdc67a0baec065ca9c6c4d9e4fcdc9c192adab7",
+          "sample_count": 118080,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/486b666573f4d4c7ccac1f1b83342e0d9063278765816f28619bb94f457f2740.wav"
+        },
+        {
+          "cue_id": "p3_08",
+          "source_text": "x 平方，小于等于 y，小于等于二 x。",
+          "start_sample": 856462,
+          "pause_after_ms": 240,
+          "audio_sha256": "d0ede8d64b84429ae350032d6a5c177e9d63bb8aec790c1b2d6dafaf65743d1e",
+          "sample_count": 108864,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/1b0ddca2de72de4dcf4be10987b3d9935efa64590b9fd47eaac2ed1c644cfcdf.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "addf4dd6febc1ed62ffaf83a4748dc6da3eb29668ab87c0e88fd74dc02807a6e",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 701787,
+          "sample_count": 282409,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "d321d9f47e09db42a93eb7c23a8e60ee32eb4ddaeedcc03d3e828cb20ddeedb1",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 599042,
+          "sample_count": 244174,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_09",
+      "cue_ids": [
+        "p3_09"
+      ],
+      "text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "source_cues": [
+        {
+          "cue_id": "p3_09",
+          "source_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+          "start_sample": 971086,
+          "pause_after_ms": 240,
+          "audio_sha256": "40b1b6bdf3645157d7a01e33cd91c333129f3c254f57bf5360265d2673a34ab2",
+          "sample_count": 226368,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/8518cdac82889cdba90578ea7cec9f466355cc509785e2cd75c57284c348b93e.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "c6742acf6148490b62bd32bc7bd72444628699c617f7d6199a23ddfb94d15190",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 989956,
+          "sample_count": 261216,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "4cefacf4fdcbaa005a79574fed5f46505f701f171c0e55ee6df09251647e0803",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 848976,
+          "sample_count": 235826,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_10",
+      "cue_ids": [
+        "p3_10",
+        "p3_11",
+        "p3_12"
+      ],
+      "text": "等于从零到二对 x 积分，方括号内是 x y 加二分之 y 平方。取上限二 x，下限 x 平方，作差。",
+      "source_cues": [
+        {
+          "cue_id": "p3_10",
+          "source_text": "等于，从零到二，对 x 积分。",
+          "start_sample": 1203214,
+          "pause_after_ms": 240,
+          "audio_sha256": "8d1964d3cab24e4cfeab629670a99e3a888836b4fd99c7c67a507e312555b718",
+          "sample_count": 89280,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/eb566c231a634f44c8dc029cf2e4a74f1ea250435483b482e347fd30a684a5e4.wav"
+        },
+        {
+          "cue_id": "p3_11",
+          "source_text": "方括号内是，x y，加二分之 y 平方。",
+          "start_sample": 1298254,
+          "pause_after_ms": 240,
+          "audio_sha256": "8726271bf693d08d09b90b153193e7ccf3d744c342adf336c7925d6168008697",
+          "sample_count": 115776,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/a4677ab9d6c3b32ace0d26b24d0bceffdfcc4e285a780742665ed8a076eeb115.wav"
+        },
+        {
+          "cue_id": "p3_12",
+          "source_text": "取上限二 x，下限 x 平方，作差。",
+          "start_sample": 1419790,
+          "pause_after_ms": 240,
+          "audio_sha256": "60d643b158bdb48194c4a1d9dca831aa0f0e9bd27ad307eb2279649032ee7ebe",
+          "sample_count": 112040,
+          "provider": "reviewed-term-splice",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/faef0cd41b70b3c65b969911949d7be76714c239c2bbe8e92bcd7880d43fa964.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "2f7e4bbb7c4f7fe20f486e7ad676f1090d5b17fe1f5fc162748777730f99fbbd",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 1256932,
+          "sample_count": 277561,
+          "pause_after_ms": 240
+        },
+        "qwen": {
+          "audio_sha256": "1e044a3ca690a10a6159c753972fdd429d861c0a9654926eaecb44c16b219ade",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 1090562,
+          "sample_count": 298435,
+          "pause_after_ms": 240
+        }
+      }
+    },
+    {
+      "case": "example",
+      "id": "p3_13",
+      "cue_ids": [
+        "p3_13",
+        "p3_14"
+      ],
+      "text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。等于，十五分之五十二。",
+      "source_cues": [
+        {
+          "cue_id": "p3_13",
+          "source_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。",
+          "start_sample": 1537590,
+          "pause_after_ms": 240,
+          "audio_sha256": "fbb8881c9e08191de882f8f4dcfa61eb78661c32f348e50120a8a7394fc38ec1",
+          "sample_count": 230400,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/0c639355f860d2cabed9d1d892a158c56d9791a553543011815e72b3e6db465e.wav"
+        },
+        {
+          "cue_id": "p3_14",
+          "source_text": "等于，十五分之五十二。",
+          "start_sample": 1773750,
+          "pause_after_ms": 0,
+          "audio_sha256": "003783fe49225709da198b7691f4e61b772ce9dbeed4346a31b9342433bd187e",
+          "sample_count": 69120,
+          "provider": "edge-tts",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "audio_path": "narration/audio-cache/2f61d0d7a8aa4ca5da98496d7c6cc168e4d87714989fced69bc07b74c3b9bd31.wav"
+        }
+      ],
+      "candidate_units": {
+        "doubao": {
+          "audio_sha256": "8573218f914467023bd651db5a82501ffe4f7d44f57b29e96a4f27477efc7284",
+          "model": "doubao-seed-tts-3.0",
+          "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+          "start_sample": 1540253,
+          "sample_count": 344852,
+          "pause_after_ms": 0
+        },
+        "qwen": {
+          "audio_sha256": "b83d94cfbd1c6d2a0aff3a99984a5ed249f1bf2067749f12d8dcb0eb05145a1d",
+          "model": "qwen-audio-3.0-tts-plus",
+          "voice": "longanlingxin",
+          "start_sample": 1394757,
+          "sample_count": 317218,
+          "pause_after_ms": 0
+        }
+      }
+    }
+  ]
+}

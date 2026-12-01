@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "f x。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "6fa2b65d03b1f83af724159ec41cdeef6a97c45865dd8651abfde075dc51a726",
+    "source_event_hash": "185f60356c42a49fceacf1e4cd7322ed0dcbd4e50fb384b70771c8f24d6efd19"
+  },
+  "cache_key": "c6816bbe352c7c53b977b9479a5bb19b11c34639bc815d2197950a975b953445",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2989160,
+      "text": "f",
+      "start_s": 0.104333,
+      "end_s": 0.403249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4168330,
+      "duration": 5027080,
+      "text": "x",
+      "start_s": 0.416833,
+      "end_s": 0.919541
+    }
+  ],
+  "events_sha256": "185f60356c42a49fceacf1e4cd7322ed0dcbd4e50fb384b70771c8f24d6efd19",
+  "metrics": {
+    "audio_sha256": "8aec8d07cba6a3c9c38ae1fc1083021ce5df0148e32d580cbe84034feb3e4497",
+    "pcm_sha256": "6fa2b65d03b1f83af724159ec41cdeef6a97c45865dd8651abfde075dc51a726",
+    "sample_rate": 24000,
+    "sample_count": 44928,
+    "duration_s": 1.872,
+    "peak_dbfs": -6.0615,
+    "clipped_samples": 0
+  }
+}

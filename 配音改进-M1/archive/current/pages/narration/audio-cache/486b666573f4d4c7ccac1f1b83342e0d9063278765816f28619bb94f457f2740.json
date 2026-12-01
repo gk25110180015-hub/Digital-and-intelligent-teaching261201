@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "D 中的点满足，零小于等于 x，小于等于二。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "93c36d2e8f3e3dd1cbfbe2a9ca397d34608010e64b4db67cdc06a42c55bfb7d2",
+    "source_event_hash": "aebf6ce068325e43983505434d0c6cd70db61a15eb3a033ed8d6d8568f01a553"
+  },
+  "cache_key": "486b666573f4d4c7ccac1f1b83342e0d9063278765816f28619bb94f457f2740",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2037910,
+      "text": "D",
+      "start_s": 0.104333,
+      "end_s": 0.308124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3081660,
+      "duration": 1766250,
+      "text": "中",
+      "start_s": 0.308166,
+      "end_s": 0.484791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4847910,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 0.484791,
+      "end_s": 0.579916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5934580,
+      "duration": 1630410,
+      "text": "点",
+      "start_s": 0.593458,
+      "end_s": 0.756499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7701250,
+      "duration": 5978330,
+      "text": "满足",
+      "start_s": 0.770125,
+      "end_s": 1.367958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16396660,
+      "duration": 2173750,
+      "text": "零",
+      "start_s": 1.639666,
+      "end_s": 1.857041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18570830,
+      "duration": 3804160,
+      "text": "小于",
+      "start_s": 1.857083,
+      "end_s": 2.237499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22646660,
+      "duration": 3668330,
+      "text": "等于",
+      "start_s": 2.264666,
+      "end_s": 2.631499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26315410,
+      "duration": 4619580,
+      "text": "x",
+      "start_s": 2.631541,
+      "end_s": 3.093499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33244580,
+      "duration": 3532500,
+      "text": "小于",
+      "start_s": 3.324458,
+      "end_s": 3.677708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37048750,
+      "duration": 3125000,
+      "text": "等于",
+      "start_s": 3.704875,
+      "end_s": 4.017375
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40173750,
+      "duration": 2853330,
+      "text": "二",
+      "start_s": 4.017375,
+      "end_s": 4.302708
+    }
+  ],
+  "events_sha256": "aebf6ce068325e43983505434d0c6cd70db61a15eb3a033ed8d6d8568f01a553",
+  "metrics": {
+    "audio_sha256": "b65b9447a695f1511da8f303bcdc67a0baec065ca9c6c4d9e4fcdc9c192adab7",
+    "pcm_sha256": "93c36d2e8f3e3dd1cbfbe2a9ca397d34608010e64b4db67cdc06a42c55bfb7d2",
+    "sample_rate": 24000,
+    "sample_count": 118080,
+    "duration_s": 4.92,
+    "peak_dbfs": -5.6934,
+    "clipped_samples": 0
+  }
+}

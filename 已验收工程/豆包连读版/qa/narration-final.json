@@ -1,0 +1,457 @@
+{
+  "passed": true,
+  "errors": [],
+  "quality": "final",
+  "groups": [
+    {
+      "filename": "page_01.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "cbea9851db0660f6442021c350d82e1cb5760d0b7d7882aab32855fe5c400eba",
+      "duration_s": 137.76,
+      "frames": 6888,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "audio": {
+        "expected_samples": 3306240,
+        "decoded_samples": 3306496,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -2.91,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p1_01",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_02",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_03",
+            "correlation": 0.99989,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_05",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_06",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_07",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_08",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_09",
+            "correlation": 0.99991,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_10",
+            "correlation": 0.99995,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_11",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_12",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_13",
+            "correlation": 0.99995,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_13_observe",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_14",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_15",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_16",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_01",
+          "strokes": 762,
+          "on_entry": 0,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 0,
+              "reference_pixels": 0,
+              "observed_pixels": 0,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 3325,
+              "completed_strokes": 557,
+              "reference_pixels": 29238,
+              "observed_pixels": 30156,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99997,
+              "tolerant_precision": 0.99997
+            },
+            {
+              "frame": 6887,
+              "completed_strokes": 762,
+              "reference_pixels": 50717,
+              "observed_pixels": 51674,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99998,
+              "tolerant_precision": 0.99998
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 73,
+              "utterance_id": "p1_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 315,
+              "utterance_id": "p1_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 724,
+              "utterance_id": "p1_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1057,
+              "utterance_id": "p1_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1315,
+              "utterance_id": "p1_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1653,
+              "utterance_id": "p1_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2063,
+              "utterance_id": "p1_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2412,
+              "utterance_id": "p1_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2880,
+              "utterance_id": "p1_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3441,
+              "utterance_id": "p1_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3883,
+              "utterance_id": "p1_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4227,
+              "utterance_id": "p1_12",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4729,
+              "utterance_id": "p1_13",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 5307,
+              "utterance_id": "p1_13_observe",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 5592,
+              "utterance_id": "p1_14",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 5794,
+              "utterance_id": "p1_15",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 6367,
+              "utterance_id": "p1_16",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "page_03.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "0b981fe8a5438d3938291c36ba1ddb4bb357218fbeff2f59307ffc0f40b2a78e",
+      "duration_s": 134.38,
+      "frames": 6719,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "audio": {
+        "expected_samples": 3225120,
+        "decoded_samples": 3225600,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -2.65,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p3_01",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_02",
+            "correlation": 0.99995,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_03",
+            "correlation": 0.99995,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_04",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_05",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_06",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_07",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_08",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_09",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_10",
+            "correlation": 0.9999,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_11",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_12",
+            "correlation": 0.99994,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_12_observe",
+            "correlation": 0.99993,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_13",
+            "correlation": 0.99993,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_14",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_03",
+          "strokes": 479,
+          "on_entry": 157,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 157,
+              "reference_pixels": 9060,
+              "observed_pixels": 9321,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 3416,
+              "completed_strokes": 403,
+              "reference_pixels": 25032,
+              "observed_pixels": 25987,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 6718,
+              "completed_strokes": 479,
+              "reference_pixels": 38016,
+              "observed_pixels": 39279,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 78,
+              "utterance_id": "p3_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 297,
+              "utterance_id": "p3_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 749,
+              "utterance_id": "p3_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1212,
+              "utterance_id": "p3_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1735,
+              "utterance_id": "p3_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2193,
+              "utterance_id": "p3_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2515,
+              "utterance_id": "p3_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2978,
+              "utterance_id": "p3_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3550,
+              "utterance_id": "p3_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4020,
+              "utterance_id": "p3_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4441,
+              "utterance_id": "p3_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4937,
+              "utterance_id": "p3_12",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 5352,
+              "utterance_id": "p3_12_observe",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 5957,
+              "utterance_id": "p3_13",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 6502,
+              "utterance_id": "p3_14",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

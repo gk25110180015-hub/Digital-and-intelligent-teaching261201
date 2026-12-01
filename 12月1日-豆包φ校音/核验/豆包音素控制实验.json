@@ -1,0 +1,1046 @@
+{
+  "sources": {
+    "http_3": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming?lang=zh",
+    "generic_tags": "https://docs.volcengine.com/docs/doubao-voice/ssm-lmarkuplanguage?lang=en",
+    "languages": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-language-support?lang=zh",
+    "voice_registration": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro?lang=en"
+  },
+  "cases": [
+    {
+      "case": "zh-plain",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "0c03105d-844a-463b-8c0e-5938c55f2f8d",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "观察 phi 一在这里的值。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131816AAAD5CD63BF05B437362",
+      "status": "audio_received",
+      "samples": 52265,
+      "sha256_pcm": "e873f41ba84645cfd4280a3e1ef2405bb0a30148af2d59f49fa2066bc178930d",
+      "alignment_events": [
+        {
+          "text": "观察 phi 一在这里的值。",
+          "words": [
+            {
+              "confidence": 0.94788647,
+              "word": "观",
+              "startTime": 0.055,
+              "endTime": 0.265
+            },
+            {
+              "startTime": 0.265,
+              "endTime": 0.555,
+              "confidence": 0.9156741,
+              "word": "察"
+            },
+            {
+              "endTime": 0.715,
+              "confidence": 0.34263632,
+              "word": "phi",
+              "startTime": 0.555
+            },
+            {
+              "endTime": 0.935,
+              "confidence": 0.7137209,
+              "word": "一",
+              "startTime": 0.715
+            },
+            {
+              "word": "在",
+              "startTime": 0.935,
+              "endTime": 1.105,
+              "confidence": 0.9494255
+            },
+            {
+              "word": "这",
+              "startTime": 1.105,
+              "endTime": 1.275,
+              "confidence": 0.967351
+            },
+            {
+              "startTime": 1.275,
+              "endTime": 1.385,
+              "confidence": 0.97523355,
+              "word": "里"
+            },
+            {
+              "word": "的",
+              "startTime": 1.385,
+              "endTime": 1.495,
+              "confidence": 0.95717615
+            },
+            {
+              "word": "值。",
+              "startTime": 1.495,
+              "endTime": 1.905,
+              "confidence": 0.8853087
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        13320,
+        17160
+      ]
+    },
+    {
+      "case": "en-plain",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "145c15b3-dee9-42a2-8730-d53d3d5c50ea",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "Say phi again.",
+        "language_code": "en",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      },
+      "target": "phi",
+      "expected_transcript": "Say phi again.",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131817BCF9B1912F970F68C39A",
+      "status": "audio_received",
+      "samples": 41770,
+      "sha256_pcm": "4fe2ecb47b7766def582d43af78c511fc3771a09a3f57f543c1fc3c8064872b1",
+      "alignment_events": [
+        {
+          "text": "Say phi again.",
+          "words": [
+            {
+              "startTime": 0,
+              "endTime": 0.465,
+              "confidence": 0.8646279,
+              "word": "Say"
+            },
+            {
+              "word": "phi",
+              "startTime": 0.465,
+              "endTime": 0.745,
+              "confidence": 0.61242074
+            },
+            {
+              "word": "again.",
+              "startTime": 0.935,
+              "endTime": 1.595,
+              "confidence": 0.91744727
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        11160,
+        17880
+      ]
+    },
+    {
+      "case": "zh-break",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "00c5bc0f-e6cc-4036-8668-ec79d76ff4c5",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <break time=\"700ms\"/>phi 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131818A43ADD3609DA8D3352F8",
+      "status": "audio_received",
+      "samples": 80515,
+      "sha256_pcm": "0bb4d0a5a87344a689993d96e820301989a722d7a3791ade2269c0636f4d76eb",
+      "alignment_events": [
+        {
+          "words": [
+            {
+              "endTime": 0.325,
+              "confidence": 0.9478693,
+              "word": "观",
+              "startTime": 0.065
+            },
+            {
+              "word": "察",
+              "startTime": 0.325,
+              "endTime": 0.765,
+              "confidence": 0.9443714
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment",
+          "text": "观察"
+        },
+        {
+          "phonemes": [],
+          "event": "alignment",
+          "text": "phi 一在这里的值。",
+          "words": [
+            {
+              "endTime": 1.5150417,
+              "confidence": 0.4580934,
+              "word": "phi",
+              "startTime": 1.4400417
+            },
+            {
+              "word": "一",
+              "startTime": 1.5150417,
+              "endTime": 1.5450417,
+              "confidence": 0.4278103
+            },
+            {
+              "word": "在",
+              "startTime": 1.5450417,
+              "endTime": 1.6050416,
+              "confidence": 0.257972
+            },
+            {
+              "endTime": 1.7650416,
+              "confidence": 0.87550694,
+              "word": "这",
+              "startTime": 1.6050416
+            },
+            {
+              "endTime": 1.8750417,
+              "confidence": 0.9765716,
+              "word": "里",
+              "startTime": 1.7650416
+            },
+            {
+              "word": "的",
+              "startTime": 1.8750417,
+              "endTime": 1.9950416,
+              "confidence": 0.92862934
+            },
+            {
+              "confidence": 0.806288,
+              "word": "值。",
+              "startTime": 1.9950416,
+              "endTime": 2.4150417
+            }
+          ]
+        }
+      ],
+      "word_sample_range": [
+        34560,
+        36360
+      ]
+    },
+    {
+      "case": "zh-cmu-ay",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "d7eaff6c-f549-47d3-848a-09a762948cbf",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "2026120113181950437BDE26645C3844F6",
+      "status": "audio_received",
+      "samples": 78188,
+      "sha256_pcm": "ed9809293019dc41fef8bc966f43308eefbdfa0616ba91920e9d34281e410aa9",
+      "alignment_events": [
+        {
+          "text": "观察 phi 一在这里的值。",
+          "words": [
+            {
+              "word": "观",
+              "startTime": 0.055,
+              "endTime": 0.295,
+              "confidence": 0.9247325
+            },
+            {
+              "endTime": 0.615,
+              "confidence": 0.9029788,
+              "word": "察",
+              "startTime": 0.295
+            },
+            {
+              "endTime": 0.795,
+              "confidence": 0.46580005,
+              "word": "phi",
+              "startTime": 0.615
+            },
+            {
+              "endTime": 1.565,
+              "confidence": 0.91771287,
+              "word": "一",
+              "startTime": 1.245
+            },
+            {
+              "word": "在",
+              "startTime": 1.945,
+              "endTime": 2.085,
+              "confidence": 0.8362602
+            },
+            {
+              "endTime": 2.275,
+              "confidence": 0.95677465,
+              "word": "这",
+              "startTime": 2.085
+            },
+            {
+              "confidence": 0.9800689,
+              "word": "里",
+              "startTime": 2.275,
+              "endTime": 2.395
+            },
+            {
+              "word": "的",
+              "startTime": 2.395,
+              "endTime": 2.505,
+              "confidence": 0.98065174
+            },
+            {
+              "word": "值。",
+              "startTime": 2.505,
+              "endTime": 2.935,
+              "confidence": 0.88276094
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        14760,
+        19080
+      ]
+    },
+    {
+      "case": "zh-cmu-iy",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "90b9f5fa-554c-4a45-ac46-26fedfc40486",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <phoneme alphabet=\"cmu\" ph=\"F IY1\">phi</phoneme> 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131820B3A9DC341B54D36E5205",
+      "status": "audio_received",
+      "samples": 57453,
+      "sha256_pcm": "c00564887c0c77d869b3b9df6f06dec610d7fba4fe724104944eb6ac068a09a5",
+      "alignment_events": [
+        {
+          "event": "alignment",
+          "text": "观察 phi 一在这里的值。",
+          "words": [
+            {
+              "word": "观",
+              "startTime": 0.045,
+              "endTime": 0.255,
+              "confidence": 0.9574493
+            },
+            {
+              "word": "察",
+              "startTime": 0.255,
+              "endTime": 0.525,
+              "confidence": 0.938064
+            },
+            {
+              "word": "phi",
+              "startTime": 0.525,
+              "endTime": 0.585,
+              "confidence": 0.18060951
+            },
+            {
+              "word": "一",
+              "startTime": 0.855,
+              "endTime": 1.045,
+              "confidence": 0.86070335
+            },
+            {
+              "word": "在",
+              "startTime": 1.045,
+              "endTime": 1.205,
+              "confidence": 0.9436894
+            },
+            {
+              "word": "这",
+              "startTime": 1.205,
+              "endTime": 1.375,
+              "confidence": 0.94040644
+            },
+            {
+              "word": "里",
+              "startTime": 1.375,
+              "endTime": 1.505,
+              "confidence": 0.96167773
+            },
+            {
+              "word": "的",
+              "startTime": 1.505,
+              "endTime": 1.635,
+              "confidence": 0.9527789
+            },
+            {
+              "endTime": 2.015,
+              "confidence": 0.8574884,
+              "word": "值。",
+              "startTime": 1.635
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "word_sample_range": [
+        12600,
+        14040
+      ]
+    },
+    {
+      "case": "zh-ipa-ay",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "6b3cdf43-e891-451d-bf59-938a42253db1",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131821F9F3C3CF4422AC67D0AC",
+      "status": "audio_received",
+      "samples": 52185,
+      "sha256_pcm": "b485e2dcdb77e386fd5a44abe1176c972d2257bf0dae8f94cc412c592141af43",
+      "alignment_events": [
+        {
+          "text": "观察 phi 一在这里的值。",
+          "words": [
+            {
+              "word": "观",
+              "startTime": 0.045,
+              "endTime": 0.245,
+              "confidence": 0.95758814
+            },
+            {
+              "endTime": 0.555,
+              "confidence": 0.9306649,
+              "word": "察",
+              "startTime": 0.245
+            },
+            {
+              "startTime": 0.555,
+              "endTime": 0.725,
+              "confidence": 0.41650662,
+              "word": "phi"
+            },
+            {
+              "endTime": 1.005,
+              "confidence": 0.75401586,
+              "word": "一",
+              "startTime": 0.725
+            },
+            {
+              "confidence": 0.94287694,
+              "word": "在",
+              "startTime": 1.005,
+              "endTime": 1.175
+            },
+            {
+              "word": "这",
+              "startTime": 1.175,
+              "endTime": 1.355,
+              "confidence": 0.9724979
+            },
+            {
+              "word": "里",
+              "startTime": 1.355,
+              "endTime": 1.465,
+              "confidence": 0.97119826
+            },
+            {
+              "word": "的",
+              "startTime": 1.465,
+              "endTime": 1.595,
+              "confidence": 0.9356539
+            },
+            {
+              "word": "值。",
+              "startTime": 1.595,
+              "endTime": 2.015,
+              "confidence": 0.85751
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        13320,
+        17400
+      ]
+    },
+    {
+      "case": "zh-ipa-iy",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "4e8aaea9-48c9-4299-8820-933bce56a756",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <phoneme alphabet=\"ipa\" ph=\"fi\">phi</phoneme> 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "2026120113182250BFC39A451D7EB7CC90",
+      "status": "audio_received",
+      "samples": 62588,
+      "sha256_pcm": "3fa44cb58d8caea1083ceb7268631d33034e16e1ad05858e45e047d0391b96fe",
+      "alignment_events": [
+        {
+          "text": "观察 phi 一在这里的值。",
+          "words": [
+            {
+              "word": "观",
+              "startTime": 0.045,
+              "endTime": 0.275,
+              "confidence": 0.94147503
+            },
+            {
+              "word": "察",
+              "startTime": 0.275,
+              "endTime": 0.595,
+              "confidence": 0.93109626
+            },
+            {
+              "startTime": 0.595,
+              "endTime": 0.775,
+              "confidence": 0.3525052,
+              "word": "phi"
+            },
+            {
+              "confidence": 0.7214918,
+              "word": "一",
+              "startTime": 0.775,
+              "endTime": 1.105
+            },
+            {
+              "word": "在",
+              "startTime": 1.105,
+              "endTime": 1.285,
+              "confidence": 0.9734707
+            },
+            {
+              "endTime": 1.505,
+              "confidence": 0.9611395,
+              "word": "这",
+              "startTime": 1.285
+            },
+            {
+              "word": "里",
+              "startTime": 1.505,
+              "endTime": 1.635,
+              "confidence": 0.9732537
+            },
+            {
+              "word": "的",
+              "startTime": 1.635,
+              "endTime": 1.755,
+              "confidence": 0.9167799
+            },
+            {
+              "word": "值。",
+              "startTime": 1.815,
+              "endTime": 2.225,
+              "confidence": 0.83671165
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        14280,
+        18600
+      ]
+    },
+    {
+      "case": "en-cmu-ay",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "e84aec25-48c7-4049-80bb-487d31450122",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "en",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>Say <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> again.</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "Say phi again.",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131823FC2233A64ABC30B7378A",
+      "status": "audio_received",
+      "samples": 47030,
+      "sha256_pcm": "7f2f35a5fb932db78db70ccc905561384f4a8f5a48c8285f16af4cf409df629f",
+      "alignment_events": [
+        {
+          "text": "Say phi again.",
+          "words": [
+            {
+              "word": "Say",
+              "startTime": 0,
+              "endTime": 0.435,
+              "confidence": 0.83128124
+            },
+            {
+              "confidence": 0.80700994,
+              "word": "phi",
+              "startTime": 0.515,
+              "endTime": 1.025
+            },
+            {
+              "word": "again.",
+              "startTime": 1.135,
+              "endTime": 1.835,
+              "confidence": 0.95193887
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        12360,
+        24600
+      ]
+    },
+    {
+      "case": "en-cmu-iy",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "e3165e86-ba91-409c-ba39-078443146e70",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "en",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>Say <phoneme alphabet=\"cmu\" ph=\"F IY1\">phi</phoneme> again.</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "Say phi again.",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "202612011318245ECE88D0AD907B3A8FB3",
+      "status": "audio_received",
+      "samples": 41895,
+      "sha256_pcm": "c767cbd199ddf8a904c252fb7ce04515a5c36baf2531e6d2584b26e7ac67f0a0",
+      "alignment_events": [
+        {
+          "text": "Say phi again.",
+          "words": [
+            {
+              "word": "Say",
+              "startTime": 0,
+              "endTime": 0.455,
+              "confidence": 0.9127753
+            },
+            {
+              "word": "phi",
+              "startTime": 0.455,
+              "endTime": 0.705,
+              "confidence": 0.59872186
+            },
+            {
+              "word": "again.",
+              "startTime": 0.885,
+              "endTime": 1.635,
+              "confidence": 0.93299234
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        10920,
+        16920
+      ]
+    },
+    {
+      "case": "en-ipa-ay",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "621ebad4-6477-4267-8b74-4574cda9a064",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "en",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>Say <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> again.</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "Say phi again.",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131825532D751C7F408577CF7A",
+      "status": "audio_received",
+      "samples": 36682,
+      "sha256_pcm": "d0fe805722f4a1b951401cd27696d85726f35179f18bbff6913b6c7f4adfdc5d",
+      "alignment_events": [
+        {
+          "text": "Say phi again.",
+          "words": [
+            {
+              "word": "Say",
+              "startTime": 0,
+              "endTime": 0.265,
+              "confidence": 0.80802804
+            },
+            {
+              "word": "phi",
+              "startTime": 0.265,
+              "endTime": 0.665,
+              "confidence": 0.803664
+            },
+            {
+              "word": "again.",
+              "startTime": 0.665,
+              "endTime": 1.395,
+              "confidence": 0.91625786
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        6360,
+        15960
+      ]
+    },
+    {
+      "case": "en-ipa-iy",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "cf6a2a7b-b00b-4136-972b-6d87bb5c9601",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "en",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>Say <phoneme alphabet=\"ipa\" ph=\"fi\">phi</phoneme> again.</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "Say phi again.",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "20261201131826118097C52FB54E306D30",
+      "status": "audio_received",
+      "samples": 31371,
+      "sha256_pcm": "ff1d4100b13a379d6894164dc9440c8f6fe51b1d1cd231358f71b2985ae942d3",
+      "alignment_events": [
+        {
+          "text": "Say phi again.",
+          "words": [
+            {
+              "word": "Say",
+              "startTime": 0,
+              "endTime": 0.285,
+              "confidence": 0.9295026
+            },
+            {
+              "word": "phi",
+              "startTime": 0.285,
+              "endTime": 0.455,
+              "confidence": 0.58606565
+            },
+            {
+              "confidence": 0.92466134,
+              "word": "again.",
+              "startTime": 0.675,
+              "endTime": 1.275
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ],
+      "word_sample_range": [
+        6840,
+        10920
+      ]
+    },
+    {
+      "case": "zh-lang-en-cmu",
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "request_id": "a3dd5d7f-0dc7-46e0-8b60-397dbb710e1f",
+      "payload": {
+        "model_id": "doubao-seed-tts-3.0",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "ssml": "<speak>观察 <lang xml:lang=\"en-US\"><phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme></lang> 一在这里的值。</speak>"
+      },
+      "target": "phi",
+      "expected_transcript": "观察 phi 一在这里的值。",
+      "listening": "pending",
+      "http_status": 200,
+      "provider_log_id": "2026120113182603512B9D0178C1315F08",
+      "status": "audio_received",
+      "samples": 558822,
+      "sha256_pcm": "f6eb3a2bc254c835c8d126cc4dddb22c0533ec3fdc2523188e16ab68d79f9b57",
+      "alignment_events": [
+        {
+          "event": "alignment",
+          "text": "<speak>观察 <lang xml:lang=\"en-US\"><phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme></lang> 一在这里的值。",
+          "words": [
+            {
+              "endTime": 0.045,
+              "confidence": 0.448824,
+              "word": "<speak>",
+              "startTime": 0
+            },
+            {
+              "word": "观",
+              "startTime": 0.795,
+              "endTime": 0.995,
+              "confidence": 0.95868754
+            },
+            {
+              "confidence": 0.923881,
+              "word": "察",
+              "startTime": 0.995,
+              "endTime": 1.505
+            },
+            {
+              "word": "<lang",
+              "startTime": 6.325,
+              "endTime": 6.355,
+              "confidence": 0.40925515
+            },
+            {
+              "word": "xml:",
+              "startTime": 8.175,
+              "endTime": 8.205,
+              "confidence": 0.27978507
+            },
+            {
+              "startTime": 10.235,
+              "endTime": 10.265,
+              "confidence": 0.14064123,
+              "word": "lang=\"en-US\"><phoneme"
+            },
+            {
+              "endTime": 13.925,
+              "confidence": 0.15357071,
+              "word": "alphabet=\"cmu\"",
+              "startTime": 13.895
+            },
+            {
+              "word": "ph=\"F",
+              "startTime": 14.775,
+              "endTime": 14.805,
+              "confidence": 0.2185824
+            },
+            {
+              "word": "AY1\">phi</phoneme></lang>",
+              "startTime": 16.315,
+              "endTime": 16.345,
+              "confidence": 0.18049431
+            },
+            {
+              "confidence": 0.89769644,
+              "word": "一",
+              "startTime": 16.615,
+              "endTime": 17.025
+            },
+            {
+              "endTime": 21.185,
+              "confidence": 0.8045292,
+              "word": "在",
+              "startTime": 21.055
+            },
+            {
+              "confidence": 0.9814892,
+              "word": "这",
+              "startTime": 21.185,
+              "endTime": 21.375
+            },
+            {
+              "word": "里",
+              "startTime": 21.375,
+              "endTime": 21.485,
+              "confidence": 0.97484773
+            },
+            {
+              "endTime": 21.605,
+              "confidence": 0.9336339,
+              "word": "的",
+              "startTime": 21.485
+            },
+            {
+              "word": "值。",
+              "startTime": 21.605,
+              "endTime": 22.095,
+              "confidence": 0.8876277
+            }
+          ],
+          "phonemes": []
+        },
+        {
+          "text": "</speak>",
+          "words": [
+            {
+              "word": "</speak>",
+              "startTime": 22.985043,
+              "endTime": 23.015041,
+              "confidence": 0.18884258
+            }
+          ],
+          "phonemes": [],
+          "event": "alignment"
+        }
+      ]
+    }
+  ]
+}

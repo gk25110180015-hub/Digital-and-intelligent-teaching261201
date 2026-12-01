@@ -1,0 +1,76 @@
+{
+  "id": "probe_prime",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "f 撇 x。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "f438e7669ab4693e5f6ea79b57c40bf3a90e8fe654eac5c93b646a113dfb7400",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "f",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.41683333333333333,
+      "offset": 1043333,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.416833
+    },
+    {
+      "type": "WordBoundary",
+      "text": "撇",
+      "start_s": 0.48383333333333334,
+      "end_s": 0.9138333333333334,
+      "offset": 4838333,
+      "duration": 4300000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "苤。",
+      "phonemes": "pie3",
+      "bank_token": "prime"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 0.9138333333333334,
+      "end_s": 1.3335416666666666,
+      "offset": 9138333,
+      "duration": 4197083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.702166,
+      "original_end_s": 1.204874
+    }
+  ],
+  "utterance_id": "probe_prime",
+  "sample_count": 48016,
+  "source_pcm_sha256": "11bb956e8612f07405b80d2aaebd0e5107c33675f0345f39f54d7e9141389299",
+  "placements": [
+    {
+      "term_id": "prime",
+      "label": "撇",
+      "phonemes": "pie3",
+      "start_sample": 11612,
+      "end_sample": 21932,
+      "inserted_silence_samples": 0,
+      "text": "苤。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 4755410,
+          "text": "苤",
+          "start_s": 0.104333,
+          "end_s": 0.579874
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "prime",
+      "raw_pcm_sha256": "2e08b3a4e1c1f2dc794cc7ab06fd9d39c9e3b191ce5afa37e799ce0a5d101ae5",
+      "crop_start_sample": 4200,
+      "crop_end_sample": 14520
+    }
+  ],
+  "events_sha256": "2bd6011db89fb38b351dfd78641ce93612f59f72d75bb668155768f3d4d85450"
+}

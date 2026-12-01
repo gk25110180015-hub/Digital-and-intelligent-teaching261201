@@ -1,0 +1,21 @@
+{
+  "method": "Decode RGB frames of final H.264. Measure ink at original vector-object mask. Pure observation sampled at mapped word onset, or cue start for a provider without word timing. Moving target requires newly visible ink against its previous frame.",
+  "checks": [
+    {
+      "cue": "p1_10",
+      "text": "方括号",
+      "audio_s": 72.43083333333333,
+      "sampled_s": 72.44,
+      "probe": "provider_word",
+      "object_coverage": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/left",
+          "reference_pixels": 650,
+          "covered_fraction": 0.0
+        }
+      ],
+      "all_visible": false
+    }
+  ]
+}

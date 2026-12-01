@@ -1,0 +1,106 @@
+{
+  "a8e389ec22aaa4a6524e55e6eb8c4951355f012185f0d2c07867784a7c606678": {
+    "cue": "p1_07",
+    "method": "Acoustic edits on the archived PCM. Left edge between preceding Chinese/Latin target and recurrent short voiced-plus-frication island; right edge near onset of the following Chinese subscript. Edge judgments are approximate and require contextual listening.",
+    "occurrences": [
+      {
+        "spoken_span": [
+          9,
+          12
+        ],
+        "replacement_samples": [
+          37200,
+          50760
+        ]
+      },
+      {
+        "spoken_span": [
+          38,
+          41
+        ],
+        "replacement_samples": [
+          174000,
+          187320
+        ]
+      }
+    ]
+  },
+  "32d0f6ebde968cf8e01698680c6b009c0dcfb1b0ad41f69d06f8aa695cb58db1": {
+    "cue": "p1_09",
+    "method": "Acoustic edits on the archived PCM. Left edge between preceding Chinese/Latin target and recurrent short voiced-plus-frication island; right edge near onset of the following Chinese subscript. Edge judgments are approximate and require contextual listening.",
+    "occurrences": [
+      {
+        "spoken_span": [
+          30,
+          33
+        ],
+        "replacement_samples": [
+          158160,
+          171600
+        ]
+      },
+      {
+        "spoken_span": [
+          53,
+          56
+        ],
+        "replacement_samples": [
+          265440,
+          279600
+        ]
+      }
+    ]
+  },
+  "d0923b8107a249d480658d81ffed4597fe0befdc89cc2cc194153114c534dd2a": {
+    "cue": "p1_13",
+    "method": "Acoustic edits on the archived PCM. Left edge between preceding Chinese/Latin target and recurrent short voiced-plus-frication island; right edge near onset of the following Chinese subscript. Edge judgments are approximate and require contextual listening.",
+    "occurrences": [
+      {
+        "spoken_span": [
+          13,
+          16
+        ],
+        "replacement_samples": [
+          75600,
+          89400
+        ]
+      },
+      {
+        "spoken_span": [
+          30,
+          33
+        ],
+        "replacement_samples": [
+          165720,
+          179160
+        ]
+      }
+    ]
+  },
+  "fec7c3dc9ef3ed4ae13108c20776a7e3d6463d26cca5ce8e527ad24058dabdc9": {
+    "cue": "p1_16",
+    "method": "Acoustic edits on the archived PCM. Left edge between preceding Chinese/Latin target and recurrent short voiced-plus-frication island; right edge near onset of the following Chinese subscript. Edge judgments are approximate and require contextual listening.",
+    "occurrences": [
+      {
+        "spoken_span": [
+          44,
+          47
+        ],
+        "replacement_samples": [
+          234120,
+          247320
+        ]
+      },
+      {
+        "spoken_span": [
+          61,
+          64
+        ],
+        "replacement_samples": [
+          328200,
+          342120
+        ]
+      }
+    ]
+  }
+}

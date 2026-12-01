@@ -1,0 +1,31 @@
+{
+  "text": "二虫积分。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 2445830,
+      "text": "二",
+      "start_s": 0.104333,
+      "end_s": 0.348916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3489160,
+      "duration": 2717500,
+      "text": "虫",
+      "start_s": 0.348916,
+      "end_s": 0.620666
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6342500,
+      "duration": 5570830,
+      "text": "积分",
+      "start_s": 0.63425,
+      "end_s": 1.191333
+    }
+  ],
+  "rate": "-8%"
+}

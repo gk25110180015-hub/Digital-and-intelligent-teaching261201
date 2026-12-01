@@ -1,0 +1,69 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "等于，十五分之五十二。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "d11b09a7889118292176be8f06ff402501380431d7b4321b50afd746b0d0a0c4",
+    "source_event_hash": "11dfec7b635c22f2682259acd5ef811ec176730503c79dbd662848cef701d6d2"
+  },
+  "cache_key": "2f61d0d7a8aa4ca5da98496d7c6cc168e4d87714989fced69bc07b74c3b9bd31",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5298750,
+      "text": "等于",
+      "start_s": 0.104333,
+      "end_s": 0.634208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9059580,
+      "duration": 3804160,
+      "text": "十五",
+      "start_s": 0.905958,
+      "end_s": 1.286374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12864160,
+      "duration": 2173750,
+      "text": "分",
+      "start_s": 1.286416,
+      "end_s": 1.503791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15173750,
+      "duration": 1494580,
+      "text": "之",
+      "start_s": 1.517375,
+      "end_s": 1.666833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16668330,
+      "duration": 5706660,
+      "text": "五十二",
+      "start_s": 1.666833,
+      "end_s": 2.237499
+    }
+  ],
+  "events_sha256": "11dfec7b635c22f2682259acd5ef811ec176730503c79dbd662848cef701d6d2",
+  "metrics": {
+    "audio_sha256": "003783fe49225709da198b7691f4e61b772ce9dbeed4346a31b9342433bd187e",
+    "pcm_sha256": "d11b09a7889118292176be8f06ff402501380431d7b4321b50afd746b0d0a0c4",
+    "sample_rate": 24000,
+    "sample_count": 69120,
+    "duration_s": 2.88,
+    "peak_dbfs": -4.3854,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,3840 @@
+[
+  {
+    "id": "p1_02",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "累次积分，是把二重积分，化成两个定积分，依次计算。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "d44818ac9ed2e257a8431ac1fd1ecc8a1955c8be865868439cbfa6eea1edff45",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "累次",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.5527083333333334,
+        "offset": 1043333,
+        "duration": 4483750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.552708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 0.5662916666666666,
+        "end_s": 1.0825833333333332,
+        "offset": 5662917,
+        "duration": 5162917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.566291,
+        "original_end_s": 1.082582
+      },
+      {
+        "type": "WordBoundary",
+        "text": "是",
+        "start_s": 1.3815416666666667,
+        "end_s": 1.5581666666666667,
+        "offset": 13815417,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.381541,
+        "original_end_s": 1.558166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "把",
+        "start_s": 1.5581666666666667,
+        "end_s": 1.707625,
+        "offset": 15581667,
+        "duration": 1494583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.558166,
+        "original_end_s": 1.707624
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 1.8037916666666667,
+        "end_s": 2.858791666666667,
+        "offset": 18037917,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "化成",
+        "start_s": 3.0587916666666666,
+        "end_s": 3.7187916666666667,
+        "offset": 30587917,
+        "duration": 6600000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "化成。",
+        "phonemes": "hua4 cheng2",
+        "bank_token": "convert"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "两个",
+        "start_s": 3.7187916666666667,
+        "end_s": 4.013875,
+        "offset": 37187917,
+        "duration": 2950833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.21575,
+        "original_end_s": 3.514666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "定",
+        "start_s": 4.027458333333334,
+        "end_s": 4.258416666666666,
+        "offset": 40274583,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.52825,
+        "original_end_s": 3.759208
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 4.2584583333333335,
+        "end_s": 4.77475,
+        "offset": 42584583,
+        "duration": 5162917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.75925,
+        "original_end_s": 4.275541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "依次",
+        "start_s": 5.032916666666667,
+        "end_s": 5.39975,
+        "offset": 50329167,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.533708,
+        "original_end_s": 4.900541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "计算",
+        "start_s": 5.413333333333333,
+        "end_s": 5.943208333333334,
+        "offset": 54133333,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.914125,
+        "original_end_s": 5.444
+      }
+    ],
+    "utterance_id": "p1_02",
+    "sample_count": 157709,
+    "source_pcm_sha256": "f10b37065c345823e7f041f16ce8004819dea2e58e993e95a6def5a85202cff3",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 43291,
+        "end_sample": 68611,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      },
+      {
+        "term_id": "double_integral",
+        "label": "化成",
+        "phonemes": "hua4 cheng2",
+        "start_sample": 73411,
+        "end_sample": 89251,
+        "inserted_silence_samples": 4800,
+        "text": "化成。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2853330,
+            "text": "化",
+            "start_s": 0.104333,
+            "end_s": 0.389666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3896660,
+            "duration": 4212080,
+            "text": "成",
+            "start_s": 0.389666,
+            "end_s": 0.810874
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "convert",
+        "raw_pcm_sha256": "a4b027a746a31229e3fba4c0c44a9dff6392d400a84ecad8b252c8ba58c2a16b",
+        "crop_start_sample": 4080,
+        "crop_end_sample": 19920
+      }
+    ],
+    "events_sha256": "cc0c3b813ed4bc36b826efa5e4b8fb2619b19b45c269f84097ce809b02ae8cf0"
+  },
+  {
+    "id": "p1_07",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "phi一 x，小于等于 y，小于等于phi二 x。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "f421e7a5a39b749c242c4c873108ad588e064b0148d19b167fd92bf5414b0b4c",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 0.13433333333333333,
+        "end_s": 0.6243333333333333,
+        "offset": 1343333,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 0.6243333333333333,
+        "end_s": 0.9793333333333333,
+        "offset": 6243333,
+        "duration": 3550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "一。",
+        "phonemes": "yi1",
+        "bank_token": "one"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.9793333333333333,
+        "end_s": 1.3772916666666666,
+        "offset": 9793333,
+        "duration": 3979583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.593458,
+        "original_end_s": 1.055416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "小于",
+        "start_s": 1.6082916666666667,
+        "end_s": 1.9479583333333332,
+        "offset": 16082917,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.286416,
+        "original_end_s": 1.626082
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 1.9615416666666667,
+        "end_s": 2.2604583333333332,
+        "offset": 19615417,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.639666,
+        "original_end_s": 1.938582
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 2.2604583333333332,
+        "end_s": 2.5729583333333332,
+        "offset": 22604583,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.938583,
+        "original_end_s": 2.251083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "小于",
+        "start_s": 2.831125,
+        "end_s": 3.184375,
+        "offset": 28311250,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.50925,
+        "original_end_s": 2.8625
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.1979583333333332,
+        "end_s": 3.4832916666666667,
+        "offset": 31979583,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.876083,
+        "original_end_s": 3.161416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 3.5884583333333335,
+        "end_s": 4.078458333333334,
+        "offset": 35884583,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 4.078458333333334,
+        "end_s": 4.478458333333333,
+        "offset": 40784583,
+        "duration": 4000000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二。",
+        "phonemes": "er4",
+        "bank_token": "two"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 4.478458333333333,
+        "end_s": 4.890583333333334,
+        "offset": 44784583,
+        "duration": 4121250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.609791,
+        "original_end_s": 4.098916
+      }
+    ],
+    "utterance_id": "p1_07",
+    "sample_count": 132472,
+    "source_pcm_sha256": "844733372cef173c9bbc6567dbe63cf21f90c09e2f1e4651d8659da11a44a855",
+    "placements": [
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 3224,
+        "end_sample": 14984,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "一",
+        "phonemes": "yi1",
+        "start_sample": 14984,
+        "end_sample": 23504,
+        "inserted_silence_samples": 0,
+        "text": "一。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4076250,
+            "text": "一",
+            "start_s": 0.104333,
+            "end_s": 0.511958
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "one",
+        "raw_pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+        "crop_start_sample": 4080,
+        "crop_end_sample": 12600
+      },
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 86123,
+        "end_sample": 97883,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "二",
+        "phonemes": "er4",
+        "start_sample": 97883,
+        "end_sample": 107483,
+        "inserted_silence_samples": 0,
+        "text": "二。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4483750,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.552708
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "two",
+        "raw_pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 14280
+      }
+    ],
+    "events_sha256": "6c6f1796189534eb3712662b9651d05179bdc90da1b032533ed8593897ff783a"
+  },
+  {
+    "id": "p1_09",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "be05f10e15529e41ca791b50a1b9c8b7a6fde4de0ec73d73f5650033621dfbf6",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "固定",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.5527083333333334,
+        "offset": 1043333,
+        "duration": 4483750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.552708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.5527083333333334,
+        "end_s": 0.9195416666666667,
+        "offset": 5527083,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.552708,
+        "original_end_s": 0.919541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "后",
+        "start_s": 0.9195833333333333,
+        "end_s": 1.2728333333333333,
+        "offset": 9195833,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.919583,
+        "original_end_s": 1.272833
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 1.517375,
+        "end_s": 1.8027083333333334,
+        "offset": 15173750,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.517375,
+        "original_end_s": 1.802708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "从下",
+        "start_s": 1.8027083333333334,
+        "end_s": 2.264666666666667,
+        "offset": 18027083,
+        "duration": 4619583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.802708,
+        "original_end_s": 2.264666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "边界",
+        "start_s": 2.27825,
+        "end_s": 2.6586666666666665,
+        "offset": 22782500,
+        "duration": 3804167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.27825,
+        "original_end_s": 2.658666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 2.759875,
+        "end_s": 3.249875,
+        "offset": 27598750,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 3.249875,
+        "end_s": 3.604875,
+        "offset": 32498750,
+        "duration": 3550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "一。",
+        "phonemes": "yi1",
+        "bank_token": "one"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 3.604875,
+        "end_s": 3.9898333333333333,
+        "offset": 36048750,
+        "duration": 3849583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.093458,
+        "original_end_s": 3.555416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "变化",
+        "start_s": 4.234416666666666,
+        "end_s": 4.60125,
+        "offset": 42344167,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.8,
+        "original_end_s": 4.166833
+      },
+      {
+        "type": "WordBoundary",
+        "text": "到",
+        "start_s": 4.614833333333333,
+        "end_s": 4.791458333333333,
+        "offset": 46148333,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.180416,
+        "original_end_s": 4.357041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 4.7915,
+        "end_s": 5.076833333333333,
+        "offset": 47915000,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.357083,
+        "original_end_s": 4.642416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "边界",
+        "start_s": 5.090375,
+        "end_s": 5.457208333333333,
+        "offset": 50903750,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.655958,
+        "original_end_s": 5.022791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 5.555416666666667,
+        "end_s": 6.045416666666667,
+        "offset": 55554167,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 6.045416666666667,
+        "end_s": 6.445416666666667,
+        "offset": 60454167,
+        "duration": 4000000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二。",
+        "phonemes": "er4",
+        "bank_token": "two"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 6.445416666666667,
+        "end_s": 6.854541666666667,
+        "offset": 64454167,
+        "duration": 4091250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.484791,
+        "original_end_s": 5.973916
+      }
+    ],
+    "utterance_id": "p1_09",
+    "sample_count": 179535,
+    "source_pcm_sha256": "5db46809079c7028a130a271b5ad1418d01b59d1c6c1361cdf51623c36081af3",
+    "placements": [
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 66237,
+        "end_sample": 77997,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "一",
+        "phonemes": "yi1",
+        "start_sample": 77997,
+        "end_sample": 86517,
+        "inserted_silence_samples": 0,
+        "text": "一。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4076250,
+            "text": "一",
+            "start_s": 0.104333,
+            "end_s": 0.511958
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "one",
+        "raw_pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+        "crop_start_sample": 4080,
+        "crop_end_sample": 12600
+      },
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 133330,
+        "end_sample": 145090,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "二",
+        "phonemes": "er4",
+        "start_sample": 145090,
+        "end_sample": 154690,
+        "inserted_silence_samples": 0,
+        "text": "二。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4483750,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.552708
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "two",
+        "raw_pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 14280
+      }
+    ],
+    "events_sha256": "d30534ad17437bf371b56018490d4c8fa6d871d1ee53389681c8b7c2930295e8"
+  },
+  {
+    "id": "p1_11",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "f x y，在区域 D 上的二重积分，等于。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "a58b5bf405c46df9bba86b23855406f7087044269b577692f47d7c67383d4865",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.40325,
+        "offset": 1043333,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.403249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.41683333333333333,
+        "end_s": 0.7565,
+        "offset": 4168333,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.416833,
+        "original_end_s": 0.756499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.770125,
+        "end_s": 1.0690416666666667,
+        "offset": 7701250,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.770125,
+        "original_end_s": 1.069041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 1.3543333333333334,
+        "end_s": 1.5852916666666668,
+        "offset": 13543333,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.354333,
+        "original_end_s": 1.585291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 1.5989166666666668,
+        "end_s": 1.9385833333333333,
+        "offset": 15989167,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.598916,
+        "original_end_s": 1.938582
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 1.9521666666666666,
+        "end_s": 2.128791666666667,
+        "offset": 19521667,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.952166,
+        "original_end_s": 2.128791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 2.128791666666667,
+        "end_s": 2.319,
+        "offset": 21287917,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.128791,
+        "original_end_s": 2.318999
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 2.3190416666666667,
+        "end_s": 2.4141666666666666,
+        "offset": 23190417,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.319041,
+        "original_end_s": 2.414166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 2.502291666666667,
+        "end_s": 3.5572916666666665,
+        "offset": 25022917,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.7202916666666668,
+        "end_s": 4.250166666666667,
+        "offset": 37202917,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.609791,
+        "original_end_s": 4.139666
+      }
+    ],
+    "utterance_id": "p1_11",
+    "sample_count": 117276,
+    "source_pcm_sha256": "d32144393749921a0d30e4be79b5f9eb673d74d4a7a200b4a2ab82a370f69df4",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 60055,
+        "end_sample": 85375,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "19eca1a429ed63149cd6d016f6bc9fbb138dfee4575e372c673e35359bc821b2"
+  },
+  {
+    "id": "p1_13",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "99fa3019db93f4c4f24670dd7fad8c576b16384db8910bd6e1bef54409e19bfa",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "内层",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.7293333333333333,
+        "offset": 1043333,
+        "duration": 6250000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.729333
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.9739166666666667,
+        "end_s": 1.2456666666666667,
+        "offset": 9739167,
+        "duration": 2717500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.973916,
+        "original_end_s": 1.245666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "从",
+        "start_s": 1.25925,
+        "end_s": 1.5174166666666666,
+        "offset": 12592500,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.25925,
+        "original_end_s": 1.517416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 1.6185833333333333,
+        "end_s": 2.1085833333333333,
+        "offset": 16185833,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 2.1085833333333333,
+        "end_s": 2.4635833333333332,
+        "offset": 21085833,
+        "duration": 3550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "一。",
+        "phonemes": "yi1",
+        "bank_token": "one"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.4635833333333332,
+        "end_s": 2.8419583333333334,
+        "offset": 24635833,
+        "duration": 3783750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.979333,
+        "original_end_s": 2.427708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "到",
+        "start_s": 2.9506666666666668,
+        "end_s": 3.127291666666667,
+        "offset": 29506667,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.536416,
+        "original_end_s": 2.713041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 3.231875,
+        "end_s": 3.721875,
+        "offset": 32318750,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 3.721875,
+        "end_s": 4.121875,
+        "offset": 37218750,
+        "duration": 4000000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二。",
+        "phonemes": "er4",
+        "bank_token": "two"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 4.121875,
+        "end_s": 4.4816666666666665,
+        "offset": 41218750,
+        "duration": 3597917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.161416,
+        "original_end_s": 3.596207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "对",
+        "start_s": 4.712625,
+        "end_s": 4.957208333333333,
+        "offset": 47126250,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.827166,
+        "original_end_s": 4.071749
+      },
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 4.970791666666667,
+        "end_s": 5.228958333333333,
+        "offset": 49707917,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.085333,
+        "original_end_s": 4.343499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 5.242541666666667,
+        "end_s": 5.555041666666667,
+        "offset": 52425417,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.357083,
+        "original_end_s": 4.669583
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 5.568625,
+        "end_s": 5.786,
+        "offset": 55686250,
+        "duration": 2173750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.683166,
+        "original_end_s": 4.900541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 5.7995833333333335,
+        "end_s": 6.302291666666667,
+        "offset": 57995833,
+        "duration": 5027083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.914125,
+        "original_end_s": 5.416833
+      }
+    ],
+    "utterance_id": "p1_13",
+    "sample_count": 166403,
+    "source_pcm_sha256": "99f49ac4e0b03b4f232fe09da3d85873ca68c45783242cb72f884b416ed1b1f7",
+    "placements": [
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 38846,
+        "end_sample": 50606,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "一",
+        "phonemes": "yi1",
+        "start_sample": 50606,
+        "end_sample": 59126,
+        "inserted_silence_samples": 0,
+        "text": "一。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4076250,
+            "text": "一",
+            "start_s": 0.104333,
+            "end_s": 0.511958
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "one",
+        "raw_pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+        "crop_start_sample": 4080,
+        "crop_end_sample": 12600
+      },
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 77565,
+        "end_sample": 89325,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "二",
+        "phonemes": "er4",
+        "start_sample": 89325,
+        "end_sample": 98925,
+        "inserted_silence_samples": 0,
+        "text": "二。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4483750,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.552708
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "two",
+        "raw_pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 14280
+      }
+    ],
+    "events_sha256": "6166c25bf99f97fe939904b805d965263225fdc4bca5a01d64d613d7768fea98"
+  },
+  {
+    "id": "p1_15",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "f x y 在区域 D 上的二重积分，等于。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "32f8c3c37d1e10b83f392eee7496e74ed27bfddd954be7bc4bdff612ec73e63f",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.40325,
+        "offset": 1043333,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.403249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.41683333333333333,
+        "end_s": 0.7565,
+        "offset": 4168333,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.416833,
+        "original_end_s": 0.756499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.770125,
+        "end_s": 1.0962083333333332,
+        "offset": 7701250,
+        "duration": 3260833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.770125,
+        "original_end_s": 1.096208
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 1.2184583333333334,
+        "end_s": 1.4630416666666666,
+        "offset": 12184583,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.218458,
+        "original_end_s": 1.463041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 1.476625,
+        "end_s": 1.8162916666666666,
+        "offset": 14766250,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.476625,
+        "original_end_s": 1.816291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 1.829875,
+        "end_s": 2.0200833333333335,
+        "offset": 18298750,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.829875,
+        "original_end_s": 2.020083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 2.020125,
+        "end_s": 2.2239166666666668,
+        "offset": 20201250,
+        "duration": 2037917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.020125,
+        "original_end_s": 2.223916
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 2.2239166666666668,
+        "end_s": 2.3190416666666667,
+        "offset": 22239167,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.223916,
+        "original_end_s": 2.319041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 2.4142083333333333,
+        "end_s": 3.4692083333333334,
+        "offset": 24142083,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.6387916666666666,
+        "end_s": 4.168666666666667,
+        "offset": 36387917,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.514666,
+        "original_end_s": 4.044541
+      }
+    ],
+    "utterance_id": "p1_15",
+    "sample_count": 115299,
+    "source_pcm_sha256": "cf334a8e04d8db9c193c770baa750d421c9dd1c1f79b1d8b270a63f8bc84521b",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 57941,
+        "end_sample": 83261,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "3e8b6afbb7c0dd20a5d140a387b38806cdf9b6f48efcd8c05ffd5ecb239e6bf6"
+  },
+  {
+    "id": "p1_16",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "06bfaafed28f5c657d5fdb591ecf2effdbe58065744318e39c6a8345cf54d0be",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "外层",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.675,
+        "offset": 1043333,
+        "duration": 5706667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.674999
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.675,
+        "end_s": 1.0690416666666667,
+        "offset": 6750000,
+        "duration": 3940417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.675,
+        "original_end_s": 1.069041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "从",
+        "start_s": 1.082625,
+        "end_s": 1.3679166666666667,
+        "offset": 10826250,
+        "duration": 2852917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.082625,
+        "original_end_s": 1.367916
+      },
+      {
+        "type": "WordBoundary",
+        "text": "a",
+        "start_s": 1.3679166666666667,
+        "end_s": 1.5309583333333334,
+        "offset": 13679167,
+        "duration": 1630417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.367916,
+        "original_end_s": 1.530957
+      },
+      {
+        "type": "WordBoundary",
+        "text": "到",
+        "start_s": 1.5445833333333334,
+        "end_s": 1.7755416666666666,
+        "offset": 15445833,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.544583,
+        "original_end_s": 1.775541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "b",
+        "start_s": 1.7755416666666666,
+        "end_s": 2.060875,
+        "offset": 17755417,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.775541,
+        "original_end_s": 2.060874
+      },
+      {
+        "type": "WordBoundary",
+        "text": "内层",
+        "start_s": 2.414125,
+        "end_s": 2.82175,
+        "offset": 24141250,
+        "duration": 4076250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.414125,
+        "original_end_s": 2.82175
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 2.82175,
+        "end_s": 3.107083333333333,
+        "offset": 28217500,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.82175,
+        "original_end_s": 3.107083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "从",
+        "start_s": 3.2293333333333334,
+        "end_s": 3.4875,
+        "offset": 32293333,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.229333,
+        "original_end_s": 3.487499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 3.583083333333333,
+        "end_s": 4.073083333333333,
+        "offset": 35830833,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 4.073083333333333,
+        "end_s": 4.428083333333333,
+        "offset": 40730833,
+        "duration": 3550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "一。",
+        "phonemes": "yi1",
+        "bank_token": "one"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 4.428083333333333,
+        "end_s": 4.787458333333333,
+        "offset": 44280833,
+        "duration": 3593750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.922291,
+        "original_end_s": 4.370666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "到",
+        "start_s": 4.896125,
+        "end_s": 5.07275,
+        "offset": 48961250,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.479333,
+        "original_end_s": 4.655958
+      },
+      {
+        "type": "WordBoundary",
+        "text": "phi",
+        "start_s": 5.168375,
+        "end_s": 5.658375,
+        "offset": 51683750,
+        "duration": 4900000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "fie.",
+        "phonemes": "faɪ",
+        "bank_token": "phi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 5.658375,
+        "end_s": 6.058375,
+        "offset": 56583750,
+        "duration": 4000000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二。",
+        "phonemes": "er4",
+        "bank_token": "two"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 6.058375,
+        "end_s": 6.425166666666667,
+        "offset": 60583750,
+        "duration": 3667917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.104333,
+        "original_end_s": 5.539124
+      },
+      {
+        "type": "WordBoundary",
+        "text": "对",
+        "start_s": 6.656166666666667,
+        "end_s": 6.90075,
+        "offset": 66561667,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.770125,
+        "original_end_s": 6.014708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 6.914291666666666,
+        "end_s": 7.172458333333333,
+        "offset": 69142917,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.02825,
+        "original_end_s": 6.286416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 7.186041666666667,
+        "end_s": 7.498541666666667,
+        "offset": 71860417,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.3,
+        "original_end_s": 6.6125
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 7.512125,
+        "end_s": 7.743083333333334,
+        "offset": 75121250,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.626083,
+        "original_end_s": 6.857041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 7.756708333333333,
+        "end_s": 8.259416666666667,
+        "offset": 77567083,
+        "duration": 5027083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.870666,
+        "original_end_s": 7.373374
+      }
+    ],
+    "utterance_id": "p1_16",
+    "sample_count": 213073,
+    "source_pcm_sha256": "973b403e1876ebdc03d87bc97e34b4c0e34da49d194a5cd01cd2e46666811bd0",
+    "placements": [
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 85994,
+        "end_sample": 97754,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "一",
+        "phonemes": "yi1",
+        "start_sample": 97754,
+        "end_sample": 106274,
+        "inserted_silence_samples": 0,
+        "text": "一。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4076250,
+            "text": "一",
+            "start_s": 0.104333,
+            "end_s": 0.511958
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "one",
+        "raw_pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+        "crop_start_sample": 4080,
+        "crop_end_sample": 12600
+      },
+      {
+        "term_id": "phi",
+        "label": "phi",
+        "phonemes": "faɪ",
+        "start_sample": 124041,
+        "end_sample": 135801,
+        "inserted_silence_samples": 0,
+        "text": "fie.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5162910,
+            "text": "fie",
+            "start_s": 0.104333,
+            "end_s": 0.620624
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "phi",
+        "raw_pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 16440
+      },
+      {
+        "term_id": "phi",
+        "label": "二",
+        "phonemes": "er4",
+        "start_sample": 135801,
+        "end_sample": 145401,
+        "inserted_silence_samples": 0,
+        "text": "二。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 4483750,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.552708
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "two",
+        "raw_pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 14280
+      }
+    ],
+    "events_sha256": "fc1d8fd3f64201946f921472f18ffd33b438bff1867a24bed2f7511196b1aa9d"
+  },
+  {
+    "id": "p2_06",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "psi一 y，小于等于 x，小于等于psi二 y。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "bab39159628605a874c016fec41e492c758eeab3009c9861d5113e33efe863ff",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "psi",
+        "start_s": 0.13433333333333333,
+        "end_s": 0.6743333333333333,
+        "offset": 1343333,
+        "duration": 5400000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "sigh.",
+        "phonemes": "saɪ",
+        "bank_token": "psi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 0.6743333333333333,
+        "end_s": 0.7755416666666667,
+        "offset": 6743333,
+        "duration": 1012083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.539125,
+        "original_end_s": 0.71575
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.7755416666666667,
+        "end_s": 1.0880416666666666,
+        "offset": 7755417,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.71575,
+        "original_end_s": 1.02825
+      },
+      {
+        "type": "WordBoundary",
+        "text": "小于",
+        "start_s": 1.3462083333333332,
+        "end_s": 1.7130416666666666,
+        "offset": 13462083,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.286416,
+        "original_end_s": 1.653249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 1.726625,
+        "end_s": 2.066291666666667,
+        "offset": 17266250,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.666833,
+        "original_end_s": 2.006499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.066333333333333,
+        "end_s": 2.5282916666666666,
+        "offset": 20663333,
+        "duration": 4619583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.006541,
+        "original_end_s": 2.468499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "小于",
+        "start_s": 2.7728333333333333,
+        "end_s": 3.1260833333333333,
+        "offset": 27728333,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.713041,
+        "original_end_s": 3.066291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.139666666666667,
+        "end_s": 3.425,
+        "offset": 31396667,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.079875,
+        "original_end_s": 3.365208
+      },
+      {
+        "type": "WordBoundary",
+        "text": "psi",
+        "start_s": 3.5351666666666666,
+        "end_s": 4.075166666666667,
+        "offset": 35351667,
+        "duration": 5400000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "sigh.",
+        "phonemes": "saɪ",
+        "bank_token": "psi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 4.075166666666667,
+        "end_s": 4.227166666666666,
+        "offset": 40751667,
+        "duration": 1520000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.772833,
+        "original_end_s": 3.990208
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 4.227166666666666,
+        "end_s": 4.539666666666666,
+        "offset": 42271667,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.990208,
+        "original_end_s": 4.302708
+      }
+    ],
+    "utterance_id": "p2_06",
+    "sample_count": 123767,
+    "source_pcm_sha256": "922a04b1eb4f2278195305810e0be566ca0d431f3eb4044e24ffa1cc00445866",
+    "placements": [
+      {
+        "term_id": "psi",
+        "label": "psi",
+        "phonemes": "saɪ",
+        "start_sample": 3224,
+        "end_sample": 16184,
+        "inserted_silence_samples": 0,
+        "text": "sigh.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5706660,
+            "text": "sigh",
+            "start_s": 0.104333,
+            "end_s": 0.674999
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "psi",
+        "raw_pcm_sha256": "7084396bfbf5a59f63fa5b98516f9e2eec2567510b247803e32a27131e09566a",
+        "crop_start_sample": 4560,
+        "crop_end_sample": 17520
+      },
+      {
+        "term_id": "psi",
+        "label": "psi",
+        "phonemes": "saɪ",
+        "start_sample": 84844,
+        "end_sample": 97804,
+        "inserted_silence_samples": 0,
+        "text": "sigh.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5706660,
+            "text": "sigh",
+            "start_s": 0.104333,
+            "end_s": 0.674999
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "psi",
+        "raw_pcm_sha256": "7084396bfbf5a59f63fa5b98516f9e2eec2567510b247803e32a27131e09566a",
+        "crop_start_sample": 4560,
+        "crop_end_sample": 17520
+      }
+    ],
+    "events_sha256": "37b51f50485376dc39b0e733a2776385e5b5a50324eb66f1e1cd327498e83724"
+  },
+  {
+    "id": "p2_08",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "f x y，在区域 D 上的二重积分，等于。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "4b3172854a78e6358b6d797dbdf22d01b6573849a109a1811033808d0c8d6aa3",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.40325,
+        "offset": 1043333,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.403249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.41683333333333333,
+        "end_s": 0.7565,
+        "offset": 4168333,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.416833,
+        "original_end_s": 0.756499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.770125,
+        "end_s": 1.0690416666666667,
+        "offset": 7701250,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.770125,
+        "original_end_s": 1.069041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 1.3543333333333334,
+        "end_s": 1.5852916666666668,
+        "offset": 13543333,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.354333,
+        "original_end_s": 1.585291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 1.5989166666666668,
+        "end_s": 1.9385833333333333,
+        "offset": 15989167,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.598916,
+        "original_end_s": 1.938582
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 1.9521666666666666,
+        "end_s": 2.128791666666667,
+        "offset": 19521667,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.952166,
+        "original_end_s": 2.128791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 2.128791666666667,
+        "end_s": 2.319,
+        "offset": 21287917,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.128791,
+        "original_end_s": 2.318999
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 2.3190416666666667,
+        "end_s": 2.4141666666666666,
+        "offset": 23190417,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.319041,
+        "original_end_s": 2.414166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 2.502291666666667,
+        "end_s": 3.5572916666666665,
+        "offset": 25022917,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.7202916666666668,
+        "end_s": 4.250166666666667,
+        "offset": 37202917,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.609791,
+        "original_end_s": 4.139666
+      }
+    ],
+    "utterance_id": "p2_08",
+    "sample_count": 117276,
+    "source_pcm_sha256": "18899b793ca9bbd885c3eecdaf0d5dd116d34987c6bb93e607d45049ae0442db",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 60055,
+        "end_sample": 85375,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "19eca1a429ed63149cd6d016f6bc9fbb138dfee4575e372c673e35359bc821b2"
+  },
+  {
+    "id": "p2_10",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "内层，x 从psi一 y 到psi二 y，对 f x y 积分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "3c79cbc8764f785a1cab7da452972d6a5d8eaf0e27cd70290bff58c1aac17400",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "内层",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.7293333333333333,
+        "offset": 1043333,
+        "duration": 6250000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.729333
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 1.0010833333333333,
+        "end_s": 1.3815,
+        "offset": 10010833,
+        "duration": 3804167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.001083,
+        "original_end_s": 1.381499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "从",
+        "start_s": 1.3815416666666667,
+        "end_s": 1.6125,
+        "offset": 13815417,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.381541,
+        "original_end_s": 1.612499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "psi",
+        "start_s": 1.6956666666666667,
+        "end_s": 2.2356666666666665,
+        "offset": 16956667,
+        "duration": 5400000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "sigh.",
+        "phonemes": "saɪ",
+        "bank_token": "psi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "一",
+        "start_s": 2.2356666666666665,
+        "end_s": 2.362875,
+        "offset": 22356667,
+        "duration": 1272083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.074458,
+        "original_end_s": 2.251083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 2.362875,
+        "end_s": 2.6482083333333333,
+        "offset": 23628750,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.251083,
+        "original_end_s": 2.536416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "到",
+        "start_s": 2.6482083333333333,
+        "end_s": 2.838416666666667,
+        "offset": 26482083,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.536416,
+        "original_end_s": 2.726624
+      },
+      {
+        "type": "WordBoundary",
+        "text": "psi",
+        "start_s": 2.935,
+        "end_s": 3.475,
+        "offset": 29350000,
+        "duration": 5400000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "sigh.",
+        "phonemes": "saɪ",
+        "bank_token": "psi"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 3.475,
+        "end_s": 3.604416666666667,
+        "offset": 34750000,
+        "duration": 1294167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.120666,
+        "original_end_s": 3.324457
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 3.604416666666667,
+        "end_s": 3.916916666666667,
+        "offset": 36044167,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.324458,
+        "original_end_s": 3.636958
+      },
+      {
+        "type": "WordBoundary",
+        "text": "对",
+        "start_s": 4.175083333333333,
+        "end_s": 4.43325,
+        "offset": 41750833,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.895125,
+        "original_end_s": 4.153291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 4.446791666666667,
+        "end_s": 4.704958333333333,
+        "offset": 44467917,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.166833,
+        "original_end_s": 4.424999
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 4.718541666666667,
+        "end_s": 5.031041666666667,
+        "offset": 47185417,
+        "duration": 3125000,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.438583,
+        "original_end_s": 4.751083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 5.044625,
+        "end_s": 5.2755833333333335,
+        "offset": 50446250,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.764666,
+        "original_end_s": 4.995624
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 5.289208333333334,
+        "end_s": 5.791916666666666,
+        "offset": 52892083,
+        "duration": 5027083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.00925,
+        "original_end_s": 5.511958
+      }
+    ],
+    "utterance_id": "p2_10",
+    "sample_count": 154175,
+    "source_pcm_sha256": "d4cc49489e2e558845a814d0db67ddb8a5c9cc7b0d4bed29f361fb380a7b1057",
+    "placements": [
+      {
+        "term_id": "psi",
+        "label": "psi",
+        "phonemes": "saɪ",
+        "start_sample": 40696,
+        "end_sample": 53656,
+        "inserted_silence_samples": 0,
+        "text": "sigh.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5706660,
+            "text": "sigh",
+            "start_s": 0.104333,
+            "end_s": 0.674999
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "psi",
+        "raw_pcm_sha256": "7084396bfbf5a59f63fa5b98516f9e2eec2567510b247803e32a27131e09566a",
+        "crop_start_sample": 4560,
+        "crop_end_sample": 17520
+      },
+      {
+        "term_id": "psi",
+        "label": "psi",
+        "phonemes": "saɪ",
+        "start_sample": 70440,
+        "end_sample": 83400,
+        "inserted_silence_samples": 0,
+        "text": "sigh.",
+        "voice": "en-US-JennyNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 5706660,
+            "text": "sigh",
+            "start_s": 0.104333,
+            "end_s": 0.674999
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "psi",
+        "raw_pcm_sha256": "7084396bfbf5a59f63fa5b98516f9e2eec2567510b247803e32a27131e09566a",
+        "crop_start_sample": 4560,
+        "crop_end_sample": 17520
+      }
+    ],
+    "events_sha256": "12d704be51d56b9caeb59528cc7b2412f039c3edbf47bacce1f83fd311223a79"
+  },
+  {
+    "id": "p2_13",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "f x y，在区域 D 上的二重积分，等于。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "409b0bc7f32eff82f9c14f6e40bd25878253fafb5f3d43c43ed73290dd75dea2",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "f",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.40325,
+        "offset": 1043333,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.403249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 0.41683333333333333,
+        "end_s": 0.7565,
+        "offset": 4168333,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.416833,
+        "original_end_s": 0.756499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 0.770125,
+        "end_s": 1.0690416666666667,
+        "offset": 7701250,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.770125,
+        "original_end_s": 1.069041
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 1.3543333333333334,
+        "end_s": 1.5852916666666668,
+        "offset": 13543333,
+        "duration": 2309583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.354333,
+        "original_end_s": 1.585291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 1.5989166666666668,
+        "end_s": 1.9385833333333333,
+        "offset": 15989167,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.598916,
+        "original_end_s": 1.938582
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 1.9521666666666666,
+        "end_s": 2.128791666666667,
+        "offset": 19521667,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.952166,
+        "original_end_s": 2.128791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 2.128791666666667,
+        "end_s": 2.319,
+        "offset": 21287917,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.128791,
+        "original_end_s": 2.318999
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 2.3190416666666667,
+        "end_s": 2.4141666666666666,
+        "offset": 23190417,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.319041,
+        "original_end_s": 2.414166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 2.502291666666667,
+        "end_s": 3.5572916666666665,
+        "offset": 25022917,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.7202916666666668,
+        "end_s": 4.250166666666667,
+        "offset": 37202917,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.609791,
+        "original_end_s": 4.139666
+      }
+    ],
+    "utterance_id": "p2_13",
+    "sample_count": 117276,
+    "source_pcm_sha256": "9c610934639c4a4169e549612da508c60a4d8a43330b4cb11f7dae1d3fe80c55",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 60055,
+        "end_sample": 85375,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "19eca1a429ed63149cd6d016f6bc9fbb138dfee4575e372c673e35359bc821b2"
+  },
+  {
+    "id": "p3_02",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "773c46fe209f05e0f08a004dd6b07b7faa3ba7157c3d7502ec7becd0d28841e0",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "计算",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.5934583333333333,
+        "offset": 1043333,
+        "duration": 4891250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.593458
+      },
+      {
+        "type": "WordBoundary",
+        "text": "I",
+        "start_s": 0.5934583333333333,
+        "end_s": 0.933125,
+        "offset": 5934583,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.593458,
+        "original_end_s": 0.933124
+      },
+      {
+        "type": "WordBoundary",
+        "text": "I 等于 x 加 y",
+        "start_s": 1.5489166666666667,
+        "end_s": 3.1385833333333335,
+        "offset": 15489167,
+        "duration": 15896667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.548916,
+        "original_end_s": 3.138583
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 3.4103333333333334,
+        "end_s": 3.6277083333333335,
+        "offset": 34103333,
+        "duration": 2173750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.410333,
+        "original_end_s": 3.627708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 3.6412916666666666,
+        "end_s": 3.9945416666666667,
+        "offset": 36412917,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.641291,
+        "original_end_s": 3.994541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 4.008166666666667,
+        "end_s": 4.198375,
+        "offset": 40081667,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.008166,
+        "original_end_s": 4.198374
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 4.198375,
+        "end_s": 4.402166666666667,
+        "offset": 41983750,
+        "duration": 2037917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.198375,
+        "original_end_s": 4.402166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 4.402166666666667,
+        "end_s": 4.4972916666666665,
+        "offset": 44021667,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.402166,
+        "original_end_s": 4.497291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 4.586458333333334,
+        "end_s": 5.6414583333333335,
+        "offset": 45864583,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      }
+    ],
+    "utterance_id": "p3_02",
+    "sample_count": 148796,
+    "source_pcm_sha256": "67abde398e68e8b06d48aa6beab7f17374fe664afc9c0f799441159209901f14",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 110075,
+        "end_sample": 135395,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "b0d9544de35b2fcb5a94e28830792fb3b0718368cf377d7d990a838ea43df9c2"
+  },
+  {
+    "id": "p3_03",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "9845b644d8b320ff60f6e1d9795f0c35379ef3acd2c7d055eac125c8ff6139be",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "其中",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.6477916666666667,
+        "offset": 1043333,
+        "duration": 5434583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.647791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 0.9875,
+        "end_s": 1.2320833333333334,
+        "offset": 9875000,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.9875,
+        "original_end_s": 1.232083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "是",
+        "start_s": 1.2456666666666667,
+        "end_s": 1.4087083333333332,
+        "offset": 12456667,
+        "duration": 1630417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.245666,
+        "original_end_s": 1.408707
+      },
+      {
+        "type": "WordBoundary",
+        "text": "由",
+        "start_s": 1.4087083333333332,
+        "end_s": 1.5853333333333333,
+        "offset": 14087083,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.408708,
+        "original_end_s": 1.585333
+      },
+      {
+        "type": "WordBoundary",
+        "text": "曲线",
+        "start_s": 1.6645,
+        "end_s": 2.2945,
+        "offset": 16645000,
+        "duration": 6300000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "取线。",
+        "phonemes": "qu3 xian4",
+        "bank_token": "curve"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 2.2945,
+        "end_s": 2.47625,
+        "offset": 22945000,
+        "duration": 1817500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.128791,
+        "original_end_s": 2.400541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 2.503416666666667,
+        "end_s": 2.87025,
+        "offset": 25034167,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.427708,
+        "original_end_s": 2.794541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.883875,
+        "end_s": 3.2099583333333332,
+        "offset": 28838750,
+        "duration": 3260833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.808166,
+        "original_end_s": 3.134249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "平方",
+        "start_s": 3.2099583333333332,
+        "end_s": 3.794208333333333,
+        "offset": 32099583,
+        "duration": 5842500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.13425,
+        "original_end_s": 3.7185
+      },
+      {
+        "type": "WordBoundary",
+        "text": "与",
+        "start_s": 4.0795,
+        "end_s": 4.256125,
+        "offset": 40795000,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.003791,
+        "original_end_s": 4.180416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 4.256125,
+        "end_s": 4.541458333333333,
+        "offset": 42561250,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.180416,
+        "original_end_s": 4.465749
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 4.555041666666667,
+        "end_s": 4.840375,
+        "offset": 45550417,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.479333,
+        "original_end_s": 4.764666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 4.853958333333333,
+        "end_s": 5.112125,
+        "offset": 48539583,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.77825,
+        "original_end_s": 5.036416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 5.112125,
+        "end_s": 5.546916666666666,
+        "offset": 51121250,
+        "duration": 4347917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.036416,
+        "original_end_s": 5.471207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "所",
+        "start_s": 5.764291666666667,
+        "end_s": 5.968083333333333,
+        "offset": 57642917,
+        "duration": 2037917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.688583,
+        "original_end_s": 5.892374
+      },
+      {
+        "type": "WordBoundary",
+        "text": "围成",
+        "start_s": 5.968083333333333,
+        "end_s": 6.3213333333333335,
+        "offset": 59680833,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.892375,
+        "original_end_s": 6.245625
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 6.321375,
+        "end_s": 6.402916666666667,
+        "offset": 63213750,
+        "duration": 815417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.245666,
+        "original_end_s": 6.327207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 6.416458333333333,
+        "end_s": 6.9191666666666665,
+        "offset": 64164583,
+        "duration": 5027083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.34075,
+        "original_end_s": 6.843458
+      }
+    ],
+    "utterance_id": "p3_03",
+    "sample_count": 181529,
+    "source_pcm_sha256": "a849f77bbf8ac70450fe1fdd05ade90c3e734a86f33f921115eb70fa2a96c636",
+    "placements": [
+      {
+        "term_id": "curve",
+        "label": "曲线",
+        "phonemes": "qu3 xian4",
+        "start_sample": 39948,
+        "end_sample": 55068,
+        "inserted_silence_samples": 0,
+        "text": "取线。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 6793330,
+            "text": "取线",
+            "start_s": 0.104333,
+            "end_s": 0.783666
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "curve",
+        "raw_pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+        "crop_start_sample": 3960,
+        "crop_end_sample": 19080
+      }
+    ],
+    "events_sha256": "e44d51e46a2cdf14a945c51e3c97285276144cb86229ab04db9514ff313ad7d0"
+  },
+  {
+    "id": "p3_05",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "4d1b81b97ef73b8b17d6b3248a2263f5943562f02ee562e5e2daad4880f1266a",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "两条",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.539125,
+        "offset": 1043333,
+        "duration": 4347917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.539124
+      },
+      {
+        "type": "WordBoundary",
+        "text": "曲线",
+        "start_s": 0.6307083333333333,
+        "end_s": 1.2607083333333333,
+        "offset": 6307083,
+        "duration": 6300000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "取线。",
+        "phonemes": "qu3 xian4",
+        "bank_token": "curve"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 1.2607083333333333,
+        "end_s": 1.31625,
+        "offset": 12607083,
+        "duration": 555417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.960333,
+        "original_end_s": 1.041874
+      },
+      {
+        "type": "WordBoundary",
+        "text": "交点",
+        "start_s": 1.3297916666666667,
+        "end_s": 1.696625,
+        "offset": 13297917,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.055416,
+        "original_end_s": 1.422249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "满足",
+        "start_s": 1.71025,
+        "end_s": 2.3216666666666668,
+        "offset": 17102500,
+        "duration": 6114167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.435875,
+        "original_end_s": 2.047291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.5797916666666665,
+        "end_s": 2.8787083333333334,
+        "offset": 25797917,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.305416,
+        "original_end_s": 2.604332
+      },
+      {
+        "type": "WordBoundary",
+        "text": "平方",
+        "start_s": 2.8787083333333334,
+        "end_s": 3.4221666666666666,
+        "offset": 28787083,
+        "duration": 5434583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.604333,
+        "original_end_s": 3.147791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 3.449375,
+        "end_s": 3.721125,
+        "offset": 34493750,
+        "duration": 2717500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.175,
+        "original_end_s": 3.44675
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 3.7347083333333333,
+        "end_s": 3.9928333333333335,
+        "offset": 37347083,
+        "duration": 2581250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.460333,
+        "original_end_s": 3.718458
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 3.9928333333333335,
+        "end_s": 4.414041666666667,
+        "offset": 39928333,
+        "duration": 4212083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.718458,
+        "original_end_s": 4.139666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "所以",
+        "start_s": 4.753708333333333,
+        "end_s": 5.2835833333333335,
+        "offset": 47537083,
+        "duration": 5298750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.479333,
+        "original_end_s": 5.009208
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 5.392291666666667,
+        "end_s": 5.745541666666667,
+        "offset": 53922917,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.117916,
+        "original_end_s": 5.471166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 5.759166666666666,
+        "end_s": 6.058083333333333,
+        "offset": 57591667,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.484791,
+        "original_end_s": 5.783707
+      },
+      {
+        "type": "WordBoundary",
+        "text": "零",
+        "start_s": 6.08525,
+        "end_s": 6.302625,
+        "offset": 60852500,
+        "duration": 2173750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.810875,
+        "original_end_s": 6.02825
+      },
+      {
+        "type": "WordBoundary",
+        "text": "或",
+        "start_s": 6.316208333333333,
+        "end_s": 6.560791666666667,
+        "offset": 63162083,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.041833,
+        "original_end_s": 6.286416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 6.560791666666667,
+        "end_s": 6.859708333333334,
+        "offset": 65607917,
+        "duration": 2989167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.286416,
+        "original_end_s": 6.585332
+      }
+    ],
+    "utterance_id": "p3_05",
+    "sample_count": 179385,
+    "source_pcm_sha256": "b1c6bdbb6c40006a8a358ce57b2eb950a6c850fefdad9df22cc77e3b6930e2f9",
+    "placements": [
+      {
+        "term_id": "curve",
+        "label": "曲线",
+        "phonemes": "qu3 xian4",
+        "start_sample": 15137,
+        "end_sample": 30257,
+        "inserted_silence_samples": 0,
+        "text": "取线。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 6793330,
+            "text": "取线",
+            "start_s": 0.104333,
+            "end_s": 0.783666
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "curve",
+        "raw_pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+        "crop_start_sample": 3960,
+        "crop_end_sample": 19080
+      }
+    ],
+    "events_sha256": "978d8dd72f8d126975bea0355cda1f8d3155410f1757e8ac66afb8088b25bdb5"
+  },
+  {
+    "id": "p3_12",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "取上限二 x，下限 x 平方，作差。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "a3a3a9d70014e371d4088ebcac8074d76aafe3a8b71affe9aafa0c26106772d1",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "取",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.3217083333333333,
+        "offset": 1043333,
+        "duration": 2173750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.321708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上限",
+        "start_s": 0.32175,
+        "end_s": 0.7565416666666667,
+        "offset": 3217500,
+        "duration": 4347917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.32175,
+        "original_end_s": 0.756541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 0.770125,
+        "end_s": 1.02825,
+        "offset": 7701250,
+        "duration": 2581250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.770125,
+        "original_end_s": 1.02825
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 1.02825,
+        "end_s": 1.4494583333333333,
+        "offset": 10282500,
+        "duration": 4212083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.02825,
+        "original_end_s": 1.449458
+      },
+      {
+        "type": "WordBoundary",
+        "text": "下限",
+        "start_s": 1.707625,
+        "end_s": 2.264666666666667,
+        "offset": 17076250,
+        "duration": 5570417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.707625,
+        "original_end_s": 2.264666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.264666666666667,
+        "end_s": 2.6179166666666664,
+        "offset": 22646667,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.264666,
+        "original_end_s": 2.617916
+      },
+      {
+        "type": "WordBoundary",
+        "text": "平方",
+        "start_s": 2.6315416666666667,
+        "end_s": 3.2022083333333335,
+        "offset": 26315417,
+        "duration": 5706667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.631541,
+        "original_end_s": 3.202207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "作差",
+        "start_s": 3.476166666666667,
+        "end_s": 4.131166666666667,
+        "offset": 34761667,
+        "duration": 6550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "做插。",
+        "phonemes": "zuo4 cha1",
+        "bank_token": "difference"
+      }
+    ],
+    "utterance_id": "p3_12",
+    "sample_count": 112040,
+    "source_pcm_sha256": "3ec544bf202dd4a7af91b8da4722accc358b7d2872b8760ae62443b224fbc5ad",
+    "placements": [
+      {
+        "term_id": "difference",
+        "label": "作差",
+        "phonemes": "zuo4 cha1",
+        "start_sample": 83428,
+        "end_sample": 99148,
+        "inserted_silence_samples": 0,
+        "text": "做插。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2717500,
+            "text": "做",
+            "start_s": 0.104333,
+            "end_s": 0.376083
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3760830,
+            "duration": 3940410,
+            "text": "插",
+            "start_s": 0.376083,
+            "end_s": 0.770124
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "difference",
+        "raw_pcm_sha256": "167df2dc58e19f614cb9f21b73987def5e5e22a45d6f0a77b42298f2d59578fa",
+        "crop_start_sample": 3960,
+        "crop_end_sample": 19680
+      }
+    ],
+    "events_sha256": "240038faed800d44077a6fa77d9839ea25d4364e4f00ee4e10aa68b656caff16"
+  },
+  {
+    "id": "p4_02",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "203616dafede33554891b47b54258a2aa41414f6ecd59f1d4ef63765168e2334",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "计算",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.5934583333333333,
+        "offset": 1043333,
+        "duration": 4891250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.593458
+      },
+      {
+        "type": "WordBoundary",
+        "text": "I",
+        "start_s": 0.5934583333333333,
+        "end_s": 0.933125,
+        "offset": 5934583,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.593458,
+        "original_end_s": 0.933124
+      },
+      {
+        "type": "WordBoundary",
+        "text": "I 等于 x 加 y",
+        "start_s": 1.5489166666666667,
+        "end_s": 3.1385833333333335,
+        "offset": 15489167,
+        "duration": 15896667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.548916,
+        "original_end_s": 3.138583
+      },
+      {
+        "type": "WordBoundary",
+        "text": "在",
+        "start_s": 3.4103333333333334,
+        "end_s": 3.6277083333333335,
+        "offset": 34103333,
+        "duration": 2173750,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.410333,
+        "original_end_s": 3.627708
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 3.6412916666666666,
+        "end_s": 3.9945416666666667,
+        "offset": 36412917,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.641291,
+        "original_end_s": 3.994541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 4.008166666666667,
+        "end_s": 4.198375,
+        "offset": 40081667,
+        "duration": 1902083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.008166,
+        "original_end_s": 4.198374
+      },
+      {
+        "type": "WordBoundary",
+        "text": "上",
+        "start_s": 4.198375,
+        "end_s": 4.402166666666667,
+        "offset": 41983750,
+        "duration": 2037917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.198375,
+        "original_end_s": 4.402166
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 4.402166666666667,
+        "end_s": 4.4972916666666665,
+        "offset": 44021667,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.402166,
+        "original_end_s": 4.497291
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 4.586458333333334,
+        "end_s": 5.6414583333333335,
+        "offset": 45864583,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      }
+    ],
+    "utterance_id": "p4_02",
+    "sample_count": 148796,
+    "source_pcm_sha256": "41089c03adb401b25f53c2c7d4e9c3abb12488484313441593e1d93dcb2e0c16",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 110075,
+        "end_sample": 135395,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "b0d9544de35b2fcb5a94e28830792fb3b0718368cf377d7d990a838ea43df9c2"
+  },
+  {
+    "id": "p4_03",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "8dd0fc8afa599bfd859a540b0db077486db05b14abe42e0cd264dace0abdc0dc",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "其中",
+        "start_s": 0.10433333333333333,
+        "end_s": 0.6477916666666667,
+        "offset": 1043333,
+        "duration": 5434583,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 0.647791
+      },
+      {
+        "type": "WordBoundary",
+        "text": "D",
+        "start_s": 0.9875,
+        "end_s": 1.2320833333333334,
+        "offset": 9875000,
+        "duration": 2445833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.9875,
+        "original_end_s": 1.232083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "是",
+        "start_s": 1.2456666666666667,
+        "end_s": 1.4087083333333332,
+        "offset": 12456667,
+        "duration": 1630417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.245666,
+        "original_end_s": 1.408707
+      },
+      {
+        "type": "WordBoundary",
+        "text": "由",
+        "start_s": 1.4087083333333332,
+        "end_s": 1.5853333333333333,
+        "offset": 14087083,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.408708,
+        "original_end_s": 1.585333
+      },
+      {
+        "type": "WordBoundary",
+        "text": "曲线",
+        "start_s": 1.6665,
+        "end_s": 2.2965,
+        "offset": 16665000,
+        "duration": 6300000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "取线。",
+        "phonemes": "qu3 xian4",
+        "bank_token": "curve"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 2.2965,
+        "end_s": 2.47825,
+        "offset": 22965000,
+        "duration": 1817500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.128791,
+        "original_end_s": 2.400541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 2.5054166666666666,
+        "end_s": 2.87225,
+        "offset": 25054167,
+        "duration": 3668333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.427708,
+        "original_end_s": 2.794541
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 2.885875,
+        "end_s": 3.2119583333333335,
+        "offset": 28858750,
+        "duration": 3260833,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.808166,
+        "original_end_s": 3.134249
+      },
+      {
+        "type": "WordBoundary",
+        "text": "平方",
+        "start_s": 3.2119583333333335,
+        "end_s": 3.7962083333333334,
+        "offset": 32119583,
+        "duration": 5842500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.13425,
+        "original_end_s": 3.7185
+      },
+      {
+        "type": "WordBoundary",
+        "text": "与",
+        "start_s": 4.0815,
+        "end_s": 4.258125,
+        "offset": 40815000,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.003791,
+        "original_end_s": 4.180416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "y",
+        "start_s": 4.258125,
+        "end_s": 4.543458333333334,
+        "offset": 42581250,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.180416,
+        "original_end_s": 4.465749
+      },
+      {
+        "type": "WordBoundary",
+        "text": "等于",
+        "start_s": 4.557041666666667,
+        "end_s": 4.842375,
+        "offset": 45570417,
+        "duration": 2853333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.479333,
+        "original_end_s": 4.764666
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二",
+        "start_s": 4.855958333333334,
+        "end_s": 5.114125,
+        "offset": 48559583,
+        "duration": 2581667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.77825,
+        "original_end_s": 5.036416
+      },
+      {
+        "type": "WordBoundary",
+        "text": "x",
+        "start_s": 5.114125,
+        "end_s": 5.548916666666667,
+        "offset": 51141250,
+        "duration": 4347917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.036416,
+        "original_end_s": 5.471207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "所",
+        "start_s": 5.766291666666667,
+        "end_s": 5.970083333333333,
+        "offset": 57662917,
+        "duration": 2037917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.688583,
+        "original_end_s": 5.892374
+      },
+      {
+        "type": "WordBoundary",
+        "text": "围成",
+        "start_s": 5.970083333333333,
+        "end_s": 6.323333333333333,
+        "offset": 59700833,
+        "duration": 3532500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.892375,
+        "original_end_s": 6.245625
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 6.323375,
+        "end_s": 6.404916666666667,
+        "offset": 63233750,
+        "duration": 815417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.245666,
+        "original_end_s": 6.327207
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 6.418458333333334,
+        "end_s": 6.921166666666666,
+        "offset": 64184583,
+        "duration": 5027083,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 6.34075,
+        "original_end_s": 6.843458
+      }
+    ],
+    "utterance_id": "p4_03",
+    "sample_count": 181577,
+    "source_pcm_sha256": "86d8a638f51790371f6f46d3f6c68c3f484b2f891f963ed2cfd4dcee665354c3",
+    "placements": [
+      {
+        "term_id": "curve",
+        "label": "曲线",
+        "phonemes": "qu3 xian4",
+        "start_sample": 39996,
+        "end_sample": 55116,
+        "inserted_silence_samples": 0,
+        "text": "取线。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 6793330,
+            "text": "取线",
+            "start_s": 0.104333,
+            "end_s": 0.783666
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "curve",
+        "raw_pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+        "crop_start_sample": 3960,
+        "crop_end_sample": 19080
+      }
+    ],
+    "events_sha256": "3680d7c7605d8c1e3f75d30125962fbfa42e838d9636171526335f36bf82f854"
+  },
+  {
+    "id": "p4_11",
+    "version": "1",
+    "provider": "reviewed-term-splice",
+    "text": "由此可见，确定积分区域的表示方式，是计算二重积分的基础。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-8%",
+    "pcm_sha256": "df521e11db6effa4a54314cbde9ae8e5dbec8700694a57eab3fab57e1e98739a",
+    "events": [
+      {
+        "type": "WordBoundary",
+        "text": "由此可见",
+        "start_s": 0.10433333333333333,
+        "end_s": 1.0010833333333333,
+        "offset": 1043333,
+        "duration": 8967500,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 0.104333,
+        "original_end_s": 1.001083
+      },
+      {
+        "type": "WordBoundary",
+        "text": "确定",
+        "start_s": 1.3543333333333334,
+        "end_s": 1.829875,
+        "offset": 13543333,
+        "duration": 4755417,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.354333,
+        "original_end_s": 1.829874
+      },
+      {
+        "type": "WordBoundary",
+        "text": "积分",
+        "start_s": 1.8570833333333334,
+        "end_s": 2.2375,
+        "offset": 18570833,
+        "duration": 3804167,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 1.857083,
+        "original_end_s": 2.237499
+      },
+      {
+        "type": "WordBoundary",
+        "text": "区域",
+        "start_s": 2.2510833333333333,
+        "end_s": 2.59075,
+        "offset": 22510833,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.251083,
+        "original_end_s": 2.590749
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 2.59075,
+        "end_s": 2.685875,
+        "offset": 25907500,
+        "duration": 951250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.59075,
+        "original_end_s": 2.685875
+      },
+      {
+        "type": "WordBoundary",
+        "text": "表示",
+        "start_s": 2.713041666666667,
+        "end_s": 3.0527083333333334,
+        "offset": 27130417,
+        "duration": 3396667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 2.713041,
+        "original_end_s": 3.052707
+      },
+      {
+        "type": "WordBoundary",
+        "text": "方式",
+        "start_s": 3.066291666666667,
+        "end_s": 3.6369583333333333,
+        "offset": 30662917,
+        "duration": 5706667,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.066291,
+        "original_end_s": 3.636957
+      },
+      {
+        "type": "WordBoundary",
+        "text": "是",
+        "start_s": 3.9087083333333332,
+        "end_s": 4.085333333333334,
+        "offset": 39087083,
+        "duration": 1766250,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 3.908708,
+        "original_end_s": 4.085333
+      },
+      {
+        "type": "WordBoundary",
+        "text": "计算",
+        "start_s": 4.098916666666667,
+        "end_s": 4.533708333333333,
+        "offset": 40989167,
+        "duration": 4347917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 4.098916,
+        "original_end_s": 4.533707
+      },
+      {
+        "type": "WordBoundary",
+        "text": "二重积分",
+        "start_s": 4.649875,
+        "end_s": 5.704875,
+        "offset": 46498750,
+        "duration": 10550000,
+        "timing_source": "term_pcm_splice",
+        "raw_text": "二虫积分。",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "bank_token": "double-integral"
+      },
+      {
+        "type": "WordBoundary",
+        "text": "的",
+        "start_s": 5.704875,
+        "end_s": 5.747166666666667,
+        "offset": 57048750,
+        "duration": 422917,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.376083,
+        "original_end_s": 5.498374
+      },
+      {
+        "type": "WordBoundary",
+        "text": "基础",
+        "start_s": 5.76075,
+        "end_s": 6.358583333333334,
+        "offset": 57607500,
+        "duration": 5978333,
+        "timing_source": "shifted_provider_boundary",
+        "original_start_s": 5.511958,
+        "original_end_s": 6.109791
+      }
+    ],
+    "utterance_id": "p4_11",
+    "sample_count": 167827,
+    "source_pcm_sha256": "a120b76e045ca8f1de1cb61dceceb5fc61df43465d2fa40310c49483f8ae4a01",
+    "placements": [
+      {
+        "term_id": "double_integral",
+        "label": "二重积分",
+        "phonemes": "er4 chong2 ji1 fen1",
+        "start_sample": 111597,
+        "end_sample": 136917,
+        "inserted_silence_samples": 0,
+        "text": "二虫积分。",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "events": [
+          {
+            "type": "WordBoundary",
+            "offset": 1043330,
+            "duration": 2445830,
+            "text": "二",
+            "start_s": 0.104333,
+            "end_s": 0.348916
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 3489160,
+            "duration": 2717500,
+            "text": "虫",
+            "start_s": 0.348916,
+            "end_s": 0.620666
+          },
+          {
+            "type": "WordBoundary",
+            "offset": 6342500,
+            "duration": 5570830,
+            "text": "积分",
+            "start_s": 0.63425,
+            "end_s": 1.191333
+          }
+        ],
+        "rate": "-8%",
+        "bank_token": "double-integral",
+        "raw_pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+        "crop_start_sample": 4680,
+        "crop_end_sample": 30000
+      }
+    ],
+    "events_sha256": "bdab587e31c1b75429c87e58fa1c0427241b05d13741e873ff6caf5dea8eea3e"
+  }
+]

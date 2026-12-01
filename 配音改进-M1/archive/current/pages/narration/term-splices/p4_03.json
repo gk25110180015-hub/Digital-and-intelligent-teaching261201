@@ -1,0 +1,241 @@
+{
+  "id": "p4_03",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "8dd0fc8afa599bfd859a540b0db077486db05b14abe42e0cd264dace0abdc0dc",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "其中",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.6477916666666667,
+      "offset": 1043333,
+      "duration": 5434583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.647791
+    },
+    {
+      "type": "WordBoundary",
+      "text": "D",
+      "start_s": 0.9875,
+      "end_s": 1.2320833333333334,
+      "offset": 9875000,
+      "duration": 2445833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.9875,
+      "original_end_s": 1.232083
+    },
+    {
+      "type": "WordBoundary",
+      "text": "是",
+      "start_s": 1.2456666666666667,
+      "end_s": 1.4087083333333332,
+      "offset": 12456667,
+      "duration": 1630417,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.245666,
+      "original_end_s": 1.408707
+    },
+    {
+      "type": "WordBoundary",
+      "text": "由",
+      "start_s": 1.4087083333333332,
+      "end_s": 1.5853333333333333,
+      "offset": 14087083,
+      "duration": 1766250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.408708,
+      "original_end_s": 1.585333
+    },
+    {
+      "type": "WordBoundary",
+      "text": "曲线",
+      "start_s": 1.6665,
+      "end_s": 2.2965,
+      "offset": 16665000,
+      "duration": 6300000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "取线。",
+      "phonemes": "qu3 xian4",
+      "bank_token": "curve"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 2.2965,
+      "end_s": 2.47825,
+      "offset": 22965000,
+      "duration": 1817500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.128791,
+      "original_end_s": 2.400541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 2.5054166666666666,
+      "end_s": 2.87225,
+      "offset": 25054167,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.427708,
+      "original_end_s": 2.794541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 2.885875,
+      "end_s": 3.2119583333333335,
+      "offset": 28858750,
+      "duration": 3260833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.808166,
+      "original_end_s": 3.134249
+    },
+    {
+      "type": "WordBoundary",
+      "text": "平方",
+      "start_s": 3.2119583333333335,
+      "end_s": 3.7962083333333334,
+      "offset": 32119583,
+      "duration": 5842500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.13425,
+      "original_end_s": 3.7185
+    },
+    {
+      "type": "WordBoundary",
+      "text": "与",
+      "start_s": 4.0815,
+      "end_s": 4.258125,
+      "offset": 40815000,
+      "duration": 1766250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.003791,
+      "original_end_s": 4.180416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 4.258125,
+      "end_s": 4.543458333333334,
+      "offset": 42581250,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.180416,
+      "original_end_s": 4.465749
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 4.557041666666667,
+      "end_s": 4.842375,
+      "offset": 45570417,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.479333,
+      "original_end_s": 4.764666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 4.855958333333334,
+      "end_s": 5.114125,
+      "offset": 48559583,
+      "duration": 2581667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.77825,
+      "original_end_s": 5.036416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 5.114125,
+      "end_s": 5.548916666666667,
+      "offset": 51141250,
+      "duration": 4347917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.036416,
+      "original_end_s": 5.471207
+    },
+    {
+      "type": "WordBoundary",
+      "text": "所",
+      "start_s": 5.766291666666667,
+      "end_s": 5.970083333333333,
+      "offset": 57662917,
+      "duration": 2037917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.688583,
+      "original_end_s": 5.892374
+    },
+    {
+      "type": "WordBoundary",
+      "text": "围成",
+      "start_s": 5.970083333333333,
+      "end_s": 6.323333333333333,
+      "offset": 59700833,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.892375,
+      "original_end_s": 6.245625
+    },
+    {
+      "type": "WordBoundary",
+      "text": "的",
+      "start_s": 6.323375,
+      "end_s": 6.404916666666667,
+      "offset": 63233750,
+      "duration": 815417,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 6.245666,
+      "original_end_s": 6.327207
+    },
+    {
+      "type": "WordBoundary",
+      "text": "区域",
+      "start_s": 6.418458333333334,
+      "end_s": 6.921166666666666,
+      "offset": 64184583,
+      "duration": 5027083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 6.34075,
+      "original_end_s": 6.843458
+    }
+  ],
+  "utterance_id": "p4_03",
+  "sample_count": 181577,
+  "source_pcm_sha256": "86d8a638f51790371f6f46d3f6c68c3f484b2f891f963ed2cfd4dcee665354c3",
+  "placements": [
+    {
+      "term_id": "curve",
+      "label": "曲线",
+      "phonemes": "qu3 xian4",
+      "start_sample": 39996,
+      "end_sample": 55116,
+      "inserted_silence_samples": 0,
+      "text": "取线。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 6793330,
+          "text": "取线",
+          "start_s": 0.104333,
+          "end_s": 0.783666
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "curve",
+      "raw_pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+      "crop_start_sample": 3960,
+      "crop_end_sample": 19080
+    }
+  ],
+  "events_sha256": "3680d7c7605d8c1e3f75d30125962fbfa42e838d9636171526335f36bf82f854"
+}

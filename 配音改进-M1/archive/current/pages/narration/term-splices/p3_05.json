@@ -1,0 +1,219 @@
+{
+  "id": "p3_05",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "4d1b81b97ef73b8b17d6b3248a2263f5943562f02ee562e5e2daad4880f1266a",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "两条",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.539125,
+      "offset": 1043333,
+      "duration": 4347917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.539124
+    },
+    {
+      "type": "WordBoundary",
+      "text": "曲线",
+      "start_s": 0.6307083333333333,
+      "end_s": 1.2607083333333333,
+      "offset": 6307083,
+      "duration": 6300000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "取线。",
+      "phonemes": "qu3 xian4",
+      "bank_token": "curve"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "的",
+      "start_s": 1.2607083333333333,
+      "end_s": 1.31625,
+      "offset": 12607083,
+      "duration": 555417,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.960333,
+      "original_end_s": 1.041874
+    },
+    {
+      "type": "WordBoundary",
+      "text": "交点",
+      "start_s": 1.3297916666666667,
+      "end_s": 1.696625,
+      "offset": 13297917,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.055416,
+      "original_end_s": 1.422249
+    },
+    {
+      "type": "WordBoundary",
+      "text": "满足",
+      "start_s": 1.71025,
+      "end_s": 2.3216666666666668,
+      "offset": 17102500,
+      "duration": 6114167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.435875,
+      "original_end_s": 2.047291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 2.5797916666666665,
+      "end_s": 2.8787083333333334,
+      "offset": 25797917,
+      "duration": 2989167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.305416,
+      "original_end_s": 2.604332
+    },
+    {
+      "type": "WordBoundary",
+      "text": "平方",
+      "start_s": 2.8787083333333334,
+      "end_s": 3.4221666666666666,
+      "offset": 28787083,
+      "duration": 5434583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.604333,
+      "original_end_s": 3.147791
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 3.449375,
+      "end_s": 3.721125,
+      "offset": 34493750,
+      "duration": 2717500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.175,
+      "original_end_s": 3.44675
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 3.7347083333333333,
+      "end_s": 3.9928333333333335,
+      "offset": 37347083,
+      "duration": 2581250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.460333,
+      "original_end_s": 3.718458
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 3.9928333333333335,
+      "end_s": 4.414041666666667,
+      "offset": 39928333,
+      "duration": 4212083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.718458,
+      "original_end_s": 4.139666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "所以",
+      "start_s": 4.753708333333333,
+      "end_s": 5.2835833333333335,
+      "offset": 47537083,
+      "duration": 5298750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.479333,
+      "original_end_s": 5.009208
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 5.392291666666667,
+      "end_s": 5.745541666666667,
+      "offset": 53922917,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.117916,
+      "original_end_s": 5.471166
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 5.759166666666666,
+      "end_s": 6.058083333333333,
+      "offset": 57591667,
+      "duration": 2989167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.484791,
+      "original_end_s": 5.783707
+    },
+    {
+      "type": "WordBoundary",
+      "text": "零",
+      "start_s": 6.08525,
+      "end_s": 6.302625,
+      "offset": 60852500,
+      "duration": 2173750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 5.810875,
+      "original_end_s": 6.02825
+    },
+    {
+      "type": "WordBoundary",
+      "text": "或",
+      "start_s": 6.316208333333333,
+      "end_s": 6.560791666666667,
+      "offset": 63162083,
+      "duration": 2445833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 6.041833,
+      "original_end_s": 6.286416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 6.560791666666667,
+      "end_s": 6.859708333333334,
+      "offset": 65607917,
+      "duration": 2989167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 6.286416,
+      "original_end_s": 6.585332
+    }
+  ],
+  "utterance_id": "p3_05",
+  "sample_count": 179385,
+  "source_pcm_sha256": "b1c6bdbb6c40006a8a358ce57b2eb950a6c850fefdad9df22cc77e3b6930e2f9",
+  "placements": [
+    {
+      "term_id": "curve",
+      "label": "曲线",
+      "phonemes": "qu3 xian4",
+      "start_sample": 15137,
+      "end_sample": 30257,
+      "inserted_silence_samples": 0,
+      "text": "取线。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 6793330,
+          "text": "取线",
+          "start_s": 0.104333,
+          "end_s": 0.783666
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "curve",
+      "raw_pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+      "crop_start_sample": 3960,
+      "crop_end_sample": 19080
+    }
+  ],
+  "events_sha256": "978d8dd72f8d126975bea0355cda1f8d3155410f1757e8ac66afb8088b25bdb5"
+}

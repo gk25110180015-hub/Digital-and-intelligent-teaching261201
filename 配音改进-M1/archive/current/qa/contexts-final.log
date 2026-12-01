@@ -1,0 +1,114 @@
+{
+ "summary": {
+  "phi": {
+   "occurrences": 8,
+   "term": {
+    "duration_ms": 355.0,
+    "active_rms_dbfs": -18.31,
+    "median_f0_hz": 256.7,
+    "voiced_tilt_db": -5.74,
+    "leading_ms": 100.0,
+    "trailing_ms": 35.0
+   },
+   "mandarin": {
+    "windows": 16,
+    "median_f0_hz": 239.3,
+    "active_rms_dbfs": -18.34,
+    "duration_ms": 292.12,
+    "voiced_tilt_db": -16.44
+   },
+   "numeral": {
+    "windows": 8,
+    "median_f0_hz": 306.35,
+    "active_rms_dbfs": -18.14,
+    "duration_ms": 377.5,
+    "voiced_tilt_db": -8.08
+   },
+   "latin": {
+    "windows": 12,
+    "median_f0_hz": 192.05,
+    "active_rms_dbfs": -21.62,
+    "duration_ms": 363.29,
+    "voiced_tilt_db": -8.31
+   },
+   "f0_gap_semitones": 1.22,
+   "level_gap_db": 0.03,
+   "numeral_gap_semitones": -3.06,
+   "latin_gap_semitones": 5.02
+  },
+  "psi": {
+   "occurrences": 4,
+   "term": {
+    "duration_ms": 391.0,
+    "active_rms_dbfs": -18.31,
+    "median_f0_hz": 229.7,
+    "voiced_tilt_db": -9.18,
+    "leading_ms": 0.0,
+    "trailing_ms": 41.0
+   },
+   "mandarin": {
+    "windows": 8,
+    "median_f0_hz": 210.1,
+    "active_rms_dbfs": -18.25,
+    "duration_ms": 312.5,
+    "voiced_tilt_db": -17.03
+   },
+   "numeral": {
+    "windows": 4,
+    "median_f0_hz": 269.75,
+    "active_rms_dbfs": -18.97,
+    "duration_ms": 128.31,
+    "voiced_tilt_db": -10.43
+   },
+   "latin": {
+    "windows": 6,
+    "median_f0_hz": 265.3,
+    "active_rms_dbfs": -17.45,
+    "duration_ms": 312.5,
+    "voiced_tilt_db": -8.47
+   },
+   "f0_gap_semitones": 1.54,
+   "level_gap_db": -0.06,
+   "numeral_gap_semitones": -2.78,
+   "latin_gap_semitones": -2.49
+  }
+ },
+ "checks": {
+  "phi": {
+   "pitch_gap_improved": true,
+   "level_matches": true,
+   "duration_reduced": true
+  },
+  "psi": {
+   "pitch_gap_improved": true,
+   "level_matches": true,
+   "duration_reduced": true
+  }
+ },
+ "chapters": [
+  {
+   "label": "旧版",
+   "id": "p1_07",
+   "start_s": 0.0,
+   "duration_s": 5.519666666666667
+  },
+  {
+   "label": "新版",
+   "id": "p1_07",
+   "start_s": 5.92,
+   "duration_s": 5.249666666666666
+  },
+  {
+   "label": "旧版",
+   "id": "p2_06",
+   "start_s": 11.969,
+   "duration_s": 5.156958333333334
+  },
+  {
+   "label": "新版",
+   "id": "p2_06",
+   "start_s": 17.526,
+   "duration_s": 4.858958333333334
+  }
+ ]
+}

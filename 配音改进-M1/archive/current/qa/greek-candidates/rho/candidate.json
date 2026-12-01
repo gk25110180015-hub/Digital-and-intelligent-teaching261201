@@ -1,0 +1,18 @@
+{
+  "name": "rho",
+  "source_text": "rho.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4212080,
+      "text": "rho",
+      "start_s": 0.104333,
+      "end_s": 0.525541
+    }
+  ],
+  "pcm_sha256": "6a2f60261cc02fab47629001c885eef833f57849ffadbb3ae295df6b29942003",
+  "samples": 44928
+}

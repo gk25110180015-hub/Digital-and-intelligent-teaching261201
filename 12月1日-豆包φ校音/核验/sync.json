@@ -1,0 +1,3715 @@
+{
+  "method": "Signed first stroke onset (or final stroke for visibility) minus mapped vendor speech onset in ms. Measured offsets use exact source-span start only. Estimates excluded. Each edition has its own documented checkpoint set; distributions may cover different objects.",
+  "current": [
+    {
+      "page": "page_01",
+      "fps": 50,
+      "strokes": 762,
+      "tallies": {
+        "write_points": 49,
+        "measured_write_points": 49,
+        "within_250ms": 49,
+        "p95_abs_offset_ms": 19.75,
+        "worst_abs_offset_ms": 175.0,
+        "worst_write_points": [
+          {
+            "cue": "p1_02",
+            "text": "定积分",
+            "object_id": "e002/run0/0/14",
+            "offset_ms": 175.0
+          },
+          {
+            "cue": "p1_02",
+            "text": "化成两个",
+            "object_id": "e002/run0/0/10",
+            "offset_ms": 135.0
+          },
+          {
+            "cue": "p1_07",
+            "text": "phi 一",
+            "object_id": "e006/16/base",
+            "offset_ms": 19.75
+          }
+        ]
+      },
+      "observation_holds": [
+        {
+          "cue": "p1_13_observe",
+          "cue_start_s": 105.4551,
+          "duration_s": 7.8372,
+          "reference_phrase": "方括号",
+          "actual_phrase_start_s": 106.8201,
+          "pen_strokes": 0,
+          "visible_refs": [
+            {
+              "element_id": "e009",
+              "object_id": "e009/12/left",
+              "visible_s": 88.72,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/12/right",
+              "visible_s": 103.16,
+              "visible_at_cue_start": true
+            }
+          ]
+        }
+      ],
+      "writing_tail_over_3s": [],
+      "late_visibility": [],
+      "anchors": [
+        {
+          "cue": "p1_01",
+          "text": "累次积分",
+          "spoken_span": [
+            4,
+            8
+          ],
+          "policy": "write",
+          "object_id": "e001/run0/0/0",
+          "element_id": "e001",
+          "board_frame": 62,
+          "board_s": 1.24,
+          "speech_s": 1.225,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "累次积分，就是把一个",
+          "spoken_span": [
+            0,
+            10
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/0",
+          "element_id": "e002",
+          "board_frame": 141,
+          "board_s": 2.82,
+          "speech_s": 2.805,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "二重积分",
+          "spoken_span": [
+            10,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/6",
+          "element_id": "e002",
+          "board_frame": 244,
+          "board_s": 4.88,
+          "speech_s": 4.865,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "化成两个",
+          "spoken_span": [
+            14,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/10",
+          "element_id": "e002",
+          "board_frame": 294,
+          "board_s": 5.88,
+          "speech_s": 5.745,
+          "offset_ms": 135.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "定积分",
+          "spoken_span": [
+            18,
+            21
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/14",
+          "element_id": "e002",
+          "board_frame": 334,
+          "board_s": 6.68,
+          "speech_s": 6.505,
+          "offset_ms": 175.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "先算里面的，再算外面的",
+          "spoken_span": [
+            22,
+            33
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/17",
+          "element_id": "e002",
+          "board_frame": 382,
+          "board_s": 7.64,
+          "speech_s": 7.64,
+          "offset_ms": -0.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "这一行的关键，是把",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/22",
+          "element_id": "e002",
+          "board_frame": 507,
+          "board_s": 10.14,
+          "speech_s": 10.1212,
+          "offset_ms": 18.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "积分区域",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/26",
+          "element_id": "e002",
+          "board_frame": 596,
+          "board_s": 11.92,
+          "speech_s": 11.9162,
+          "offset_ms": 3.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "要用",
+          "spoken_span": [
+            17,
+            19
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/30",
+          "element_id": "e002",
+          "board_frame": 698,
+          "board_s": 13.96,
+          "speech_s": 13.9462,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "不等式",
+          "spoken_span": [
+            19,
+            22
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/31",
+          "element_id": "e002",
+          "board_frame": 712,
+          "board_s": 14.24,
+          "speech_s": 14.2262,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "这里先积 ",
+          "spoken_span": [
+            0,
+            5
+          ],
+          "policy": "write",
+          "object_id": "e004/run0/0/0",
+          "element_id": "e004",
+          "board_frame": 954,
+          "board_s": 19.08,
+          "speech_s": 19.0701,
+          "offset_ms": 9.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "y",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "policy": "write",
+          "object_id": "e004/run3/0",
+          "element_id": "e004",
+          "board_frame": 1000,
+          "board_s": 20.0,
+          "speech_s": 19.9951,
+          "offset_ms": 4.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "再对外层的变量 ",
+          "spoken_span": [
+            7,
+            15
+          ],
+          "policy": "write",
+          "object_id": "e004/run4/0/1",
+          "element_id": "e004",
+          "board_frame": 1036,
+          "board_s": 20.72,
+          "speech_s": 20.7051,
+          "offset_ms": 14.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "x",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "policy": "write",
+          "object_id": "e004/run8/0",
+          "element_id": "e004",
+          "board_frame": 1109,
+          "board_s": 22.18,
+          "speech_s": 22.1651,
+          "offset_ms": 14.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_05",
+          "text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y",
+          "spoken_span": [
+            0,
+            28
+          ],
+          "policy": "write",
+          "object_id": "e005/run0/0/0",
+          "element_id": "e005",
+          "board_frame": 1176,
+          "board_s": 23.52,
+          "speech_s": 23.5027,
+          "offset_ms": 17.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "a",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "policy": "write",
+          "object_id": "e006/9",
+          "element_id": "e006",
+          "board_frame": 1557,
+          "board_s": 31.14,
+          "speech_s": 31.1318,
+          "offset_ms": 8.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "x",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e006/11",
+          "element_id": "e006",
+          "board_frame": 1608,
+          "board_s": 32.16,
+          "speech_s": 32.1418,
+          "offset_ms": 18.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "b",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e006/13",
+          "element_id": "e006",
+          "board_frame": 1710,
+          "board_s": 34.2,
+          "speech_s": 34.1818,
+          "offset_ms": 18.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_07",
+          "text": "phi 一",
+          "spoken_span": [
+            9,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e006/16/base",
+          "element_id": "e006",
+          "board_frame": 1929,
+          "board_s": 38.58,
+          "speech_s": 38.5602,
+          "offset_ms": 19.75,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_07",
+          "text": "而 y 又小于等于 ",
+          "spoken_span": [
+            28,
+            38
+          ],
+          "policy": "write",
+          "object_id": "e006/22",
+          "element_id": "e006",
+          "board_frame": 2140,
+          "board_s": 42.8,
+          "speech_s": 42.7903,
+          "offset_ms": 9.75,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_07",
+          "text": "phi 二",
+          "spoken_span": [
+            38,
+            43
+          ],
+          "policy": "write",
+          "object_id": "e006/23/base",
+          "element_id": "e006",
+          "board_frame": 2214,
+          "board_s": 44.28,
+          "speech_s": 44.2602,
+          "offset_ms": 19.75,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_08",
+          "text": "能用这两个条件描述的区域 D，叫做 ",
+          "spoken_span": [
+            0,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e007/run0/0/0",
+          "element_id": "e007",
+          "board_frame": 2366,
+          "board_s": 47.32,
+          "speech_s": 47.3136,
+          "offset_ms": 6.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_08",
+          "text": "x 型区域",
+          "spoken_span": [
+            18,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e007/run7/0",
+          "element_id": "e007",
+          "board_frame": 2543,
+          "board_s": 50.86,
+          "speech_s": 50.8436,
+          "offset_ms": 16.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "固定 x 后，想象过这里画一条竖线",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "policy": "write",
+          "object_id": "e007/run8/0/5",
+          "element_id": "e007",
+          "board_frame": 2627,
+          "board_s": 52.54,
+          "speech_s": 52.5354,
+          "offset_ms": 4.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "沿着竖线，y 从下边界 ",
+          "spoken_span": [
+            18,
+            30
+          ],
+          "policy": "write",
+          "object_id": "e007/run20/0",
+          "element_id": "e007",
+          "board_frame": 2828,
+          "board_s": 56.56,
+          "speech_s": 56.5504,
+          "offset_ms": 9.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "phi 一",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "policy": "write",
+          "object_id": "e007/run27/0/base",
+          "element_id": "e007",
+          "board_frame": 2955,
+          "board_s": 59.1,
+          "speech_s": 59.0804,
+          "offset_ms": 19.58,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_09",
+          "text": "一直取到上边界 ",
+          "spoken_span": [
+            45,
+            53
+          ],
+          "policy": "write",
+          "object_id": "e007/run32/0/1",
+          "element_id": "e007",
+          "board_frame": 3103,
+          "board_s": 62.06,
+          "speech_s": 62.0504,
+          "offset_ms": 9.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "phi 二",
+          "spoken_span": [
+            53,
+            58
+          ],
+          "policy": "write",
+          "object_id": "e007/run40/0/base",
+          "element_id": "e007",
+          "board_frame": 3178,
+          "board_s": 63.56,
+          "speech_s": 63.5504,
+          "offset_ms": 9.58,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_10",
+          "text": "沿这段竖线，先对 ",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "policy": "write",
+          "object_id": "e007/run45/0/1",
+          "element_id": "e007",
+          "board_frame": 3329,
+          "board_s": 66.58,
+          "speech_s": 66.564,
+          "offset_ms": 15.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "y 积分",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e007/run49/0",
+          "element_id": "e007",
+          "board_frame": 3424,
+          "board_s": 68.48,
+          "speech_s": 68.474,
+          "offset_ms": 5.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "再让 x 在闭区间 ",
+          "spoken_span": [
+            14,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e007/run50/0/4",
+          "element_id": "e007",
+          "board_frame": 3491,
+          "board_s": 69.82,
+          "speech_s": 69.809,
+          "offset_ms": 10.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "a 到 b",
+          "spoken_span": [
+            24,
+            29
+          ],
+          "policy": "write",
+          "object_id": "e008/run4/1",
+          "element_id": "e008",
+          "board_frame": 3574,
+          "board_s": 71.48,
+          "speech_s": 71.464,
+          "offset_ms": 15.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_11",
+          "text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y",
+          "spoken_span": [
+            0,
+            41
+          ],
+          "policy": "write",
+          "object_id": "e009/0/base",
+          "element_id": "e009",
+          "board_frame": 3772,
+          "board_s": 75.44,
+          "speech_s": 75.4253,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "外层的积分号",
+          "spoken_span": [
+            4,
+            10
+          ],
+          "policy": "write",
+          "object_id": "e009/11/base",
+          "element_id": "e009",
+          "board_frame": 4258,
+          "board_s": 85.16,
+          "speech_s": 85.1464,
+          "offset_ms": 13.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "a 到 ",
+          "spoken_span": [
+            18,
+            22
+          ],
+          "policy": "write",
+          "object_id": "e009/11/sub",
+          "element_id": "e009",
+          "board_frame": 4407,
+          "board_s": 88.14,
+          "speech_s": 88.1364,
+          "offset_ms": 3.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "b",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e009/11/sup",
+          "element_id": "e009",
+          "board_frame": 4423,
+          "board_s": 88.46,
+          "speech_s": 88.4564,
+          "offset_ms": 3.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "括号里是内层积分，下限是 ",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/base",
+          "element_id": "e009",
+          "board_frame": 4457,
+          "board_s": 89.14,
+          "speech_s": 89.1366,
+          "offset_ms": 3.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "phi 一",
+          "spoken_span": [
+            13,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/sub/0/base",
+          "element_id": "e009",
+          "board_frame": 4615,
+          "board_s": 92.3,
+          "speech_s": 92.2866,
+          "offset_ms": 13.42,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_13",
+          "text": "phi 二",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/sup/0/base",
+          "element_id": "e009",
+          "board_frame": 4803,
+          "board_s": 96.06,
+          "speech_s": 96.0416,
+          "offset_ms": 18.42,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_13",
+          "text": "被积函数是 f，这一步对 y 积分",
+          "spoken_span": [
+            43,
+            60
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/1",
+          "element_id": "e009",
+          "board_frame": 4949,
+          "board_s": 98.98,
+          "speech_s": 98.9616,
+          "offset_ms": 18.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "再在括号外对 x 积分",
+          "spoken_span": [
+            61,
+            72
+          ],
+          "policy": "write",
+          "object_id": "e009/12/right",
+          "element_id": "e009",
+          "board_frame": 5134,
+          "board_s": 102.68,
+          "speech_s": 102.6716,
+          "offset_ms": 8.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_14",
+          "text": "这个等式还有一种常用的简写",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e010/run0/0/0",
+          "element_id": "e010",
+          "board_frame": 5686,
+          "board_s": 113.72,
+          "speech_s": 113.7073,
+          "offset_ms": 12.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_15",
+          "text": "等号左边照写，仍然是 f 在区域 D 上的二重积分",
+          "spoken_span": [
+            0,
+            25
+          ],
+          "policy": "write",
+          "object_id": "e011/0/base",
+          "element_id": "e011",
+          "board_frame": 5839,
+          "board_s": 116.78,
+          "speech_s": 116.7768,
+          "offset_ms": 3.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "右边先写从 a 到 b 的积分，把外层的",
+          "spoken_span": [
+            0,
+            20
+          ],
+          "policy": "write",
+          "object_id": "e011/11/base",
+          "element_id": "e011",
+          "board_frame": 6093,
+          "board_s": 121.86,
+          "speech_s": 121.8421,
+          "offset_ms": 17.88,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "微分 d x",
+          "spoken_span": [
+            20,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e011/12/mathrm/0",
+          "element_id": "e011",
+          "board_frame": 6297,
+          "board_s": 125.94,
+          "speech_s": 125.9221,
+          "offset_ms": 17.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "内层积分",
+          "spoken_span": [
+            35,
+            39
+          ],
+          "policy": "write",
+          "object_id": "e011/14/base",
+          "element_id": "e011",
+          "board_frame": 6459,
+          "board_s": 129.18,
+          "speech_s": 129.1721,
+          "offset_ms": 7.88,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "phi 一",
+          "spoken_span": [
+            44,
+            49
+          ],
+          "policy": "write",
+          "object_id": "e011/14/sub/0/base",
+          "element_id": "e011",
+          "board_frame": 6576,
+          "board_s": 131.52,
+          "speech_s": 131.5121,
+          "offset_ms": 7.88,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_16",
+          "text": "phi 二",
+          "spoken_span": [
+            61,
+            66
+          ],
+          "policy": "write",
+          "object_id": "e011/14/sup/0/base",
+          "element_id": "e011",
+          "board_frame": 6772,
+          "board_s": 135.44,
+          "speech_s": 135.4321,
+          "offset_ms": 7.87,
+          "timing": "term_pcm_splice"
+        },
+        {
+          "cue": "p1_16",
+          "text": "对 f 先积 y，这个计算次序和上一行一样",
+          "spoken_span": [
+            74,
+            95
+          ],
+          "policy": "write",
+          "object_id": "e011/15",
+          "element_id": "e011",
+          "board_frame": 6924,
+          "board_s": 138.48,
+          "speech_s": 138.4771,
+          "offset_ms": 2.87,
+          "timing": "provider_span"
+        }
+      ]
+    },
+    {
+      "page": "page_03",
+      "fps": 50,
+      "strokes": 479,
+      "tallies": {
+        "write_points": 31,
+        "measured_write_points": 31,
+        "within_250ms": 31,
+        "p95_abs_offset_ms": 17.83,
+        "worst_abs_offset_ms": 43.83,
+        "worst_write_points": [
+          {
+            "cue": "p3_04",
+            "text": "x",
+            "object_id": "e005/run10/0",
+            "offset_ms": 43.83
+          },
+          {
+            "cue": "p3_11",
+            "text": "第二项对 y 积分，得到 ",
+            "object_id": "e009/2/base/body/2",
+            "offset_ms": 17.83
+          },
+          {
+            "cue": "p3_14",
+            "text": "最后逐项积分，代入二和零，结果是",
+            "object_id": "e010/5",
+            "offset_ms": 17.71
+          }
+        ]
+      },
+      "observation_holds": [
+        {
+          "cue": "p3_12_observe",
+          "cue_start_s": 103.2339,
+          "duration_s": 7.6181,
+          "reference_phrase": "方括号",
+          "actual_phrase_start_s": 103.8189,
+          "pen_strokes": 0,
+          "visible_refs": [
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/base/right",
+              "visible_s": 95.04,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sub/0/base",
+              "visible_s": 96.3,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sub/0/sup",
+              "visible_s": 96.5,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sup/0",
+              "visible_s": 98.98,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sup/1",
+              "visible_s": 99.3,
+              "visible_at_cue_start": true
+            }
+          ]
+        }
+      ],
+      "writing_tail_over_3s": [],
+      "late_visibility": [],
+      "anchors": [
+        {
+          "cue": "p3_01",
+          "text": "用一道例题试试这个方法",
+          "spoken_span": [
+            0,
+            11
+          ],
+          "policy": "visible",
+          "object_id": "e001/run0/0/0",
+          "element_id": "e001",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 0.575,
+          "offset_ms": -575.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "题目要求计算 I",
+          "spoken_span": [
+            0,
+            8
+          ],
+          "policy": "visible",
+          "object_id": "e002/run0/0/0",
+          "element_id": "e002",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 2.8905,
+          "offset_ms": -2890.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "它是 ",
+          "spoken_span": [
+            9,
+            12
+          ],
+          "policy": "visible",
+          "object_id": "e003/2/base",
+          "element_id": "e003",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 5.0905,
+          "offset_ms": -5090.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "x 加 y",
+          "spoken_span": [
+            12,
+            17
+          ],
+          "policy": "visible",
+          "object_id": "e003/4",
+          "element_id": "e003",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 5.2755,
+          "offset_ms": -5275.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "其中一条边界曲线是抛物线，",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "visible",
+          "object_id": "e004/run0/0/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 9.3036,
+          "offset_ms": -9303.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "y 等于 x 平方",
+          "spoken_span": [
+            13,
+            22
+          ],
+          "policy": "visible",
+          "object_id": "e004/run9/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 12.2436,
+          "offset_ms": -12243.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "另一条是直线，",
+          "spoken_span": [
+            23,
+            30
+          ],
+          "policy": "visible",
+          "object_id": "e004/run15/0/1",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 14.4436,
+          "offset_ms": -14443.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "y 等于二 x",
+          "spoken_span": [
+            30,
+            37
+          ],
+          "policy": "visible",
+          "object_id": "e004/run18/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 16.1036,
+          "offset_ms": -16103.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "它们围起来的部分就是区域 D",
+          "spoken_span": [
+            38,
+            52
+          ],
+          "policy": "visible",
+          "object_id": "e004/run24/0/1",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 18.0136,
+          "offset_ms": -18013.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "两条边界都把 y 写成了 x 的函数，所以先积 ",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e005/run0/0/0",
+          "element_id": "e005",
+          "board_frame": 1052,
+          "board_s": 21.04,
+          "speech_s": 21.0362,
+          "offset_ms": 3.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "y",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "policy": "write",
+          "object_id": "e005/run5/0",
+          "element_id": "e005",
+          "board_frame": 1282,
+          "board_s": 25.64,
+          "speech_s": 25.6262,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "再积 ",
+          "spoken_span": [
+            26,
+            29
+          ],
+          "policy": "write",
+          "object_id": "e005/run6/0/1",
+          "element_id": "e005",
+          "board_frame": 1308,
+          "board_s": 26.16,
+          "speech_s": 26.1462,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "x",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "policy": "write",
+          "object_id": "e005/run10/0",
+          "element_id": "e005",
+          "board_frame": 1340,
+          "board_s": 26.8,
+          "speech_s": 26.7562,
+          "offset_ms": 43.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y",
+          "spoken_span": [
+            0,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e005/run11/0/2",
+          "element_id": "e005",
+          "board_frame": 1390,
+          "board_s": 27.8,
+          "speech_s": 27.7977,
+          "offset_ms": 2.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "x 平方等于二 x",
+          "spoken_span": [
+            30,
+            39
+          ],
+          "policy": "write",
+          "object_id": "e005/run23/0/base",
+          "element_id": "e005",
+          "board_frame": 1723,
+          "board_s": 34.46,
+          "speech_s": 34.4477,
+          "offset_ms": 12.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "移项、提取公因式 x，解得 x 等于",
+          "spoken_span": [
+            40,
+            58
+          ],
+          "policy": "write",
+          "object_id": "e005/run30/0/1",
+          "element_id": "e005",
+          "board_frame": 1840,
+          "board_s": 36.8,
+          "speech_s": 36.7927,
+          "offset_ms": 7.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "零或二",
+          "spoken_span": [
+            58,
+            61
+          ],
+          "policy": "write",
+          "object_id": "e005/run34/2",
+          "element_id": "e005",
+          "board_frame": 2030,
+          "board_s": 40.6,
+          "speech_s": 40.5877,
+          "offset_ms": 12.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_06",
+          "text": "有了交点，就可以用不等式表示这块区域了",
+          "spoken_span": [
+            0,
+            19
+          ],
+          "policy": "write",
+          "object_id": "e005/run42/0/1",
+          "element_id": "e005",
+          "board_frame": 2099,
+          "board_s": 41.98,
+          "speech_s": 41.9635,
+          "offset_ms": 16.46,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_07",
+          "text": "区域 D 里的点要同时满足两个条件",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "policy": "write",
+          "object_id": "e006/0",
+          "element_id": "e006",
+          "board_frame": 2305,
+          "board_s": 46.1,
+          "speech_s": 46.0994,
+          "offset_ms": 0.62,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_07",
+          "text": "零和二",
+          "spoken_span": [
+            28,
+            31
+          ],
+          "policy": "write",
+          "object_id": "e006/9",
+          "element_id": "e006",
+          "board_frame": 2581,
+          "board_s": 51.62,
+          "speech_s": 51.6094,
+          "offset_ms": 10.62,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_08",
+          "text": "x 平方",
+          "spoken_span": [
+            24,
+            28
+          ],
+          "policy": "write",
+          "object_id": "e006/16/base",
+          "element_id": "e006",
+          "board_frame": 2962,
+          "board_s": 59.24,
+          "speech_s": 59.2267,
+          "offset_ms": 13.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_08",
+          "text": "直线在上面，所以 y 最大是二 x",
+          "spoken_span": [
+            29,
+            46
+          ],
+          "policy": "write",
+          "object_id": "e006/19",
+          "element_id": "e006",
+          "board_frame": 3031,
+          "board_s": 60.62,
+          "speech_s": 60.6067,
+          "offset_ms": 13.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "因此",
+          "spoken_span": [
+            0,
+            2
+          ],
+          "policy": "write",
+          "object_id": "e007/run0/0/0",
+          "element_id": "e007",
+          "board_frame": 3235,
+          "board_s": 64.7,
+          "speech_s": 64.6889,
+          "offset_ms": 11.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "内层的下限是 x 平方，上限是二 x",
+          "spoken_span": [
+            20,
+            38
+          ],
+          "policy": "write",
+          "object_id": "e008/5/base",
+          "element_id": "e008",
+          "board_frame": 3463,
+          "board_s": 69.26,
+          "speech_s": 69.2439,
+          "offset_ms": 16.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "这里对整个 ",
+          "spoken_span": [
+            39,
+            45
+          ],
+          "policy": "write",
+          "object_id": "e008/6",
+          "element_id": "e008",
+          "board_frame": 3696,
+          "board_s": 73.92,
+          "speech_s": 73.9189,
+          "offset_ms": 1.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "x 加 y",
+          "spoken_span": [
+            45,
+            50
+          ],
+          "policy": "write",
+          "object_id": "e008/7",
+          "element_id": "e008",
+          "board_frame": 3745,
+          "board_s": 74.9,
+          "speech_s": 74.8989,
+          "offset_ms": 1.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_10",
+          "text": "计算时先抄下外层零到二的积分号，方括号里来算内层",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e009/0",
+          "element_id": "e009",
+          "board_frame": 3887,
+          "board_s": 77.74,
+          "speech_s": 77.7309,
+          "offset_ms": 9.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "x 乘 y",
+          "spoken_span": [
+            21,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/0",
+          "element_id": "e009",
+          "board_frame": 4391,
+          "board_s": 87.82,
+          "speech_s": 87.8172,
+          "offset_ms": 2.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "第二项对 y 积分，得到 ",
+          "spoken_span": [
+            27,
+            40
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/2",
+          "element_id": "e009",
+          "board_frame": 4465,
+          "board_s": 89.3,
+          "speech_s": 89.2822,
+          "offset_ms": 17.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "y 平方的一半",
+          "spoken_span": [
+            40,
+            47
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/3/numerator/0/base",
+          "element_id": "e009",
+          "board_frame": 4574,
+          "board_s": 91.48,
+          "speech_s": 91.4672,
+          "offset_ms": 12.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "方括号右下角记",
+          "spoken_span": [
+            0,
+            7
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/right",
+          "element_id": "e009",
+          "board_frame": 4728,
+          "board_s": 94.56,
+          "speech_s": 94.5453,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "下限 x 平方",
+          "spoken_span": [
+            7,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e009/2/sub/0/base",
+          "element_id": "e009",
+          "board_frame": 4799,
+          "board_s": 95.98,
+          "speech_s": 95.9753,
+          "offset_ms": 4.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "上限二 x",
+          "spoken_span": [
+            19,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e009/2/sup/0",
+          "element_id": "e009",
+          "board_frame": 4936,
+          "board_s": 98.72,
+          "speech_s": 98.7053,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "接下来，对 x 从零到二积分",
+          "spoken_span": [
+            0,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e010/0",
+          "element_id": "e010",
+          "board_frame": 5563,
+          "board_s": 111.26,
+          "speech_s": 111.257,
+          "offset_ms": 3.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "四倍的 x 平方",
+          "spoken_span": [
+            26,
+            34
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/0",
+          "element_id": "e010",
+          "board_frame": 5892,
+          "board_s": 117.84,
+          "speech_s": 117.827,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "减去下限的值，先减 ",
+          "spoken_span": [
+            35,
+            45
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/2",
+          "element_id": "e010",
+          "board_frame": 6004,
+          "board_s": 120.08,
+          "speech_s": 120.067,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "x 的三次方",
+          "spoken_span": [
+            45,
+            51
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/3/base",
+          "element_id": "e010",
+          "board_frame": 6131,
+          "board_s": 122.62,
+          "speech_s": 122.607,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "还要减去 x 四次方的一半",
+          "spoken_span": [
+            52,
+            65
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/4",
+          "element_id": "e010",
+          "board_frame": 6213,
+          "board_s": 124.26,
+          "speech_s": 124.257,
+          "offset_ms": 3.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_14",
+          "text": "最后逐项积分，代入二和零，结果是",
+          "spoken_span": [
+            0,
+            16
+          ],
+          "policy": "write",
+          "object_id": "e010/5",
+          "element_id": "e010",
+          "board_frame": 6369,
+          "board_s": 127.38,
+          "speech_s": 127.3623,
+          "offset_ms": 17.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_14",
+          "text": "十五分之五十二",
+          "spoken_span": [
+            16,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e010/6/numerator/0",
+          "element_id": "e010",
+          "board_frame": 6561,
+          "board_s": 131.22,
+          "speech_s": 131.2023,
+          "offset_ms": 17.71,
+          "timing": "provider_span"
+        }
+      ]
+    }
+  ],
+  "prior": [
+    {
+      "page": "page_01",
+      "fps": 50,
+      "strokes": 762,
+      "tallies": {
+        "write_points": 49,
+        "measured_write_points": 49,
+        "within_250ms": 49,
+        "p95_abs_offset_ms": 18.83,
+        "worst_abs_offset_ms": 175.0,
+        "worst_write_points": [
+          {
+            "cue": "p1_02",
+            "text": "定积分",
+            "object_id": "e002/run0/0/14",
+            "offset_ms": 175.0
+          },
+          {
+            "cue": "p1_02",
+            "text": "化成两个",
+            "object_id": "e002/run0/0/10",
+            "offset_ms": 135.0
+          },
+          {
+            "cue": "p1_03",
+            "text": "这一行的关键，是把",
+            "object_id": "e002/run0/0/22",
+            "offset_ms": 18.83
+          }
+        ]
+      },
+      "observation_holds": [
+        {
+          "cue": "p1_13_observe",
+          "cue_start_s": 105.4551,
+          "duration_s": 7.8372,
+          "reference_phrase": "方括号",
+          "actual_phrase_start_s": 106.8201,
+          "pen_strokes": 0,
+          "visible_refs": [
+            {
+              "element_id": "e009",
+              "object_id": "e009/12/left",
+              "visible_s": 88.72,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/12/right",
+              "visible_s": 103.16,
+              "visible_at_cue_start": true
+            }
+          ]
+        }
+      ],
+      "writing_tail_over_3s": [],
+      "late_visibility": [],
+      "anchors": [
+        {
+          "cue": "p1_01",
+          "text": "累次积分",
+          "spoken_span": [
+            4,
+            8
+          ],
+          "policy": "write",
+          "object_id": "e001/run0/0/0",
+          "element_id": "e001",
+          "board_frame": 62,
+          "board_s": 1.24,
+          "speech_s": 1.225,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "累次积分，就是把一个",
+          "spoken_span": [
+            0,
+            10
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/0",
+          "element_id": "e002",
+          "board_frame": 141,
+          "board_s": 2.82,
+          "speech_s": 2.805,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "二重积分",
+          "spoken_span": [
+            10,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/6",
+          "element_id": "e002",
+          "board_frame": 244,
+          "board_s": 4.88,
+          "speech_s": 4.865,
+          "offset_ms": 15.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "化成两个",
+          "spoken_span": [
+            14,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/10",
+          "element_id": "e002",
+          "board_frame": 294,
+          "board_s": 5.88,
+          "speech_s": 5.745,
+          "offset_ms": 135.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "定积分",
+          "spoken_span": [
+            18,
+            21
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/14",
+          "element_id": "e002",
+          "board_frame": 334,
+          "board_s": 6.68,
+          "speech_s": 6.505,
+          "offset_ms": 175.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_02",
+          "text": "先算里面的，再算外面的",
+          "spoken_span": [
+            22,
+            33
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/17",
+          "element_id": "e002",
+          "board_frame": 382,
+          "board_s": 7.64,
+          "speech_s": 7.64,
+          "offset_ms": -0.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "这一行的关键，是把",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/22",
+          "element_id": "e002",
+          "board_frame": 507,
+          "board_s": 10.14,
+          "speech_s": 10.1212,
+          "offset_ms": 18.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "积分区域",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/26",
+          "element_id": "e002",
+          "board_frame": 596,
+          "board_s": 11.92,
+          "speech_s": 11.9162,
+          "offset_ms": 3.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "要用",
+          "spoken_span": [
+            17,
+            19
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/30",
+          "element_id": "e002",
+          "board_frame": 698,
+          "board_s": 13.96,
+          "speech_s": 13.9462,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_03",
+          "text": "不等式",
+          "spoken_span": [
+            19,
+            22
+          ],
+          "policy": "write",
+          "object_id": "e002/run0/0/31",
+          "element_id": "e002",
+          "board_frame": 712,
+          "board_s": 14.24,
+          "speech_s": 14.2262,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "这里先积 ",
+          "spoken_span": [
+            0,
+            5
+          ],
+          "policy": "write",
+          "object_id": "e004/run0/0/0",
+          "element_id": "e004",
+          "board_frame": 954,
+          "board_s": 19.08,
+          "speech_s": 19.0701,
+          "offset_ms": 9.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "y",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "policy": "write",
+          "object_id": "e004/run3/0",
+          "element_id": "e004",
+          "board_frame": 1000,
+          "board_s": 20.0,
+          "speech_s": 19.9951,
+          "offset_ms": 4.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "再对外层的变量 ",
+          "spoken_span": [
+            7,
+            15
+          ],
+          "policy": "write",
+          "object_id": "e004/run4/0/1",
+          "element_id": "e004",
+          "board_frame": 1036,
+          "board_s": 20.72,
+          "speech_s": 20.7051,
+          "offset_ms": 14.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_04",
+          "text": "x",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "policy": "write",
+          "object_id": "e004/run8/0",
+          "element_id": "e004",
+          "board_frame": 1109,
+          "board_s": 22.18,
+          "speech_s": 22.1651,
+          "offset_ms": 14.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_05",
+          "text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y",
+          "spoken_span": [
+            0,
+            28
+          ],
+          "policy": "write",
+          "object_id": "e005/run0/0/0",
+          "element_id": "e005",
+          "board_frame": 1176,
+          "board_s": 23.52,
+          "speech_s": 23.5027,
+          "offset_ms": 17.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "a",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "policy": "write",
+          "object_id": "e006/9",
+          "element_id": "e006",
+          "board_frame": 1557,
+          "board_s": 31.14,
+          "speech_s": 31.1318,
+          "offset_ms": 8.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "x",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e006/11",
+          "element_id": "e006",
+          "board_frame": 1608,
+          "board_s": 32.16,
+          "speech_s": 32.1418,
+          "offset_ms": 18.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_06",
+          "text": "b",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e006/13",
+          "element_id": "e006",
+          "board_frame": 1710,
+          "board_s": 34.2,
+          "speech_s": 34.1818,
+          "offset_ms": 18.21,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_07",
+          "text": "phi 一",
+          "spoken_span": [
+            9,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e006/16/base",
+          "element_id": "e006",
+          "board_frame": 1945,
+          "board_s": 38.9,
+          "speech_s": 38.8952,
+          "offset_ms": 4.75,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_07",
+          "text": "而 y 又小于等于 ",
+          "spoken_span": [
+            28,
+            38
+          ],
+          "policy": "write",
+          "object_id": "e006/22",
+          "element_id": "e006",
+          "board_frame": 2140,
+          "board_s": 42.8,
+          "speech_s": 42.7903,
+          "offset_ms": 9.75,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_07",
+          "text": "phi 二",
+          "spoken_span": [
+            38,
+            43
+          ],
+          "policy": "write",
+          "object_id": "e006/23/base",
+          "element_id": "e006",
+          "board_frame": 2232,
+          "board_s": 44.64,
+          "speech_s": 44.6352,
+          "offset_ms": 4.75,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_08",
+          "text": "能用这两个条件描述的区域 D，叫做 ",
+          "spoken_span": [
+            0,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e007/run0/0/0",
+          "element_id": "e007",
+          "board_frame": 2366,
+          "board_s": 47.32,
+          "speech_s": 47.3136,
+          "offset_ms": 6.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_08",
+          "text": "x 型区域",
+          "spoken_span": [
+            18,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e007/run7/0",
+          "element_id": "e007",
+          "board_frame": 2543,
+          "board_s": 50.86,
+          "speech_s": 50.8436,
+          "offset_ms": 16.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "固定 x 后，想象过这里画一条竖线",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "policy": "write",
+          "object_id": "e007/run8/0/5",
+          "element_id": "e007",
+          "board_frame": 2627,
+          "board_s": 52.54,
+          "speech_s": 52.5354,
+          "offset_ms": 4.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "沿着竖线，y 从下边界 ",
+          "spoken_span": [
+            18,
+            30
+          ],
+          "policy": "write",
+          "object_id": "e007/run20/0",
+          "element_id": "e007",
+          "board_frame": 2828,
+          "board_s": 56.56,
+          "speech_s": 56.5504,
+          "offset_ms": 9.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "phi 一",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "policy": "write",
+          "object_id": "e007/run27/0/base",
+          "element_id": "e007",
+          "board_frame": 2971,
+          "board_s": 59.42,
+          "speech_s": 59.4054,
+          "offset_ms": 14.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "一直取到上边界 ",
+          "spoken_span": [
+            45,
+            53
+          ],
+          "policy": "write",
+          "object_id": "e007/run32/0/1",
+          "element_id": "e007",
+          "board_frame": 3103,
+          "board_s": 62.06,
+          "speech_s": 62.0504,
+          "offset_ms": 9.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_09",
+          "text": "phi 二",
+          "spoken_span": [
+            53,
+            58
+          ],
+          "policy": "write",
+          "object_id": "e007/run40/0/base",
+          "element_id": "e007",
+          "board_frame": 3199,
+          "board_s": 63.98,
+          "speech_s": 63.9654,
+          "offset_ms": 14.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "沿这段竖线，先对 ",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "policy": "write",
+          "object_id": "e007/run45/0/1",
+          "element_id": "e007",
+          "board_frame": 3329,
+          "board_s": 66.58,
+          "speech_s": 66.564,
+          "offset_ms": 15.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "y 积分",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e007/run49/0",
+          "element_id": "e007",
+          "board_frame": 3424,
+          "board_s": 68.48,
+          "speech_s": 68.474,
+          "offset_ms": 5.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "再让 x 在闭区间 ",
+          "spoken_span": [
+            14,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e007/run50/0/4",
+          "element_id": "e007",
+          "board_frame": 3491,
+          "board_s": 69.82,
+          "speech_s": 69.809,
+          "offset_ms": 10.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_10",
+          "text": "a 到 b",
+          "spoken_span": [
+            24,
+            29
+          ],
+          "policy": "write",
+          "object_id": "e008/run4/1",
+          "element_id": "e008",
+          "board_frame": 3574,
+          "board_s": 71.48,
+          "speech_s": 71.464,
+          "offset_ms": 15.96,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_11",
+          "text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y",
+          "spoken_span": [
+            0,
+            41
+          ],
+          "policy": "write",
+          "object_id": "e009/0/base",
+          "element_id": "e009",
+          "board_frame": 3772,
+          "board_s": 75.44,
+          "speech_s": 75.4253,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "外层的积分号",
+          "spoken_span": [
+            4,
+            10
+          ],
+          "policy": "write",
+          "object_id": "e009/11/base",
+          "element_id": "e009",
+          "board_frame": 4258,
+          "board_s": 85.16,
+          "speech_s": 85.1464,
+          "offset_ms": 13.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "a 到 ",
+          "spoken_span": [
+            18,
+            22
+          ],
+          "policy": "write",
+          "object_id": "e009/11/sub",
+          "element_id": "e009",
+          "board_frame": 4407,
+          "board_s": 88.14,
+          "speech_s": 88.1364,
+          "offset_ms": 3.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_12",
+          "text": "b",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e009/11/sup",
+          "element_id": "e009",
+          "board_frame": 4423,
+          "board_s": 88.46,
+          "speech_s": 88.4564,
+          "offset_ms": 3.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "括号里是内层积分，下限是 ",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/base",
+          "element_id": "e009",
+          "board_frame": 4457,
+          "board_s": 89.14,
+          "speech_s": 89.1366,
+          "offset_ms": 3.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "phi 一",
+          "spoken_span": [
+            13,
+            18
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/sub/0/base",
+          "element_id": "e009",
+          "board_frame": 4628,
+          "board_s": 92.56,
+          "speech_s": 92.5516,
+          "offset_ms": 8.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "phi 二",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/0/sup/0/base",
+          "element_id": "e009",
+          "board_frame": 4822,
+          "board_s": 96.44,
+          "speech_s": 96.4316,
+          "offset_ms": 8.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "被积函数是 f，这一步对 y 积分",
+          "spoken_span": [
+            43,
+            60
+          ],
+          "policy": "write",
+          "object_id": "e009/12/body/1",
+          "element_id": "e009",
+          "board_frame": 4949,
+          "board_s": 98.98,
+          "speech_s": 98.9616,
+          "offset_ms": 18.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_13",
+          "text": "再在括号外对 x 积分",
+          "spoken_span": [
+            61,
+            72
+          ],
+          "policy": "write",
+          "object_id": "e009/12/right",
+          "element_id": "e009",
+          "board_frame": 5134,
+          "board_s": 102.68,
+          "speech_s": 102.6716,
+          "offset_ms": 8.42,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_14",
+          "text": "这个等式还有一种常用的简写",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "write",
+          "object_id": "e010/run0/0/0",
+          "element_id": "e010",
+          "board_frame": 5686,
+          "board_s": 113.72,
+          "speech_s": 113.7073,
+          "offset_ms": 12.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_15",
+          "text": "等号左边照写，仍然是 f 在区域 D 上的二重积分",
+          "spoken_span": [
+            0,
+            25
+          ],
+          "policy": "write",
+          "object_id": "e011/0/base",
+          "element_id": "e011",
+          "board_frame": 5839,
+          "board_s": 116.78,
+          "speech_s": 116.7768,
+          "offset_ms": 3.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "右边先写从 a 到 b 的积分，把外层的",
+          "spoken_span": [
+            0,
+            20
+          ],
+          "policy": "write",
+          "object_id": "e011/11/base",
+          "element_id": "e011",
+          "board_frame": 6093,
+          "board_s": 121.86,
+          "speech_s": 121.8421,
+          "offset_ms": 17.88,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "微分 d x",
+          "spoken_span": [
+            20,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e011/12/mathrm/0",
+          "element_id": "e011",
+          "board_frame": 6297,
+          "board_s": 125.94,
+          "speech_s": 125.9221,
+          "offset_ms": 17.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "内层积分",
+          "spoken_span": [
+            35,
+            39
+          ],
+          "policy": "write",
+          "object_id": "e011/14/base",
+          "element_id": "e011",
+          "board_frame": 6459,
+          "board_s": 129.18,
+          "speech_s": 129.1721,
+          "offset_ms": 7.88,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "phi 一",
+          "spoken_span": [
+            44,
+            49
+          ],
+          "policy": "write",
+          "object_id": "e011/14/sub/0/base",
+          "element_id": "e011",
+          "board_frame": 6596,
+          "board_s": 131.92,
+          "speech_s": 131.9121,
+          "offset_ms": 7.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "phi 二",
+          "spoken_span": [
+            61,
+            66
+          ],
+          "policy": "write",
+          "object_id": "e011/14/sup/0/base",
+          "element_id": "e011",
+          "board_frame": 6782,
+          "board_s": 135.64,
+          "speech_s": 135.6221,
+          "offset_ms": 17.87,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p1_16",
+          "text": "对 f 先积 y，这个计算次序和上一行一样",
+          "spoken_span": [
+            74,
+            95
+          ],
+          "policy": "write",
+          "object_id": "e011/15",
+          "element_id": "e011",
+          "board_frame": 6924,
+          "board_s": 138.48,
+          "speech_s": 138.4771,
+          "offset_ms": 2.87,
+          "timing": "provider_span"
+        }
+      ]
+    },
+    {
+      "page": "page_03",
+      "fps": 50,
+      "strokes": 479,
+      "tallies": {
+        "write_points": 31,
+        "measured_write_points": 31,
+        "within_250ms": 31,
+        "p95_abs_offset_ms": 17.83,
+        "worst_abs_offset_ms": 43.83,
+        "worst_write_points": [
+          {
+            "cue": "p3_04",
+            "text": "x",
+            "object_id": "e005/run10/0",
+            "offset_ms": 43.83
+          },
+          {
+            "cue": "p3_11",
+            "text": "第二项对 y 积分，得到 ",
+            "object_id": "e009/2/base/body/2",
+            "offset_ms": 17.83
+          },
+          {
+            "cue": "p3_14",
+            "text": "最后逐项积分，代入二和零，结果是",
+            "object_id": "e010/5",
+            "offset_ms": 17.71
+          }
+        ]
+      },
+      "observation_holds": [
+        {
+          "cue": "p3_12_observe",
+          "cue_start_s": 103.2339,
+          "duration_s": 7.6181,
+          "reference_phrase": "方括号",
+          "actual_phrase_start_s": 103.8189,
+          "pen_strokes": 0,
+          "visible_refs": [
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/base/right",
+              "visible_s": 95.04,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sub/0/base",
+              "visible_s": 96.3,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sub/0/sup",
+              "visible_s": 96.5,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sup/0",
+              "visible_s": 98.98,
+              "visible_at_cue_start": true
+            },
+            {
+              "element_id": "e009",
+              "object_id": "e009/2/sup/1",
+              "visible_s": 99.3,
+              "visible_at_cue_start": true
+            }
+          ]
+        }
+      ],
+      "writing_tail_over_3s": [],
+      "late_visibility": [],
+      "anchors": [
+        {
+          "cue": "p3_01",
+          "text": "用一道例题试试这个方法",
+          "spoken_span": [
+            0,
+            11
+          ],
+          "policy": "visible",
+          "object_id": "e001/run0/0/0",
+          "element_id": "e001",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 0.575,
+          "offset_ms": -575.0,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "题目要求计算 I",
+          "spoken_span": [
+            0,
+            8
+          ],
+          "policy": "visible",
+          "object_id": "e002/run0/0/0",
+          "element_id": "e002",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 2.8905,
+          "offset_ms": -2890.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "它是 ",
+          "spoken_span": [
+            9,
+            12
+          ],
+          "policy": "visible",
+          "object_id": "e003/2/base",
+          "element_id": "e003",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 5.0905,
+          "offset_ms": -5090.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_02",
+          "text": "x 加 y",
+          "spoken_span": [
+            12,
+            17
+          ],
+          "policy": "visible",
+          "object_id": "e003/4",
+          "element_id": "e003",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 5.2755,
+          "offset_ms": -5275.5,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "其中一条边界曲线是抛物线，",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "policy": "visible",
+          "object_id": "e004/run0/0/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 9.3036,
+          "offset_ms": -9303.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "y 等于 x 平方",
+          "spoken_span": [
+            13,
+            22
+          ],
+          "policy": "visible",
+          "object_id": "e004/run9/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 12.2436,
+          "offset_ms": -12243.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "另一条是直线，",
+          "spoken_span": [
+            23,
+            30
+          ],
+          "policy": "visible",
+          "object_id": "e004/run15/0/1",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 14.4436,
+          "offset_ms": -14443.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "y 等于二 x",
+          "spoken_span": [
+            30,
+            37
+          ],
+          "policy": "visible",
+          "object_id": "e004/run18/0",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 16.1036,
+          "offset_ms": -16103.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_03",
+          "text": "它们围起来的部分就是区域 D",
+          "spoken_span": [
+            38,
+            52
+          ],
+          "policy": "visible",
+          "object_id": "e004/run24/0/1",
+          "element_id": "e004",
+          "board_frame": 0,
+          "board_s": 0.0,
+          "speech_s": 18.0136,
+          "offset_ms": -18013.58,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "两条边界都把 y 写成了 x 的函数，所以先积 ",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e005/run0/0/0",
+          "element_id": "e005",
+          "board_frame": 1052,
+          "board_s": 21.04,
+          "speech_s": 21.0362,
+          "offset_ms": 3.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "y",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "policy": "write",
+          "object_id": "e005/run5/0",
+          "element_id": "e005",
+          "board_frame": 1282,
+          "board_s": 25.64,
+          "speech_s": 25.6262,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "再积 ",
+          "spoken_span": [
+            26,
+            29
+          ],
+          "policy": "write",
+          "object_id": "e005/run6/0/1",
+          "element_id": "e005",
+          "board_frame": 1308,
+          "board_s": 26.16,
+          "speech_s": 26.1462,
+          "offset_ms": 13.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_04",
+          "text": "x",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "policy": "write",
+          "object_id": "e005/run10/0",
+          "element_id": "e005",
+          "board_frame": 1340,
+          "board_s": 26.8,
+          "speech_s": 26.7562,
+          "offset_ms": 43.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y",
+          "spoken_span": [
+            0,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e005/run11/0/2",
+          "element_id": "e005",
+          "board_frame": 1390,
+          "board_s": 27.8,
+          "speech_s": 27.7977,
+          "offset_ms": 2.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "x 平方等于二 x",
+          "spoken_span": [
+            30,
+            39
+          ],
+          "policy": "write",
+          "object_id": "e005/run23/0/base",
+          "element_id": "e005",
+          "board_frame": 1723,
+          "board_s": 34.46,
+          "speech_s": 34.4477,
+          "offset_ms": 12.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "移项、提取公因式 x，解得 x 等于",
+          "spoken_span": [
+            40,
+            58
+          ],
+          "policy": "write",
+          "object_id": "e005/run30/0/1",
+          "element_id": "e005",
+          "board_frame": 1840,
+          "board_s": 36.8,
+          "speech_s": 36.7927,
+          "offset_ms": 7.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_05",
+          "text": "零或二",
+          "spoken_span": [
+            58,
+            61
+          ],
+          "policy": "write",
+          "object_id": "e005/run34/2",
+          "element_id": "e005",
+          "board_frame": 2030,
+          "board_s": 40.6,
+          "speech_s": 40.5877,
+          "offset_ms": 12.29,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_06",
+          "text": "有了交点，就可以用不等式表示这块区域了",
+          "spoken_span": [
+            0,
+            19
+          ],
+          "policy": "write",
+          "object_id": "e005/run42/0/1",
+          "element_id": "e005",
+          "board_frame": 2099,
+          "board_s": 41.98,
+          "speech_s": 41.9635,
+          "offset_ms": 16.46,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_07",
+          "text": "区域 D 里的点要同时满足两个条件",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "policy": "write",
+          "object_id": "e006/0",
+          "element_id": "e006",
+          "board_frame": 2305,
+          "board_s": 46.1,
+          "speech_s": 46.0994,
+          "offset_ms": 0.62,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_07",
+          "text": "零和二",
+          "spoken_span": [
+            28,
+            31
+          ],
+          "policy": "write",
+          "object_id": "e006/9",
+          "element_id": "e006",
+          "board_frame": 2581,
+          "board_s": 51.62,
+          "speech_s": 51.6094,
+          "offset_ms": 10.62,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_08",
+          "text": "x 平方",
+          "spoken_span": [
+            24,
+            28
+          ],
+          "policy": "write",
+          "object_id": "e006/16/base",
+          "element_id": "e006",
+          "board_frame": 2962,
+          "board_s": 59.24,
+          "speech_s": 59.2267,
+          "offset_ms": 13.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_08",
+          "text": "直线在上面，所以 y 最大是二 x",
+          "spoken_span": [
+            29,
+            46
+          ],
+          "policy": "write",
+          "object_id": "e006/19",
+          "element_id": "e006",
+          "board_frame": 3031,
+          "board_s": 60.62,
+          "speech_s": 60.6067,
+          "offset_ms": 13.25,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "因此",
+          "spoken_span": [
+            0,
+            2
+          ],
+          "policy": "write",
+          "object_id": "e007/run0/0/0",
+          "element_id": "e007",
+          "board_frame": 3235,
+          "board_s": 64.7,
+          "speech_s": 64.6889,
+          "offset_ms": 11.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "内层的下限是 x 平方，上限是二 x",
+          "spoken_span": [
+            20,
+            38
+          ],
+          "policy": "write",
+          "object_id": "e008/5/base",
+          "element_id": "e008",
+          "board_frame": 3463,
+          "board_s": 69.26,
+          "speech_s": 69.2439,
+          "offset_ms": 16.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "这里对整个 ",
+          "spoken_span": [
+            39,
+            45
+          ],
+          "policy": "write",
+          "object_id": "e008/6",
+          "element_id": "e008",
+          "board_frame": 3696,
+          "board_s": 73.92,
+          "speech_s": 73.9189,
+          "offset_ms": 1.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_09",
+          "text": "x 加 y",
+          "spoken_span": [
+            45,
+            50
+          ],
+          "policy": "write",
+          "object_id": "e008/7",
+          "element_id": "e008",
+          "board_frame": 3745,
+          "board_s": 74.9,
+          "speech_s": 74.8989,
+          "offset_ms": 1.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_10",
+          "text": "计算时先抄下外层零到二的积分号，方括号里来算内层",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e009/0",
+          "element_id": "e009",
+          "board_frame": 3887,
+          "board_s": 77.74,
+          "speech_s": 77.7309,
+          "offset_ms": 9.08,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "x 乘 y",
+          "spoken_span": [
+            21,
+            26
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/0",
+          "element_id": "e009",
+          "board_frame": 4391,
+          "board_s": 87.82,
+          "speech_s": 87.8172,
+          "offset_ms": 2.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "第二项对 y 积分，得到 ",
+          "spoken_span": [
+            27,
+            40
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/2",
+          "element_id": "e009",
+          "board_frame": 4465,
+          "board_s": 89.3,
+          "speech_s": 89.2822,
+          "offset_ms": 17.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_11",
+          "text": "y 平方的一半",
+          "spoken_span": [
+            40,
+            47
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/body/3/numerator/0/base",
+          "element_id": "e009",
+          "board_frame": 4574,
+          "board_s": 91.48,
+          "speech_s": 91.4672,
+          "offset_ms": 12.83,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "方括号右下角记",
+          "spoken_span": [
+            0,
+            7
+          ],
+          "policy": "write",
+          "object_id": "e009/2/base/right",
+          "element_id": "e009",
+          "board_frame": 4728,
+          "board_s": 94.56,
+          "speech_s": 94.5453,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "下限 x 平方",
+          "spoken_span": [
+            7,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e009/2/sub/0/base",
+          "element_id": "e009",
+          "board_frame": 4799,
+          "board_s": 95.98,
+          "speech_s": 95.9753,
+          "offset_ms": 4.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_12",
+          "text": "上限二 x",
+          "spoken_span": [
+            19,
+            24
+          ],
+          "policy": "write",
+          "object_id": "e009/2/sup/0",
+          "element_id": "e009",
+          "board_frame": 4936,
+          "board_s": 98.72,
+          "speech_s": 98.7053,
+          "offset_ms": 14.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "接下来，对 x 从零到二积分",
+          "spoken_span": [
+            0,
+            14
+          ],
+          "policy": "write",
+          "object_id": "e010/0",
+          "element_id": "e010",
+          "board_frame": 5563,
+          "board_s": 111.26,
+          "speech_s": 111.257,
+          "offset_ms": 3.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "四倍的 x 平方",
+          "spoken_span": [
+            26,
+            34
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/0",
+          "element_id": "e010",
+          "board_frame": 5892,
+          "board_s": 117.84,
+          "speech_s": 117.827,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "减去下限的值，先减 ",
+          "spoken_span": [
+            35,
+            45
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/2",
+          "element_id": "e010",
+          "board_frame": 6004,
+          "board_s": 120.08,
+          "speech_s": 120.067,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "x 的三次方",
+          "spoken_span": [
+            45,
+            51
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/3/base",
+          "element_id": "e010",
+          "board_frame": 6131,
+          "board_s": 122.62,
+          "speech_s": 122.607,
+          "offset_ms": 13.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_13",
+          "text": "还要减去 x 四次方的一半",
+          "spoken_span": [
+            52,
+            65
+          ],
+          "policy": "write",
+          "object_id": "e010/2/body/4",
+          "element_id": "e010",
+          "board_frame": 6213,
+          "board_s": 124.26,
+          "speech_s": 124.257,
+          "offset_ms": 3.04,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_14",
+          "text": "最后逐项积分，代入二和零，结果是",
+          "spoken_span": [
+            0,
+            16
+          ],
+          "policy": "write",
+          "object_id": "e010/5",
+          "element_id": "e010",
+          "board_frame": 6369,
+          "board_s": 127.38,
+          "speech_s": 127.3623,
+          "offset_ms": 17.71,
+          "timing": "provider_span"
+        },
+        {
+          "cue": "p3_14",
+          "text": "十五分之五十二",
+          "spoken_span": [
+            16,
+            23
+          ],
+          "policy": "write",
+          "object_id": "e010/6/numerator/0",
+          "element_id": "e010",
+          "board_frame": 6561,
+          "board_s": 131.22,
+          "speech_s": 131.2023,
+          "offset_ms": 17.71,
+          "timing": "provider_span"
+        }
+      ]
+    }
+  ],
+  "matched_board_objects": [
+    {
+      "page": "page_01",
+      "shared_targets": 49,
+      "jointly_measured": 49,
+      "old_within_250ms": 49,
+      "new_within_250ms": 49,
+      "old_max_abs_ms": 175.0,
+      "new_max_abs_ms": 175.0,
+      "target_pairs": [
+        {
+          "object_id": "e001/run0/0/0",
+          "old_phrase": "累次积分",
+          "new_phrase": "累次积分",
+          "old_offset_ms": 15.0,
+          "new_offset_ms": 15.0
+        },
+        {
+          "object_id": "e002/run0/0/0",
+          "old_phrase": "累次积分，就是把一个",
+          "new_phrase": "累次积分，就是把一个",
+          "old_offset_ms": 15.0,
+          "new_offset_ms": 15.0
+        },
+        {
+          "object_id": "e002/run0/0/6",
+          "old_phrase": "二重积分",
+          "new_phrase": "二重积分",
+          "old_offset_ms": 15.0,
+          "new_offset_ms": 15.0
+        },
+        {
+          "object_id": "e002/run0/0/10",
+          "old_phrase": "化成两个",
+          "new_phrase": "化成两个",
+          "old_offset_ms": 135.0,
+          "new_offset_ms": 135.0
+        },
+        {
+          "object_id": "e002/run0/0/14",
+          "old_phrase": "定积分",
+          "new_phrase": "定积分",
+          "old_offset_ms": 175.0,
+          "new_offset_ms": 175.0
+        },
+        {
+          "object_id": "e002/run0/0/17",
+          "old_phrase": "先算里面的，再算外面的",
+          "new_phrase": "先算里面的，再算外面的",
+          "old_offset_ms": -0.0,
+          "new_offset_ms": -0.0
+        },
+        {
+          "object_id": "e002/run0/0/22",
+          "old_phrase": "这一行的关键，是把",
+          "new_phrase": "这一行的关键，是把",
+          "old_offset_ms": 18.83,
+          "new_offset_ms": 18.83
+        },
+        {
+          "object_id": "e002/run0/0/26",
+          "old_phrase": "积分区域",
+          "new_phrase": "积分区域",
+          "old_offset_ms": 3.83,
+          "new_offset_ms": 3.83
+        },
+        {
+          "object_id": "e002/run0/0/30",
+          "old_phrase": "要用",
+          "new_phrase": "要用",
+          "old_offset_ms": 13.83,
+          "new_offset_ms": 13.83
+        },
+        {
+          "object_id": "e002/run0/0/31",
+          "old_phrase": "不等式",
+          "new_phrase": "不等式",
+          "old_offset_ms": 13.83,
+          "new_offset_ms": 13.83
+        },
+        {
+          "object_id": "e004/run0/0/0",
+          "old_phrase": "这里先积 ",
+          "new_phrase": "这里先积 ",
+          "old_offset_ms": 9.87,
+          "new_offset_ms": 9.87
+        },
+        {
+          "object_id": "e004/run3/0",
+          "old_phrase": "y",
+          "new_phrase": "y",
+          "old_offset_ms": 4.87,
+          "new_offset_ms": 4.87
+        },
+        {
+          "object_id": "e004/run4/0/1",
+          "old_phrase": "再对外层的变量 ",
+          "new_phrase": "再对外层的变量 ",
+          "old_offset_ms": 14.87,
+          "new_offset_ms": 14.87
+        },
+        {
+          "object_id": "e004/run8/0",
+          "old_phrase": "x",
+          "new_phrase": "x",
+          "old_offset_ms": 14.87,
+          "new_offset_ms": 14.87
+        },
+        {
+          "object_id": "e005/run0/0/0",
+          "old_phrase": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y",
+          "new_phrase": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y",
+          "old_offset_ms": 17.29,
+          "new_offset_ms": 17.29
+        },
+        {
+          "object_id": "e006/9",
+          "old_phrase": "a",
+          "new_phrase": "a",
+          "old_offset_ms": 8.21,
+          "new_offset_ms": 8.21
+        },
+        {
+          "object_id": "e006/11",
+          "old_phrase": "x",
+          "new_phrase": "x",
+          "old_offset_ms": 18.21,
+          "new_offset_ms": 18.21
+        },
+        {
+          "object_id": "e006/13",
+          "old_phrase": "b",
+          "new_phrase": "b",
+          "old_offset_ms": 18.21,
+          "new_offset_ms": 18.21
+        },
+        {
+          "object_id": "e006/16/base",
+          "old_phrase": "phi 一",
+          "new_phrase": "phi 一",
+          "old_offset_ms": 4.75,
+          "new_offset_ms": 19.75
+        },
+        {
+          "object_id": "e006/22",
+          "old_phrase": "而 y 又小于等于 ",
+          "new_phrase": "而 y 又小于等于 ",
+          "old_offset_ms": 9.75,
+          "new_offset_ms": 9.75
+        },
+        {
+          "object_id": "e006/23/base",
+          "old_phrase": "phi 二",
+          "new_phrase": "phi 二",
+          "old_offset_ms": 4.75,
+          "new_offset_ms": 19.75
+        },
+        {
+          "object_id": "e007/run0/0/0",
+          "old_phrase": "能用这两个条件描述的区域 D，叫做 ",
+          "new_phrase": "能用这两个条件描述的区域 D，叫做 ",
+          "old_offset_ms": 6.42,
+          "new_offset_ms": 6.42
+        },
+        {
+          "object_id": "e007/run7/0",
+          "old_phrase": "x 型区域",
+          "new_phrase": "x 型区域",
+          "old_offset_ms": 16.42,
+          "new_offset_ms": 16.42
+        },
+        {
+          "object_id": "e007/run8/0/5",
+          "old_phrase": "固定 x 后，想象过这里画一条竖线",
+          "new_phrase": "固定 x 后，想象过这里画一条竖线",
+          "old_offset_ms": 4.58,
+          "new_offset_ms": 4.58
+        },
+        {
+          "object_id": "e007/run20/0",
+          "old_phrase": "沿着竖线，y 从下边界 ",
+          "new_phrase": "沿着竖线，y 从下边界 ",
+          "old_offset_ms": 9.58,
+          "new_offset_ms": 9.58
+        },
+        {
+          "object_id": "e007/run27/0/base",
+          "old_phrase": "phi 一",
+          "new_phrase": "phi 一",
+          "old_offset_ms": 14.58,
+          "new_offset_ms": 19.58
+        },
+        {
+          "object_id": "e007/run32/0/1",
+          "old_phrase": "一直取到上边界 ",
+          "new_phrase": "一直取到上边界 ",
+          "old_offset_ms": 9.58,
+          "new_offset_ms": 9.58
+        },
+        {
+          "object_id": "e007/run40/0/base",
+          "old_phrase": "phi 二",
+          "new_phrase": "phi 二",
+          "old_offset_ms": 14.58,
+          "new_offset_ms": 9.58
+        },
+        {
+          "object_id": "e007/run45/0/1",
+          "old_phrase": "沿这段竖线，先对 ",
+          "new_phrase": "沿这段竖线，先对 ",
+          "old_offset_ms": 15.96,
+          "new_offset_ms": 15.96
+        },
+        {
+          "object_id": "e007/run49/0",
+          "old_phrase": "y 积分",
+          "new_phrase": "y 积分",
+          "old_offset_ms": 5.96,
+          "new_offset_ms": 5.96
+        },
+        {
+          "object_id": "e007/run50/0/4",
+          "old_phrase": "再让 x 在闭区间 ",
+          "new_phrase": "再让 x 在闭区间 ",
+          "old_offset_ms": 10.96,
+          "new_offset_ms": 10.96
+        },
+        {
+          "object_id": "e008/run4/1",
+          "old_phrase": "a 到 b",
+          "new_phrase": "a 到 b",
+          "old_offset_ms": 15.96,
+          "new_offset_ms": 15.96
+        },
+        {
+          "object_id": "e009/0/base",
+          "old_phrase": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y",
+          "new_phrase": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y",
+          "old_offset_ms": 14.71,
+          "new_offset_ms": 14.71
+        },
+        {
+          "object_id": "e009/11/base",
+          "old_phrase": "外层的积分号",
+          "new_phrase": "外层的积分号",
+          "old_offset_ms": 13.58,
+          "new_offset_ms": 13.58
+        },
+        {
+          "object_id": "e009/11/sub",
+          "old_phrase": "a 到 ",
+          "new_phrase": "a 到 ",
+          "old_offset_ms": 3.58,
+          "new_offset_ms": 3.58
+        },
+        {
+          "object_id": "e009/11/sup",
+          "old_phrase": "b",
+          "new_phrase": "b",
+          "old_offset_ms": 3.58,
+          "new_offset_ms": 3.58
+        },
+        {
+          "object_id": "e009/12/body/0/base",
+          "old_phrase": "括号里是内层积分，下限是 ",
+          "new_phrase": "括号里是内层积分，下限是 ",
+          "old_offset_ms": 3.42,
+          "new_offset_ms": 3.42
+        },
+        {
+          "object_id": "e009/12/body/0/sub/0/base",
+          "old_phrase": "phi 一",
+          "new_phrase": "phi 一",
+          "old_offset_ms": 8.42,
+          "new_offset_ms": 13.42
+        },
+        {
+          "object_id": "e009/12/body/0/sup/0/base",
+          "old_phrase": "phi 二",
+          "new_phrase": "phi 二",
+          "old_offset_ms": 8.42,
+          "new_offset_ms": 18.42
+        },
+        {
+          "object_id": "e009/12/body/1",
+          "old_phrase": "被积函数是 f，这一步对 y 积分",
+          "new_phrase": "被积函数是 f，这一步对 y 积分",
+          "old_offset_ms": 18.42,
+          "new_offset_ms": 18.42
+        },
+        {
+          "object_id": "e009/12/right",
+          "old_phrase": "再在括号外对 x 积分",
+          "new_phrase": "再在括号外对 x 积分",
+          "old_offset_ms": 8.42,
+          "new_offset_ms": 8.42
+        },
+        {
+          "object_id": "e010/run0/0/0",
+          "old_phrase": "这个等式还有一种常用的简写",
+          "new_phrase": "这个等式还有一种常用的简写",
+          "old_offset_ms": 12.71,
+          "new_offset_ms": 12.71
+        },
+        {
+          "object_id": "e011/0/base",
+          "old_phrase": "等号左边照写，仍然是 f 在区域 D 上的二重积分",
+          "new_phrase": "等号左边照写，仍然是 f 在区域 D 上的二重积分",
+          "old_offset_ms": 3.25,
+          "new_offset_ms": 3.25
+        },
+        {
+          "object_id": "e011/11/base",
+          "old_phrase": "右边先写从 a 到 b 的积分，把外层的",
+          "new_phrase": "右边先写从 a 到 b 的积分，把外层的",
+          "old_offset_ms": 17.88,
+          "new_offset_ms": 17.88
+        },
+        {
+          "object_id": "e011/12/mathrm/0",
+          "old_phrase": "微分 d x",
+          "new_phrase": "微分 d x",
+          "old_offset_ms": 17.87,
+          "new_offset_ms": 17.87
+        },
+        {
+          "object_id": "e011/14/base",
+          "old_phrase": "内层积分",
+          "new_phrase": "内层积分",
+          "old_offset_ms": 7.88,
+          "new_offset_ms": 7.88
+        },
+        {
+          "object_id": "e011/14/sub/0/base",
+          "old_phrase": "phi 一",
+          "new_phrase": "phi 一",
+          "old_offset_ms": 7.87,
+          "new_offset_ms": 7.88
+        },
+        {
+          "object_id": "e011/14/sup/0/base",
+          "old_phrase": "phi 二",
+          "new_phrase": "phi 二",
+          "old_offset_ms": 17.87,
+          "new_offset_ms": 7.87
+        },
+        {
+          "object_id": "e011/15",
+          "old_phrase": "对 f 先积 y，这个计算次序和上一行一样",
+          "new_phrase": "对 f 先积 y，这个计算次序和上一行一样",
+          "old_offset_ms": 2.87,
+          "new_offset_ms": 2.87
+        }
+      ]
+    },
+    {
+      "page": "page_03",
+      "shared_targets": 31,
+      "jointly_measured": 31,
+      "old_within_250ms": 31,
+      "new_within_250ms": 31,
+      "old_max_abs_ms": 43.83,
+      "new_max_abs_ms": 43.83,
+      "target_pairs": [
+        {
+          "object_id": "e005/run0/0/0",
+          "old_phrase": "两条边界都把 y 写成了 x 的函数，所以先积 ",
+          "new_phrase": "两条边界都把 y 写成了 x 的函数，所以先积 ",
+          "old_offset_ms": 3.83,
+          "new_offset_ms": 3.83
+        },
+        {
+          "object_id": "e005/run5/0",
+          "old_phrase": "y",
+          "new_phrase": "y",
+          "old_offset_ms": 13.83,
+          "new_offset_ms": 13.83
+        },
+        {
+          "object_id": "e005/run6/0/1",
+          "old_phrase": "再积 ",
+          "new_phrase": "再积 ",
+          "old_offset_ms": 13.83,
+          "new_offset_ms": 13.83
+        },
+        {
+          "object_id": "e005/run10/0",
+          "old_phrase": "x",
+          "new_phrase": "x",
+          "old_offset_ms": 43.83,
+          "new_offset_ms": 43.83
+        },
+        {
+          "object_id": "e005/run11/0/2",
+          "old_phrase": "先找两条曲线的交点。交点处，两个表达式给出同一个 y",
+          "new_phrase": "先找两条曲线的交点。交点处，两个表达式给出同一个 y",
+          "old_offset_ms": 2.29,
+          "new_offset_ms": 2.29
+        },
+        {
+          "object_id": "e005/run23/0/base",
+          "old_phrase": "x 平方等于二 x",
+          "new_phrase": "x 平方等于二 x",
+          "old_offset_ms": 12.29,
+          "new_offset_ms": 12.29
+        },
+        {
+          "object_id": "e005/run30/0/1",
+          "old_phrase": "移项、提取公因式 x，解得 x 等于",
+          "new_phrase": "移项、提取公因式 x，解得 x 等于",
+          "old_offset_ms": 7.29,
+          "new_offset_ms": 7.29
+        },
+        {
+          "object_id": "e005/run34/2",
+          "old_phrase": "零或二",
+          "new_phrase": "零或二",
+          "old_offset_ms": 12.29,
+          "new_offset_ms": 12.29
+        },
+        {
+          "object_id": "e005/run42/0/1",
+          "old_phrase": "有了交点，就可以用不等式表示这块区域了",
+          "new_phrase": "有了交点，就可以用不等式表示这块区域了",
+          "old_offset_ms": 16.46,
+          "new_offset_ms": 16.46
+        },
+        {
+          "object_id": "e006/0",
+          "old_phrase": "区域 D 里的点要同时满足两个条件",
+          "new_phrase": "区域 D 里的点要同时满足两个条件",
+          "old_offset_ms": 0.62,
+          "new_offset_ms": 0.62
+        },
+        {
+          "object_id": "e006/9",
+          "old_phrase": "零和二",
+          "new_phrase": "零和二",
+          "old_offset_ms": 10.62,
+          "new_offset_ms": 10.62
+        },
+        {
+          "object_id": "e006/16/base",
+          "old_phrase": "x 平方",
+          "new_phrase": "x 平方",
+          "old_offset_ms": 13.25,
+          "new_offset_ms": 13.25
+        },
+        {
+          "object_id": "e006/19",
+          "old_phrase": "直线在上面，所以 y 最大是二 x",
+          "new_phrase": "直线在上面，所以 y 最大是二 x",
+          "old_offset_ms": 13.25,
+          "new_offset_ms": 13.25
+        },
+        {
+          "object_id": "e007/run0/0/0",
+          "old_phrase": "因此",
+          "new_phrase": "因此",
+          "old_offset_ms": 11.08,
+          "new_offset_ms": 11.08
+        },
+        {
+          "object_id": "e008/5/base",
+          "old_phrase": "内层的下限是 x 平方，上限是二 x",
+          "new_phrase": "内层的下限是 x 平方，上限是二 x",
+          "old_offset_ms": 16.08,
+          "new_offset_ms": 16.08
+        },
+        {
+          "object_id": "e008/6",
+          "old_phrase": "这里对整个 ",
+          "new_phrase": "这里对整个 ",
+          "old_offset_ms": 1.08,
+          "new_offset_ms": 1.08
+        },
+        {
+          "object_id": "e008/7",
+          "old_phrase": "x 加 y",
+          "new_phrase": "x 加 y",
+          "old_offset_ms": 1.08,
+          "new_offset_ms": 1.08
+        },
+        {
+          "object_id": "e009/0",
+          "old_phrase": "计算时先抄下外层零到二的积分号，方括号里来算内层",
+          "new_phrase": "计算时先抄下外层零到二的积分号，方括号里来算内层",
+          "old_offset_ms": 9.08,
+          "new_offset_ms": 9.08
+        },
+        {
+          "object_id": "e009/2/base/body/0",
+          "old_phrase": "x 乘 y",
+          "new_phrase": "x 乘 y",
+          "old_offset_ms": 2.83,
+          "new_offset_ms": 2.83
+        },
+        {
+          "object_id": "e009/2/base/body/2",
+          "old_phrase": "第二项对 y 积分，得到 ",
+          "new_phrase": "第二项对 y 积分，得到 ",
+          "old_offset_ms": 17.83,
+          "new_offset_ms": 17.83
+        },
+        {
+          "object_id": "e009/2/base/body/3/numerator/0/base",
+          "old_phrase": "y 平方的一半",
+          "new_phrase": "y 平方的一半",
+          "old_offset_ms": 12.83,
+          "new_offset_ms": 12.83
+        },
+        {
+          "object_id": "e009/2/base/right",
+          "old_phrase": "方括号右下角记",
+          "new_phrase": "方括号右下角记",
+          "old_offset_ms": 14.71,
+          "new_offset_ms": 14.71
+        },
+        {
+          "object_id": "e009/2/sub/0/base",
+          "old_phrase": "下限 x 平方",
+          "new_phrase": "下限 x 平方",
+          "old_offset_ms": 4.71,
+          "new_offset_ms": 4.71
+        },
+        {
+          "object_id": "e009/2/sup/0",
+          "old_phrase": "上限二 x",
+          "new_phrase": "上限二 x",
+          "old_offset_ms": 14.71,
+          "new_offset_ms": 14.71
+        },
+        {
+          "object_id": "e010/0",
+          "old_phrase": "接下来，对 x 从零到二积分",
+          "new_phrase": "接下来，对 x 从零到二积分",
+          "old_offset_ms": 3.04,
+          "new_offset_ms": 3.04
+        },
+        {
+          "object_id": "e010/2/body/0",
+          "old_phrase": "四倍的 x 平方",
+          "new_phrase": "四倍的 x 平方",
+          "old_offset_ms": 13.04,
+          "new_offset_ms": 13.04
+        },
+        {
+          "object_id": "e010/2/body/2",
+          "old_phrase": "减去下限的值，先减 ",
+          "new_phrase": "减去下限的值，先减 ",
+          "old_offset_ms": 13.04,
+          "new_offset_ms": 13.04
+        },
+        {
+          "object_id": "e010/2/body/3/base",
+          "old_phrase": "x 的三次方",
+          "new_phrase": "x 的三次方",
+          "old_offset_ms": 13.04,
+          "new_offset_ms": 13.04
+        },
+        {
+          "object_id": "e010/2/body/4",
+          "old_phrase": "还要减去 x 四次方的一半",
+          "new_phrase": "还要减去 x 四次方的一半",
+          "old_offset_ms": 3.04,
+          "new_offset_ms": 3.04
+        },
+        {
+          "object_id": "e010/5",
+          "old_phrase": "最后逐项积分，代入二和零，结果是",
+          "new_phrase": "最后逐项积分，代入二和零，结果是",
+          "old_offset_ms": 17.71,
+          "new_offset_ms": 17.71
+        },
+        {
+          "object_id": "e010/6/numerator/0",
+          "old_phrase": "十五分之五十二",
+          "new_phrase": "十五分之五十二",
+          "old_offset_ms": 17.71,
+          "new_offset_ms": 17.71
+        }
+      ]
+    }
+  ]
+}

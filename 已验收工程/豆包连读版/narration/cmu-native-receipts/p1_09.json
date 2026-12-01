@@ -1,0 +1,504 @@
+{
+  "case": "p1_09",
+  "model": "doubao-seed-tts-3.0",
+  "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+  "endpoint": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+  "request_id": "c3485be7-dccd-49e1-beba-8a1227b6350e",
+  "payload": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "pcm",
+      "sample_rate": 24000
+    },
+    "voice_settings": {
+      "instructions": [
+        "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+        "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+      ],
+      "speed": 0.92
+    },
+    "enable_subtitle": true,
+    "ssml": "<speak>固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 一在 x 处的值出发，一直取到上边界 <phoneme alphabet=\"cmu\" ph=\"F AY1\">phi</phoneme> 二在 x 处的值。</speak>"
+  },
+  "target": "phi",
+  "expected_transcript": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+  "listening": "pending",
+  "http_status": 200,
+  "provider_log_id": "20261201132236996F6FAACBDEE869FE16",
+  "status": "audio_received",
+  "samples": 318309,
+  "sha256_pcm": "446f194da5cf5db7796263f31f1064eec9f9d74d9a5fa7528d62a545902677c9",
+  "alignment_events": [
+    {
+      "text": "固定 x 后，想象过这里画一条竖线。",
+      "words": [
+        {
+          "confidence": 0.80821955,
+          "word": "固",
+          "startTime": 0.055,
+          "endTime": 0.295
+        },
+        {
+          "endTime": 0.565,
+          "confidence": 0.8513165,
+          "word": "定",
+          "startTime": 0.295
+        },
+        {
+          "word": "x",
+          "startTime": 0.695,
+          "endTime": 1.045,
+          "confidence": 0.82850224
+        },
+        {
+          "endTime": 1.385,
+          "confidence": 0.876924,
+          "word": "后，",
+          "startTime": 1.045
+        },
+        {
+          "endTime": 1.865,
+          "confidence": 0.9105967,
+          "word": "想",
+          "startTime": 1.595
+        },
+        {
+          "word": "象",
+          "startTime": 1.865,
+          "endTime": 2.115,
+          "confidence": 0.92869216
+        },
+        {
+          "endTime": 2.235,
+          "confidence": 0.9422486,
+          "word": "过",
+          "startTime": 2.115
+        },
+        {
+          "endTime": 2.415,
+          "confidence": 0.98006237,
+          "word": "这",
+          "startTime": 2.235
+        },
+        {
+          "word": "里",
+          "startTime": 2.415,
+          "endTime": 2.515,
+          "confidence": 0.951816
+        },
+        {
+          "word": "画",
+          "startTime": 2.515,
+          "endTime": 2.745,
+          "confidence": 0.90622866
+        },
+        {
+          "word": "一",
+          "startTime": 2.745,
+          "endTime": 2.835,
+          "confidence": 0.86101
+        },
+        {
+          "word": "条",
+          "startTime": 2.835,
+          "endTime": 3.015,
+          "confidence": 0.9680693
+        },
+        {
+          "startTime": 3.015,
+          "endTime": 3.265,
+          "confidence": 0.97992045,
+          "word": "竖"
+        },
+        {
+          "word": "线。",
+          "startTime": 3.265,
+          "endTime": 3.625,
+          "confidence": 0.95793563
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    },
+    {
+      "text": "沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "words": [
+        {
+          "word": "沿",
+          "startTime": 4.120042,
+          "endTime": 4.205042,
+          "confidence": 0.7076626
+        },
+        {
+          "word": "着",
+          "startTime": 4.205042,
+          "endTime": 4.335042,
+          "confidence": 0.7435032
+        },
+        {
+          "startTime": 4.335042,
+          "endTime": 4.5950418,
+          "confidence": 0.8887332,
+          "word": "竖"
+        },
+        {
+          "word": "线，",
+          "startTime": 4.5950418,
+          "endTime": 5.0250416,
+          "confidence": 0.9363347
+        },
+        {
+          "word": "y",
+          "startTime": 5.245042,
+          "endTime": 5.465042,
+          "confidence": 0.7159501
+        },
+        {
+          "endTime": 5.6750417,
+          "confidence": 0.9293997,
+          "word": "从",
+          "startTime": 5.465042
+        },
+        {
+          "word": "下",
+          "startTime": 5.6750417,
+          "endTime": 5.9850416,
+          "confidence": 0.9223806
+        },
+        {
+          "word": "边",
+          "startTime": 5.9850416,
+          "endTime": 6.205042,
+          "confidence": 0.87863714
+        },
+        {
+          "word": "界",
+          "startTime": 6.205042,
+          "endTime": 6.4450417,
+          "confidence": 0.82175976
+        },
+        {
+          "word": "phi",
+          "startTime": 6.4450417,
+          "endTime": 6.6550417,
+          "confidence": 0.60319537
+        },
+        {
+          "word": "一",
+          "startTime": 6.965042,
+          "endTime": 7.305042,
+          "confidence": 0.93059987
+        },
+        {
+          "word": "在",
+          "startTime": 7.5650415,
+          "endTime": 7.7750416,
+          "confidence": 0.92571884
+        },
+        {
+          "word": "x",
+          "startTime": 7.835042,
+          "endTime": 8.195042,
+          "confidence": 0.84592545
+        },
+        {
+          "word": "处",
+          "startTime": 8.195042,
+          "endTime": 8.395042,
+          "confidence": 0.93828857
+        },
+        {
+          "word": "的",
+          "startTime": 8.395042,
+          "endTime": 8.515041,
+          "confidence": 0.91231
+        },
+        {
+          "word": "值",
+          "startTime": 8.515041,
+          "endTime": 8.705042,
+          "confidence": 0.8645029
+        },
+        {
+          "word": "出",
+          "startTime": 8.705042,
+          "endTime": 8.915042,
+          "confidence": 0.9538184
+        },
+        {
+          "startTime": 8.915042,
+          "endTime": 9.245042,
+          "confidence": 0.97484004,
+          "word": "发，"
+        },
+        {
+          "word": "一",
+          "startTime": 9.585042,
+          "endTime": 9.785042,
+          "confidence": 0.97019225
+        },
+        {
+          "confidence": 0.95915675,
+          "word": "直",
+          "startTime": 9.785042,
+          "endTime": 9.955042
+        },
+        {
+          "word": "取",
+          "startTime": 9.955042,
+          "endTime": 10.165042,
+          "confidence": 0.9305325
+        },
+        {
+          "word": "到",
+          "startTime": 10.165042,
+          "endTime": 10.3150425,
+          "confidence": 0.92490643
+        },
+        {
+          "endTime": 10.595041,
+          "confidence": 0.941574,
+          "word": "上",
+          "startTime": 10.3150425
+        },
+        {
+          "word": "边",
+          "startTime": 10.595041,
+          "endTime": 10.795042,
+          "confidence": 0.8821707
+        },
+        {
+          "word": "界",
+          "startTime": 10.795042,
+          "endTime": 11.005042,
+          "confidence": 0.854549
+        },
+        {
+          "word": "phi",
+          "startTime": 11.005042,
+          "endTime": 11.185041,
+          "confidence": 0.44931382
+        },
+        {
+          "word": "二",
+          "startTime": 11.385042,
+          "endTime": 11.645042,
+          "confidence": 0.9574759
+        },
+        {
+          "word": "在",
+          "startTime": 11.865042,
+          "endTime": 12.025042,
+          "confidence": 0.94042414
+        },
+        {
+          "confidence": 0.8125834,
+          "word": "x",
+          "startTime": 12.115042,
+          "endTime": 12.435041
+        },
+        {
+          "endTime": 12.555042,
+          "confidence": 0.6740101,
+          "word": "处",
+          "startTime": 12.435041
+        },
+        {
+          "word": "的",
+          "startTime": 12.555042,
+          "endTime": 12.615042,
+          "confidence": 0.18932429
+        },
+        {
+          "word": "值。",
+          "startTime": 12.615042,
+          "endTime": 12.675042,
+          "confidence": 0.20185071
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    }
+  ],
+  "cue_id": "p1_09",
+  "source_plan_sha256": "06528b280faee6b3d363f163d6f4c316f8bd2e29696b6187607f62a39033fb93",
+  "provider_transcript": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+  "transcript_check": "matched",
+  "normalized_expected": "固定x后想象过这里画一条竖线沿着竖线y从下边界phi一在x处的值出发一直取到上边界phi二在x处的值",
+  "normalized_returned": "固定x后想象过这里画一条竖线沿着竖线y从下边界phi一在x处的值出发一直取到上边界phi二在x处的值",
+  "retrieval": {
+    "version": "2026-12-01.1",
+    "checked_on": "2026-12-01",
+    "method": "exact_letter_index",
+    "profile": "math-en",
+    "corpus_sha256": "ee1ac58d5fbf501254e23bdbd4e9dcba30005a9149961a9e8d6e92d3e0c66429",
+    "query_spans": [
+      {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "letter": "phi"
+      },
+      {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "letter": "phi"
+      }
+    ],
+    "hits": [
+      {
+        "id": "phi/course",
+        "letter": "phi",
+        "variant": "course",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "source_ids": [
+          "course"
+        ],
+        "selection_basis": "既有课程发音档案",
+        "guide": "数学字母 phi 按英语字母名称连读，课程音标为 ipa faɪ。",
+        "sources": [
+          {
+            "id": "course",
+            "title": "课程希腊字母发音档案",
+            "path": "references/math-lexicon/greek-letters.json",
+            "version": "2026-11-25-zh-female-greek-v1",
+            "scope": "当前课程的英语字母名选择"
+          }
+        ]
+      },
+      {
+        "id": "phi/en-fai",
+        "letter": "phi",
+        "variant": "en-fai",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "cmu": "F AY1",
+        "source_ids": [
+          "cambridge-phi",
+          "oxford-phi",
+          "valdosta-math"
+        ],
+        "selection_basis": "2026-12-01 课程使用者指定：与 fly 的元音相同，开头只有 f。英语词典及数理课堂资料均有此读法。",
+        "guide": "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。",
+        "sources": [
+          {
+            "id": "cambridge-phi",
+            "title": "Cambridge Dictionary — English pronunciation of phi",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/phi",
+            "scope": "English, UK and US"
+          },
+          {
+            "id": "oxford-phi",
+            "title": "Oxford Advanced American Dictionary — phi",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/phi",
+            "scope": "North American English"
+          },
+          {
+            "id": "valdosta-math",
+            "title": "Valdosta State University — Greek Alphabet Commonly used in Math and Physics",
+            "url": "https://barnbaum.valdosta.edu/personal/teaching_MISC/greek.htm",
+            "scope": "US mathematics and physics classroom, row for the named letter"
+          }
+        ]
+      },
+      {
+        "id": "phi/en-fii",
+        "letter": "phi",
+        "variant": "en-fii",
+        "language": "en",
+        "alphabet": "ipa",
+        "phonemes": "fiː",
+        "cmu": "F IY1",
+        "source_ids": [
+          "valdosta-math",
+          "hmc-math"
+        ],
+        "selection_basis": "部分英语数理课程使用与 fee 同音的变体。",
+        "guide": "数学符号 phi 读成一个英语音节 /fiː/，与英语 fee 同音。",
+        "sources": [
+          {
+            "id": "valdosta-math",
+            "title": "Valdosta State University — Greek Alphabet Commonly used in Math and Physics",
+            "url": "https://barnbaum.valdosta.edu/personal/teaching_MISC/greek.htm",
+            "scope": "US mathematics and physics classroom, row for the named letter"
+          },
+          {
+            "id": "hmc-math",
+            "title": "Harvey Mudd College CS 152 — Greek Mathematical Symbols",
+            "url": "https://www.cs.hmc.edu/~rhodes/cs152/handouts/GreekSymbols.pdf",
+            "scope": "US mathematics teaching handout, table 1, row named in the reading record"
+          }
+        ]
+      },
+      {
+        "id": "phi/el-fi",
+        "letter": "phi",
+        "variant": "el-fi",
+        "language": "el",
+        "alphabet": "ipa",
+        "phonemes": "fi",
+        "source_ids": [
+          "modern-el-phi"
+        ],
+        "selection_basis": "现代希腊语的字母名 φι。词典给出 [fí]，这里以 /fi/ 记录音段。",
+        "guide": "在现代希腊语中，字母名 φι 发一个音节 /fi/。",
+        "sources": [
+          {
+            "id": "modern-el-phi",
+            "title": "Dictionary of Standard Modern Greek — φι, Centre for the Greek Language",
+            "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%A6",
+            "scope": "Modern Greek letter name. Dictionary transcription [fí]."
+          }
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "letter": "phi",
+        "variant": "en-fai",
+        "record_id": "phi/en-fai",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "cmu": "F AY1",
+        "guide": "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。",
+        "alias": null,
+        "source_ids": [
+          "cambridge-phi",
+          "oxford-phi",
+          "valdosta-math"
+        ],
+        "selection_basis": "2026-12-01 课程使用者指定：与 fly 的元音相同，开头只有 f。英语词典及数理课堂资料均有此读法。",
+        "acoustic_verification": "pending"
+      }
+    ],
+    "selected_evidence_sha256": "738091adde267c0e90f60aa3a0763426133c7291dc10bd590e2a27d428678a28"
+  },
+  "phi_windows": [
+    {
+      "spoken_span": [
+        30,
+        33
+      ],
+      "independent_service_interval": true,
+      "start_sample": 154680,
+      "end_sample": 159720,
+      "file": "p1_09-phi-1.wav"
+    },
+    {
+      "spoken_span": [
+        53,
+        56
+      ],
+      "independent_service_interval": true,
+      "start_sample": 264120,
+      "end_sample": 268440,
+      "file": "p1_09-phi-2.wav"
+    }
+  ],
+  "human_verdict": "pending"
+}

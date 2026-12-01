@@ -1,0 +1,101 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "x 平方，小于等于 y，小于等于二 x。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "350fbeb532df16778c886f32aafed38086a8212a1a9cbaddd6d483d24f4c482c",
+    "source_event_hash": "2379a9e78462955f1daf0552193f545804df18bf36cd68de1dea8946f8857a84"
+  },
+  "cache_key": "1b0ddca2de72de4dcf4be10987b3d9935efa64590b9fd47eaac2ed1c644cfcdf",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3396660,
+      "text": "x",
+      "start_s": 0.104333,
+      "end_s": 0.443999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4440410,
+      "duration": 5570830,
+      "text": "平方",
+      "start_s": 0.444041,
+      "end_s": 1.001124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12592500,
+      "duration": 3532500,
+      "text": "小于",
+      "start_s": 1.25925,
+      "end_s": 1.6125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16260830,
+      "duration": 2989160,
+      "text": "等于",
+      "start_s": 1.626083,
+      "end_s": 1.924999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19250000,
+      "duration": 3125000,
+      "text": "y",
+      "start_s": 1.925,
+      "end_s": 2.2375
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24956660,
+      "duration": 3668330,
+      "text": "小于",
+      "start_s": 2.495666,
+      "end_s": 2.862499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28760830,
+      "duration": 2853330,
+      "text": "等于",
+      "start_s": 2.876083,
+      "end_s": 3.161416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31885830,
+      "duration": 2445830,
+      "text": "二",
+      "start_s": 3.188583,
+      "end_s": 3.433166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34331660,
+      "duration": 4755410,
+      "text": "x",
+      "start_s": 3.433166,
+      "end_s": 3.908707
+    }
+  ],
+  "events_sha256": "2379a9e78462955f1daf0552193f545804df18bf36cd68de1dea8946f8857a84",
+  "metrics": {
+    "audio_sha256": "d0ede8d64b84429ae350032d6a5c177e9d63bb8aec790c1b2d6dafaf65743d1e",
+    "pcm_sha256": "350fbeb532df16778c886f32aafed38086a8212a1a9cbaddd6d483d24f4c482c",
+    "sample_rate": 24000,
+    "sample_count": 108864,
+    "duration_s": 4.536,
+    "peak_dbfs": -4.3507,
+    "clipped_samples": 0
+  }
+}

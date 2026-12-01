@@ -1,0 +1,6 @@
+Collecting cmudict==1.1.1
+  Downloading cmudict-1.1.1-py3-none-any.whl.metadata (3.6 kB)
+Downloading cmudict-1.1.1-py3-none-any.whl (939 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 939.7/939.7 kB 604.1 kB/s  0:00:03
+Saved ~/codex-workspace/board-video-runs/phasec_20261123_1212/narration-20261125-pronunciation/qa/lexicon/cmudict-1.1.1-py3-none-any.whl
+Successfully downloaded cmudict

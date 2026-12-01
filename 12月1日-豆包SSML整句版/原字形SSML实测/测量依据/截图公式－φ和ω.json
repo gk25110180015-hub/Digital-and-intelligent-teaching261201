@@ -1,0 +1,276 @@
+{
+  "case": "image-formula",
+  "endpoint": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+  "payload": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "pcm",
+      "sample_rate": 24000
+    },
+    "voice_settings": {
+      "instructions": [
+        "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+      ],
+      "speed": 0.92
+    },
+    "enable_subtitle": true,
+    "ssml": "<speak><phoneme alphabet=\"ipa\" ph=\"faɪ\">φ</phoneme>括号x括号，等于正弦括号内<phoneme alphabet=\"ipa\" ph=\"ˈəʊmɪɡə\">ω</phoneme>t</speak>",
+    "text_type": "ssml"
+  },
+  "template": "{0}括号x括号，等于正弦括号内{1}t",
+  "targets": [
+    [
+      "φ",
+      "faɪ"
+    ],
+    [
+      "ω",
+      "ˈəʊmɪɡə"
+    ]
+  ],
+  "expected": "φ括号x括号，等于正弦括号内ωt",
+  "request_id": "ba0278db-32ee-48be-ac3d-512d8065cb0b",
+  "human_listening": "pending",
+  "status": "audio_received",
+  "http_status": 200,
+  "provider_log_id": "20261201143921245B8713E25E28723213",
+  "sample_count": 130579,
+  "sha256_pcm": "f3f7cc55deb1f205b153def67504b15403ba30029c6f3d418419f8e0355da5f6",
+  "words": [
+    {
+      "text": "φ",
+      "start_ms": 265,
+      "end_ms": 295,
+      "source": "provider"
+    },
+    {
+      "text": "括",
+      "start_ms": 375,
+      "end_ms": 535,
+      "source": "provider"
+    },
+    {
+      "text": "号",
+      "start_ms": 535,
+      "end_ms": 815,
+      "source": "provider"
+    },
+    {
+      "text": "x",
+      "start_ms": 925,
+      "end_ms": 1325,
+      "source": "provider"
+    },
+    {
+      "text": "括",
+      "start_ms": 1325,
+      "end_ms": 1485,
+      "source": "provider"
+    },
+    {
+      "text": "号，",
+      "start_ms": 1485,
+      "end_ms": 1875,
+      "source": "provider"
+    },
+    {
+      "text": "等",
+      "start_ms": 2325,
+      "end_ms": 2555,
+      "source": "provider"
+    },
+    {
+      "text": "于",
+      "start_ms": 2555,
+      "end_ms": 2745,
+      "source": "provider"
+    },
+    {
+      "text": "正",
+      "start_ms": 2745,
+      "end_ms": 2975,
+      "source": "provider"
+    },
+    {
+      "text": "弦",
+      "start_ms": 2975,
+      "end_ms": 3285,
+      "source": "provider"
+    },
+    {
+      "text": "括",
+      "start_ms": 3285,
+      "end_ms": 3435,
+      "source": "provider"
+    },
+    {
+      "text": "号",
+      "start_ms": 3435,
+      "end_ms": 3645,
+      "source": "provider"
+    },
+    {
+      "text": "内",
+      "start_ms": 3645,
+      "end_ms": 3875,
+      "source": "provider"
+    },
+    {
+      "text": "ω",
+      "start_ms": 3875,
+      "end_ms": 3905,
+      "source": "provider"
+    },
+    {
+      "text": "t",
+      "start_ms": 4725,
+      "end_ms": 5185,
+      "source": "provider"
+    }
+  ],
+  "provider_transcript": "φ 括号x括号，等于正弦括号内 ω t",
+  "normalized_transcript_matches": true,
+  "target_windows": [
+    {
+      "target": "φ",
+      "requested_ph": "faɪ",
+      "status": "separate_provider_window",
+      "returned_text": "φ",
+      "samples": [
+        6360,
+        7080
+      ],
+      "returned_tokens": [
+        "φ"
+      ],
+      "file": "image-formula-target1.wav"
+    },
+    {
+      "target": "ω",
+      "requested_ph": "ˈəʊmɪɡə",
+      "status": "separate_provider_window",
+      "returned_text": "ω",
+      "neighbor_gap_samples": [
+        93000,
+        113400
+      ],
+      "samples": [
+        93000,
+        93720
+      ],
+      "returned_tokens": [
+        "ω"
+      ],
+      "file": "image-formula-target2.wav"
+    }
+  ],
+  "service_events_except_audio": [
+    {
+      "event": "ready",
+      "session_id": "08b97782-f487-4c82-a39f-ebfd1518d304"
+    },
+    {
+      "text": "φ 括号x括号，等于正弦括号内 ω t",
+      "words": [
+        {
+          "word": "φ",
+          "startTime": 0.265,
+          "endTime": 0.295,
+          "confidence": 0.2584834
+        },
+        {
+          "word": "括",
+          "startTime": 0.375,
+          "endTime": 0.535,
+          "confidence": 0.78478926
+        },
+        {
+          "word": "号",
+          "startTime": 0.535,
+          "endTime": 0.815,
+          "confidence": 0.8796452
+        },
+        {
+          "word": "x",
+          "startTime": 0.925,
+          "endTime": 1.325,
+          "confidence": 0.8715715
+        },
+        {
+          "word": "括",
+          "startTime": 1.325,
+          "endTime": 1.485,
+          "confidence": 0.52314657
+        },
+        {
+          "word": "号，",
+          "startTime": 1.485,
+          "endTime": 1.875,
+          "confidence": 0.8903157
+        },
+        {
+          "word": "等",
+          "startTime": 2.325,
+          "endTime": 2.555,
+          "confidence": 0.8389592
+        },
+        {
+          "word": "于",
+          "startTime": 2.555,
+          "endTime": 2.745,
+          "confidence": 0.9497931
+        },
+        {
+          "confidence": 0.95924604,
+          "word": "正",
+          "startTime": 2.745,
+          "endTime": 2.975
+        },
+        {
+          "confidence": 0.90975386,
+          "word": "弦",
+          "startTime": 2.975,
+          "endTime": 3.285
+        },
+        {
+          "startTime": 3.285,
+          "endTime": 3.435,
+          "confidence": 0.92340803,
+          "word": "括"
+        },
+        {
+          "word": "号",
+          "startTime": 3.435,
+          "endTime": 3.645,
+          "confidence": 0.9522521
+        },
+        {
+          "endTime": 3.875,
+          "confidence": 0.8477435,
+          "word": "内",
+          "startTime": 3.645
+        },
+        {
+          "word": "ω",
+          "startTime": 3.875,
+          "endTime": 3.905,
+          "confidence": 0.22578357
+        },
+        {
+          "confidence": 0.89395326,
+          "word": "t",
+          "startTime": 4.725,
+          "endTime": 5.185
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    },
+    {
+      "reason": "TTS_STREAM_FINAL_REASON_CLOSED",
+      "is_final": true,
+      "event": "final"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "text": "取线。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6793330,
+      "text": "取线",
+      "start_s": 0.104333,
+      "end_s": 0.783666
+    }
+  ],
+  "rate": "-8%"
+}

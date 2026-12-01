@@ -1,0 +1,184 @@
+{
+  "method": "Decode RGB frames of final H.264. Measure ink at original vector-object mask. Pure observation sampled at mapped word onset, or cue start for a provider without word timing. Moving target requires newly visible ink against its previous frame.",
+  "checks": [
+    {
+      "cue": "p1_07",
+      "text": "phi 一",
+      "object_id": "e006/16/base",
+      "reference_pixels": 237,
+      "visible_ink_threshold": 8,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 1952,
+      "first_new_ink_frame": 1952,
+      "audio_s": 39.02525,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 14.75
+    },
+    {
+      "cue": "p1_07",
+      "text": "phi 二",
+      "object_id": "e006/23/base",
+      "reference_pixels": 224,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 2219,
+      "first_new_ink_frame": 2219,
+      "audio_s": 44.37525,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 4.75
+    },
+    {
+      "cue": "p1_09",
+      "text": "phi 一",
+      "object_id": "e007/run27/0/base",
+      "reference_pixels": 121,
+      "visible_ink_threshold": 4,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 2966,
+      "first_new_ink_frame": 2966,
+      "audio_s": 59.31270833333333,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 7.29
+    },
+    {
+      "cue": "p1_09",
+      "text": "phi 二",
+      "object_id": "e007/run40/0/base",
+      "reference_pixels": 120,
+      "visible_ink_threshold": 4,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 3208,
+      "first_new_ink_frame": 3208,
+      "audio_s": 64.14270833333333,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 17.29
+    },
+    {
+      "cue": "p1_13",
+      "text": "phi 一",
+      "object_id": "e009/12/body/0/sub/0/base",
+      "reference_pixels": 202,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 4624,
+      "first_new_ink_frame": 4624,
+      "audio_s": 92.46829166666666,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 11.71
+    },
+    {
+      "cue": "p1_13",
+      "text": "phi 二",
+      "object_id": "e009/12/body/0/sup/0/base",
+      "reference_pixels": 203,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 4774,
+      "first_new_ink_frame": 4774,
+      "audio_s": 95.47829166666666,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 1.71
+    },
+    {
+      "cue": "p1_13_observe",
+      "text": "方括号",
+      "audio_s": 105.60012499999999,
+      "sampled_s": 105.62,
+      "probe": "provider_word",
+      "object_coverage": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/left",
+          "reference_pixels": 650,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/right",
+          "reference_pixels": 463,
+          "covered_fraction": 0.9957
+        }
+      ],
+      "all_visible": true
+    },
+    {
+      "cue": "p1_16",
+      "text": "phi 一",
+      "object_id": "e011/14/sub/0/base",
+      "reference_pixels": 210,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 6496,
+      "first_new_ink_frame": 6496,
+      "audio_s": 129.91216666666668,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 7.83
+    },
+    {
+      "cue": "p1_16",
+      "text": "phi 二",
+      "object_id": "e011/14/sup/0/base",
+      "reference_pixels": 208,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 6638,
+      "first_new_ink_frame": 6638,
+      "audio_s": 132.75216666666665,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 7.83
+    },
+    {
+      "cue": "p3_12_observe",
+      "text": "方括号",
+      "audio_s": 103.81887499999999,
+      "sampled_s": 103.82,
+      "probe": "provider_word",
+      "object_coverage": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/base/right",
+          "reference_pixels": 423,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/base",
+          "reference_pixels": 171,
+          "covered_fraction": 0.9064
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/sup",
+          "reference_pixels": 125,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/0",
+          "reference_pixels": 182,
+          "covered_fraction": 0.9341
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/1",
+          "reference_pixels": 164,
+          "covered_fraction": 0.939
+        }
+      ],
+      "all_visible": true
+    },
+    {
+      "cue": "p3_14",
+      "text": "十五分之五十二",
+      "object_id": "e010/6/numerator/0",
+      "reference_pixels": 231,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 6561,
+      "first_new_ink_frame": 6561,
+      "audio_s": 131.20229166666667,
+      "audio_onset_source": "provider_span",
+      "observed_offset_ms": 17.71
+    }
+  ]
+}

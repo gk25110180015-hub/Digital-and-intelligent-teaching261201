@@ -1,0 +1,970 @@
+{
+  "passed": true,
+  "per_term_count": {
+    "double-integral": 8,
+    "phi": 8,
+    "psi": 4,
+    "curve": 3,
+    "difference": 1,
+    "prime": 1
+  },
+  "occurrences": [
+    {
+      "utterance_id": "p1_02",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 121051,
+      "audio_end_sample": 146371,
+      "decoded_correlation": 0.999978,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p1_07",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 943448,
+      "audio_end_sample": 955208,
+      "decoded_correlation": 0.999975,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_07",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 1026347,
+      "audio_end_sample": 1038107,
+      "decoded_correlation": 0.999988,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_09",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 1249917,
+      "audio_end_sample": 1261677,
+      "decoded_correlation": 0.999988,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_09",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 1317010,
+      "audio_end_sample": 1328770,
+      "decoded_correlation": 0.99999,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_11",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 1647895,
+      "audio_end_sample": 1673215,
+      "decoded_correlation": 0.999976,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p1_13",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 1837274,
+      "audio_end_sample": 1849034,
+      "decoded_correlation": 0.999983,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_13",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 1875993,
+      "audio_end_sample": 1887753,
+      "decoded_correlation": 0.999988,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_15",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 2107541,
+      "audio_end_sample": 2132861,
+      "decoded_correlation": 0.999976,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p1_16",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 2256653,
+      "audio_end_sample": 2268413,
+      "decoded_correlation": 0.999991,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p1_16",
+      "token": "phi",
+      "spoken_phones": "faɪ",
+      "audio_start_sample": 2294700,
+      "audio_end_sample": 2306460,
+      "decoded_correlation": 0.999979,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "fie."
+    },
+    {
+      "utterance_id": "p2_06",
+      "token": "psi",
+      "spoken_phones": "saɪ",
+      "audio_start_sample": 2891672,
+      "audio_end_sample": 2904632,
+      "decoded_correlation": 0.999979,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "sigh."
+    },
+    {
+      "utterance_id": "p2_06",
+      "token": "psi",
+      "spoken_phones": "saɪ",
+      "audio_start_sample": 2973292,
+      "audio_end_sample": 2986252,
+      "decoded_correlation": 0.999983,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "sigh."
+    },
+    {
+      "utterance_id": "p2_08",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 3297175,
+      "audio_end_sample": 3322495,
+      "decoded_correlation": 0.999971,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p2_10",
+      "token": "psi",
+      "spoken_phones": "saɪ",
+      "audio_start_sample": 3486100,
+      "audio_end_sample": 3499060,
+      "decoded_correlation": 0.999984,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "sigh."
+    },
+    {
+      "utterance_id": "p2_10",
+      "token": "psi",
+      "spoken_phones": "saɪ",
+      "audio_start_sample": 3515844,
+      "audio_end_sample": 3528804,
+      "decoded_correlation": 0.999984,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "en-US-JennyNeural",
+      "source_term": "sigh."
+    },
+    {
+      "utterance_id": "p2_13",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 3998935,
+      "audio_end_sample": 4024255,
+      "decoded_correlation": 0.999975,
+      "file": "01_累次积分公式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p3_02",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 172283,
+      "audio_end_sample": 197603,
+      "decoded_correlation": 0.999977,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p3_03",
+      "token": "curve",
+      "spoken_phones": "qu3 xian4",
+      "audio_start_sample": 256712,
+      "audio_end_sample": 271832,
+      "decoded_correlation": 0.999926,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "取线。"
+    },
+    {
+      "utterance_id": "p3_05",
+      "token": "curve",
+      "spoken_phones": "qu3 xian4",
+      "audio_start_sample": 532577,
+      "audio_end_sample": 547697,
+      "decoded_correlation": 0.999934,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "取线。"
+    },
+    {
+      "utterance_id": "p3_12",
+      "token": "difference",
+      "spoken_phones": "zuo4 cha1",
+      "audio_start_sample": 1588516,
+      "audio_end_sample": 1604236,
+      "decoded_correlation": 0.999967,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "做插。"
+    },
+    {
+      "utterance_id": "p4_02",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 2139323,
+      "audio_end_sample": 2164643,
+      "decoded_correlation": 0.999976,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "p4_03",
+      "token": "curve",
+      "spoken_phones": "qu3 xian4",
+      "audio_start_sample": 2223800,
+      "audio_end_sample": 2238920,
+      "decoded_correlation": 0.999923,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "取线。"
+    },
+    {
+      "utterance_id": "p4_11",
+      "token": "double-integral",
+      "spoken_phones": "er4 chong2 ji1 fen1",
+      "audio_start_sample": 3235437,
+      "audio_end_sample": 3260757,
+      "decoded_correlation": 0.999973,
+      "file": "02_累次积分例题.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "二虫积分。"
+    },
+    {
+      "utterance_id": "probe_prime",
+      "token": "prime",
+      "spoken_phones": "pie3",
+      "audio_start_sample": 73820,
+      "audio_end_sample": 84140,
+      "decoded_correlation": 0.999983,
+      "file": "03_数学口读四式.mp4",
+      "source_voice": "zh-CN-XiaoxiaoNeural",
+      "source_term": "苤。"
+    }
+  ],
+  "pauses": [
+    {
+      "utterance_id": "p1_02",
+      "length_ms": 200.0,
+      "interior_rms_dbfs": -102.84
+    }
+  ],
+  "mandarin_pitch_trace": {
+    "double-integral": {
+      "utterance_id": "p1_02",
+      "token_start_s": 5.0437916666666665,
+      "f0_hz_vs_relative_seconds": [
+        [
+          0.03,
+          320.0
+        ],
+        [
+          0.04,
+          315.8
+        ],
+        [
+          0.05,
+          315.8
+        ],
+        [
+          0.06,
+          315.8
+        ],
+        [
+          0.07,
+          315.8
+        ],
+        [
+          0.08,
+          315.8
+        ],
+        [
+          0.09,
+          311.7
+        ],
+        [
+          0.1,
+          307.7
+        ],
+        [
+          0.11,
+          303.8
+        ],
+        [
+          0.12,
+          300.0
+        ],
+        [
+          0.13,
+          292.7
+        ],
+        [
+          0.14,
+          282.4
+        ],
+        [
+          0.15,
+          275.9
+        ],
+        [
+          0.16,
+          263.7
+        ],
+        [
+          0.17,
+          258.1
+        ],
+        [
+          0.18,
+          252.6
+        ],
+        [
+          0.19,
+          244.9
+        ],
+        [
+          0.2,
+          218.2
+        ],
+        [
+          0.21,
+          228.6
+        ],
+        [
+          0.22,
+          228.6
+        ],
+        [
+          0.33,
+          210.5
+        ],
+        [
+          0.34,
+          206.9
+        ],
+        [
+          0.35,
+          203.4
+        ],
+        [
+          0.36,
+          200.0
+        ],
+        [
+          0.37,
+          198.3
+        ],
+        [
+          0.38,
+          195.1
+        ],
+        [
+          0.39,
+          193.5
+        ],
+        [
+          0.4,
+          193.5
+        ],
+        [
+          0.41,
+          193.5
+        ],
+        [
+          0.42,
+          195.1
+        ],
+        [
+          0.43,
+          198.3
+        ],
+        [
+          0.44,
+          201.7
+        ],
+        [
+          0.45,
+          205.1
+        ],
+        [
+          0.46,
+          206.9
+        ],
+        [
+          0.47,
+          208.7
+        ],
+        [
+          0.48,
+          208.7
+        ],
+        [
+          0.49,
+          214.3
+        ],
+        [
+          0.58,
+          292.7
+        ],
+        [
+          0.59,
+          285.7
+        ],
+        [
+          0.6,
+          285.7
+        ],
+        [
+          0.61,
+          289.2
+        ],
+        [
+          0.62,
+          292.7
+        ],
+        [
+          0.63,
+          292.7
+        ],
+        [
+          0.64,
+          296.3
+        ],
+        [
+          0.65,
+          296.3
+        ],
+        [
+          0.66,
+          296.3
+        ],
+        [
+          0.67,
+          296.3
+        ],
+        [
+          0.68,
+          296.3
+        ],
+        [
+          0.69,
+          289.2
+        ],
+        [
+          0.81,
+          311.7
+        ],
+        [
+          0.82,
+          296.3
+        ],
+        [
+          0.83,
+          289.2
+        ],
+        [
+          0.84,
+          289.2
+        ],
+        [
+          0.85,
+          285.7
+        ],
+        [
+          0.86,
+          282.4
+        ],
+        [
+          0.87,
+          279.1
+        ],
+        [
+          0.88,
+          272.7
+        ],
+        [
+          0.89,
+          269.7
+        ],
+        [
+          0.9,
+          263.7
+        ],
+        [
+          0.91,
+          263.7
+        ],
+        [
+          0.92,
+          263.7
+        ],
+        [
+          0.93,
+          263.7
+        ],
+        [
+          0.94,
+          266.7
+        ],
+        [
+          0.95,
+          266.7
+        ],
+        [
+          0.96,
+          266.7
+        ],
+        [
+          0.97,
+          269.7
+        ],
+        [
+          0.98,
+          269.7
+        ],
+        [
+          0.99,
+          266.7
+        ],
+        [
+          1.0,
+          260.9
+        ],
+        [
+          1.01,
+          247.4
+        ],
+        [
+          1.02,
+          237.6
+        ],
+        [
+          1.03,
+          255.3
+        ]
+      ]
+    },
+    "curve": {
+      "utterance_id": "p3_03",
+      "token_start_s": 10.696333333333333,
+      "f0_hz_vs_relative_seconds": [
+        [
+          0.17,
+          218.2
+        ],
+        [
+          0.18,
+          212.4
+        ],
+        [
+          0.19,
+          208.7
+        ],
+        [
+          0.2,
+          205.1
+        ],
+        [
+          0.21,
+          201.7
+        ],
+        [
+          0.22,
+          198.3
+        ],
+        [
+          0.23,
+          193.5
+        ],
+        [
+          0.24,
+          192.0
+        ],
+        [
+          0.25,
+          192.0
+        ],
+        [
+          0.26,
+          195.1
+        ],
+        [
+          0.42,
+          324.3
+        ],
+        [
+          0.43,
+          320.0
+        ],
+        [
+          0.44,
+          320.0
+        ],
+        [
+          0.45,
+          320.0
+        ],
+        [
+          0.46,
+          320.0
+        ],
+        [
+          0.47,
+          320.0
+        ],
+        [
+          0.48,
+          315.8
+        ],
+        [
+          0.49,
+          311.7
+        ],
+        [
+          0.5,
+          311.7
+        ],
+        [
+          0.51,
+          303.8
+        ],
+        [
+          0.52,
+          296.3
+        ],
+        [
+          0.53,
+          289.2
+        ],
+        [
+          0.54,
+          275.9
+        ],
+        [
+          0.55,
+          258.1
+        ],
+        [
+          0.56,
+          247.4
+        ],
+        [
+          0.57,
+          233.0
+        ],
+        [
+          0.58,
+          222.2
+        ],
+        [
+          0.59,
+          216.2
+        ],
+        [
+          0.6,
+          220.2
+        ]
+      ]
+    },
+    "difference": {
+      "utterance_id": "p3_12",
+      "token_start_s": 66.18816666666666,
+      "f0_hz_vs_relative_seconds": [
+        [
+          0.1,
+          333.3
+        ],
+        [
+          0.11,
+          324.3
+        ],
+        [
+          0.12,
+          324.3
+        ],
+        [
+          0.13,
+          320.0
+        ],
+        [
+          0.14,
+          315.8
+        ],
+        [
+          0.15,
+          311.7
+        ],
+        [
+          0.16,
+          307.7
+        ],
+        [
+          0.17,
+          300.0
+        ],
+        [
+          0.18,
+          292.7
+        ],
+        [
+          0.19,
+          289.2
+        ],
+        [
+          0.2,
+          282.4
+        ],
+        [
+          0.21,
+          272.7
+        ],
+        [
+          0.22,
+          266.7
+        ],
+        [
+          0.23,
+          260.9
+        ],
+        [
+          0.24,
+          255.3
+        ],
+        [
+          0.25,
+          247.4
+        ],
+        [
+          0.26,
+          218.2
+        ],
+        [
+          0.27,
+          216.2
+        ],
+        [
+          0.43,
+          292.7
+        ],
+        [
+          0.44,
+          296.3
+        ],
+        [
+          0.45,
+          296.3
+        ],
+        [
+          0.46,
+          296.3
+        ],
+        [
+          0.47,
+          296.3
+        ],
+        [
+          0.48,
+          296.3
+        ],
+        [
+          0.49,
+          296.3
+        ],
+        [
+          0.5,
+          296.3
+        ],
+        [
+          0.51,
+          296.3
+        ],
+        [
+          0.52,
+          300.0
+        ],
+        [
+          0.53,
+          300.0
+        ],
+        [
+          0.54,
+          300.0
+        ],
+        [
+          0.55,
+          300.0
+        ],
+        [
+          0.56,
+          300.0
+        ],
+        [
+          0.57,
+          300.0
+        ]
+      ]
+    },
+    "prime": {
+      "utterance_id": "probe_prime",
+      "token_start_s": 3.075833333333333,
+      "f0_hz_vs_relative_seconds": [
+        [
+          0.13,
+          255.3
+        ],
+        [
+          0.14,
+          237.6
+        ],
+        [
+          0.15,
+          230.8
+        ],
+        [
+          0.16,
+          228.6
+        ],
+        [
+          0.17,
+          224.3
+        ],
+        [
+          0.18,
+          222.2
+        ],
+        [
+          0.19,
+          220.2
+        ],
+        [
+          0.2,
+          218.2
+        ],
+        [
+          0.21,
+          216.2
+        ],
+        [
+          0.22,
+          214.3
+        ],
+        [
+          0.23,
+          210.5
+        ],
+        [
+          0.24,
+          208.7
+        ],
+        [
+          0.25,
+          206.9
+        ],
+        [
+          0.26,
+          205.1
+        ],
+        [
+          0.27,
+          205.1
+        ],
+        [
+          0.28,
+          205.1
+        ],
+        [
+          0.29,
+          205.1
+        ],
+        [
+          0.3,
+          203.4
+        ],
+        [
+          0.31,
+          205.1
+        ],
+        [
+          0.32,
+          208.7
+        ],
+        [
+          0.33,
+          208.7
+        ],
+        [
+          0.34,
+          210.5
+        ],
+        [
+          0.35,
+          216.2
+        ],
+        [
+          0.36,
+          218.2
+        ],
+        [
+          0.37,
+          218.2
+        ],
+        [
+          0.38,
+          220.2
+        ],
+        [
+          0.39,
+          222.2
+        ],
+        [
+          0.4,
+          220.2
+        ]
+      ]
+    }
+  },
+  "scope": "First occurrence pitch measurements describe decoded voiced frames. Lexical tones come from the pronunciation entry and the recorded reading carrier."
+}

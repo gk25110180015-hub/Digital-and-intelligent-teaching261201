@@ -1,0 +1,519 @@
+{
+  "passed": true,
+  "template_utterances": 61,
+  "affected_utterances": 19,
+  "pronunciation_counts": {
+    "double_integral": 8,
+    "phi": 8,
+    "psi": 4,
+    "curve": 3,
+    "difference": 1,
+    "prime": 1
+  },
+  "board_objects_preserved": true,
+  "reproducible": true,
+  "rows": [
+    {
+      "project": "pages",
+      "id": "p1_02",
+      "spoken_text": "累次积分，是把二重积分化成两个定积分，依次计算。",
+      "tts_text": "累次积分，是把二重积分，化成两个定积分，依次计算。",
+      "spans": [
+        {
+          "start": 7,
+          "end": 11,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": [
+        {
+          "after": 11,
+          "kind": "short",
+          "term_id": "double_integral"
+        }
+      ]
+    },
+    {
+      "project": "pages",
+      "id": "p1_07",
+      "spoken_text": "phi一 x，小于等于 y，小于等于phi二 x。",
+      "tts_text": "phi一 x，小于等于 y，小于等于phi二 x。",
+      "spans": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p1_09",
+      "spoken_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "tts_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "spans": [
+        {
+          "start": 13,
+          "end": 16,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p1_11",
+      "spoken_text": "f x y，在区域 D 上的二重积分，等于。",
+      "tts_text": "f x y，在区域 D 上的二重积分，等于。",
+      "spans": [
+        {
+          "start": 14,
+          "end": 18,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p1_13",
+      "spoken_text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "tts_text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spans": [
+        {
+          "start": 6,
+          "end": 9,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p1_15",
+      "spoken_text": "f x y 在区域 D 上的二重积分，等于。",
+      "tts_text": "f x y 在区域 D 上的二重积分，等于。",
+      "spans": [
+        {
+          "start": 14,
+          "end": 18,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p1_16",
+      "spoken_text": "外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "tts_text": "外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "spans": [
+        {
+          "start": 19,
+          "end": 22,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 27,
+          "end": 30,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p2_06",
+      "spoken_text": "psi一 y，小于等于 x，小于等于psi二 y。",
+      "tts_text": "psi一 y，小于等于 x，小于等于psi二 y。",
+      "spans": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "psi",
+          "term_id": "psi",
+          "language": "en-US",
+          "phonemes": "saɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "普赛",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "text": "psi",
+          "term_id": "psi",
+          "language": "en-US",
+          "phonemes": "saɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "普赛",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p2_08",
+      "spoken_text": "f x y，在区域 D 上的二重积分，等于。",
+      "tts_text": "f x y，在区域 D 上的二重积分，等于。",
+      "spans": [
+        {
+          "start": 14,
+          "end": 18,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p2_10",
+      "spoken_text": "内层，x 从psi一 y 到psi二 y，对 f x y 积分。",
+      "tts_text": "内层，x 从psi一 y 到psi二 y，对 f x y 积分。",
+      "spans": [
+        {
+          "start": 6,
+          "end": 9,
+          "text": "psi",
+          "term_id": "psi",
+          "language": "en-US",
+          "phonemes": "saɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "普赛",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "text": "psi",
+          "term_id": "psi",
+          "language": "en-US",
+          "phonemes": "saɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "普赛",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p2_13",
+      "spoken_text": "f x y，在区域 D 上的二重积分，等于。",
+      "tts_text": "f x y，在区域 D 上的二重积分，等于。",
+      "spans": [
+        {
+          "start": 14,
+          "end": 18,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p3_02",
+      "spoken_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "tts_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "spans": [
+        {
+          "start": 24,
+          "end": 28,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p3_03",
+      "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "spans": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "曲线",
+          "term_id": "curve",
+          "language": "zh-CN",
+          "phonemes": "qu3 xian4",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "曲线",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p3_05",
+      "spoken_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "tts_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "spans": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "曲线",
+          "term_id": "curve",
+          "language": "zh-CN",
+          "phonemes": "qu3 xian4",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "曲线",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p3_12",
+      "spoken_text": "取上限二 x，下限 x 平方，作差。",
+      "tts_text": "取上限二 x，下限 x 平方，作差。",
+      "spans": [
+        {
+          "start": 15,
+          "end": 17,
+          "text": "作差",
+          "term_id": "difference",
+          "language": "zh-CN",
+          "phonemes": "zuo4 cha1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "作差",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p4_02",
+      "spoken_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "tts_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "spans": [
+        {
+          "start": 24,
+          "end": 28,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p4_03",
+      "spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "tts_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "spans": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "曲线",
+          "term_id": "curve",
+          "language": "zh-CN",
+          "phonemes": "qu3 xian4",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "曲线",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "pages",
+      "id": "p4_11",
+      "spoken_text": "由此可见，确定积分区域的表示方式，是计算二重积分的基础。",
+      "tts_text": "由此可见，确定积分区域的表示方式，是计算二重积分的基础。",
+      "spans": [
+        {
+          "start": 20,
+          "end": 24,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "project": "probe",
+      "id": "probe_prime",
+      "spoken_text": "f 撇 x。",
+      "tts_text": "f 撇 x。",
+      "spans": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "撇",
+          "term_id": "prime",
+          "language": "zh-CN",
+          "phonemes": "pie3",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "撇",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "breaks": []
+    }
+  ]
+}

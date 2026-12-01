@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "例题。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "741bc5c421e2d8ffd81832f8bcf5c842e6e8c8e1be1b783f3dc88e96c756863d",
+    "source_event_hash": "fdfb04b8dc83f586f4470d6545ca1b36bd47fdc2d2ecb82adf26f528541761ae"
+  },
+  "cache_key": "b4550fd2f1d280d3bfef2991342b367c534d3cde1ec9fafd8ba1bf89e3bf78d9",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6657500,
+      "text": "例题",
+      "start_s": 0.104333,
+      "end_s": 0.770083
+    }
+  ],
+  "events_sha256": "fdfb04b8dc83f586f4470d6545ca1b36bd47fdc2d2ecb82adf26f528541761ae",
+  "metrics": {
+    "audio_sha256": "b1792c8f3cd1dea28f3b8894ff5a58759c039be514a40725c7af496c8674ca9c",
+    "pcm_sha256": "741bc5c421e2d8ffd81832f8bcf5c842e6e8c8e1be1b783f3dc88e96c756863d",
+    "sample_rate": 24000,
+    "sample_count": 44928,
+    "duration_s": 1.872,
+    "peak_dbfs": -9.1785,
+    "clipped_samples": 0
+  }
+}

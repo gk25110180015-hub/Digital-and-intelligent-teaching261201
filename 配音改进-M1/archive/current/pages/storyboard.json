@@ -1,0 +1,802 @@
+{
+  "groups": [
+    {
+      "title": "累次积分公式",
+      "filename": "01_累次积分公式.mp4",
+      "pages": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "累次积分例题",
+      "filename": "02_累次积分例题.mp4",
+      "pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "editable_ir": "ir/01.json",
+      "source": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "rows": [
+        {
+          "id": "e001",
+          "content": "累次积分",
+          "semantic_role": "title",
+          "reading_order": 1,
+          "bbox": [
+            139,
+            32,
+            2040,
+            96
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e002",
+          "content": "累次积分是把二重积分化成两个定积分依次计算。关键是把积分区域用不等式准确表示出",
+          "semantic_role": "paragraph",
+          "reading_order": 2,
+          "bbox": [
+            137,
+            116,
+            2040,
+            165
+          ],
+          "animation_level": "stroke_template",
+          "duration": 6.630000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e003",
+          "content": "来。",
+          "semantic_role": "paragraph",
+          "reading_order": 3,
+          "bbox": [
+            136,
+            167,
+            2040,
+            213
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e004",
+          "content": "先积 y 再积 x",
+          "semantic_role": "subheading",
+          "reading_order": 4,
+          "bbox": [
+            135,
+            241,
+            2040,
+            291
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.53,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e005",
+          "content": "若",
+          "semantic_role": "paragraph",
+          "reading_order": 5,
+          "bbox": [
+            135,
+            303,
+            2040,
+            348
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e006",
+          "content": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "source_tex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "semantic_role": "formula",
+          "reading_order": 6,
+          "bbox": [
+            148,
+            355,
+            2028,
+            439
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.9899999999999998,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e007",
+          "content": "则称 D 为 x 型区域。固定 x 后，y 从下边界 φ₁(x) 变化到上边界 φ₂(x)，先对 y 积分，再让",
+          "semantic_role": "paragraph",
+          "reading_order": 7,
+          "bbox": [
+            135,
+            454,
+            2040,
+            509
+          ],
+          "animation_level": "stroke_template",
+          "duration": 9.520000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e008",
+          "content": "x 在 [a,b] 上变化，得到",
+          "semantic_role": "paragraph",
+          "reading_order": 8,
+          "bbox": [
+            134,
+            515,
+            2040,
+            565
+          ],
+          "animation_level": "stroke_template",
+          "duration": 2.72,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e009",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "source_tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "semantic_role": "formula",
+          "reading_order": 9,
+          "bbox": [
+            148,
+            582,
+            2028,
+            806
+          ],
+          "animation_level": "stroke_template",
+          "duration": 6.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e010",
+          "content": "也常简写为",
+          "semantic_role": "paragraph",
+          "reading_order": 10,
+          "bbox": [
+            136,
+            828,
+            2040,
+            873
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8500000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e011",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+          "source_tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+          "semantic_role": "formula",
+          "reading_order": 11,
+          "bbox": [
+            148,
+            891,
+            2028,
+            1112
+          ],
+          "animation_level": "stroke_template",
+          "duration": 5.88,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "editable_ir": "ir/02.json",
+      "source": "input/002/3d7cb0f67a1183ab2b42bdd8b9b42808.png",
+      "rows": [
+        {
+          "id": "e001",
+          "content": "累次积分",
+          "semantic_role": "title",
+          "reading_order": 1,
+          "bbox": [
+            141,
+            37,
+            2040,
+            100
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e002",
+          "content": "先积 x 再积 y",
+          "semantic_role": "subheading",
+          "reading_order": 2,
+          "bbox": [
+            137,
+            146,
+            2040,
+            199
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.53,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e003",
+          "content": "如果区域可以表示为",
+          "semantic_role": "paragraph",
+          "reading_order": 3,
+          "bbox": [
+            137,
+            212,
+            2040,
+            266
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.53,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e004",
+          "content": "D=\\{(x,y)\\mid c\\leq y\\leq d,\\ \\psi_1(y)\\leq x\\leq\\psi_2(y)\\},",
+          "source_tex": "D=\\{(x,y)\\mid c\\leq y\\leq d,\\ \\psi_1(y)\\leq x\\leq\\psi_2(y)\\},",
+          "semantic_role": "formula",
+          "reading_order": 4,
+          "bbox": [
+            148,
+            280,
+            2028,
+            381
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.9899999999999998,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e005",
+          "content": "则称 D 为 y 型区域，相应的计算公式为",
+          "semantic_role": "paragraph",
+          "reading_order": 5,
+          "bbox": [
+            137,
+            397,
+            2040,
+            452
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.5700000000000003,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e006",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_c^d\\left[\\int_{\\psi_1(y)}^{\\psi_2(y)}f(x,y)\\,\\mathrm{d}x\\right]\\mathrm{d}y.",
+          "source_tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_c^d\\left[\\int_{\\psi_1(y)}^{\\psi_2(y)}f(x,y)\\,\\mathrm{d}x\\right]\\mathrm{d}y.",
+          "semantic_role": "formula",
+          "reading_order": 6,
+          "bbox": [
+            148,
+            472,
+            2028,
+            698
+          ],
+          "animation_level": "stroke_template",
+          "duration": 6.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e007",
+          "content": "在矩形区域 D = [a,b] × [c,d] 上，两种积分次序都可以使用：",
+          "semantic_role": "paragraph",
+          "reading_order": 7,
+          "bbox": [
+            137,
+            744,
+            2040,
+            811
+          ],
+          "animation_level": "stroke_template",
+          "duration": 6.460000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e008",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_c^d f(x,y)\\,\\mathrm{d}y=\\int_c^d\\mathrm{d}y\\int_a^b f(x,y)\\,\\mathrm{d}x.",
+          "source_tex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_c^d f(x,y)\\,\\mathrm{d}y=\\int_c^d\\mathrm{d}y\\int_a^b f(x,y)\\,\\mathrm{d}x.",
+          "semantic_role": "formula",
+          "reading_order": 8,
+          "bbox": [
+            148,
+            847,
+            2028,
+            1090
+          ],
+          "animation_level": "stroke_template",
+          "duration": 8.4,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "editable_ir": "ir/03.json",
+      "source": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "rows": [
+        {
+          "id": "e001",
+          "content": "例题",
+          "semantic_role": "title",
+          "reading_order": 1,
+          "bbox": [
+            137,
+            20,
+            2040,
+            60
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e002",
+          "content": "计算",
+          "semantic_role": "paragraph",
+          "reading_order": 2,
+          "bbox": [
+            137,
+            66,
+            2040,
+            105
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e003",
+          "content": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "source_tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "semantic_role": "formula",
+          "reading_order": 3,
+          "bbox": [
+            148,
+            110,
+            2028,
+            240
+          ],
+          "animation_level": "stroke_template",
+          "duration": 2.1,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e004",
+          "content": "其中 D 是曲线 y = x² 与 y = 2x 所围成的区域。",
+          "semantic_role": "paragraph",
+          "reading_order": 4,
+          "bbox": [
+            137,
+            246,
+            2040,
+            293
+          ],
+          "animation_level": "stroke_template",
+          "duration": 5.44,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e005",
+          "content": "解（先积 y 再积 x）：两条曲线的交点满足 x² = 2x，所以 x = 0, 2。区域可表示为",
+          "semantic_role": "solution",
+          "reading_order": 5,
+          "bbox": [
+            136,
+            309,
+            2040,
+            361
+          ],
+          "animation_level": "stroke_template",
+          "duration": 8.33,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e006",
+          "content": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+          "source_tex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+          "semantic_role": "formula",
+          "reading_order": 6,
+          "bbox": [
+            148,
+            370,
+            2028,
+            451
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.57,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e007",
+          "content": "因此",
+          "semantic_role": "paragraph",
+          "reading_order": 7,
+          "bbox": [
+            139,
+            459,
+            2040,
+            501
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e008",
+          "content": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+          "source_tex": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+          "semantic_role": "derivation",
+          "reading_order": 8,
+          "bbox": [
+            410,
+            513,
+            1940,
+            666
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.9899999999999998,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e009",
+          "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "source_tex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "semantic_role": "derivation",
+          "reading_order": 9,
+          "bbox": [
+            410,
+            710,
+            1940,
+            911
+          ],
+          "animation_level": "stroke_template",
+          "duration": 4.2,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e010",
+          "content": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+          "source_tex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+          "semantic_role": "derivation",
+          "reading_order": 10,
+          "bbox": [
+            410,
+            957,
+            1940,
+            1119
+          ],
+          "animation_level": "stroke_template",
+          "duration": 5.67,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "editable_ir": "ir/04.json",
+      "source": "input/004/b0b167a25f37a17fb7c1593d7378dea3.png",
+      "rows": [
+        {
+          "id": "e001",
+          "content": "例题",
+          "semantic_role": "title",
+          "reading_order": 1,
+          "bbox": [
+            135,
+            24,
+            2040,
+            69
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.3,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e002",
+          "content": "计算",
+          "semantic_role": "paragraph",
+          "reading_order": 2,
+          "bbox": [
+            135,
+            82,
+            2040,
+            130
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e003",
+          "content": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "source_tex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "semantic_role": "formula",
+          "reading_order": 3,
+          "bbox": [
+            148,
+            137,
+            2028,
+            278
+          ],
+          "animation_level": "stroke_template",
+          "duration": 2.1,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e004",
+          "content": "其中 D 是曲线 y = x² 与 y = 2x 所围成的区域。",
+          "semantic_role": "paragraph",
+          "reading_order": 4,
+          "bbox": [
+            135,
+            291,
+            2040,
+            339
+          ],
+          "animation_level": "stroke_template",
+          "duration": 5.44,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e005",
+          "content": "解（先积 x 再积 y）：",
+          "semantic_role": "solution",
+          "reading_order": 5,
+          "bbox": [
+            134,
+            376,
+            2040,
+            426
+          ],
+          "animation_level": "stroke_template",
+          "duration": 2.21,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e006",
+          "content": "区域也可写成",
+          "semantic_role": "paragraph",
+          "reading_order": 6,
+          "bbox": [
+            137,
+            436,
+            2040,
+            484
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.02,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e007",
+          "content": "D=\\left\\{(x,y)\\mid 0\\leq y\\leq 4,\\ \\frac{y}{2}\\leq x\\leq\\sqrt{y}\\right\\}.",
+          "source_tex": "D=\\left\\{(x,y)\\mid 0\\leq y\\leq 4,\\ \\frac{y}{2}\\leq x\\leq\\sqrt{y}\\right\\}.",
+          "semantic_role": "formula",
+          "reading_order": 7,
+          "bbox": [
+            148,
+            500,
+            2028,
+            650
+          ],
+          "animation_level": "stroke_template",
+          "duration": 4.2,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e008",
+          "content": "于是",
+          "semantic_role": "paragraph",
+          "reading_order": 8,
+          "bbox": [
+            135,
+            668,
+            2040,
+            713
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e009",
+          "content": "I=\\int_0^4\\mathrm{d}y\\int_{y/2}^{\\sqrt{y}}(x+y)\\,\\mathrm{d}x,",
+          "source_tex": "I=\\int_0^4\\mathrm{d}y\\int_{y/2}^{\\sqrt{y}}(x+y)\\,\\mathrm{d}x,",
+          "semantic_role": "formula",
+          "reading_order": 9,
+          "bbox": [
+            148,
+            727,
+            2028,
+            910
+          ],
+          "animation_level": "stroke_template",
+          "duration": 3.9899999999999998,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e010",
+          "content": "结果相同。",
+          "semantic_role": "paragraph",
+          "reading_order": 10,
+          "bbox": [
+            134,
+            933,
+            2040,
+            979
+          ],
+          "animation_level": "stroke_template",
+          "duration": 0.8500000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e011",
+          "content": "由此可见，确定积分区域的表示方式是计算二重积分的基础，而积分次序的选择会直接影响",
+          "semantic_role": "paragraph",
+          "reading_order": 11,
+          "bbox": [
+            138,
+            990,
+            2040,
+            1044
+          ],
+          "animation_level": "stroke_template",
+          "duration": 6.800000000000001,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        },
+        {
+          "id": "e012",
+          "content": "计算过程的简洁与复杂。",
+          "semantic_role": "paragraph",
+          "reading_order": 12,
+          "bbox": [
+            135,
+            1052,
+            2040,
+            1105
+          ],
+          "animation_level": "stroke_template",
+          "duration": 1.87,
+          "pause_after": 0.45,
+          "confidence": 1.0,
+          "needs_human_review": false,
+          "human_approved": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pi",
+  "source_text": "pi.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4347910,
+      "text": "pi",
+      "start_s": 0.104333,
+      "end_s": 0.539124
+    }
+  ],
+  "pcm_sha256": "0172a9e4ea88c13ab96fa192a8b71ad75a5fdf691f0e649deb033b55fac78c9d",
+  "samples": 44928
+}

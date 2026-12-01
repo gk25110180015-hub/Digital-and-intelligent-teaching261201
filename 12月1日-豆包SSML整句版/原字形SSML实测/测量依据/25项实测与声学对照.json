@@ -1,0 +1,1803 @@
+{
+  "controls": {
+    "AY": [
+      {
+        "file": "reference-fight-word.wav",
+        "pcm_sha256": "b808c25318533b04593d34370271685f446a2acaec8a0d049e7972add3c1897f"
+      },
+      {
+        "file": "reference-five-word.wav",
+        "pcm_sha256": "72c76cf96db5ee0afa20ef3683a807fdd9f2a46643ae7da50bc42acff4f9990b"
+      }
+    ],
+    "IY": [
+      {
+        "file": "reference-feet-word.wav",
+        "pcm_sha256": "7ea5a3ea8990d3ca181656ed8ef72d1f000127b15f3385ff6a2e91daad7e46bc"
+      },
+      {
+        "file": "reference-feed-word.wav",
+        "pcm_sha256": "46d458ba879ee719c76a8dd4abd0d5315e947786b80a011ddb63d5b3e106866d"
+      }
+    ],
+    "approved_fai": [
+      {
+        "file": "scifi-syllable.wav",
+        "pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0"
+      }
+    ]
+  },
+  "cases": {
+    "classroom-latin-cmu-ay": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "provider_transcript": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "613ce006cf9df2856cd918da650f6fade9641e7f1c4167dd43e43721f87808fa",
+      "sample_count": 219303
+    },
+    "classroom-subscript-ay": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "对每个这样的 x，φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "provider_transcript": "对每个这样的 x， φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "15c2e88005a70b7b9f6adb259227c3208527934d5850e7f82c958587a17ec00e",
+      "sample_count": 198550
+    },
+    "classroom-subscript-iy": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "对每个这样的 x，φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "provider_transcript": "对每个这样的 x， φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "e8cd94677533b73892775ba83bfb498803492bf6b346d611f240275c06b427c9",
+      "sample_count": 204004
+    },
+    "extra-greek-formula": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "当 α 与 β 的和等于 π 时，θ 表示夹角。",
+      "provider_transcript": "当 α 与 β 的和等于 π 时， θ 表示夹角。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "4ca94aefd0225fb246f889ca11aa635c47ea29e6cad50a1d0b143ba848d5c8fb",
+      "sample_count": 125322
+    },
+    "image-ay-typed-repeat": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "af96e64611c071f9a959150e3c84e34f2793b0d88c510f6d8502356a711094c3",
+      "sample_count": 94178
+    },
+    "image-ay-typed": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "3f526dd367aeae3f53d0fb85bd827a7048da4bd4c1076a49b4ac0ee5aad98776",
+      "sample_count": 98884
+    },
+    "image-ay-untyped": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "3e2b5a63208d9a9a89bb8304105c1da83f3ca8fcb24b29cad53d2b71064ffcc0",
+      "sample_count": 88751
+    },
+    "image-formula": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "φ括号x括号，等于正弦括号内ωt",
+      "provider_transcript": "φ 括号x括号，等于正弦括号内 ω t",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "f3f7cc55deb1f205b153def67504b15403ba30029c6f3d418419f8e0355da5f6",
+      "sample_count": 130579
+    },
+    "image-glyph-cmu-ay": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "33da587f9da0690d81d854769d9da83af05aff256cb12e7f700ea46136f87ccb",
+      "sample_count": 99180
+    },
+    "image-glyph-cmu-iy": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "b44fef805d6ece43cd83f47871ebc7670ed72d59aa8ceffc91d858c6e1a12682",
+      "sample_count": 89186
+    },
+    "image-glyph-plain-ssml": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中φ表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "13823d05fb729395fcd7a70b5b5632ab06e3b1d17e05f42b1f898e53aab24503",
+      "sample_count": 88192
+    },
+    "image-glyph-plain-text": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中φ表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "50ba95535702512397ec9e28b553e9d588b4075d8f457aca51a71cde5bdbad0e",
+      "sample_count": 98818
+    },
+    "image-iy-typed-repeat": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "42ec10867ed1e2aaaaafe966f696824f69dc710402e2dcba2ef95606faee900b",
+      "sample_count": 88883
+    },
+    "image-iy-typed": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "bb7e23801e9da12a21bad7e9bf3e1bf3a16a0ae4adf260510d87f2dd846a3672",
+      "sample_count": 83420
+    },
+    "image-iy-untyped": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中φ表示正弦信号的初始相位。",
+      "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "941dc8f9001e4bf7978eb0a63a171642d00c13234f239c288ff38d50aa953f17",
+      "sample_count": 93954
+    },
+    "image-latin-cmu-ay": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中phi表示正弦信号的初始相位。",
+      "provider_transcript": "其中 phi 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "d94af1ccde6b0b1a0c2acb7ac5b77cb44a56a496780ed2489fabb2036f956c11",
+      "sample_count": 89076
+    },
+    "image-latin-cmu-iy": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中phi表示正弦信号的初始相位。",
+      "provider_transcript": "其中 phi 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "9971ab343ba64e564dc492112861ac904a72c31bdda663a565e51e59c1d6e333",
+      "sample_count": 78470
+    },
+    "image-latin-ipa-ay": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中phi表示正弦信号的初始相位。",
+      "provider_transcript": "其中 phi 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "be6ea4ebf82c376691e7e48718e5bcfb8ac5cc0fc9a0f375c8735387732741d0",
+      "sample_count": 83322
+    },
+    "image-latin-ipa-iy": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中phi表示正弦信号的初始相位。",
+      "provider_transcript": "其中 phi 表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "242c576d84aba67984806e65c5306c5ecf9f95e707cce173f98f1aaf240fb6df",
+      "sample_count": 88651
+    },
+    "classroom-subscript-ay-untyped": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "对每个这样的 x，φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "provider_transcript": "对每个这样的 x， φ 一在 x 处的值小于等于 y，而 y 又小于等于 φ 二在 x 处的值。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "0db81804d181bb48518841d799f00c5645f74daceeb3069df8de2fad91778796",
+      "sample_count": 204167
+    },
+    "extra-greek-formula-untyped": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "当 α 与 β 的和等于 π 时，θ 表示夹角。",
+      "provider_transcript": "当 α 与 β 的和等于 π 时， θ 表示夹角。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "a0fba861988c127507aedb6a5fcd7e51b74c8898e86e8f4aaa05033df24c73f9",
+      "sample_count": 125735
+    },
+    "image-formula-untyped": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "φ括号x括号，等于正弦括号内ωt",
+      "provider_transcript": "φ 括号x括号，等于正弦括号内 ω t",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "7b5b83522137c10179901e59b64eac3484a92d8d2f1c53440977f556f6558102",
+      "sample_count": 136042
+    },
+    "image-lexical-feet": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中feet表示正弦信号的初始相位。",
+      "provider_transcript": "其中feet表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "512c7b0cb80a91b3e04659822e3d265ad8672970592d1fa78649d256a718f505",
+      "sample_count": 104723
+    },
+    "image-lexical-fight": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中fight表示正弦信号的初始相位。",
+      "provider_transcript": "其中fight表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "1f4b646d896ca790dc0bcefd261ebda8035d97b326f6055a896bce4fe1f12acd",
+      "sample_count": 94058
+    },
+    "image-lexical-omitted": {
+      "status": "audio_received",
+      "http_status": 200,
+      "expected": "其中表示正弦信号的初始相位。",
+      "provider_transcript": "其中表示正弦信号的初始相位。",
+      "normalized_transcript_matches": true,
+      "sha256_pcm": "232999adefd4dc670303e03b0cb93c3f18fe5ba537369156b29ad602d6127a9d",
+      "sample_count": 72950
+    }
+  },
+  "windows": {
+    "classroom-latin-cmu-ay": [
+      {
+        "target": "phi",
+        "requested_ph": "F AY1",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          38280,
+          56040
+        ],
+        "samples": [
+          50760,
+          56040
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "classroom-latin-cmu-ay-target1.wav",
+        "neighbor_inclusive_range": [
+          27720,
+          63960
+        ],
+        "word_duration_ms": 220.0,
+        "word_sha256_pcm": "da5c12fd44a9512761c659cace6e459eb1dc2abf9309e1c8b70316bf9960259e",
+        "voiced_frames": 21,
+        "distances_db": {
+          "AY": 6.367,
+          "IY": 12.288,
+          "approved_fai": 8.187
+        },
+        "interword_samples": [
+          38280,
+          56040
+        ],
+        "interword_voiced_frames": 21,
+        "interword_rms_dbfs": -25.97,
+        "interword_distances_db": {
+          "AY": 6.367,
+          "IY": 12.288,
+          "approved_fai": 8.187
+        }
+      },
+      {
+        "target": "phi",
+        "requested_ph": "F AY1",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          170280,
+          177720
+        ],
+        "samples": [
+          170280,
+          177720
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "classroom-latin-cmu-ay-target2.wav",
+        "neighbor_inclusive_range": [
+          166920,
+          184200
+        ],
+        "word_duration_ms": 310.0,
+        "word_sha256_pcm": "73dcdadff0d5b97b1637dd9f737a167fade65d70dee35b89619b74f621a0b0e8",
+        "voiced_frames": 35,
+        "distances_db": {
+          "AY": 5.845,
+          "IY": 12.57,
+          "approved_fai": 8.456
+        },
+        "interword_samples": [
+          170280,
+          177720
+        ],
+        "interword_voiced_frames": 35,
+        "interword_rms_dbfs": -20.77,
+        "interword_distances_db": {
+          "AY": 5.845,
+          "IY": 12.57,
+          "approved_fai": 8.456
+        }
+      }
+    ],
+    "classroom-subscript-ay": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          35160,
+          48120
+        ],
+        "samples": [
+          47400,
+          48120
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-ay-target1.wav",
+        "neighbor_inclusive_range": [
+          23880,
+          54120
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "bafe5a89b64008d8320c4424cab3edbf284a6689e7c4792f4e89a34f8fa81fd5",
+        "voiced_frames": 0,
+        "interword_samples": [
+          35160,
+          48120
+        ],
+        "interword_voiced_frames": 19,
+        "interword_rms_dbfs": -25.46,
+        "interword_distances_db": {
+          "AY": 7.188,
+          "IY": 12.587,
+          "approved_fai": 8.524
+        }
+      },
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          150600,
+          156840
+        ],
+        "samples": [
+          156120,
+          156840
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-ay-target2.wav",
+        "neighbor_inclusive_range": [
+          147960,
+          162840
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "6ce9a4296befc34e2680d55b51fcd5f59631bd43ca9b1effb4d774ecfc17cb3a",
+        "voiced_frames": 0,
+        "interword_samples": [
+          150600,
+          156840
+        ],
+        "interword_voiced_frames": 33,
+        "interword_rms_dbfs": -20.94,
+        "interword_distances_db": {
+          "AY": 5.078,
+          "IY": 11.494,
+          "approved_fai": 7.027
+        }
+      }
+    ],
+    "classroom-subscript-iy": [
+      {
+        "target": "φ",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          35160,
+          47880
+        ],
+        "samples": [
+          47160,
+          47880
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-iy-target1.wav",
+        "neighbor_inclusive_range": [
+          23880,
+          52680
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "e8dcc775e7cd7406ec5633f6ad6de7a60a60f340603bc0addd8cc2fd7ff53582",
+        "voiced_frames": 0,
+        "interword_samples": [
+          35160,
+          47880
+        ],
+        "interword_voiced_frames": 29,
+        "interword_rms_dbfs": -26.72,
+        "interword_distances_db": {
+          "AY": 10.905,
+          "IY": 5.727,
+          "approved_fai": 10.453
+        }
+      },
+      {
+        "target": "φ",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          156120,
+          161640
+        ],
+        "samples": [
+          160920,
+          161640
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-iy-target2.wav",
+        "neighbor_inclusive_range": [
+          152280,
+          166680
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "9457a9d58d6ca53892d7bdbd39e526328984ee7ae399659bf5aafa537aee9e40",
+        "voiced_frames": 0,
+        "interword_samples": [
+          156120,
+          161640
+        ],
+        "interword_voiced_frames": 25,
+        "interword_rms_dbfs": -21.7,
+        "interword_distances_db": {
+          "AY": 11.008,
+          "IY": 4.655,
+          "approved_fai": 10.498
+        }
+      }
+    ],
+    "extra-greek-formula": [
+      {
+        "target": "α",
+        "requested_ph": "ˈælfə",
+        "status": "separate_provider_window",
+        "returned_text": "α",
+        "neighbor_gap_samples": [
+          6120,
+          21720
+        ],
+        "samples": [
+          6120,
+          6840
+        ],
+        "returned_tokens": [
+          "α"
+        ],
+        "file": "extra-greek-formula-target1.wav",
+        "neighbor_inclusive_range": [
+          1320,
+          25080
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "15a9f901327fa383fc50259fdb43c824123db127cc0126f87d6505290a83f11d",
+        "voiced_frames": 0,
+        "interword_samples": [
+          6120,
+          21720
+        ],
+        "interword_voiced_frames": 77,
+        "interword_rms_dbfs": -19.42
+      },
+      {
+        "target": "β",
+        "requested_ph": "ˈbeɪtə",
+        "status": "separate_provider_window",
+        "returned_text": "β",
+        "neighbor_gap_samples": [
+          25080,
+          36360
+        ],
+        "samples": [
+          35640,
+          36360
+        ],
+        "returned_tokens": [
+          "β"
+        ],
+        "file": "extra-greek-formula-target2.wav",
+        "neighbor_inclusive_range": [
+          21720,
+          39240
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "a655b0a9608f77db75fe3fd0d10a952f8322dc762e1b0b3bc4b6a1319a57684c",
+        "voiced_frames": 0,
+        "interword_samples": [
+          25080,
+          36360
+        ],
+        "interword_voiced_frames": 56,
+        "interword_rms_dbfs": -22.52
+      },
+      {
+        "target": "π",
+        "requested_ph": "paɪ",
+        "status": "separate_provider_window",
+        "returned_text": "π",
+        "neighbor_gap_samples": [
+          55560,
+          63960
+        ],
+        "samples": [
+          63240,
+          63960
+        ],
+        "returned_tokens": [
+          "π"
+        ],
+        "file": "extra-greek-formula-target3.wav",
+        "neighbor_inclusive_range": [
+          53160,
+          74520
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "d96d8f5c3c0e50ae51a933ac3c48f8fb6f5029b8bca5a730cfc0a4b0add71cc0",
+        "voiced_frames": 0,
+        "interword_samples": [
+          55560,
+          63960
+        ],
+        "interword_voiced_frames": 40,
+        "interword_rms_dbfs": -22.4
+      },
+      {
+        "target": "θ",
+        "requested_ph": "ˈθeɪtə",
+        "status": "separate_provider_window",
+        "returned_text": "θ",
+        "neighbor_gap_samples": [
+          74520,
+          94200
+        ],
+        "samples": [
+          93480,
+          94200
+        ],
+        "returned_tokens": [
+          "θ"
+        ],
+        "file": "extra-greek-formula-target4.wav",
+        "neighbor_inclusive_range": [
+          63960,
+          99240
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "aef788fecc6e3e84038ae7a5290a5e4af81c5e4f84f05e09055c1d815e175ebf",
+        "voiced_frames": 0,
+        "interword_samples": [
+          74520,
+          94200
+        ],
+        "interword_voiced_frames": 56,
+        "interword_rms_dbfs": -23.14
+      }
+    ],
+    "image-ay-typed-repeat": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          14280,
+          30120
+        ],
+        "samples": [
+          29400,
+          30120
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-ay-typed-repeat-target1.wav",
+        "neighbor_inclusive_range": [
+          7800,
+          36840
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "6544064b63e2fc284ec3c850280bfa8a0d44bfd83782580d5568b8c4504a131c",
+        "voiced_frames": 0,
+        "interword_samples": [
+          14280,
+          30120
+        ],
+        "interword_voiced_frames": 43,
+        "interword_rms_dbfs": -23.1,
+        "interword_distances_db": {
+          "AY": 11.436,
+          "IY": 12.364,
+          "approved_fai": 11.837
+        }
+      }
+    ],
+    "image-ay-typed": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          15480,
+          32280
+        ],
+        "samples": [
+          25800,
+          26520
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-ay-typed-target1.wav",
+        "neighbor_inclusive_range": [
+          8040,
+          36840
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "d9e070e3feffe8e9f1b57159bf1ca0a2835bbe5847fe91d38fe2983d3e2d2459",
+        "voiced_frames": 0,
+        "interword_samples": [
+          15480,
+          32280
+        ],
+        "interword_voiced_frames": 69,
+        "interword_rms_dbfs": -23.06,
+        "interword_distances_db": {
+          "AY": 4.813,
+          "IY": 9.505,
+          "approved_fai": 6.196
+        }
+      }
+    ],
+    "image-ay-untyped": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          12360,
+          28920
+        ],
+        "samples": [
+          28200,
+          28920
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-ay-untyped-target1.wav",
+        "neighbor_inclusive_range": [
+          7320,
+          33480
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "db753286c053f11e82c1ab4e84b377bc2ce669c8cd7c5b100b1f5cccb3c98836",
+        "voiced_frames": 0,
+        "interword_samples": [
+          12360,
+          28920
+        ],
+        "interword_voiced_frames": 47,
+        "interword_rms_dbfs": -22.41,
+        "interword_distances_db": {
+          "AY": 4.189,
+          "IY": 11.331,
+          "approved_fai": 7.07
+        }
+      }
+    ],
+    "image-formula": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "samples": [
+          6360,
+          7080
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-formula-target1.wav",
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "041421ba44b99750c812eb171a6dfc64e51b070b030e22b4b39465887d8ee15d",
+        "voiced_frames": 0,
+        "interword_samples": [
+          0,
+          9000
+        ],
+        "interword_voiced_frames": 52,
+        "interword_rms_dbfs": -15.1,
+        "interword_distances_db": {
+          "AY": 3.399,
+          "IY": 10.797,
+          "approved_fai": 6.486
+        }
+      },
+      {
+        "target": "ω",
+        "requested_ph": "ˈəʊmɪɡə",
+        "status": "separate_provider_window",
+        "returned_text": "ω",
+        "neighbor_gap_samples": [
+          93000,
+          113400
+        ],
+        "samples": [
+          93000,
+          93720
+        ],
+        "returned_tokens": [
+          "ω"
+        ],
+        "file": "image-formula-target2.wav",
+        "neighbor_inclusive_range": [
+          87480,
+          124440
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "0f12fa6a624e97357119cedacc426b64cff1ef648916259d1c7619d36bd36f97",
+        "voiced_frames": 0,
+        "interword_samples": [
+          93000,
+          113400
+        ],
+        "interword_voiced_frames": 93,
+        "interword_rms_dbfs": -20.99
+      }
+    ],
+    "image-glyph-cmu-ay": [
+      {
+        "target": "φ",
+        "requested_ph": "F AY1",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          14280,
+          33720
+        ],
+        "samples": [
+          27480,
+          28200
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-glyph-cmu-ay-target1.wav",
+        "neighbor_inclusive_range": [
+          7560,
+          38040
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "eb6528e1ab530abff3fe4640fef9b761b08a4d44ae6478de15b168cb5ac92e1c",
+        "voiced_frames": 0,
+        "interword_samples": [
+          14280,
+          33720
+        ],
+        "interword_voiced_frames": 31,
+        "interword_rms_dbfs": -25.36,
+        "interword_distances_db": {
+          "AY": 6.332,
+          "IY": 13.546,
+          "approved_fai": 8.324
+        }
+      }
+    ],
+    "image-glyph-cmu-iy": [
+      {
+        "target": "φ",
+        "requested_ph": "F IY1",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          14040,
+          30840
+        ],
+        "samples": [
+          23400,
+          24120
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-glyph-cmu-iy-target1.wav",
+        "neighbor_inclusive_range": [
+          6840,
+          35160
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "52fc203e0c076a0af91c2ad243697634f80b2bc0efadd41b5800ecee776a5d85",
+        "voiced_frames": 0,
+        "interword_samples": [
+          14040,
+          30840
+        ],
+        "interword_voiced_frames": 37,
+        "interword_rms_dbfs": -22.62,
+        "interword_distances_db": {
+          "AY": 11.411,
+          "IY": 3.91,
+          "approved_fai": 10.514
+        }
+      }
+    ],
+    "image-glyph-plain-ssml": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          14520,
+          29400
+        ],
+        "samples": [
+          28680,
+          29400
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-glyph-plain-ssml-target1.wav",
+        "neighbor_inclusive_range": [
+          7800,
+          34680
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "840894ce20ddf0b27442c2c2032392ad94993f0c0366adfd9dffa8aef3317f71",
+        "voiced_frames": 0,
+        "interword_samples": [
+          14520,
+          29400
+        ],
+        "interword_voiced_frames": 44,
+        "interword_rms_dbfs": -23.25,
+        "interword_distances_db": {
+          "AY": 11.32,
+          "IY": 4.005,
+          "approved_fai": 10.235
+        }
+      }
+    ],
+    "image-glyph-plain-text": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          14280,
+          30600
+        ],
+        "samples": [
+          29880,
+          30600
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-glyph-plain-text-target1.wav",
+        "neighbor_inclusive_range": [
+          7800,
+          36120
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "075496e03b080847bea6db919eaf9e82890766c6eaa8a288bd22b7f168d8f4b6",
+        "voiced_frames": 0,
+        "interword_samples": [
+          14280,
+          30600
+        ],
+        "interword_voiced_frames": 61,
+        "interword_rms_dbfs": -20.9,
+        "interword_distances_db": {
+          "AY": 3.896,
+          "IY": 11.541,
+          "approved_fai": 6.189
+        }
+      }
+    ],
+    "image-iy-typed-repeat": [
+      {
+        "target": "φ",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          13080,
+          27000
+        ],
+        "samples": [
+          26280,
+          27000
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-iy-typed-repeat-target1.wav",
+        "neighbor_inclusive_range": [
+          7080,
+          32040
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "e04d29494b6763ab9355aa63bb1a4222b83811262929c51ff34fbb1d78f828ac",
+        "voiced_frames": 0,
+        "interword_samples": [
+          13080,
+          27000
+        ],
+        "interword_voiced_frames": 36,
+        "interword_rms_dbfs": -20.65,
+        "interword_distances_db": {
+          "AY": 12.656,
+          "IY": 4.219,
+          "approved_fai": 10.825
+        }
+      }
+    ],
+    "image-iy-typed": [
+      {
+        "target": "φ",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          12600,
+          21240
+        ],
+        "samples": [
+          12600,
+          13320
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-iy-typed-target1.wav",
+        "neighbor_inclusive_range": [
+          6600,
+          26040
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "8a94109c8219e098d98b78df677b964adac9651675b7fb15b2d2e4fe41cd8e5a",
+        "voiced_frames": 0,
+        "interword_samples": [
+          12600,
+          21240
+        ],
+        "interword_voiced_frames": 39,
+        "interword_rms_dbfs": -19.2,
+        "interword_distances_db": {
+          "AY": 12.12,
+          "IY": 3.831,
+          "approved_fai": 10.751
+        }
+      }
+    ],
+    "image-iy-untyped": [
+      {
+        "target": "φ",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          15480,
+          31080
+        ],
+        "samples": [
+          23640,
+          24360
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-iy-untyped-target1.wav",
+        "neighbor_inclusive_range": [
+          7560,
+          35880
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "08e15cb9e026c8a087de9e15f07cdc841f20f7e6ebb3f7597eb3ff50da614cae",
+        "voiced_frames": 0,
+        "interword_samples": [
+          15480,
+          31080
+        ],
+        "interword_voiced_frames": 42,
+        "interword_rms_dbfs": -21.75,
+        "interword_distances_db": {
+          "AY": 12.62,
+          "IY": 4.027,
+          "approved_fai": 11.157
+        }
+      }
+    ],
+    "image-latin-cmu-ay": [
+      {
+        "target": "phi",
+        "requested_ph": "F AY1",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          12600,
+          25080
+        ],
+        "samples": [
+          17400,
+          25080
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "image-latin-cmu-ay-target1.wav",
+        "neighbor_inclusive_range": [
+          6360,
+          29880
+        ],
+        "word_duration_ms": 320.0,
+        "word_sha256_pcm": "a4f4feb8b6faeaf78fa393e78012cbd46717fe78e6b0d85d02dd66414ec68e66",
+        "voiced_frames": 40,
+        "distances_db": {
+          "AY": 4.116,
+          "IY": 10.928,
+          "approved_fai": 6.29
+        },
+        "interword_samples": [
+          12600,
+          25080
+        ],
+        "interword_voiced_frames": 40,
+        "interword_rms_dbfs": -22.24,
+        "interword_distances_db": {
+          "AY": 4.116,
+          "IY": 10.928,
+          "approved_fai": 6.29
+        }
+      }
+    ],
+    "image-latin-cmu-iy": [
+      {
+        "target": "phi",
+        "requested_ph": "F IY1",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          11880,
+          22200
+        ],
+        "samples": [
+          11880,
+          17160
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "image-latin-cmu-iy-target1.wav",
+        "neighbor_inclusive_range": [
+          6600,
+          25800
+        ],
+        "word_duration_ms": 220.0,
+        "word_sha256_pcm": "6fb1a9d8a9216c5e8764934ae16cae2861a67f122df63c8edb127f943ff9740d",
+        "voiced_frames": 11,
+        "distances_db": {
+          "AY": 11.559,
+          "IY": 5.185,
+          "approved_fai": 10.348
+        },
+        "interword_samples": [
+          11880,
+          22200
+        ],
+        "interword_voiced_frames": 34,
+        "interword_rms_dbfs": -21.39,
+        "interword_distances_db": {
+          "AY": 11.845,
+          "IY": 5.885,
+          "approved_fai": 10.847
+        }
+      }
+    ],
+    "image-latin-ipa-ay": [
+      {
+        "target": "phi",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          12360,
+          22200
+        ],
+        "samples": [
+          12360,
+          16680
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "image-latin-ipa-ay-target1.wav",
+        "neighbor_inclusive_range": [
+          6840,
+          26520
+        ],
+        "word_duration_ms": 180.0,
+        "word_sha256_pcm": "ab19dfaab56c39ed91918c207fe835d4d6c75b1f19ce17a0409cc8f25dc1fa5a",
+        "voiced_frames": 10,
+        "distances_db": {
+          "AY": 6.293,
+          "IY": 12.737,
+          "approved_fai": 8.511
+        },
+        "interword_samples": [
+          12360,
+          22200
+        ],
+        "interword_voiced_frames": 55,
+        "interword_rms_dbfs": -20.27,
+        "interword_distances_db": {
+          "AY": 4.387,
+          "IY": 9.558,
+          "approved_fai": 5.88
+        }
+      }
+    ],
+    "image-latin-ipa-iy": [
+      {
+        "target": "phi",
+        "requested_ph": "fiː",
+        "status": "separate_provider_window",
+        "returned_text": "phi",
+        "neighbor_gap_samples": [
+          14520,
+          23400
+        ],
+        "samples": [
+          21960,
+          23400
+        ],
+        "returned_tokens": [
+          "phi"
+        ],
+        "file": "image-latin-ipa-iy-target1.wav",
+        "neighbor_inclusive_range": [
+          8040,
+          29160
+        ],
+        "word_duration_ms": 60.0,
+        "word_sha256_pcm": "5c92a67a1623c1b2246b222506baa928578ba2897c13d672c0aad474f54c6e8b",
+        "voiced_frames": 6,
+        "distances_db": {
+          "AY": 11.102,
+          "IY": 7.562,
+          "approved_fai": 10.622
+        },
+        "interword_samples": [
+          14520,
+          23400
+        ],
+        "interword_voiced_frames": 41,
+        "interword_rms_dbfs": -21.62,
+        "interword_distances_db": {
+          "AY": 7.35,
+          "IY": 6.535,
+          "approved_fai": 7.907
+        }
+      }
+    ],
+    "classroom-subscript-ay-untyped": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          34440,
+          51960
+        ],
+        "samples": [
+          51240,
+          51960
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-ay-untyped-target1.wav",
+        "neighbor_inclusive_range": [
+          22680,
+          57960
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "0ee03d3ca217bc0eee5e428d6f24f8539bd7fd6a67b749cb2e0ae479cbd60115",
+        "voiced_frames": 0,
+        "interword_samples": [
+          34440,
+          51960
+        ],
+        "interword_voiced_frames": 18,
+        "interword_rms_dbfs": -26.66,
+        "interword_distances_db": {
+          "AY": 6.686,
+          "IY": 13.136,
+          "approved_fai": 8.616
+        }
+      },
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "neighbor_gap_samples": [
+          156840,
+          162120
+        ],
+        "samples": [
+          161400,
+          162120
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "classroom-subscript-ay-untyped-target2.wav",
+        "neighbor_inclusive_range": [
+          152760,
+          169320
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "8d16b2cc3994ec7867f48e81a305eeb2bf1c7bd970783b074527b3acfe7ff61e",
+        "voiced_frames": 0,
+        "interword_samples": [
+          156840,
+          162120
+        ],
+        "interword_voiced_frames": 22,
+        "interword_rms_dbfs": -21.1,
+        "interword_distances_db": {
+          "AY": 6.546,
+          "IY": 12.588,
+          "approved_fai": 8.523
+        }
+      }
+    ],
+    "extra-greek-formula-untyped": [
+      {
+        "target": "α",
+        "requested_ph": "ˈælfə",
+        "status": "separate_provider_window",
+        "returned_text": "α",
+        "neighbor_gap_samples": [
+          5400,
+          19800
+        ],
+        "samples": [
+          5400,
+          6120
+        ],
+        "returned_tokens": [
+          "α"
+        ],
+        "file": "extra-greek-formula-untyped-target1.wav",
+        "neighbor_inclusive_range": [
+          1320,
+          23160
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "299b8f662bf1ba20b44be05ba9b8dd24b3856f0a07afa4adaae7a4bdfb1ed8d3",
+        "voiced_frames": 0,
+        "interword_samples": [
+          5400,
+          19800
+        ],
+        "interword_voiced_frames": 72,
+        "interword_rms_dbfs": -18.11
+      },
+      {
+        "target": "β",
+        "requested_ph": "ˈbeɪtə",
+        "status": "separate_provider_window",
+        "returned_text": "β",
+        "neighbor_gap_samples": [
+          23160,
+          33720
+        ],
+        "samples": [
+          33000,
+          33720
+        ],
+        "returned_tokens": [
+          "β"
+        ],
+        "file": "extra-greek-formula-untyped-target2.wav",
+        "neighbor_inclusive_range": [
+          19800,
+          36600
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "7f35ad1d0c35f06db437302e365ff1cae00136abb8e0c9e93040fa8001fe265c",
+        "voiced_frames": 0,
+        "interword_samples": [
+          23160,
+          33720
+        ],
+        "interword_voiced_frames": 48,
+        "interword_rms_dbfs": -22.49
+      },
+      {
+        "target": "π",
+        "requested_ph": "paɪ",
+        "status": "separate_provider_window",
+        "returned_text": "π",
+        "neighbor_gap_samples": [
+          53640,
+          63480
+        ],
+        "samples": [
+          62760,
+          63480
+        ],
+        "returned_tokens": [
+          "π"
+        ],
+        "file": "extra-greek-formula-untyped-target3.wav",
+        "neighbor_inclusive_range": [
+          50520,
+          73080
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "54a37a3d4bc5984a2954164bff6f177607c46e9b14b0bdb3a1a9469de2384fd4",
+        "voiced_frames": 0,
+        "interword_samples": [
+          53640,
+          63480
+        ],
+        "interword_voiced_frames": 46,
+        "interword_rms_dbfs": -20.44
+      },
+      {
+        "target": "θ",
+        "requested_ph": "ˈθeɪtə",
+        "status": "separate_provider_window",
+        "returned_text": "θ",
+        "neighbor_gap_samples": [
+          73080,
+          97320
+        ],
+        "samples": [
+          96600,
+          97320
+        ],
+        "returned_tokens": [
+          "θ"
+        ],
+        "file": "extra-greek-formula-untyped-target4.wav",
+        "neighbor_inclusive_range": [
+          63480,
+          101640
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "a959968b21b70248cd682b18281188a26c95d91dc443c58889f1536695de38d9",
+        "voiced_frames": 0,
+        "interword_samples": [
+          73080,
+          97320
+        ],
+        "interword_voiced_frames": 56,
+        "interword_rms_dbfs": -23.11
+      }
+    ],
+    "image-formula-untyped": [
+      {
+        "target": "φ",
+        "requested_ph": "faɪ",
+        "status": "separate_provider_window",
+        "returned_text": "φ",
+        "samples": [
+          3720,
+          4440
+        ],
+        "returned_tokens": [
+          "φ"
+        ],
+        "file": "image-formula-untyped-target1.wav",
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "0134dd0e232bac491eed463fddf244c9f8fbc913b8a0ab846aae8ae564a086fc",
+        "voiced_frames": 0,
+        "interword_samples": [
+          0,
+          10920
+        ],
+        "interword_voiced_frames": 52,
+        "interword_rms_dbfs": -18.47,
+        "interword_distances_db": {
+          "AY": 4.099,
+          "IY": 11.27,
+          "approved_fai": 7.174
+        }
+      },
+      {
+        "target": "ω",
+        "requested_ph": "ˈəʊmɪɡə",
+        "status": "separate_provider_window",
+        "returned_text": "ω",
+        "neighbor_gap_samples": [
+          104760,
+          120360
+        ],
+        "samples": [
+          117720,
+          118440
+        ],
+        "returned_tokens": [
+          "ω"
+        ],
+        "file": "image-formula-untyped-target2.wav",
+        "neighbor_inclusive_range": [
+          97320,
+          128520
+        ],
+        "word_duration_ms": 30.0,
+        "word_sha256_pcm": "aee02a81e87fe4a57b3ebd1a6c2b5b5783c78d85fa683ca5bf0de83df6299fa0",
+        "voiced_frames": 0,
+        "interword_samples": [
+          104760,
+          120360
+        ],
+        "interword_voiced_frames": 74,
+        "interword_rms_dbfs": -20.72
+      }
+    ],
+    "image-lexical-feet": [
+      {
+        "target": "feet",
+        "requested_ph": "",
+        "status": "separate_provider_window",
+        "returned_text": "feet",
+        "neighbor_gap_samples": [
+          12840,
+          35880
+        ],
+        "samples": [
+          22680,
+          32760
+        ],
+        "returned_tokens": [
+          "feet"
+        ],
+        "file": "image-lexical-feet-target1.wav",
+        "neighbor_inclusive_range": [
+          6600,
+          41160
+        ],
+        "word_duration_ms": 420.0,
+        "word_sha256_pcm": "654e781cc964afa0556182e3afac17eeb3df8e7ac2927bd0d4cf0bee2b73f7ef",
+        "voiced_frames": 54,
+        "distances_db": {
+          "AY": 11.885,
+          "IY": 5.374,
+          "approved_fai": 10.736
+        },
+        "interword_samples": [
+          12840,
+          35880
+        ],
+        "interword_voiced_frames": 54,
+        "interword_rms_dbfs": -24.23,
+        "interword_distances_db": {
+          "AY": 11.885,
+          "IY": 5.374,
+          "approved_fai": 10.736
+        }
+      }
+    ],
+    "image-lexical-fight": [
+      {
+        "target": "fight",
+        "requested_ph": "",
+        "status": "separate_provider_window",
+        "returned_text": "fight",
+        "neighbor_gap_samples": [
+          13800,
+          30840
+        ],
+        "samples": [
+          20760,
+          29880
+        ],
+        "returned_tokens": [
+          "fight"
+        ],
+        "file": "image-lexical-fight-target1.wav",
+        "neighbor_inclusive_range": [
+          6840,
+          35640
+        ],
+        "word_duration_ms": 380.0,
+        "word_sha256_pcm": "2283a65fa21e4bb746f254beaea2f6c2df76d1664824d482dc855a957d3d7a42",
+        "voiced_frames": 47,
+        "distances_db": {
+          "AY": 3.602,
+          "IY": 12.377,
+          "approved_fai": 6.934
+        },
+        "interword_samples": [
+          13800,
+          30840
+        ],
+        "interword_voiced_frames": 47,
+        "interword_rms_dbfs": -22.47,
+        "interword_distances_db": {
+          "AY": 3.602,
+          "IY": 12.377,
+          "approved_fai": 6.934
+        }
+      }
+    ],
+    "image-lexical-omitted": [
+      {
+        "target": "",
+        "requested_ph": "",
+        "status": "missing_from_word_alignment",
+        "returned_text": "",
+        "neighbor_gap_samples": [
+          11160,
+          11160
+        ],
+        "neighbor_inclusive_range": [
+          6600,
+          16440
+        ]
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "contrast": "ipa-glyph-typed-AY-v-IY",
+      "cases": [
+        "image-ay-typed",
+        "image-iy-typed"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 13.976,
+        "interword": 12.137,
+        "context": 7.831
+      }
+    },
+    {
+      "contrast": "ipa-glyph-untyped-AY-v-IY",
+      "cases": [
+        "image-ay-untyped",
+        "image-iy-untyped"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 14.913,
+        "interword": 12.483,
+        "context": 9.523
+      }
+    },
+    {
+      "contrast": "ipa-glyph-typed-AY-repeat",
+      "cases": [
+        "image-ay-typed",
+        "image-ay-typed-repeat"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 15.929,
+        "interword": 20.508,
+        "context": 11.085
+      }
+    },
+    {
+      "contrast": "ipa-glyph-typed-IY-repeat",
+      "cases": [
+        "image-iy-typed",
+        "image-iy-typed-repeat"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 30.58,
+        "interword": 9.656,
+        "context": 8.409
+      }
+    },
+    {
+      "contrast": "AY-add-text_type",
+      "cases": [
+        "image-ay-typed",
+        "image-ay-untyped"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 9.935,
+        "interword": 15.864,
+        "context": 8.572
+      }
+    },
+    {
+      "contrast": "IY-add-text_type",
+      "cases": [
+        "image-iy-typed",
+        "image-iy-untyped"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 11.598,
+        "interword": 11.844,
+        "context": 10.003
+      }
+    },
+    {
+      "contrast": "ipa-latin-matched-text",
+      "cases": [
+        "image-latin-ipa-ay",
+        "image-latin-ipa-iy"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 16.873,
+        "interword": 14.998,
+        "context": 7.556
+      }
+    },
+    {
+      "contrast": "cmu-latin-matched-text",
+      "cases": [
+        "image-latin-cmu-ay",
+        "image-latin-cmu-iy"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 16.422,
+        "interword": 19.014,
+        "context": 12.578
+      }
+    },
+    {
+      "contrast": "cmu-glyph-matched-text",
+      "cases": [
+        "image-glyph-cmu-ay",
+        "image-glyph-cmu-iy"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 9.719,
+        "interword": 7.829,
+        "context": 7.079
+      }
+    },
+    {
+      "contrast": "classroom-matched-text",
+      "cases": [
+        "classroom-subscript-ay",
+        "classroom-subscript-iy"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 13.87,
+        "interword": 6.909,
+        "context": 6.803
+      }
+    },
+    {
+      "contrast": "classroom-matched-text",
+      "cases": [
+        "classroom-subscript-ay",
+        "classroom-subscript-iy"
+      ],
+      "target_number": 2,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 9.832,
+        "interword": 14.991,
+        "context": 8.341
+      }
+    },
+    {
+      "contrast": "lexical-contrast",
+      "cases": [
+        "image-lexical-fight",
+        "image-lexical-feet"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": false,
+      "dtw_rms_logmel_db": {
+        "target": 13.467,
+        "interword": 9.029,
+        "context": 8.253
+      }
+    },
+    {
+      "contrast": "plain-glyph-v-omitted",
+      "cases": [
+        "image-glyph-plain-text",
+        "image-lexical-omitted"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": null,
+      "dtw_rms_logmel_db": {
+        "context": 11.883
+      }
+    },
+    {
+      "contrast": "image-AY-v-omitted",
+      "cases": [
+        "image-ay-typed",
+        "image-lexical-omitted"
+      ],
+      "target_number": 1,
+      "same_entire_pcm": false,
+      "same_word_pcm": null,
+      "dtw_rms_logmel_db": {
+        "context": 13.26
+      }
+    }
+  ],
+  "human_listening": "pending",
+  "method": "Compare separately timed words only. Three-bin LPC envelope distances to same-speaker AY/IY and approved /faɪ/. Matched-carrier pairs use 25 ms log-Mel frames and DTW. Variability on repeated requests prevents interpreting every difference as a phoneme. Alignment metadata alone cannot establish pronunciation or omission."
+}

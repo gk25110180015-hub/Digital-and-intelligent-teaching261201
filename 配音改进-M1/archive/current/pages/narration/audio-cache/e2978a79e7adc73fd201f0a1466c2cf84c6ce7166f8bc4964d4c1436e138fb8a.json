@@ -1,0 +1,189 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "也等于，外层 y 从 c 到 d，内层 x 从 a 到 b，对 f x y 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "ddec970eb36960c40af1d3316d3e6b228dc1f6bd34c2802ec852948d71a98bfb",
+    "source_event_hash": "c217669974497d704e0cc6efc7f27f8123d19ebbde4b01369938348f0b24d7f1"
+  },
+  "cache_key": "e2978a79e7adc73fd201f0a1466c2cf84c6ce7166f8bc4964d4c1436e138fb8a",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 1766250,
+      "text": "也",
+      "start_s": 0.104333,
+      "end_s": 0.280958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2945830,
+      "duration": 5027080,
+      "text": "等于",
+      "start_s": 0.294583,
+      "end_s": 0.797291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10962080,
+      "duration": 4619580,
+      "text": "外层",
+      "start_s": 1.096208,
+      "end_s": 1.558166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15581660,
+      "duration": 2581660,
+      "text": "y",
+      "start_s": 1.558166,
+      "end_s": 1.816332
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18434580,
+      "duration": 2581660,
+      "text": "从",
+      "start_s": 1.843458,
+      "end_s": 2.101624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21016250,
+      "duration": 1902080,
+      "text": "c",
+      "start_s": 2.101625,
+      "end_s": 2.291833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23054160,
+      "duration": 2037910,
+      "text": "到",
+      "start_s": 2.305416,
+      "end_s": 2.509207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25092500,
+      "duration": 2989160,
+      "text": "d",
+      "start_s": 2.50925,
+      "end_s": 2.808166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31342500,
+      "duration": 1902080,
+      "text": "内",
+      "start_s": 3.13425,
+      "end_s": 3.324458
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33244580,
+      "duration": 3260830,
+      "text": "层",
+      "start_s": 3.324458,
+      "end_s": 3.650541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36505410,
+      "duration": 3940410,
+      "text": "x",
+      "start_s": 3.650541,
+      "end_s": 4.044582
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40581660,
+      "duration": 2989160,
+      "text": "从",
+      "start_s": 4.058166,
+      "end_s": 4.357082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43570830,
+      "duration": 1630410,
+      "text": "a",
+      "start_s": 4.357083,
+      "end_s": 4.520124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45337080,
+      "duration": 2309580,
+      "text": "到",
+      "start_s": 4.533708,
+      "end_s": 4.764666
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47646660,
+      "duration": 2853330,
+      "text": "b",
+      "start_s": 4.764666,
+      "end_s": 5.049999
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53217500,
+      "duration": 2581660,
+      "text": "对",
+      "start_s": 5.32175,
+      "end_s": 5.579916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55934580,
+      "duration": 2581660,
+      "text": "f",
+      "start_s": 5.593458,
+      "end_s": 5.851624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58652080,
+      "duration": 3260830,
+      "text": "x",
+      "start_s": 5.865208,
+      "end_s": 6.191291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62048750,
+      "duration": 2309580,
+      "text": "y",
+      "start_s": 6.204875,
+      "end_s": 6.435833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64494580,
+      "duration": 5027080,
+      "text": "积分",
+      "start_s": 6.449458,
+      "end_s": 6.952166
+    }
+  ],
+  "events_sha256": "c217669974497d704e0cc6efc7f27f8123d19ebbde4b01369938348f0b24d7f1",
+  "metrics": {
+    "audio_sha256": "3a4cbb6c5c3c245a61ce57e198c1e248f63e05aba0398afdd17c5f0194fc556a",
+    "pcm_sha256": "ddec970eb36960c40af1d3316d3e6b228dc1f6bd34c2802ec852948d71a98bfb",
+    "sample_rate": 24000,
+    "sample_count": 182016,
+    "duration_s": 7.584,
+    "peak_dbfs": -2.9555,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,929 @@
+{
+  "profile": "ipa-v1",
+  "sample_rate": 24000,
+  "dry_run": false,
+  "human_listening": "pending",
+  "sentences": [
+    {
+      "cue": "chart-1",
+      "script": "把 α 与 β 相加，结果记作 γ。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "submitted_request": {
+        "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+        "body": {
+          "model_id": "doubao-seed-tts-3.0",
+          "language_code": "zh",
+          "output_format": {
+            "format": "pcm",
+            "sample_rate": 24000
+          },
+          "voice_settings": {
+            "instructions": [
+              "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+            ],
+            "speed": 0.92
+          },
+          "enable_subtitle": true,
+          "ssml": "<speak>把 <phoneme alphabet=\"ipa\" ph=\"ˈælfə\">alpha</phoneme> 与 <phoneme alphabet=\"ipa\" ph=\"ˈbiːtə\">beta</phoneme> 相加，结果记作 <phoneme alphabet=\"ipa\" ph=\"ˈɡæmə\">gamma</phoneme>。</speak>"
+        }
+      },
+      "terms": [
+        {
+          "name": "alpha",
+          "glyph": "α",
+          "ipa": "ˈælfə",
+          "cmu": "AE1 L F AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "α",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "α",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "name": "beta",
+          "glyph": "β",
+          "ipa": "ˈbiːtə",
+          "cmu": "B IY1 T AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "β",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "β",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "name": "gamma",
+          "glyph": "γ",
+          "ipa": "ˈɡæmə",
+          "cmu": "G AE1 M AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "γ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "γ",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "alpha",
+          "alphabet": "ipa",
+          "ph": "ˈælfə"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "beta",
+          "alphabet": "ipa",
+          "ph": "ˈbiːtə"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "gamma",
+          "alphabet": "ipa",
+          "ph": "ˈɡæmə"
+        }
+      ],
+      "file": "chart-1.wav",
+      "pcm_sha256": "4f59d599b8151d4efc8c57d0487e4fb9f2b345cc596c06d752f06f0d8ebb7423",
+      "samples_in_playlist": [
+        0,
+        93927
+      ],
+      "request_hash": "973af14ea5753d4a190e1d4a4c0c1cb35cfc472f509aaf92ff05528fcf8ee004",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "把 alpha 与 beta 相加，结果记作 gamma 。"
+      },
+      "alignment_status": "provider_events",
+      "returned_alignment": [
+        {
+          "text": "把 alpha 与 beta 相加，结果记作 gamma 。",
+          "words": [
+            {
+              "word": "把",
+              "startTime": 0.055,
+              "endTime": 0.235,
+              "confidence": 0.86522096
+            },
+            {
+              "endTime": 0.765,
+              "confidence": 0.74561423,
+              "word": "alpha",
+              "startTime": 0.325
+            },
+            {
+              "word": "与",
+              "startTime": 0.765,
+              "endTime": 0.915,
+              "confidence": 0.773512
+            },
+            {
+              "startTime": 0.915,
+              "endTime": 1.285,
+              "confidence": 0.5509226,
+              "word": "beta"
+            },
+            {
+              "word": "相",
+              "startTime": 1.285,
+              "endTime": 1.565,
+              "confidence": 0.9381362
+            },
+            {
+              "confidence": 0.9483527,
+              "word": "加，",
+              "startTime": 1.565,
+              "endTime": 1.895
+            },
+            {
+              "word": "结",
+              "startTime": 2.195,
+              "endTime": 2.475,
+              "confidence": 0.9534707
+            },
+            {
+              "word": "果",
+              "startTime": 2.475,
+              "endTime": 2.725,
+              "confidence": 0.9460948
+            },
+            {
+              "word": "记",
+              "startTime": 2.725,
+              "endTime": 2.965,
+              "confidence": 0.91008586
+            },
+            {
+              "endTime": 3.175,
+              "confidence": 0.8944695,
+              "word": "作",
+              "startTime": 2.965
+            },
+            {
+              "word": "gamma。",
+              "startTime": 3.175,
+              "endTime": 3.525,
+              "confidence": 0.5381257
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            2,
+            3
+          ],
+          "kind": "ipa",
+          "value": "ˈælfə",
+          "returned_normalized_span": [
+            1,
+            6
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            9,
+            59
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈælfə\">alpha</phoneme>",
+          "timed_word_normalized_span": [
+            1,
+            6
+          ],
+          "returned_words": [
+            {
+              "index": 1,
+              "text": "alpha",
+              "start_ms": 325,
+              "end_ms": 765,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            6,
+            7
+          ],
+          "kind": "ipa",
+          "value": "ˈbiːtə",
+          "returned_normalized_span": [
+            7,
+            11
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            62,
+            112
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈbiːtə\">beta</phoneme>",
+          "timed_word_normalized_span": [
+            7,
+            11
+          ],
+          "returned_words": [
+            {
+              "index": 3,
+              "text": "beta",
+              "start_ms": 915,
+              "end_ms": 1285,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            16,
+            17
+          ],
+          "kind": "ipa",
+          "value": "ˈɡæmə",
+          "returned_normalized_span": [
+            17,
+            22
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            121,
+            171
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈɡæmə\">gamma</phoneme>",
+          "timed_word_normalized_span": [
+            17,
+            22
+          ],
+          "returned_words": [
+            {
+              "index": 10,
+              "text": "gamma。",
+              "start_ms": 3175,
+              "end_ms": 3525,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "chart-2",
+      "script": "用 δ 表示误差上限，用 θ 表示夹角，用 λ 表示特征值。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "submitted_request": {
+        "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+        "body": {
+          "model_id": "doubao-seed-tts-3.0",
+          "language_code": "zh",
+          "output_format": {
+            "format": "pcm",
+            "sample_rate": 24000
+          },
+          "voice_settings": {
+            "instructions": [
+              "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+            ],
+            "speed": 0.92
+          },
+          "enable_subtitle": true,
+          "ssml": "<speak>用 <phoneme alphabet=\"ipa\" ph=\"ˈdeltə\">delta</phoneme> 表示误差上限，用 <phoneme alphabet=\"ipa\" ph=\"ˈθiːtə\">theta</phoneme> 表示夹角，用 <phoneme alphabet=\"ipa\" ph=\"ˈlæmdə\">lambda</phoneme> 表示特征值。</speak>"
+        }
+      },
+      "terms": [
+        {
+          "name": "delta",
+          "glyph": "δ",
+          "ipa": "ˈdeltə",
+          "cmu": "D EH1 L T AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "δ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "δ",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "name": "theta",
+          "glyph": "θ",
+          "ipa": "ˈθiːtə",
+          "cmu": "TH IY1 T AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "θ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "θ",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "name": "lambda",
+          "glyph": "λ",
+          "ipa": "ˈlæmdə",
+          "cmu": "L AE1 M D AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "λ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "λ",
+          "start": 22,
+          "end": 23
+        }
+      ],
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "delta",
+          "alphabet": "ipa",
+          "ph": "ˈdeltə"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "theta",
+          "alphabet": "ipa",
+          "ph": "ˈθiːtə"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "lambda",
+          "alphabet": "ipa",
+          "ph": "ˈlæmdə"
+        }
+      ],
+      "file": "chart-2.wav",
+      "pcm_sha256": "03227b8d2370018b08fea0f559ad46d5eb1498024c29565004bb27382561715b",
+      "samples_in_playlist": [
+        103527,
+        270369
+      ],
+      "request_hash": "1fc0bc9d3b4eca438bc926e65ada1b0ab35645284c1c5609557310680e1eaa43",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "用 delta 表示误差上限，用 theta 表示夹角，用 lambda 表示特征值。"
+      },
+      "alignment_status": "provider_events",
+      "returned_alignment": [
+        {
+          "text": "用 delta 表示误差上限，用 theta 表示夹角，用 lambda 表示特征值。",
+          "words": [
+            {
+              "startTime": 0.085,
+              "endTime": 0.355,
+              "confidence": 0.8745307,
+              "word": "用"
+            },
+            {
+              "startTime": 0.355,
+              "endTime": 0.835,
+              "confidence": 0.5381757,
+              "word": "delta"
+            },
+            {
+              "endTime": 1.045,
+              "confidence": 0.9298765,
+              "word": "表",
+              "startTime": 0.835
+            },
+            {
+              "startTime": 1.045,
+              "endTime": 1.245,
+              "confidence": 0.87596,
+              "word": "示"
+            },
+            {
+              "word": "误",
+              "startTime": 1.245,
+              "endTime": 1.405,
+              "confidence": 0.93543655
+            },
+            {
+              "word": "差",
+              "startTime": 1.405,
+              "endTime": 1.605,
+              "confidence": 0.8945802
+            },
+            {
+              "confidence": 0.81899303,
+              "word": "上",
+              "startTime": 1.605,
+              "endTime": 1.855
+            },
+            {
+              "endTime": 2.275,
+              "confidence": 0.80180186,
+              "word": "限，",
+              "startTime": 1.855
+            },
+            {
+              "word": "用",
+              "startTime": 2.595,
+              "endTime": 2.825,
+              "confidence": 0.8915699
+            },
+            {
+              "confidence": 0.17990716,
+              "word": "theta",
+              "startTime": 2.825,
+              "endTime": 2.945
+            },
+            {
+              "word": "表",
+              "startTime": 3.515,
+              "endTime": 3.675,
+              "confidence": 0.95215756
+            },
+            {
+              "word": "示",
+              "startTime": 3.675,
+              "endTime": 3.845,
+              "confidence": 0.9785864
+            },
+            {
+              "word": "夹",
+              "startTime": 3.845,
+              "endTime": 4.115,
+              "confidence": 0.97165966
+            },
+            {
+              "word": "角，",
+              "startTime": 4.115,
+              "endTime": 4.425,
+              "confidence": 0.8881018
+            },
+            {
+              "word": "用",
+              "startTime": 4.745,
+              "endTime": 4.945,
+              "confidence": 0.877603
+            },
+            {
+              "startTime": 4.945,
+              "endTime": 5.475,
+              "confidence": 0.68720007,
+              "word": "lambda"
+            },
+            {
+              "word": "表",
+              "startTime": 5.625,
+              "endTime": 5.785,
+              "confidence": 0.94820595
+            },
+            {
+              "word": "示",
+              "startTime": 5.785,
+              "endTime": 5.955,
+              "confidence": 0.9662621
+            },
+            {
+              "endTime": 6.195,
+              "confidence": 0.98395073,
+              "word": "特",
+              "startTime": 5.955
+            },
+            {
+              "word": "征",
+              "startTime": 6.195,
+              "endTime": 6.395,
+              "confidence": 0.9424514
+            },
+            {
+              "word": "值。",
+              "startTime": 6.395,
+              "endTime": 6.795,
+              "confidence": 0.93821913
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            2,
+            3
+          ],
+          "kind": "ipa",
+          "value": "ˈdeltə",
+          "returned_normalized_span": [
+            1,
+            6
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            9,
+            60
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈdeltə\">delta</phoneme>",
+          "timed_word_normalized_span": [
+            1,
+            6
+          ],
+          "returned_words": [
+            {
+              "index": 1,
+              "text": "delta",
+              "start_ms": 355,
+              "end_ms": 835,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            13,
+            14
+          ],
+          "kind": "ipa",
+          "value": "ˈθiːtə",
+          "returned_normalized_span": [
+            13,
+            18
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            70,
+            121
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈθiːtə\">theta</phoneme>",
+          "timed_word_normalized_span": [
+            13,
+            18
+          ],
+          "returned_words": [
+            {
+              "index": 9,
+              "text": "theta",
+              "start_ms": 2825,
+              "end_ms": 2945,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            22,
+            23
+          ],
+          "kind": "ipa",
+          "value": "ˈlæmdə",
+          "returned_normalized_span": [
+            23,
+            29
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            129,
+            181
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈlæmdə\">lambda</phoneme>",
+          "timed_word_normalized_span": [
+            23,
+            29
+          ],
+          "returned_words": [
+            {
+              "index": 15,
+              "text": "lambda",
+              "start_ms": 4945,
+              "end_ms": 5475,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "chart-3",
+      "script": "π 表示圆周率，ω 表示角频率，Σ 是大写希腊字母。",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "submitted_request": {
+        "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+        "body": {
+          "model_id": "doubao-seed-tts-3.0",
+          "language_code": "zh",
+          "output_format": {
+            "format": "pcm",
+            "sample_rate": 24000
+          },
+          "voice_settings": {
+            "instructions": [
+              "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+            ],
+            "speed": 0.92
+          },
+          "enable_subtitle": true,
+          "ssml": "<speak><phoneme alphabet=\"ipa\" ph=\"paɪ\">pi</phoneme> 表示圆周率，<phoneme alphabet=\"ipa\" ph=\"ˈəʊmɪɡə\">omega</phoneme> 表示角频率，<phoneme alphabet=\"ipa\" ph=\"ˈsɪɡmə\">sigma</phoneme> 是大写希腊字母。</speak>"
+        }
+      },
+      "terms": [
+        {
+          "name": "pi",
+          "glyph": "π",
+          "ipa": "paɪ",
+          "cmu": "P AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "π",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "π",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "name": "omega",
+          "glyph": "ω",
+          "ipa": "ˈəʊmɪɡə",
+          "cmu": "OW1 M IH0 G AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "ω",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "ω",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "name": "sigma",
+          "glyph": "Σ",
+          "ipa": "ˈsɪɡmə",
+          "cmu": "S IH1 G M AH0",
+          "source_id": "course-chart",
+          "canonical_glyph": "σ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "Σ",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "pi",
+          "alphabet": "ipa",
+          "ph": "paɪ"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "omega",
+          "alphabet": "ipa",
+          "ph": "ˈəʊmɪɡə"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "sigma",
+          "alphabet": "ipa",
+          "ph": "ˈsɪɡmə"
+        }
+      ],
+      "file": "chart-3.wav",
+      "pcm_sha256": "718a1e851224fbb7964cbf77807e5a023bc4a75d6d23774e24e691875f5ad2aa",
+      "samples_in_playlist": [
+        279969,
+        436746
+      ],
+      "request_hash": "88fdc66c873e198932945e9618a47ee5bb3d265d7d9bfa7c4a9b19ffbc0a12bc",
+      "provider_text_check": {
+        "status": "matched",
+        "text": "pi 表示圆周率， omega 表示角频率， sigma 是大写希腊字母。"
+      },
+      "alignment_status": "provider_events",
+      "returned_alignment": [
+        {
+          "text": "pi 表示圆周率， omega 表示角频率， sigma 是大写希腊字母。",
+          "words": [
+            {
+              "confidence": 0.7784631,
+              "word": "pi",
+              "startTime": 0.055,
+              "endTime": 0.445
+            },
+            {
+              "word": "表",
+              "startTime": 0.445,
+              "endTime": 0.625,
+              "confidence": 0.91560704
+            },
+            {
+              "word": "示",
+              "startTime": 0.625,
+              "endTime": 0.845,
+              "confidence": 0.9549936
+            },
+            {
+              "word": "圆",
+              "startTime": 0.845,
+              "endTime": 1.105,
+              "confidence": 0.95527625
+            },
+            {
+              "startTime": 1.105,
+              "endTime": 1.365,
+              "confidence": 0.94664806,
+              "word": "周"
+            },
+            {
+              "startTime": 1.365,
+              "endTime": 1.655,
+              "confidence": 0.9619746,
+              "word": "率，"
+            },
+            {
+              "endTime": 2.585,
+              "confidence": 0.60892403,
+              "word": "omega",
+              "startTime": 2.125
+            },
+            {
+              "word": "表",
+              "startTime": 2.665,
+              "endTime": 2.815,
+              "confidence": 0.90746266
+            },
+            {
+              "word": "示",
+              "startTime": 2.815,
+              "endTime": 3.025,
+              "confidence": 0.9662338
+            },
+            {
+              "word": "角",
+              "startTime": 3.025,
+              "endTime": 3.285,
+              "confidence": 0.84935474
+            },
+            {
+              "startTime": 3.285,
+              "endTime": 3.625,
+              "confidence": 0.8669423,
+              "word": "频"
+            },
+            {
+              "word": "率，",
+              "startTime": 3.625,
+              "endTime": 3.845,
+              "confidence": 0.7138687
+            },
+            {
+              "word": "sigma",
+              "startTime": 4.245,
+              "endTime": 4.845,
+              "confidence": 0.7834222
+            },
+            {
+              "word": "是",
+              "startTime": 4.845,
+              "endTime": 5.055,
+              "confidence": 0.6255349
+            },
+            {
+              "word": "大",
+              "startTime": 5.055,
+              "endTime": 5.265,
+              "confidence": 0.8899129
+            },
+            {
+              "confidence": 0.8988606,
+              "word": "写",
+              "startTime": 5.265,
+              "endTime": 5.495
+            },
+            {
+              "word": "希",
+              "startTime": 5.495,
+              "endTime": 5.725,
+              "confidence": 0.94685465
+            },
+            {
+              "word": "腊",
+              "startTime": 5.725,
+              "endTime": 5.875,
+              "confidence": 0.8846196
+            },
+            {
+              "word": "字",
+              "startTime": 5.875,
+              "endTime": 6.065,
+              "confidence": 0.96774614
+            },
+            {
+              "word": "母。",
+              "startTime": 6.065,
+              "endTime": 6.355,
+              "confidence": 0.9710777
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "pronunciation_mappings": [
+        {
+          "spoken_span": [
+            0,
+            1
+          ],
+          "kind": "ipa",
+          "value": "paɪ",
+          "returned_normalized_span": [
+            0,
+            2
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            7,
+            52
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"paɪ\">pi</phoneme>",
+          "timed_word_normalized_span": [
+            0,
+            2
+          ],
+          "returned_words": [
+            {
+              "index": 0,
+              "text": "pi",
+              "start_ms": 55,
+              "end_ms": 445,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            8,
+            9
+          ],
+          "kind": "ipa",
+          "value": "ˈəʊmɪɡə",
+          "returned_normalized_span": [
+            7,
+            12
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            59,
+            111
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈəʊmɪɡə\">omega</phoneme>",
+          "timed_word_normalized_span": [
+            7,
+            12
+          ],
+          "returned_words": [
+            {
+              "index": 6,
+              "text": "omega",
+              "start_ms": 2125,
+              "end_ms": 2585,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            16,
+            17
+          ],
+          "kind": "ipa",
+          "value": "ˈsɪɡmə",
+          "returned_normalized_span": [
+            17,
+            22
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            118,
+            169
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"ˈsɪɡmə\">sigma</phoneme>",
+          "timed_word_normalized_span": [
+            17,
+            22
+          ],
+          "returned_words": [
+            {
+              "index": 12,
+              "text": "sigma",
+              "start_ms": 4245,
+              "end_ms": 4845,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "playlist": "希腊字母九项整句试听.wav",
+  "sentence_gap_s": 0.4,
+  "playlist_samples": 436746
+}

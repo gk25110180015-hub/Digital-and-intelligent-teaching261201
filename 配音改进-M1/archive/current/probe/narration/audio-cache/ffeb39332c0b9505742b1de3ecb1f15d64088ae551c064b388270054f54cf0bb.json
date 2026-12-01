@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "十五分之五十二。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "37de1ee1cb28d49c6bdb673d2d21099f403c5451dc8248a57e343b09595faaa6",
+    "source_event_hash": "f2f2e286ba4e3bcb12a56f28254c7d79ab330c0db9e76eebd0838f32999b1ab2"
+  },
+  "cache_key": "ffeb39332c0b9505742b1de3ecb1f15d64088ae551c064b388270054f54cf0bb",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4619580,
+      "text": "十五",
+      "start_s": 0.104333,
+      "end_s": 0.566291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5662910,
+      "duration": 2309580,
+      "text": "分",
+      "start_s": 0.566291,
+      "end_s": 0.797249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8108750,
+      "duration": 1494580,
+      "text": "之",
+      "start_s": 0.810875,
+      "end_s": 0.960333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9603330,
+      "duration": 5978330,
+      "text": "五十二",
+      "start_s": 0.960333,
+      "end_s": 1.558166
+    }
+  ],
+  "events_sha256": "f2f2e286ba4e3bcb12a56f28254c7d79ab330c0db9e76eebd0838f32999b1ab2",
+  "metrics": {
+    "audio_sha256": "a0de849f2eebc55af1762f269a78bcad15119ae81611efa6c50b011ca28efb8b",
+    "pcm_sha256": "37de1ee1cb28d49c6bdb673d2d21099f403c5451dc8248a57e343b09595faaa6",
+    "sample_rate": 24000,
+    "sample_count": 52416,
+    "duration_s": 2.184,
+    "peak_dbfs": -4.8782,
+    "clipped_samples": 0
+  }
+}

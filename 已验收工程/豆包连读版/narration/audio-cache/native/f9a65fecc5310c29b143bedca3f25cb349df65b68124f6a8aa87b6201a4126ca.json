@@ -1,0 +1,743 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "累次积分，就是把一个二重积分化成两个定积分，先算里面的，再算外面的。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "pronunciation_dictionary": {
+          "tone": [
+            "累次积分/(lei3)(ci4)(ji1)(fen1)",
+            "二重积分/(er4)(chong2)(ji1)(fen1)"
+          ]
+        }
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "c7c710b4f8becaf67b234660010ddf8056915af56d0a6b2bf3756411721e0b91",
+    "pcm_sha256": "5d077c6c6fb59b96255456a7ae07b1ae75b7e933ed1459962561904810d2f0e6",
+    "sample_rate": 24000,
+    "sample_count": 171868,
+    "duration_s": 7.1611666666666665,
+    "peak_dbfs": -3.7725,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "累",
+        "start_ms": 85,
+        "end_ms": 375,
+        "source": "provider"
+      },
+      {
+        "text": "次",
+        "start_ms": 425,
+        "end_ms": 655,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 655,
+        "end_ms": 885,
+        "source": "provider"
+      },
+      {
+        "text": "分，",
+        "start_ms": 885,
+        "end_ms": 1215,
+        "source": "provider"
+      },
+      {
+        "text": "就",
+        "start_ms": 1435,
+        "end_ms": 1595,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 1595,
+        "end_ms": 1735,
+        "source": "provider"
+      },
+      {
+        "text": "把",
+        "start_ms": 1735,
+        "end_ms": 1885,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 1885,
+        "end_ms": 2035,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 2035,
+        "end_ms": 2145,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 2145,
+        "end_ms": 2345,
+        "source": "provider"
+      },
+      {
+        "text": "重",
+        "start_ms": 2345,
+        "end_ms": 2555,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 2555,
+        "end_ms": 2775,
+        "source": "provider"
+      },
+      {
+        "text": "分",
+        "start_ms": 2775,
+        "end_ms": 3025,
+        "source": "provider"
+      },
+      {
+        "text": "化",
+        "start_ms": 3025,
+        "end_ms": 3215,
+        "source": "provider"
+      },
+      {
+        "text": "成",
+        "start_ms": 3215,
+        "end_ms": 3455,
+        "source": "provider"
+      },
+      {
+        "text": "两",
+        "start_ms": 3455,
+        "end_ms": 3655,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 3655,
+        "end_ms": 3785,
+        "source": "provider"
+      },
+      {
+        "text": "定",
+        "start_ms": 3785,
+        "end_ms": 4015,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 4015,
+        "end_ms": 4195,
+        "source": "provider"
+      },
+      {
+        "text": "分，",
+        "start_ms": 4195,
+        "end_ms": 4515,
+        "source": "provider"
+      },
+      {
+        "text": "先",
+        "start_ms": 4920,
+        "end_ms": 5125,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 5125,
+        "end_ms": 5305,
+        "source": "provider"
+      },
+      {
+        "text": "里",
+        "start_ms": 5305,
+        "end_ms": 5475,
+        "source": "provider"
+      },
+      {
+        "text": "面",
+        "start_ms": 5475,
+        "end_ms": 5675,
+        "source": "provider"
+      },
+      {
+        "text": "的，",
+        "start_ms": 5675,
+        "end_ms": 5815,
+        "source": "provider"
+      },
+      {
+        "text": "再",
+        "start_ms": 6025,
+        "end_ms": 6165,
+        "source": "provider"
+      },
+      {
+        "text": "算",
+        "start_ms": 6165,
+        "end_ms": 6315,
+        "source": "provider"
+      },
+      {
+        "text": "外",
+        "start_ms": 6315,
+        "end_ms": 6525,
+        "source": "provider"
+      },
+      {
+        "text": "面",
+        "start_ms": 6525,
+        "end_ms": 6705,
+        "source": "provider"
+      },
+      {
+        "text": "的。",
+        "start_ms": 6705,
+        "end_ms": 6795,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "5d077c6c6fb59b96255456a7ae07b1ae75b7e933ed1459962561904810d2f0e6",
+  "events": [
+    {
+      "text": "累",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.085,
+      "end_s": 0.375
+    },
+    {
+      "text": "次",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.425,
+      "end_s": 0.655
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.655,
+      "end_s": 0.885
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.885,
+      "end_s": 1.215
+    },
+    {
+      "text": "就",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 1.435,
+      "end_s": 1.595
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.595,
+      "end_s": 1.735
+    },
+    {
+      "text": "把",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.735,
+      "end_s": 1.885
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.885,
+      "end_s": 2.035
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 2.035,
+      "end_s": 2.145
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.145,
+      "end_s": 2.345
+    },
+    {
+      "text": "重",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.345,
+      "end_s": 2.555
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.555,
+      "end_s": 2.775
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.775,
+      "end_s": 3.025
+    },
+    {
+      "text": "化",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 3.025,
+      "end_s": 3.215
+    },
+    {
+      "text": "成",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.215,
+      "end_s": 3.455
+    },
+    {
+      "text": "两",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.455,
+      "end_s": 3.655
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.655,
+      "end_s": 3.785
+    },
+    {
+      "text": "定",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 3.785,
+      "end_s": 4.015
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.015,
+      "end_s": 4.195
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.195,
+      "end_s": 4.515
+    },
+    {
+      "text": "先",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 4.92,
+      "end_s": 5.125
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        23,
+        24
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.125,
+      "end_s": 5.305
+    },
+    {
+      "text": "里",
+      "spoken_span": [
+        24,
+        25
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 5.305,
+      "end_s": 5.475
+    },
+    {
+      "text": "面",
+      "spoken_span": [
+        25,
+        26
+      ],
+      "provider_event_span": [
+        23,
+        24
+      ],
+      "provider_normalized_span": [
+        23,
+        24
+      ],
+      "start_s": 5.475,
+      "end_s": 5.675
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        26,
+        27
+      ],
+      "provider_event_span": [
+        24,
+        25
+      ],
+      "provider_normalized_span": [
+        24,
+        25
+      ],
+      "start_s": 5.675,
+      "end_s": 5.815
+    },
+    {
+      "text": "再",
+      "spoken_span": [
+        28,
+        29
+      ],
+      "provider_event_span": [
+        25,
+        26
+      ],
+      "provider_normalized_span": [
+        25,
+        26
+      ],
+      "start_s": 6.025,
+      "end_s": 6.165
+    },
+    {
+      "text": "算",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        26,
+        27
+      ],
+      "provider_normalized_span": [
+        26,
+        27
+      ],
+      "start_s": 6.165,
+      "end_s": 6.315
+    },
+    {
+      "text": "外",
+      "spoken_span": [
+        30,
+        31
+      ],
+      "provider_event_span": [
+        27,
+        28
+      ],
+      "provider_normalized_span": [
+        27,
+        28
+      ],
+      "start_s": 6.315,
+      "end_s": 6.525
+    },
+    {
+      "text": "面",
+      "spoken_span": [
+        31,
+        32
+      ],
+      "provider_event_span": [
+        28,
+        29
+      ],
+      "provider_normalized_span": [
+        28,
+        29
+      ],
+      "start_s": 6.525,
+      "end_s": 6.705
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        32,
+        33
+      ],
+      "provider_event_span": [
+        29,
+        30
+      ],
+      "provider_normalized_span": [
+        29,
+        30
+      ],
+      "start_s": 6.705,
+      "end_s": 6.795
+    }
+  ],
+  "events_sha256": "f6580a9c5da7a93b36023d81b4a595d7b5fb55ddc149f8c25ca46be33cadfab2",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "e8c938b77af74d9c1830735641aa1e441514138e4a4bf2d38a94e9da036434a0"
+}

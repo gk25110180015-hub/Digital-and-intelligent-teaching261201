@@ -1,0 +1,1786 @@
+{
+  "sample_rate": 24000,
+  "provider": "doubao",
+  "model": "doubao-seed-tts-3.0",
+  "board_ir_sha256": {
+    "ir/03.json": "9ab993fafc1962ddfc3dd24fdcd4f00e446f51b2e39c8a6657fd9960877c9e42",
+    "ir/01.json": "ea807880dda02c46d1c15ad2c621be890e1cf3cbe48219b13f3c7e88d4ca8b94"
+  },
+  "unchanged_cues": [
+    "p1_01",
+    "p1_02",
+    "p1_03",
+    "p1_04",
+    "p1_05",
+    "p1_06",
+    "p1_08",
+    "p1_10",
+    "p1_11",
+    "p1_12",
+    "p1_13_observe",
+    "p1_14",
+    "p1_15",
+    "p3_01",
+    "p3_02",
+    "p3_03",
+    "p3_04",
+    "p3_05",
+    "p3_06",
+    "p3_07",
+    "p3_08",
+    "p3_09",
+    "p3_10",
+    "p3_11",
+    "p3_12",
+    "p3_12_observe",
+    "p3_13",
+    "p3_14"
+  ],
+  "native_sentences": [
+    {
+      "cue": "p1_07",
+      "spoken_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "ssml": "<speak>对每个这样的 x，<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 一在 x 处的值小于等于 y，而 y 又小于等于 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 二在 x 处的值。</speak>",
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        }
+      ],
+      "greek_occurrences": [
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 9,
+          "end": 12,
+          "ssml_surface": "phi"
+        },
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 38,
+          "end": 41,
+          "ssml_surface": "phi"
+        }
+      ],
+      "annotation_count": 2,
+      "provider_returned_text": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "provider_alignment_segments": [
+        {
+          "text": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+          "words": [
+            {
+              "word": "对",
+              "startTime": 0,
+              "endTime": 0.235,
+              "confidence": 0.8600954
+            },
+            {
+              "word": "每",
+              "startTime": 0.235,
+              "endTime": 0.485,
+              "confidence": 0.9678392
+            },
+            {
+              "word": "个",
+              "startTime": 0.485,
+              "endTime": 0.635,
+              "confidence": 0.92941225
+            },
+            {
+              "word": "这",
+              "startTime": 0.635,
+              "endTime": 0.775,
+              "confidence": 0.94276124
+            },
+            {
+              "word": "样",
+              "startTime": 0.775,
+              "endTime": 0.895,
+              "confidence": 0.98786837
+            },
+            {
+              "startTime": 0.895,
+              "endTime": 0.995,
+              "confidence": 0.8929866,
+              "word": "的"
+            },
+            {
+              "word": "x，",
+              "startTime": 1.195,
+              "endTime": 1.565,
+              "confidence": 0.90975
+            },
+            {
+              "word": "phi",
+              "startTime": 2.015,
+              "endTime": 2.285,
+              "confidence": 0.6067426
+            },
+            {
+              "word": "一",
+              "startTime": 2.285,
+              "endTime": 2.665,
+              "confidence": 0.78562486
+            },
+            {
+              "word": "在",
+              "startTime": 2.755,
+              "endTime": 2.935,
+              "confidence": 0.8644702
+            },
+            {
+              "word": "x",
+              "startTime": 3.065,
+              "endTime": 3.395,
+              "confidence": 0.9054623
+            },
+            {
+              "word": "处",
+              "startTime": 3.395,
+              "endTime": 3.585,
+              "confidence": 0.94668484
+            },
+            {
+              "startTime": 3.585,
+              "endTime": 3.725,
+              "confidence": 0.93923205,
+              "word": "的"
+            },
+            {
+              "word": "值",
+              "startTime": 3.725,
+              "endTime": 4.045,
+              "confidence": 0.91502094
+            },
+            {
+              "confidence": 0.93915945,
+              "word": "小",
+              "startTime": 4.045,
+              "endTime": 4.435
+            },
+            {
+              "word": "于",
+              "startTime": 4.435,
+              "endTime": 4.575,
+              "confidence": 0.95010275
+            },
+            {
+              "word": "等",
+              "startTime": 4.575,
+              "endTime": 4.765,
+              "confidence": 0.853326
+            },
+            {
+              "startTime": 4.765,
+              "endTime": 4.955,
+              "confidence": 0.79595697,
+              "word": "于"
+            },
+            {
+              "word": "y，",
+              "startTime": 4.955,
+              "endTime": 5.155,
+              "confidence": 0.6235605
+            },
+            {
+              "word": "而",
+              "startTime": 5.745,
+              "endTime": 5.965,
+              "confidence": 0.9432838
+            },
+            {
+              "word": "y",
+              "startTime": 5.965,
+              "endTime": 6.295,
+              "confidence": 0.76392215
+            },
+            {
+              "word": "又",
+              "startTime": 6.295,
+              "endTime": 6.485,
+              "confidence": 0.900003
+            },
+            {
+              "word": "小",
+              "startTime": 6.485,
+              "endTime": 6.795,
+              "confidence": 0.93797314
+            },
+            {
+              "word": "于",
+              "startTime": 6.795,
+              "endTime": 6.905,
+              "confidence": 0.8921777
+            },
+            {
+              "word": "等",
+              "startTime": 6.905,
+              "endTime": 7.175,
+              "confidence": 0.8610758
+            },
+            {
+              "word": "于",
+              "startTime": 7.175,
+              "endTime": 7.365,
+              "confidence": 0.92104053
+            },
+            {
+              "word": "phi",
+              "startTime": 7.365,
+              "endTime": 7.625,
+              "confidence": 0.3887361
+            },
+            {
+              "word": "二",
+              "startTime": 7.625,
+              "endTime": 8.035,
+              "confidence": 0.8923651
+            },
+            {
+              "word": "在",
+              "startTime": 8.035,
+              "endTime": 8.235,
+              "confidence": 0.8043334
+            },
+            {
+              "confidence": 0.8796743,
+              "word": "x",
+              "startTime": 8.415,
+              "endTime": 8.735
+            },
+            {
+              "confidence": 0.9495012,
+              "word": "处",
+              "startTime": 8.735,
+              "endTime": 8.925
+            },
+            {
+              "word": "的",
+              "startTime": 8.925,
+              "endTime": 9.045,
+              "confidence": 0.9104716
+            },
+            {
+              "startTime": 9.045,
+              "endTime": 9.155,
+              "confidence": 0.77455515,
+              "word": "值。"
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "raw_pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "request_hash": "6378dab2b5065d2dfd7cb69e61ed0da89ab6daa6cbdac1d34da9429fa7fef47e",
+      "pcm_sha256": "992c5bfc2b56fa3d7f0d090dc6999e7d9fb10f79f1932d0c3df97404d8ecd204",
+      "old_duration_s": 10.008333333333333,
+      "new_duration_s": 9.805625,
+      "provider_text_check": {
+        "status": "matched",
+        "text": "对每个这样的 x， phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。"
+      },
+      "alignment_status": "provider_events",
+      "mappings": [
+        {
+          "spoken_span": [
+            9,
+            12
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            7,
+            10
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            16,
+            62
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            7,
+            10
+          ],
+          "returned_words": [
+            {
+              "index": 7,
+              "text": "phi",
+              "start_ms": 2015,
+              "end_ms": 2285,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            38,
+            41
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            28,
+            31
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            88,
+            134
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            28,
+            31
+          ],
+          "returned_words": [
+            {
+              "index": 26,
+              "text": "phi",
+              "start_ms": 7365,
+              "end_ms": 7625,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "p1_09",
+      "spoken_text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "ssml": "<speak>固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 一在 x 处的值出发，一直取到上边界 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 二在 x 处的值。</speak>",
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        }
+      ],
+      "greek_occurrences": [
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 30,
+          "end": 33,
+          "ssml_surface": "phi"
+        },
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 53,
+          "end": 56,
+          "ssml_surface": "phi"
+        }
+      ],
+      "annotation_count": 2,
+      "provider_returned_text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "provider_alignment_segments": [
+        {
+          "text": "固定 x 后，想象过这里画一条竖线。",
+          "words": [
+            {
+              "word": "固",
+              "startTime": 0.055,
+              "endTime": 0.285,
+              "confidence": 0.8996419
+            },
+            {
+              "word": "定",
+              "startTime": 0.285,
+              "endTime": 0.505,
+              "confidence": 0.8966549
+            },
+            {
+              "startTime": 0.605,
+              "endTime": 0.955,
+              "confidence": 0.88212126,
+              "word": "x"
+            },
+            {
+              "word": "后，",
+              "startTime": 0.955,
+              "endTime": 1.355,
+              "confidence": 0.90734494
+            },
+            {
+              "startTime": 1.525,
+              "endTime": 1.785,
+              "confidence": 0.96427757,
+              "word": "想"
+            },
+            {
+              "startTime": 1.785,
+              "endTime": 2.025,
+              "confidence": 0.8920932,
+              "word": "象"
+            },
+            {
+              "word": "过",
+              "startTime": 2.025,
+              "endTime": 2.175,
+              "confidence": 0.92753536
+            },
+            {
+              "startTime": 2.175,
+              "endTime": 2.375,
+              "confidence": 0.96722263,
+              "word": "这"
+            },
+            {
+              "word": "里",
+              "startTime": 2.375,
+              "endTime": 2.475,
+              "confidence": 0.9649467
+            },
+            {
+              "endTime": 2.685,
+              "confidence": 0.891115,
+              "word": "画",
+              "startTime": 2.475
+            },
+            {
+              "word": "一",
+              "startTime": 2.685,
+              "endTime": 2.765,
+              "confidence": 0.7781225
+            },
+            {
+              "confidence": 0.973981,
+              "word": "条",
+              "startTime": 2.765,
+              "endTime": 2.975
+            },
+            {
+              "confidence": 0.9875548,
+              "word": "竖",
+              "startTime": 2.975,
+              "endTime": 3.225
+            },
+            {
+              "confidence": 0.9496691,
+              "word": "线。",
+              "startTime": 3.225,
+              "endTime": 3.575
+            }
+          ],
+          "phonemes": []
+        },
+        {
+          "text": "沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+          "words": [
+            {
+              "word": "沿",
+              "startTime": 4.140042,
+              "endTime": 4.275042,
+              "confidence": 0.7580323
+            },
+            {
+              "confidence": 0.69082594,
+              "word": "着",
+              "startTime": 4.275042,
+              "endTime": 4.415042
+            },
+            {
+              "word": "竖",
+              "startTime": 4.415042,
+              "endTime": 4.665042,
+              "confidence": 0.8894144
+            },
+            {
+              "endTime": 5.015042,
+              "confidence": 0.9448491,
+              "word": "线，",
+              "startTime": 4.665042
+            },
+            {
+              "word": "y",
+              "startTime": 5.335042,
+              "endTime": 5.625042,
+              "confidence": 0.7998942
+            },
+            {
+              "word": "从",
+              "startTime": 5.7750416,
+              "endTime": 6.005042,
+              "confidence": 0.9679755
+            },
+            {
+              "word": "下",
+              "startTime": 6.005042,
+              "endTime": 6.3550415,
+              "confidence": 0.90295297
+            },
+            {
+              "word": "边",
+              "startTime": 6.3550415,
+              "endTime": 6.575042,
+              "confidence": 0.9059007
+            },
+            {
+              "word": "界",
+              "startTime": 6.575042,
+              "endTime": 6.8650417,
+              "confidence": 0.88884914
+            },
+            {
+              "endTime": 7.1950417,
+              "confidence": 0.48717684,
+              "word": "phi",
+              "startTime": 7.0250416
+            },
+            {
+              "word": "一",
+              "startTime": 7.4450417,
+              "endTime": 7.7350416,
+              "confidence": 0.8308834
+            },
+            {
+              "startTime": 7.835042,
+              "endTime": 8.005042,
+              "confidence": 0.8796053,
+              "word": "在"
+            },
+            {
+              "word": "x",
+              "startTime": 8.065042,
+              "endTime": 8.455042,
+              "confidence": 0.8282877
+            },
+            {
+              "word": "处",
+              "startTime": 8.455042,
+              "endTime": 8.655042,
+              "confidence": 0.9556177
+            },
+            {
+              "endTime": 8.775042,
+              "confidence": 0.9422358,
+              "word": "的",
+              "startTime": 8.655042
+            },
+            {
+              "word": "值",
+              "startTime": 8.775042,
+              "endTime": 8.965042,
+              "confidence": 0.8842113
+            },
+            {
+              "word": "出",
+              "startTime": 8.965042,
+              "endTime": 9.165042,
+              "confidence": 0.96997935
+            },
+            {
+              "word": "发，",
+              "startTime": 9.165042,
+              "endTime": 9.515041,
+              "confidence": 0.98150426
+            },
+            {
+              "word": "一",
+              "startTime": 9.945042,
+              "endTime": 10.155042,
+              "confidence": 0.9694461
+            },
+            {
+              "word": "直",
+              "startTime": 10.155042,
+              "endTime": 10.345041,
+              "confidence": 0.9790491
+            },
+            {
+              "endTime": 10.555042,
+              "confidence": 0.93318,
+              "word": "取",
+              "startTime": 10.345041
+            },
+            {
+              "endTime": 10.695042,
+              "confidence": 0.95044357,
+              "word": "到",
+              "startTime": 10.555042
+            },
+            {
+              "startTime": 10.695042,
+              "endTime": 11.0650425,
+              "confidence": 0.91248596,
+              "word": "上"
+            },
+            {
+              "confidence": 0.757734,
+              "word": "边",
+              "startTime": 11.0650425,
+              "endTime": 11.295042
+            },
+            {
+              "word": "界",
+              "startTime": 11.295042,
+              "endTime": 11.585042,
+              "confidence": 0.87967825
+            },
+            {
+              "word": "phi",
+              "startTime": 11.8550415,
+              "endTime": 11.985042,
+              "confidence": 0.4618374
+            },
+            {
+              "word": "二",
+              "startTime": 12.245041,
+              "endTime": 12.475042,
+              "confidence": 0.9328425
+            },
+            {
+              "word": "在",
+              "startTime": 12.6050415,
+              "endTime": 12.8150425,
+              "confidence": 0.91777676
+            },
+            {
+              "confidence": 0.8143924,
+              "word": "x",
+              "startTime": 12.875042,
+              "endTime": 13.175041
+            },
+            {
+              "word": "处",
+              "startTime": 13.175041,
+              "endTime": 13.235043,
+              "confidence": 0.20551993
+            },
+            {
+              "endTime": 13.295042,
+              "confidence": 0.1974157,
+              "word": "的",
+              "startTime": 13.235043
+            },
+            {
+              "word": "值。",
+              "startTime": 13.295042,
+              "endTime": 13.3550415,
+              "confidence": 0.23488896
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "raw_pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "request_hash": "75b20d1b4dac5a876587a4f720d73524794f13996aa99db53bde38c0d97a7c1a",
+      "pcm_sha256": "2c7f55002c6845ef2f4e24b6fda54bd5a7263cbdeaaefba620411f6aa17d2deb",
+      "old_duration_s": 13.698625,
+      "new_duration_s": 14.148041666666666,
+      "provider_text_check": {
+        "status": "matched",
+        "text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。"
+      },
+      "alignment_status": "provider_events",
+      "mappings": [
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            23,
+            26
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            37,
+            83
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            23,
+            26
+          ],
+          "returned_words": [
+            {
+              "index": 23,
+              "text": "phi",
+              "start_ms": 7025,
+              "end_ms": 7195,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            53,
+            56
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            41,
+            44
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            103,
+            149
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            41,
+            44
+          ],
+          "returned_words": [
+            {
+              "index": 39,
+              "text": "phi",
+              "start_ms": 11855,
+              "end_ms": 11985,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "p1_13",
+      "spoken_text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "ssml": "<speak>括号里是内层积分，下限是 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 一在 x 处的值，上限是 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。</speak>",
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        }
+      ],
+      "greek_occurrences": [
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 13,
+          "end": 16,
+          "ssml_surface": "phi"
+        },
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 30,
+          "end": 33,
+          "ssml_surface": "phi"
+        }
+      ],
+      "annotation_count": 2,
+      "provider_returned_text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "provider_alignment_segments": [
+        {
+          "text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。",
+          "words": [
+            {
+              "word": "括",
+              "startTime": 0,
+              "endTime": 0.245,
+              "confidence": 0.8287228
+            },
+            {
+              "endTime": 0.455,
+              "confidence": 0.92079234,
+              "word": "号",
+              "startTime": 0.245
+            },
+            {
+              "word": "里",
+              "startTime": 0.455,
+              "endTime": 0.645,
+              "confidence": 0.9052394
+            },
+            {
+              "startTime": 0.645,
+              "endTime": 0.835,
+              "confidence": 0.93598527,
+              "word": "是"
+            },
+            {
+              "word": "内",
+              "startTime": 0.835,
+              "endTime": 1.065,
+              "confidence": 0.757821
+            },
+            {
+              "word": "层",
+              "startTime": 1.065,
+              "endTime": 1.345,
+              "confidence": 0.91352665
+            },
+            {
+              "word": "积",
+              "startTime": 1.345,
+              "endTime": 1.545,
+              "confidence": 0.88523227
+            },
+            {
+              "word": "分，",
+              "startTime": 1.545,
+              "endTime": 1.915,
+              "confidence": 0.9725165
+            },
+            {
+              "confidence": 0.96560717,
+              "word": "下",
+              "startTime": 2.255,
+              "endTime": 2.605
+            },
+            {
+              "startTime": 2.605,
+              "endTime": 2.865,
+              "confidence": 0.9014018,
+              "word": "限"
+            },
+            {
+              "word": "是",
+              "startTime": 2.865,
+              "endTime": 3.085,
+              "confidence": 0.8653282
+            },
+            {
+              "word": "phi",
+              "startTime": 3.085,
+              "endTime": 3.275,
+              "confidence": 0.439977
+            },
+            {
+              "endTime": 3.605,
+              "confidence": 0.7157598,
+              "word": "一",
+              "startTime": 3.275
+            },
+            {
+              "word": "在",
+              "startTime": 3.605,
+              "endTime": 3.825,
+              "confidence": 0.8913167
+            },
+            {
+              "word": "x",
+              "startTime": 3.935,
+              "endTime": 4.205,
+              "confidence": 0.8784106
+            },
+            {
+              "word": "处",
+              "startTime": 4.205,
+              "endTime": 4.405,
+              "confidence": 0.9411681
+            },
+            {
+              "endTime": 4.535,
+              "confidence": 0.902456,
+              "word": "的",
+              "startTime": 4.405
+            },
+            {
+              "word": "值，",
+              "startTime": 4.535,
+              "endTime": 4.945,
+              "confidence": 0.89571035
+            },
+            {
+              "word": "上",
+              "startTime": 5.365,
+              "endTime": 5.685,
+              "confidence": 0.9542124
+            },
+            {
+              "word": "限",
+              "startTime": 5.685,
+              "endTime": 5.915,
+              "confidence": 0.9274783
+            },
+            {
+              "endTime": 6.095,
+              "confidence": 0.92001694,
+              "word": "是",
+              "startTime": 5.915
+            },
+            {
+              "word": "phi",
+              "startTime": 6.095,
+              "endTime": 6.265,
+              "confidence": 0.34969896
+            },
+            {
+              "endTime": 6.595,
+              "confidence": 0.6775447,
+              "word": "二",
+              "startTime": 6.265
+            },
+            {
+              "word": "在",
+              "startTime": 6.595,
+              "endTime": 6.765,
+              "confidence": 0.8495359
+            },
+            {
+              "word": "x",
+              "startTime": 6.765,
+              "endTime": 7.145,
+              "confidence": 0.8503186
+            },
+            {
+              "word": "处",
+              "startTime": 7.145,
+              "endTime": 7.335,
+              "confidence": 0.8976067
+            },
+            {
+              "word": "的",
+              "startTime": 7.335,
+              "endTime": 7.465,
+              "confidence": 0.95236427
+            },
+            {
+              "word": "值。",
+              "startTime": 7.465,
+              "endTime": 7.815,
+              "confidence": 0.8973219
+            }
+          ],
+          "phonemes": []
+        },
+        {
+          "text": "被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+          "words": [
+            {
+              "word": "被",
+              "startTime": 8.285042,
+              "endTime": 8.445042,
+              "confidence": 0.90075606
+            },
+            {
+              "endTime": 8.595042,
+              "confidence": 0.9022938,
+              "word": "积",
+              "startTime": 8.445042
+            },
+            {
+              "startTime": 8.595042,
+              "endTime": 8.8550415,
+              "confidence": 0.86036175,
+              "word": "函"
+            },
+            {
+              "word": "数",
+              "startTime": 8.8550415,
+              "endTime": 9.095041,
+              "confidence": 0.9531105
+            },
+            {
+              "word": "是",
+              "startTime": 9.095041,
+              "endTime": 9.365042,
+              "confidence": 0.9511197
+            },
+            {
+              "word": "f，",
+              "startTime": 9.365042,
+              "endTime": 9.655042,
+              "confidence": 0.83392066
+            },
+            {
+              "word": "这",
+              "startTime": 10.215042,
+              "endTime": 10.385042,
+              "confidence": 0.9216378
+            },
+            {
+              "word": "一",
+              "startTime": 10.385042,
+              "endTime": 10.495042,
+              "confidence": 0.7968867
+            },
+            {
+              "word": "步",
+              "startTime": 10.495042,
+              "endTime": 10.715042,
+              "confidence": 0.9272865
+            },
+            {
+              "word": "对",
+              "startTime": 10.715042,
+              "endTime": 10.915042,
+              "confidence": 0.88897943
+            },
+            {
+              "confidence": 0.7262969,
+              "word": "y",
+              "startTime": 10.915042,
+              "endTime": 11.185041
+            },
+            {
+              "word": "积",
+              "startTime": 11.185041,
+              "endTime": 11.395041,
+              "confidence": 0.82805866
+            },
+            {
+              "startTime": 11.395041,
+              "endTime": 11.725042,
+              "confidence": 0.9110801,
+              "word": "分，"
+            },
+            {
+              "word": "再",
+              "startTime": 12.185041,
+              "endTime": 12.365042,
+              "confidence": 0.9519532
+            },
+            {
+              "word": "在",
+              "startTime": 12.365042,
+              "endTime": 12.515041,
+              "confidence": 0.97058463
+            },
+            {
+              "word": "括",
+              "startTime": 12.515041,
+              "endTime": 12.685041,
+              "confidence": 0.92717874
+            },
+            {
+              "word": "号",
+              "startTime": 12.685041,
+              "endTime": 12.915042,
+              "confidence": 0.88598627
+            },
+            {
+              "word": "外",
+              "startTime": 12.915042,
+              "endTime": 13.175041,
+              "confidence": 0.96898806
+            },
+            {
+              "confidence": 0.9452179,
+              "word": "对",
+              "startTime": 13.175041,
+              "endTime": 13.365042
+            },
+            {
+              "word": "x",
+              "startTime": 13.365042,
+              "endTime": 13.725042,
+              "confidence": 0.82084036
+            },
+            {
+              "confidence": 0.7956088,
+              "word": "积",
+              "startTime": 13.725042,
+              "endTime": 13.945042
+            },
+            {
+              "confidence": 0.9225998,
+              "word": "分。",
+              "startTime": 13.945042,
+              "endTime": 14.225042
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "raw_pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "request_hash": "0a470bd23c327ccc14c5adb45295e6788411dbdb01d4499f4ba4782114576517",
+      "pcm_sha256": "cd326c3b4a7d6cbeaa435212aa4d0d4b9bfee1cd0abc64ddaebc10a379e44eb7",
+      "old_duration_s": 16.0785,
+      "new_duration_s": 14.611833333333333,
+      "provider_text_check": {
+        "status": "matched",
+        "text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。"
+      },
+      "alignment_status": "provider_events",
+      "mappings": [
+        {
+          "spoken_span": [
+            13,
+            16
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            11,
+            14
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            20,
+            66
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            11,
+            14
+          ],
+          "returned_words": [
+            {
+              "index": 11,
+              "text": "phi",
+              "start_ms": 3085,
+              "end_ms": 3275,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            30,
+            33
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            23,
+            26
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            80,
+            126
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            23,
+            26
+          ],
+          "returned_words": [
+            {
+              "index": 21,
+              "text": "phi",
+              "start_ms": 6095,
+              "end_ms": 6265,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cue": "p1_16",
+      "spoken_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "ssml": "<speak>右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 一在 x 处的值，上限是 <phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme> 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。</speak>",
+      "annotations": [
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        },
+        {
+          "tag": "phoneme",
+          "surface": "phi",
+          "alphabet": "ipa",
+          "ph": "faɪ"
+        }
+      ],
+      "greek_occurrences": [
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 44,
+          "end": 47,
+          "ssml_surface": "phi"
+        },
+        {
+          "name": "phi",
+          "glyph": "φ",
+          "ipa": "faɪ",
+          "cmu": "F AY1",
+          "source_id": "course-chart",
+          "canonical_glyph": "φ",
+          "language": "en",
+          "source": "用户提供的常用数学希腊字母与英语 IPA 对照图",
+          "text": "phi",
+          "start": 61,
+          "end": 64,
+          "ssml_surface": "phi"
+        }
+      ],
+      "annotation_count": 2,
+      "provider_returned_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "provider_alignment_segments": [
+        {
+          "text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。",
+          "words": [
+            {
+              "word": "右",
+              "startTime": 0.125,
+              "endTime": 0.375,
+              "confidence": 0.8740771
+            },
+            {
+              "word": "边",
+              "startTime": 0.375,
+              "endTime": 0.625,
+              "confidence": 0.8820098
+            },
+            {
+              "word": "先",
+              "startTime": 0.625,
+              "endTime": 0.885,
+              "confidence": 0.945365
+            },
+            {
+              "word": "写",
+              "startTime": 0.885,
+              "endTime": 1.135,
+              "confidence": 0.9208645
+            },
+            {
+              "confidence": 0.93773025,
+              "word": "从",
+              "startTime": 1.135,
+              "endTime": 1.415
+            },
+            {
+              "word": "a",
+              "startTime": 1.525,
+              "endTime": 1.725,
+              "confidence": 0.9520224
+            },
+            {
+              "confidence": 0.92939496,
+              "word": "到",
+              "startTime": 1.725,
+              "endTime": 1.935
+            },
+            {
+              "word": "b",
+              "startTime": 1.935,
+              "endTime": 2.145,
+              "confidence": 0.7715818
+            },
+            {
+              "word": "的",
+              "startTime": 2.145,
+              "endTime": 2.255,
+              "confidence": 0.9300614
+            },
+            {
+              "word": "积",
+              "startTime": 2.255,
+              "endTime": 2.495,
+              "confidence": 0.8838687
+            },
+            {
+              "confidence": 0.9571852,
+              "word": "分，",
+              "startTime": 2.495,
+              "endTime": 2.855
+            },
+            {
+              "endTime": 3.445,
+              "confidence": 0.79456025,
+              "word": "把",
+              "startTime": 3.245
+            },
+            {
+              "word": "外",
+              "startTime": 3.445,
+              "endTime": 3.655,
+              "confidence": 0.9110655
+            },
+            {
+              "word": "层",
+              "startTime": 3.655,
+              "endTime": 3.835,
+              "confidence": 0.921247
+            },
+            {
+              "confidence": 0.90135384,
+              "word": "的",
+              "startTime": 3.835,
+              "endTime": 3.975
+            },
+            {
+              "word": "微",
+              "startTime": 3.975,
+              "endTime": 4.155,
+              "confidence": 0.96218234
+            },
+            {
+              "startTime": 4.155,
+              "endTime": 4.385,
+              "confidence": 0.852028,
+              "word": "分"
+            },
+            {
+              "word": "d",
+              "startTime": 4.385,
+              "endTime": 4.555,
+              "confidence": 0.6782379
+            },
+            {
+              "word": "x",
+              "startTime": 4.645,
+              "endTime": 5.025,
+              "confidence": 0.89167297
+            },
+            {
+              "word": "写",
+              "startTime": 5.025,
+              "endTime": 5.235,
+              "confidence": 0.8383901
+            },
+            {
+              "confidence": 0.89318657,
+              "word": "在",
+              "startTime": 5.235,
+              "endTime": 5.375
+            },
+            {
+              "word": "前",
+              "startTime": 5.375,
+              "endTime": 5.685,
+              "confidence": 0.91746515
+            },
+            {
+              "word": "面。",
+              "startTime": 5.685,
+              "endTime": 6.015,
+              "confidence": 0.97136164
+            }
+          ],
+          "phonemes": []
+        },
+        {
+          "text": "接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。",
+          "words": [
+            {
+              "word": "接",
+              "startTime": 6.5950418,
+              "endTime": 6.8350415,
+              "confidence": 0.9137153
+            },
+            {
+              "confidence": 0.96324337,
+              "word": "着",
+              "startTime": 6.8350415,
+              "endTime": 6.9550414
+            },
+            {
+              "endTime": 7.1550417,
+              "confidence": 0.8568288,
+              "word": "写",
+              "startTime": 6.9550414
+            },
+            {
+              "endTime": 7.3750415,
+              "confidence": 0.70720625,
+              "word": "内",
+              "startTime": 7.1550417
+            },
+            {
+              "startTime": 7.3750415,
+              "endTime": 7.6250415,
+              "confidence": 0.9365173,
+              "word": "层"
+            },
+            {
+              "startTime": 7.6250415,
+              "endTime": 7.8450413,
+              "confidence": 0.93196917,
+              "word": "积"
+            },
+            {
+              "confidence": 0.95795554,
+              "word": "分，",
+              "startTime": 7.8450413,
+              "endTime": 8.185041
+            },
+            {
+              "endTime": 8.915041,
+              "confidence": 0.9234201,
+              "word": "下",
+              "startTime": 8.615042
+            },
+            {
+              "word": "限",
+              "startTime": 8.915041,
+              "endTime": 9.165041,
+              "confidence": 0.90314543
+            },
+            {
+              "word": "是",
+              "startTime": 9.165041,
+              "endTime": 9.375042,
+              "confidence": 0.9060184
+            },
+            {
+              "word": "phi",
+              "startTime": 9.375042,
+              "endTime": 9.565042,
+              "confidence": 0.4345477
+            },
+            {
+              "word": "一",
+              "startTime": 9.565042,
+              "endTime": 9.885041,
+              "confidence": 0.77543586
+            },
+            {
+              "word": "在",
+              "startTime": 9.885041,
+              "endTime": 10.095041,
+              "confidence": 0.93385684
+            },
+            {
+              "word": "x",
+              "startTime": 10.155042,
+              "endTime": 10.485042,
+              "confidence": 0.89549
+            },
+            {
+              "endTime": 10.665041,
+              "confidence": 0.9464896,
+              "word": "处",
+              "startTime": 10.485042
+            },
+            {
+              "word": "的",
+              "startTime": 10.665041,
+              "endTime": 10.775042,
+              "confidence": 0.90275043
+            },
+            {
+              "endTime": 11.125042,
+              "confidence": 0.8674713,
+              "word": "值，",
+              "startTime": 10.775042
+            },
+            {
+              "word": "上",
+              "startTime": 11.445042,
+              "endTime": 11.745041,
+              "confidence": 0.9305367
+            },
+            {
+              "endTime": 12.005041,
+              "confidence": 0.9636797,
+              "word": "限",
+              "startTime": 11.745041
+            },
+            {
+              "word": "是",
+              "startTime": 12.005041,
+              "endTime": 12.215042,
+              "confidence": 0.8834085
+            },
+            {
+              "confidence": 0.43760893,
+              "word": "phi",
+              "startTime": 12.215042,
+              "endTime": 12.405042
+            },
+            {
+              "word": "二",
+              "startTime": 12.405042,
+              "endTime": 12.685041,
+              "confidence": 0.8838088
+            },
+            {
+              "word": "在",
+              "startTime": 12.685041,
+              "endTime": 12.825041,
+              "confidence": 0.910611
+            },
+            {
+              "word": "x",
+              "startTime": 12.825041,
+              "endTime": 13.235042,
+              "confidence": 0.8827965
+            },
+            {
+              "startTime": 13.235042,
+              "endTime": 13.315042,
+              "confidence": 0.5693558,
+              "word": "处"
+            },
+            {
+              "word": "的",
+              "startTime": 13.315042,
+              "endTime": 13.375042,
+              "confidence": 0.15838996
+            },
+            {
+              "word": "值。",
+              "startTime": 13.375042,
+              "endTime": 13.435041,
+              "confidence": 0.16353838
+            }
+          ],
+          "phonemes": []
+        },
+        {
+          "text": "对 f 先积 y，这个计算次序和上一行一样。",
+          "words": [
+            {
+              "confidence": 0.94175154,
+              "word": "对",
+              "startTime": 14.445083,
+              "endTime": 14.685082
+            },
+            {
+              "startTime": 14.685082,
+              "endTime": 15.045082,
+              "confidence": 0.8060163,
+              "word": "f"
+            },
+            {
+              "word": "先",
+              "startTime": 15.045082,
+              "endTime": 15.295082,
+              "confidence": 0.8815175
+            },
+            {
+              "startTime": 15.295082,
+              "endTime": 15.555082,
+              "confidence": 0.8974768,
+              "word": "积"
+            },
+            {
+              "startTime": 15.555082,
+              "endTime": 15.755083,
+              "confidence": 0.5040269,
+              "word": "y，"
+            },
+            {
+              "word": "这",
+              "startTime": 16.165083,
+              "endTime": 16.375082,
+              "confidence": 0.9370723
+            },
+            {
+              "endTime": 16.455082,
+              "confidence": 0.48584318,
+              "word": "个",
+              "startTime": 16.375082
+            },
+            {
+              "confidence": 0.76124805,
+              "word": "计",
+              "startTime": 16.455082,
+              "endTime": 16.655083
+            },
+            {
+              "word": "算",
+              "startTime": 16.655083,
+              "endTime": 16.845083,
+              "confidence": 0.88315
+            },
+            {
+              "word": "次",
+              "startTime": 16.845083,
+              "endTime": 17.065083,
+              "confidence": 0.92566884
+            },
+            {
+              "startTime": 17.065083,
+              "endTime": 17.265083,
+              "confidence": 0.8537845,
+              "word": "序"
+            },
+            {
+              "endTime": 17.415083,
+              "confidence": 0.94731665,
+              "word": "和",
+              "startTime": 17.265083
+            },
+            {
+              "confidence": 0.93670124,
+              "word": "上",
+              "startTime": 17.415083,
+              "endTime": 17.635082
+            },
+            {
+              "word": "一",
+              "startTime": 17.635082,
+              "endTime": 17.705082,
+              "confidence": 0.8211754
+            },
+            {
+              "endTime": 17.945084,
+              "confidence": 0.89502233,
+              "word": "行",
+              "startTime": 17.705082
+            },
+            {
+              "word": "一",
+              "startTime": 17.945084,
+              "endTime": 18.135082,
+              "confidence": 0.9079327
+            },
+            {
+              "confidence": 0.8094026,
+              "word": "样。",
+              "startTime": 18.135082,
+              "endTime": 18.175083
+            }
+          ],
+          "phonemes": []
+        }
+      ],
+      "raw_pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "model": "doubao-seed-tts-3.0",
+      "rate": "-8%",
+      "request_hash": "cce221b6cd86f90ca56818147bff384d9fb9a3c3f9d40154de2a8a7512a7a831",
+      "pcm_sha256": "94e251994dc379e19e783b9c28ec6702b7550db029ad2a168c84ee25202bed32",
+      "old_duration_s": 21.316041666666667,
+      "new_duration_s": 18.51075,
+      "provider_text_check": {
+        "status": "matched",
+        "text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。"
+      },
+      "alignment_status": "provider_events",
+      "mappings": [
+        {
+          "spoken_span": [
+            44,
+            47
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            33,
+            36
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            51,
+            97
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            33,
+            36
+          ],
+          "returned_words": [
+            {
+              "index": 33,
+              "text": "phi",
+              "start_ms": 9375,
+              "end_ms": 9565,
+              "source": "provider"
+            }
+          ]
+        },
+        {
+          "spoken_span": [
+            61,
+            64
+          ],
+          "kind": "ipa",
+          "value": "faɪ",
+          "returned_normalized_span": [
+            45,
+            48
+          ],
+          "request_field": "ssml",
+          "request_span": [
+            111,
+            157
+          ],
+          "submitted_markup": "<phoneme alphabet=\"ipa\" ph=\"faɪ\">phi</phoneme>",
+          "timed_word_normalized_span": [
+            45,
+            48
+          ],
+          "returned_words": [
+            {
+              "index": 43,
+              "text": "phi",
+              "start_ms": 12215,
+              "end_ms": 12405,
+              "source": "provider"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "human_listening": "pending"
+}

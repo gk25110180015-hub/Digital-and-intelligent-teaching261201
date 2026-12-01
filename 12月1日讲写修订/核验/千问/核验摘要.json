@@ -1,0 +1,141 @@
+{
+  "model": "qwen-audio-3.0-tts-plus",
+  "checks": [
+    {
+      "cue": "p1_01",
+      "term": "累次积分",
+      "rule": {
+        "start": 4,
+        "end": 8,
+        "text": "累次积分",
+        "kind": "pinyin",
+        "value": "lei3 ci4 ji1 fen1"
+      }
+    },
+    {
+      "cue": "p1_02",
+      "term": "累次积分",
+      "rule": {
+        "start": 0,
+        "end": 4,
+        "text": "累次积分",
+        "kind": "pinyin",
+        "value": "lei3 ci4 ji1 fen1"
+      }
+    },
+    {
+      "cue": "p1_07",
+      "term": "phi",
+      "rule": {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_07",
+      "term": "phi",
+      "rule": {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_09",
+      "term": "phi",
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_09",
+      "term": "phi",
+      "rule": {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_13",
+      "term": "phi",
+      "rule": {
+        "start": 13,
+        "end": 16,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_13",
+      "term": "phi",
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_16",
+      "term": "phi",
+      "rule": {
+        "start": 44,
+        "end": 47,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    },
+    {
+      "cue": "p1_16",
+      "term": "phi",
+      "rule": {
+        "start": 61,
+        "end": 64,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1"
+      }
+    }
+  ],
+  "media": [
+    {
+      "duration_s": 141.76,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "sha256": "be7e253f995c7204f724ec06e0bd2ca7a2bf0434493ec7049c2e02bc6096d5e1"
+    },
+    {
+      "duration_s": 135.5,
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "sha256": "35a788c26c7af22f0ba509bb9674093a0e2dd6afaaac9d93cde999e41e0b75cb"
+    }
+  ],
+  "listening_extracts": [
+    {
+      "at": "0:00.48",
+      "spoken_text": "我们来看累次积分。"
+    },
+    {
+      "at": "0:37.26",
+      "spoken_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。"
+    }
+  ]
+}

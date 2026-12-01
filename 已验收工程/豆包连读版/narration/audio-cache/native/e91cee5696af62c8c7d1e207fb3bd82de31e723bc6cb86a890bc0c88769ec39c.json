@@ -1,0 +1,1156 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y，所以 x 平方等于二 x。移项、提取公因式 x，解得 x 等于零或二。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "pronunciation_dictionary": {
+          "tone": [
+            "曲线/(qu3)(xian4)"
+          ]
+        }
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "b25c132ab29bef46c5db520365e0bdbbec8e94151de709b1b213b26cfa41d26a",
+    "pcm_sha256": "ce382a3c17345dcfd2e7309ca7b31b8daa30debfe69c8447abdd2af15b359b7d",
+    "sample_rate": 24000,
+    "sample_count": 333740,
+    "duration_s": 13.905833333333334,
+    "peak_dbfs": -5.5045,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "先",
+        "start_ms": 45,
+        "end_ms": 395,
+        "source": "provider"
+      },
+      {
+        "text": "找",
+        "start_ms": 395,
+        "end_ms": 595,
+        "source": "provider"
+      },
+      {
+        "text": "两",
+        "start_ms": 595,
+        "end_ms": 835,
+        "source": "provider"
+      },
+      {
+        "text": "条",
+        "start_ms": 835,
+        "end_ms": 1085,
+        "source": "provider"
+      },
+      {
+        "text": "曲",
+        "start_ms": 1085,
+        "end_ms": 1345,
+        "source": "provider"
+      },
+      {
+        "text": "线",
+        "start_ms": 1345,
+        "end_ms": 1565,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 1565,
+        "end_ms": 1675,
+        "source": "provider"
+      },
+      {
+        "text": "交",
+        "start_ms": 1675,
+        "end_ms": 1945,
+        "source": "provider"
+      },
+      {
+        "text": "点。",
+        "start_ms": 1945,
+        "end_ms": 2215,
+        "source": "provider"
+      },
+      {
+        "text": "交",
+        "start_ms": 2740,
+        "end_ms": 2875,
+        "source": "provider"
+      },
+      {
+        "text": "点",
+        "start_ms": 2875,
+        "end_ms": 3105,
+        "source": "provider"
+      },
+      {
+        "text": "处，",
+        "start_ms": 3105,
+        "end_ms": 3485,
+        "source": "provider"
+      },
+      {
+        "text": "两",
+        "start_ms": 3655,
+        "end_ms": 3845,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 3845,
+        "end_ms": 3955,
+        "source": "provider"
+      },
+      {
+        "text": "表",
+        "start_ms": 3955,
+        "end_ms": 4135,
+        "source": "provider"
+      },
+      {
+        "text": "达",
+        "start_ms": 4135,
+        "end_ms": 4295,
+        "source": "provider"
+      },
+      {
+        "text": "式",
+        "start_ms": 4295,
+        "end_ms": 4555,
+        "source": "provider"
+      },
+      {
+        "text": "给",
+        "start_ms": 4555,
+        "end_ms": 4705,
+        "source": "provider"
+      },
+      {
+        "text": "出",
+        "start_ms": 4705,
+        "end_ms": 4875,
+        "source": "provider"
+      },
+      {
+        "text": "同",
+        "start_ms": 4875,
+        "end_ms": 5145,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 5145,
+        "end_ms": 5275,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 5275,
+        "end_ms": 5465,
+        "source": "provider"
+      },
+      {
+        "text": "y，",
+        "start_ms": 5465,
+        "end_ms": 5675,
+        "source": "provider"
+      },
+      {
+        "text": "所",
+        "start_ms": 6145,
+        "end_ms": 6405,
+        "source": "provider"
+      },
+      {
+        "text": "以",
+        "start_ms": 6405,
+        "end_ms": 6645,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 6695,
+        "end_ms": 7035,
+        "source": "provider"
+      },
+      {
+        "text": "平",
+        "start_ms": 7035,
+        "end_ms": 7305,
+        "source": "provider"
+      },
+      {
+        "text": "方",
+        "start_ms": 7305,
+        "end_ms": 7565,
+        "source": "provider"
+      },
+      {
+        "text": "等",
+        "start_ms": 7565,
+        "end_ms": 7765,
+        "source": "provider"
+      },
+      {
+        "text": "于",
+        "start_ms": 7765,
+        "end_ms": 7875,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 7905,
+        "end_ms": 8095,
+        "source": "provider"
+      },
+      {
+        "text": "x。",
+        "start_ms": 8095,
+        "end_ms": 8555,
+        "source": "provider"
+      },
+      {
+        "text": "移",
+        "start_ms": 9040,
+        "end_ms": 9085,
+        "source": "provider"
+      },
+      {
+        "text": "项、",
+        "start_ms": 9085,
+        "end_ms": 9115,
+        "source": "provider"
+      },
+      {
+        "text": "提",
+        "start_ms": 9795,
+        "end_ms": 10005,
+        "source": "provider"
+      },
+      {
+        "text": "取",
+        "start_ms": 10005,
+        "end_ms": 10165,
+        "source": "provider"
+      },
+      {
+        "text": "公",
+        "start_ms": 10165,
+        "end_ms": 10405,
+        "source": "provider"
+      },
+      {
+        "text": "因",
+        "start_ms": 10405,
+        "end_ms": 10515,
+        "source": "provider"
+      },
+      {
+        "text": "式",
+        "start_ms": 10515,
+        "end_ms": 10775,
+        "source": "provider"
+      },
+      {
+        "text": "x，",
+        "start_ms": 10775,
+        "end_ms": 11165,
+        "source": "provider"
+      },
+      {
+        "text": "解",
+        "start_ms": 11585,
+        "end_ms": 11805,
+        "source": "provider"
+      },
+      {
+        "text": "得",
+        "start_ms": 11805,
+        "end_ms": 12075,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 12125,
+        "end_ms": 12515,
+        "source": "provider"
+      },
+      {
+        "text": "等",
+        "start_ms": 12515,
+        "end_ms": 12735,
+        "source": "provider"
+      },
+      {
+        "text": "于",
+        "start_ms": 12735,
+        "end_ms": 12835,
+        "source": "provider"
+      },
+      {
+        "text": "零",
+        "start_ms": 12835,
+        "end_ms": 13115,
+        "source": "provider"
+      },
+      {
+        "text": "或",
+        "start_ms": 13115,
+        "end_ms": 13385,
+        "source": "provider"
+      },
+      {
+        "text": "二。",
+        "start_ms": 13435,
+        "end_ms": 13695,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "ce382a3c17345dcfd2e7309ca7b31b8daa30debfe69c8447abdd2af15b359b7d",
+  "events": [
+    {
+      "text": "先",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.045,
+      "end_s": 0.395
+    },
+    {
+      "text": "找",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.395,
+      "end_s": 0.595
+    },
+    {
+      "text": "两",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.595,
+      "end_s": 0.835
+    },
+    {
+      "text": "条",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.835,
+      "end_s": 1.085
+    },
+    {
+      "text": "曲",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 1.085,
+      "end_s": 1.345
+    },
+    {
+      "text": "线",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.345,
+      "end_s": 1.565
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.565,
+      "end_s": 1.675
+    },
+    {
+      "text": "交",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.675,
+      "end_s": 1.945
+    },
+    {
+      "text": "点",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.945,
+      "end_s": 2.215
+    },
+    {
+      "text": "交",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.74,
+      "end_s": 2.875
+    },
+    {
+      "text": "点",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.875,
+      "end_s": 3.105
+    },
+    {
+      "text": "处",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 3.105,
+      "end_s": 3.485
+    },
+    {
+      "text": "两",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 3.655,
+      "end_s": 3.845
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 3.845,
+      "end_s": 3.955
+    },
+    {
+      "text": "表",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.955,
+      "end_s": 4.135
+    },
+    {
+      "text": "达",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 4.135,
+      "end_s": 4.295
+    },
+    {
+      "text": "式",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 4.295,
+      "end_s": 4.555
+    },
+    {
+      "text": "给",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.555,
+      "end_s": 4.705
+    },
+    {
+      "text": "出",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.705,
+      "end_s": 4.875
+    },
+    {
+      "text": "同",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.875,
+      "end_s": 5.145
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 5.145,
+      "end_s": 5.275
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        23,
+        24
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.275,
+      "end_s": 5.465
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        25,
+        26
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 5.465,
+      "end_s": 5.675
+    },
+    {
+      "text": "所",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        23,
+        24
+      ],
+      "provider_normalized_span": [
+        23,
+        24
+      ],
+      "start_s": 6.145,
+      "end_s": 6.405
+    },
+    {
+      "text": "以",
+      "spoken_span": [
+        28,
+        29
+      ],
+      "provider_event_span": [
+        24,
+        25
+      ],
+      "provider_normalized_span": [
+        24,
+        25
+      ],
+      "start_s": 6.405,
+      "end_s": 6.645
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        30,
+        31
+      ],
+      "provider_event_span": [
+        25,
+        26
+      ],
+      "provider_normalized_span": [
+        25,
+        26
+      ],
+      "start_s": 6.695,
+      "end_s": 7.035
+    },
+    {
+      "text": "平",
+      "spoken_span": [
+        32,
+        33
+      ],
+      "provider_event_span": [
+        26,
+        27
+      ],
+      "provider_normalized_span": [
+        26,
+        27
+      ],
+      "start_s": 7.035,
+      "end_s": 7.305
+    },
+    {
+      "text": "方",
+      "spoken_span": [
+        33,
+        34
+      ],
+      "provider_event_span": [
+        27,
+        28
+      ],
+      "provider_normalized_span": [
+        27,
+        28
+      ],
+      "start_s": 7.305,
+      "end_s": 7.565
+    },
+    {
+      "text": "等",
+      "spoken_span": [
+        34,
+        35
+      ],
+      "provider_event_span": [
+        28,
+        29
+      ],
+      "provider_normalized_span": [
+        28,
+        29
+      ],
+      "start_s": 7.565,
+      "end_s": 7.765
+    },
+    {
+      "text": "于",
+      "spoken_span": [
+        35,
+        36
+      ],
+      "provider_event_span": [
+        29,
+        30
+      ],
+      "provider_normalized_span": [
+        29,
+        30
+      ],
+      "start_s": 7.765,
+      "end_s": 7.875
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        36,
+        37
+      ],
+      "provider_event_span": [
+        30,
+        31
+      ],
+      "provider_normalized_span": [
+        30,
+        31
+      ],
+      "start_s": 7.905,
+      "end_s": 8.095
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        38,
+        39
+      ],
+      "provider_event_span": [
+        31,
+        32
+      ],
+      "provider_normalized_span": [
+        31,
+        32
+      ],
+      "start_s": 8.095,
+      "end_s": 8.555
+    },
+    {
+      "text": "移",
+      "spoken_span": [
+        40,
+        41
+      ],
+      "provider_event_span": [
+        32,
+        33
+      ],
+      "provider_normalized_span": [
+        32,
+        33
+      ],
+      "start_s": 9.04,
+      "end_s": 9.085
+    },
+    {
+      "text": "项",
+      "spoken_span": [
+        41,
+        42
+      ],
+      "provider_event_span": [
+        33,
+        34
+      ],
+      "provider_normalized_span": [
+        33,
+        34
+      ],
+      "start_s": 9.085,
+      "end_s": 9.115
+    },
+    {
+      "text": "提",
+      "spoken_span": [
+        43,
+        44
+      ],
+      "provider_event_span": [
+        34,
+        35
+      ],
+      "provider_normalized_span": [
+        34,
+        35
+      ],
+      "start_s": 9.795,
+      "end_s": 10.005
+    },
+    {
+      "text": "取",
+      "spoken_span": [
+        44,
+        45
+      ],
+      "provider_event_span": [
+        35,
+        36
+      ],
+      "provider_normalized_span": [
+        35,
+        36
+      ],
+      "start_s": 10.005,
+      "end_s": 10.165
+    },
+    {
+      "text": "公",
+      "spoken_span": [
+        45,
+        46
+      ],
+      "provider_event_span": [
+        36,
+        37
+      ],
+      "provider_normalized_span": [
+        36,
+        37
+      ],
+      "start_s": 10.165,
+      "end_s": 10.405
+    },
+    {
+      "text": "因",
+      "spoken_span": [
+        46,
+        47
+      ],
+      "provider_event_span": [
+        37,
+        38
+      ],
+      "provider_normalized_span": [
+        37,
+        38
+      ],
+      "start_s": 10.405,
+      "end_s": 10.515
+    },
+    {
+      "text": "式",
+      "spoken_span": [
+        47,
+        48
+      ],
+      "provider_event_span": [
+        38,
+        39
+      ],
+      "provider_normalized_span": [
+        38,
+        39
+      ],
+      "start_s": 10.515,
+      "end_s": 10.775
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        49,
+        50
+      ],
+      "provider_event_span": [
+        39,
+        40
+      ],
+      "provider_normalized_span": [
+        39,
+        40
+      ],
+      "start_s": 10.775,
+      "end_s": 11.165
+    },
+    {
+      "text": "解",
+      "spoken_span": [
+        51,
+        52
+      ],
+      "provider_event_span": [
+        40,
+        41
+      ],
+      "provider_normalized_span": [
+        40,
+        41
+      ],
+      "start_s": 11.585,
+      "end_s": 11.805
+    },
+    {
+      "text": "得",
+      "spoken_span": [
+        52,
+        53
+      ],
+      "provider_event_span": [
+        41,
+        42
+      ],
+      "provider_normalized_span": [
+        41,
+        42
+      ],
+      "start_s": 11.805,
+      "end_s": 12.075
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        54,
+        55
+      ],
+      "provider_event_span": [
+        42,
+        43
+      ],
+      "provider_normalized_span": [
+        42,
+        43
+      ],
+      "start_s": 12.125,
+      "end_s": 12.515
+    },
+    {
+      "text": "等",
+      "spoken_span": [
+        56,
+        57
+      ],
+      "provider_event_span": [
+        43,
+        44
+      ],
+      "provider_normalized_span": [
+        43,
+        44
+      ],
+      "start_s": 12.515,
+      "end_s": 12.735
+    },
+    {
+      "text": "于",
+      "spoken_span": [
+        57,
+        58
+      ],
+      "provider_event_span": [
+        44,
+        45
+      ],
+      "provider_normalized_span": [
+        44,
+        45
+      ],
+      "start_s": 12.735,
+      "end_s": 12.835
+    },
+    {
+      "text": "零",
+      "spoken_span": [
+        58,
+        59
+      ],
+      "provider_event_span": [
+        45,
+        46
+      ],
+      "provider_normalized_span": [
+        45,
+        46
+      ],
+      "start_s": 12.835,
+      "end_s": 13.115
+    },
+    {
+      "text": "或",
+      "spoken_span": [
+        59,
+        60
+      ],
+      "provider_event_span": [
+        46,
+        47
+      ],
+      "provider_normalized_span": [
+        46,
+        47
+      ],
+      "start_s": 13.115,
+      "end_s": 13.385
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        60,
+        61
+      ],
+      "provider_event_span": [
+        47,
+        48
+      ],
+      "provider_normalized_span": [
+        47,
+        48
+      ],
+      "start_s": 13.435,
+      "end_s": 13.695
+    }
+  ],
+  "events_sha256": "afa7ecca0245452b2b6e7505faaa089fc59737c0c9261b126a232fd148c3df59",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "f0a5854a94900104dc4d956d0148a1618c23fa4f1c91401691eaf93caaf1536e"
+}

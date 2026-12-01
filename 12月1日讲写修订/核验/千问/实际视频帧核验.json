@@ -1,0 +1,103 @@
+{
+  "method": "Decode RGB frames of final H.264. Measure ink at original vector-object mask. Pure observation sampled at mapped word onset, or cue start for a provider without word timing. Moving target requires newly visible ink against its previous frame.",
+  "checks": [
+    {
+      "cue": "p1_07",
+      "text": "phi 一",
+      "object_id": "e006/16/base",
+      "reference_pixels": 237,
+      "visible_ink_threshold": 8,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 1945,
+      "first_new_ink_frame": 1945,
+      "audio_s": null,
+      "observed_offset_ms": null
+    },
+    {
+      "cue": "p1_07",
+      "text": "phi 二",
+      "object_id": "e006/23/base",
+      "reference_pixels": 224,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 2207,
+      "first_new_ink_frame": 2207,
+      "audio_s": null,
+      "observed_offset_ms": null
+    },
+    {
+      "cue": "p1_13_observe",
+      "text": "方括号",
+      "audio_s": null,
+      "sampled_s": 103.66,
+      "probe": "cue_start",
+      "object_coverage": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/left",
+          "reference_pixels": 650,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/right",
+          "reference_pixels": 463,
+          "covered_fraction": 0.9957
+        }
+      ],
+      "all_visible": true
+    },
+    {
+      "cue": "p3_12_observe",
+      "text": "方括号",
+      "audio_s": null,
+      "sampled_s": 105.9,
+      "probe": "cue_start",
+      "object_coverage": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/base/right",
+          "reference_pixels": 423,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/base",
+          "reference_pixels": 171,
+          "covered_fraction": 0.9064
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/sup",
+          "reference_pixels": 125,
+          "covered_fraction": 1.0
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/0",
+          "reference_pixels": 182,
+          "covered_fraction": 0.9341
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/1",
+          "reference_pixels": 164,
+          "covered_fraction": 0.939
+        }
+      ],
+      "all_visible": true
+    },
+    {
+      "cue": "p3_14",
+      "text": "十五分之五十二",
+      "object_id": "e010/6/numerator/0",
+      "reference_pixels": 231,
+      "visible_ink_threshold": 7,
+      "prior_frame_ink_pixels": 0,
+      "scheduled_frame": 6604,
+      "first_new_ink_frame": 6604,
+      "audio_s": null,
+      "observed_offset_ms": null
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "p3_12",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "取上限二 x，下限 x 平方，作差。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "a3a3a9d70014e371d4088ebcac8074d76aafe3a8b71affe9aafa0c26106772d1",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "取",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.3217083333333333,
+      "offset": 1043333,
+      "duration": 2173750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.321708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "上限",
+      "start_s": 0.32175,
+      "end_s": 0.7565416666666667,
+      "offset": 3217500,
+      "duration": 4347917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.32175,
+      "original_end_s": 0.756541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 0.770125,
+      "end_s": 1.02825,
+      "offset": 7701250,
+      "duration": 2581250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.770125,
+      "original_end_s": 1.02825
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 1.02825,
+      "end_s": 1.4494583333333333,
+      "offset": 10282500,
+      "duration": 4212083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.02825,
+      "original_end_s": 1.449458
+    },
+    {
+      "type": "WordBoundary",
+      "text": "下限",
+      "start_s": 1.707625,
+      "end_s": 2.264666666666667,
+      "offset": 17076250,
+      "duration": 5570417,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.707625,
+      "original_end_s": 2.264666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 2.264666666666667,
+      "end_s": 2.6179166666666664,
+      "offset": 22646667,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.264666,
+      "original_end_s": 2.617916
+    },
+    {
+      "type": "WordBoundary",
+      "text": "平方",
+      "start_s": 2.6315416666666667,
+      "end_s": 3.2022083333333335,
+      "offset": 26315417,
+      "duration": 5706667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.631541,
+      "original_end_s": 3.202207
+    },
+    {
+      "type": "WordBoundary",
+      "text": "作差",
+      "start_s": 3.476166666666667,
+      "end_s": 4.131166666666667,
+      "offset": 34761667,
+      "duration": 6550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "做插。",
+      "phonemes": "zuo4 cha1",
+      "bank_token": "difference"
+    }
+  ],
+  "utterance_id": "p3_12",
+  "sample_count": 112040,
+  "source_pcm_sha256": "3ec544bf202dd4a7af91b8da4722accc358b7d2872b8760ae62443b224fbc5ad",
+  "placements": [
+    {
+      "term_id": "difference",
+      "label": "作差",
+      "phonemes": "zuo4 cha1",
+      "start_sample": 83428,
+      "end_sample": 99148,
+      "inserted_silence_samples": 0,
+      "text": "做插。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 2717500,
+          "text": "做",
+          "start_s": 0.104333,
+          "end_s": 0.376083
+        },
+        {
+          "type": "WordBoundary",
+          "offset": 3760830,
+          "duration": 3940410,
+          "text": "插",
+          "start_s": 0.376083,
+          "end_s": 0.770124
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "difference",
+      "raw_pcm_sha256": "167df2dc58e19f614cb9f21b73987def5e5e22a45d6f0a77b42298f2d59578fa",
+      "crop_start_sample": 3960,
+      "crop_end_sample": 19680
+    }
+  ],
+  "events_sha256": "240038faed800d44077a6fa77d9839ea25d4364e4f00ee4e10aa68b656caff16"
+}

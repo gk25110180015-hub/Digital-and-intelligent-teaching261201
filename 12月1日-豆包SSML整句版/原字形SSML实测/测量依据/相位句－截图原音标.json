@@ -1,0 +1,246 @@
+{
+  "case": "image-ay-typed",
+  "endpoint": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+  "payload": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "pcm",
+      "sample_rate": 24000
+    },
+    "voice_settings": {
+      "instructions": [
+        "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+      ],
+      "speed": 0.92
+    },
+    "enable_subtitle": true,
+    "ssml": "<speak>其中<phoneme alphabet=\"ipa\" ph=\"faɪ\">φ</phoneme>表示正弦信号的初始相位。</speak>",
+    "text_type": "ssml"
+  },
+  "template": "其中{0}表示正弦信号的初始相位。",
+  "targets": [
+    [
+      "φ",
+      "faɪ"
+    ]
+  ],
+  "expected": "其中φ表示正弦信号的初始相位。",
+  "request_id": "b1e6ea36-9465-4a17-9a71-b18176fb65c2",
+  "human_listening": "pending",
+  "status": "audio_received",
+  "http_status": 200,
+  "provider_log_id": "20261201143914A48362D41A684EBF7DDD",
+  "sample_count": 98884,
+  "sha256_pcm": "3f526dd367aeae3f53d0fb85bd827a7048da4bd4c1076a49b4ac0ee5aad98776",
+  "words": [
+    {
+      "text": "其",
+      "start_ms": 0,
+      "end_ms": 335,
+      "source": "provider"
+    },
+    {
+      "text": "中",
+      "start_ms": 335,
+      "end_ms": 645,
+      "source": "provider"
+    },
+    {
+      "text": "φ",
+      "start_ms": 1075,
+      "end_ms": 1105,
+      "source": "provider"
+    },
+    {
+      "text": "表",
+      "start_ms": 1345,
+      "end_ms": 1535,
+      "source": "provider"
+    },
+    {
+      "text": "示",
+      "start_ms": 1535,
+      "end_ms": 1795,
+      "source": "provider"
+    },
+    {
+      "text": "正",
+      "start_ms": 1795,
+      "end_ms": 2045,
+      "source": "provider"
+    },
+    {
+      "text": "弦",
+      "start_ms": 2045,
+      "end_ms": 2295,
+      "source": "provider"
+    },
+    {
+      "text": "信",
+      "start_ms": 2295,
+      "end_ms": 2565,
+      "source": "provider"
+    },
+    {
+      "text": "号",
+      "start_ms": 2565,
+      "end_ms": 2775,
+      "source": "provider"
+    },
+    {
+      "text": "的",
+      "start_ms": 2775,
+      "end_ms": 2895,
+      "source": "provider"
+    },
+    {
+      "text": "初",
+      "start_ms": 2895,
+      "end_ms": 3125,
+      "source": "provider"
+    },
+    {
+      "text": "始",
+      "start_ms": 3125,
+      "end_ms": 3305,
+      "source": "provider"
+    },
+    {
+      "text": "相",
+      "start_ms": 3305,
+      "end_ms": 3615,
+      "source": "provider"
+    },
+    {
+      "text": "位。",
+      "start_ms": 3615,
+      "end_ms": 3915,
+      "source": "provider"
+    }
+  ],
+  "provider_transcript": "其中 φ 表示正弦信号的初始相位。",
+  "normalized_transcript_matches": true,
+  "target_windows": [
+    {
+      "target": "φ",
+      "requested_ph": "faɪ",
+      "status": "separate_provider_window",
+      "returned_text": "φ",
+      "neighbor_gap_samples": [
+        15480,
+        32280
+      ],
+      "samples": [
+        25800,
+        26520
+      ],
+      "returned_tokens": [
+        "φ"
+      ],
+      "file": "image-ay-typed-target1.wav"
+    }
+  ],
+  "service_events_except_audio": [
+    {
+      "event": "ready",
+      "session_id": "c26e442d-d6f4-4f7d-b517-da3adf1158db"
+    },
+    {
+      "text": "其中 φ 表示正弦信号的初始相位。",
+      "words": [
+        {
+          "startTime": 0,
+          "endTime": 0.335,
+          "confidence": 0.8573666,
+          "word": "其"
+        },
+        {
+          "word": "中",
+          "startTime": 0.335,
+          "endTime": 0.645,
+          "confidence": 0.8104076
+        },
+        {
+          "endTime": 1.105,
+          "confidence": 0.3001572,
+          "word": "φ",
+          "startTime": 1.075
+        },
+        {
+          "word": "表",
+          "startTime": 1.345,
+          "endTime": 1.535,
+          "confidence": 0.91601276
+        },
+        {
+          "endTime": 1.795,
+          "confidence": 0.95593894,
+          "word": "示",
+          "startTime": 1.535
+        },
+        {
+          "word": "正",
+          "startTime": 1.795,
+          "endTime": 2.045,
+          "confidence": 0.9634603
+        },
+        {
+          "word": "弦",
+          "startTime": 2.045,
+          "endTime": 2.295,
+          "confidence": 0.89917004
+        },
+        {
+          "word": "信",
+          "startTime": 2.295,
+          "endTime": 2.565,
+          "confidence": 0.9390175
+        },
+        {
+          "word": "号",
+          "startTime": 2.565,
+          "endTime": 2.775,
+          "confidence": 0.9492032
+        },
+        {
+          "startTime": 2.775,
+          "endTime": 2.895,
+          "confidence": 0.9376021,
+          "word": "的"
+        },
+        {
+          "endTime": 3.125,
+          "confidence": 0.9602005,
+          "word": "初",
+          "startTime": 2.895
+        },
+        {
+          "word": "始",
+          "startTime": 3.125,
+          "endTime": 3.305,
+          "confidence": 0.93092024
+        },
+        {
+          "confidence": 0.9211011,
+          "word": "相",
+          "startTime": 3.305,
+          "endTime": 3.615
+        },
+        {
+          "word": "位。",
+          "startTime": 3.615,
+          "endTime": 3.915,
+          "confidence": 0.91485673
+        }
+      ],
+      "phonemes": [],
+      "event": "alignment"
+    },
+    {
+      "reason": "TTS_STREAM_FINAL_REASON_CLOSED",
+      "is_final": true,
+      "event": "final"
+    }
+  ]
+}

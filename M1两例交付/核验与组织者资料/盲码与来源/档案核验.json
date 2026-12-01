@@ -1,0 +1,22 @@
+{
+  "pages": {
+    "cue_count": 57,
+    "board_revision": "e1e663cb88b60887eb5a7a005f53b69e63aef958aca2a7af95a3fe0bf70a10dd",
+    "sha256": {
+      "plan.json": "9c0e1ecd66ec5c372118f1460041da11e738bf04c8b5bca56295dc8abf0dce1b",
+      "audio_bundle.json": "5a69d3724dd49c119fc17a565b873fa408ad59267b2e6ec05415c62ebe502b23",
+      "timeline-final.json": "dfbe469501d8a986c38d4d77d6586a8b3fb0a35378f1a64ec600e8735101645a"
+    },
+    "verified": "file SHA256, decoded PCM SHA256, sample count and timeline cue coverage"
+  },
+  "probe": {
+    "cue_count": 4,
+    "board_revision": "b9f100b3570d59e977119264010647d6ce12251af49d1b776a7edc25524ad434",
+    "sha256": {
+      "plan.json": "3e941867b2b8ce9b4cb46ad0a3b46abfd7d1556ff5ec7d423b29822b96f34661",
+      "audio_bundle.json": "cbf343d37424bda2f6fbe9ff8ec9f2058cf0ce70a73afcbbf2c251db2cb3ea90",
+      "timeline-final.json": "5ee36133778f5e71285fa138974740c0af33032ed423c5a94fb0f69142a90a20"
+    },
+    "verified": "file SHA256, decoded PCM SHA256, sample count and timeline cue coverage"
+  }
+}

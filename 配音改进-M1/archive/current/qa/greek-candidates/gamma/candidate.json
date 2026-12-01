@@ -1,0 +1,18 @@
+{
+  "name": "gamma",
+  "source_text": "gamma.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5706660,
+      "text": "gamma",
+      "start_s": 0.104333,
+      "end_s": 0.674999
+    }
+  ],
+  "pcm_sha256": "d0efde269c7fbede64c3f1fb3b5e52e4574175c24548c77cf72758301e35ed96",
+  "samples": 44928
+}

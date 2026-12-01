@@ -1,0 +1,207 @@
+{
+  "method": "24 kHz decoded AAC: local speech RMS and normalized-autocorrelation F0 (40 ms/10 ms); exclude numerals and x/y from Mandarin reference. Pool the closest two Mandarin word windows per occurrence and deduplicate within the same utterance.",
+  "mode": "candidate",
+  "old": {
+    "phi": {
+      "occurrences": 8,
+      "term": {
+        "duration_ms": 490.0,
+        "active_rms_dbfs": -17.69,
+        "median_f0_hz": 154.8,
+        "voiced_tilt_db": -9.93,
+        "leading_ms": 100.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 16,
+        "median_f0_hz": 239.3,
+        "active_rms_dbfs": -18.34,
+        "duration_ms": 292.12,
+        "voiced_tilt_db": -16.52
+      },
+      "numeral": {
+        "windows": 8,
+        "median_f0_hz": 306.35,
+        "active_rms_dbfs": -18.14,
+        "duration_ms": 377.5,
+        "voiced_tilt_db": -8.06
+      },
+      "latin": {
+        "windows": 12,
+        "median_f0_hz": 192.05,
+        "active_rms_dbfs": -21.62,
+        "duration_ms": 363.29,
+        "voiced_tilt_db": -8.27
+      },
+      "f0_gap_semitones": -7.54,
+      "level_gap_db": 0.65,
+      "numeral_gap_semitones": -11.82,
+      "latin_gap_semitones": -3.73
+    },
+    "psi": {
+      "occurrences": 4,
+      "term": {
+        "duration_ms": 540.0,
+        "active_rms_dbfs": -18.85,
+        "median_f0_hz": 155.9,
+        "voiced_tilt_db": -10.29,
+        "leading_ms": 20.0,
+        "trailing_ms": 50.0
+      },
+      "mandarin": {
+        "windows": 8,
+        "median_f0_hz": 209.05,
+        "active_rms_dbfs": -18.25,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -17.02
+      },
+      "numeral": {
+        "windows": 4,
+        "median_f0_hz": 269.75,
+        "active_rms_dbfs": -18.98,
+        "duration_ms": 128.31,
+        "voiced_tilt_db": -10.4
+      },
+      "latin": {
+        "windows": 6,
+        "median_f0_hz": 265.3,
+        "active_rms_dbfs": -17.45,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -8.48
+      },
+      "f0_gap_semitones": -5.08,
+      "level_gap_db": -0.6,
+      "numeral_gap_semitones": -9.49,
+      "latin_gap_semitones": -9.2
+    }
+  },
+  "new": {
+    "phi": {
+      "occurrences": 8,
+      "term": {
+        "duration_ms": 355.0,
+        "active_rms_dbfs": -18.52,
+        "median_f0_hz": 223.3,
+        "voiced_tilt_db": -9.41,
+        "leading_ms": 100.0,
+        "trailing_ms": 45.0
+      },
+      "mandarin": {
+        "windows": 16,
+        "median_f0_hz": 239.3,
+        "active_rms_dbfs": -18.34,
+        "duration_ms": 292.12,
+        "voiced_tilt_db": -16.52
+      },
+      "numeral": {
+        "windows": 8,
+        "median_f0_hz": 306.35,
+        "active_rms_dbfs": -18.14,
+        "duration_ms": 377.5,
+        "voiced_tilt_db": -8.06
+      },
+      "latin": {
+        "windows": 12,
+        "median_f0_hz": 192.05,
+        "active_rms_dbfs": -21.62,
+        "duration_ms": 363.29,
+        "voiced_tilt_db": -8.27
+      },
+      "f0_gap_semitones": -1.2,
+      "level_gap_db": -0.18,
+      "numeral_gap_semitones": -5.47,
+      "latin_gap_semitones": 2.61
+    },
+    "psi": {
+      "occurrences": 4,
+      "term": {
+        "duration_ms": 391.0,
+        "active_rms_dbfs": -18.31,
+        "median_f0_hz": 216.2,
+        "voiced_tilt_db": -8.46,
+        "leading_ms": 0.0,
+        "trailing_ms": 51.0
+      },
+      "mandarin": {
+        "windows": 8,
+        "median_f0_hz": 209.05,
+        "active_rms_dbfs": -18.25,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -17.02
+      },
+      "numeral": {
+        "windows": 4,
+        "median_f0_hz": 269.75,
+        "active_rms_dbfs": -18.98,
+        "duration_ms": 128.31,
+        "voiced_tilt_db": -10.4
+      },
+      "latin": {
+        "windows": 6,
+        "median_f0_hz": 265.3,
+        "active_rms_dbfs": -17.45,
+        "duration_ms": 312.5,
+        "voiced_tilt_db": -8.48
+      },
+      "f0_gap_semitones": 0.58,
+      "level_gap_db": -0.06,
+      "numeral_gap_semitones": -3.83,
+      "latin_gap_semitones": -3.54
+    }
+  },
+  "checks": {
+    "phi": {
+      "pitch_gap_improved": true,
+      "level_matches": true,
+      "duration_reduced": true
+    },
+    "psi": {
+      "pitch_gap_improved": true,
+      "level_matches": true,
+      "duration_reduced": true
+    }
+  },
+  "thresholds": {
+    "f0_improves_for_each_letter": true,
+    "active_rms_gap_db_max": 3,
+    "new_atom_max_ms": 470
+  },
+  "windows": {},
+  "chapters": [
+    {
+      "label": "旧版",
+      "id": "p1_07",
+      "start_s": 0.0,
+      "duration_s": 5.519666666666667
+    },
+    {
+      "label": "音库校样",
+      "id": "p1_07",
+      "start_s": 5.92,
+      "duration_s": 5.249666666666666
+    },
+    {
+      "label": "旧版",
+      "id": "p2_06",
+      "start_s": 11.969,
+      "duration_s": 5.156958333333334
+    },
+    {
+      "label": "音库校样",
+      "id": "p2_06",
+      "start_s": 17.526,
+      "duration_s": 4.858958333333334
+    }
+  ],
+  "evidence": {
+    "phi": {
+      "candidate": "~/codex-workspace/board-video-runs/phasec_20261123_1212/narration-20261125-greek-voice/voice-candidates/phi-native44/unit.wav",
+      "unit_sha256": "ebcabd6d8d1d1bf516d0662b92212979d3777b4f7d6c4b338c56061cf4329d55"
+    },
+    "psi": {
+      "candidate": "~/codex-workspace/board-video-runs/phasec_20261123_1212/narration-20261125-greek-voice/voice-candidates/psi-native44/unit.wav",
+      "unit_sha256": "948c79788f5746e2c86dcc62973fa810b1efbc74b5dd2c8163d91bf42597d13f"
+    }
+  },
+  "wav_sha256": "00a09b0f78c5402a2b26c4e2bb794ed9b4e7d6423e8e439bbd76de9b365bb7e0"
+}

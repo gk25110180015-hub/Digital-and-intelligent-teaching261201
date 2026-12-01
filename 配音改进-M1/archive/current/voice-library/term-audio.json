@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "terms": {
+    "double_integral": {
+      "recording": "double-integral",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "language": "zh-CN"
+    },
+    "curve": {
+      "recording": "curve",
+      "phonemes": "qu3 xian4",
+      "language": "zh-CN"
+    },
+    "difference": {
+      "recording": "difference",
+      "phonemes": "zuo4 cha1",
+      "language": "zh-CN"
+    },
+    "prime": {
+      "recording": "prime",
+      "phonemes": "pie3",
+      "language": "zh-CN"
+    },
+    "phi": {
+      "recording": "phi-187975886dffeb45",
+      "phonemes": "faɪ",
+      "language": "en-US"
+    },
+    "psi": {
+      "recording": "psi-9762f01fe78119ce",
+      "phonemes": "saɪ",
+      "language": "en-US"
+    },
+    "alpha": {
+      "recording": "alpha-fbbf1e6fff74c099",
+      "phonemes": "AE1 L F AH0",
+      "language": "en-US"
+    },
+    "beta": {
+      "recording": "beta-d3d89b63e2e36919",
+      "phonemes": "B EY1 T AH0",
+      "language": "en-US"
+    },
+    "gamma": {
+      "recording": "gamma-076d49edfa6f5121",
+      "phonemes": "G AE1 M AH0",
+      "language": "en-US"
+    },
+    "delta": {
+      "recording": "delta-717dea5899d7472c",
+      "phonemes": "D EH1 L T AH0",
+      "language": "en-US"
+    },
+    "epsilon": {
+      "recording": "epsilon-ff19fe29f1ec788b",
+      "phonemes": "EH1 P S AH0 L AA2 N",
+      "language": "en-US"
+    },
+    "zeta": {
+      "recording": "zeta-a3dea857719aecf8",
+      "phonemes": "Z EY1 T AH0",
+      "language": "en-US"
+    },
+    "eta": {
+      "recording": "eta-131c43c50af83343",
+      "phonemes": "EY1 T AH0",
+      "language": "en-US"
+    },
+    "theta": {
+      "recording": "theta-184c9d43c5c6e44c",
+      "phonemes": "TH EY1 T AH0",
+      "language": "en-US"
+    },
+    "iota": {
+      "recording": "iota-7b6efbfa487952b7",
+      "phonemes": "AY2 OW1 T AH0",
+      "language": "en-US"
+    },
+    "kappa": {
+      "recording": "kappa-bfd3c31efb5e809c",
+      "phonemes": "K AE1 P AH0",
+      "language": "en-US"
+    },
+    "lambda": {
+      "recording": "lambda-1a7f8df055651991",
+      "phonemes": "L AE1 M D AH0",
+      "language": "en-US"
+    },
+    "mu": {
+      "recording": "mu-9ec2437915acdd74",
+      "phonemes": "M Y UW1",
+      "language": "en-US"
+    },
+    "nu": {
+      "recording": "nu-29d595a5e2014c8d",
+      "phonemes": "N UW1",
+      "language": "en-US"
+    },
+    "xi": {
+      "recording": "xi-3a2f8c843337c970",
+      "phonemes": "Z IY1",
+      "language": "en-US"
+    },
+    "omicron": {
+      "recording": "omicron-516874b7f635bbb7",
+      "phonemes": "AA1 M IH0 K R AA2 N",
+      "language": "en-US"
+    },
+    "pi": {
+      "recording": "pi-1bd5bec170d6693d",
+      "phonemes": "P AY1",
+      "language": "en-US"
+    },
+    "rho": {
+      "recording": "rho-c096b343d1facf02",
+      "phonemes": "R OW1",
+      "language": "en-US"
+    },
+    "sigma": {
+      "recording": "sigma-c36fe5932c62f035",
+      "phonemes": "S IH1 G M AH0",
+      "language": "en-US"
+    },
+    "tau": {
+      "recording": "tau-422bef404ef9611a",
+      "phonemes": "T AW1",
+      "language": "en-US"
+    },
+    "upsilon": {
+      "recording": "upsilon-4867508ba7e3ed4c",
+      "phonemes": "AH1 P S IH0 L AA2 N",
+      "language": "en-US"
+    },
+    "chi": {
+      "recording": "chi-94a116f80e2f52c7",
+      "phonemes": "K AY1",
+      "language": "en-US"
+    },
+    "omega": {
+      "recording": "omega-3e01ec14a39a2531",
+      "phonemes": "OW0 M EH1 G AH0",
+      "language": "en-US"
+    }
+  },
+  "recordings": {
+    "alpha-fbbf1e6fff74c099": {
+      "pcm_sha256": "ac8cc3ff75ea8bb69bc7d9456e9615cdc3093eb9115b472d2c26d3834b6a6017",
+      "source_text": "alpha",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "beta-d3d89b63e2e36919": {
+      "pcm_sha256": "9b3c76694c35f7853bfa4b646f9f9727cc28bbc73fe9da92c3e785ba078527f6",
+      "source_text": "beta",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "chi-94a116f80e2f52c7": {
+      "pcm_sha256": "2c17d7c907fa8328faf947a61143684db35b0facbb6135b6f48b03f770b27706",
+      "source_text": "chi",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "convert": {
+      "pcm_sha256": "a4b027a746a31229e3fba4c0c44a9dff6392d400a84ecad8b252c8ba58c2a16b",
+      "source_text": "化成。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "curve": {
+      "pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+      "source_text": "取线。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "delta-717dea5899d7472c": {
+      "pcm_sha256": "225e770819a9e59add1a0f15b06e45259901554b734dc4b657fc0ed14e03ebc4",
+      "source_text": "delta",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "difference": {
+      "pcm_sha256": "167df2dc58e19f614cb9f21b73987def5e5e22a45d6f0a77b42298f2d59578fa",
+      "source_text": "做插。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "double-integral": {
+      "pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+      "source_text": "二虫积分。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "epsilon-ff19fe29f1ec788b": {
+      "pcm_sha256": "936439de12e530d5480469026314db477f0a029878e64b8c6e40ab56c5fff011",
+      "source_text": "epsilon",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "eta-131c43c50af83343": {
+      "pcm_sha256": "a9671ed233da33851d0c19ae194b9b6107cc5deac5fb856d2ac7b4e0b96426b4",
+      "source_text": "eta",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "gamma-076d49edfa6f5121": {
+      "pcm_sha256": "26ad9051c100d63dffb652b9da318ee3c44b78c6ca319a90c6c76af3a321b8cc",
+      "source_text": "gamma",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "iota-7b6efbfa487952b7": {
+      "pcm_sha256": "4d2230ebd823269961437aa99085195e9ddd2151f8f2f6982764d27aea947736",
+      "source_text": "iota",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "kappa-bfd3c31efb5e809c": {
+      "pcm_sha256": "a1582728ece5409e11462226eedc549c315c4cbd4df3a7f2a9c67a0384d8aa06",
+      "source_text": "kappa",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "lambda-1a7f8df055651991": {
+      "pcm_sha256": "6c6693c51be5d06bfbe30fc9179a2ecb114dcf4ca6edb76b31774670437c42c3",
+      "source_text": "lambda",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "mu-9ec2437915acdd74": {
+      "pcm_sha256": "f2fa53a6bb910b3380eb01ea3393d9bf6366702792714bdf22629f23899b0c03",
+      "source_text": "mu",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "nu-29d595a5e2014c8d": {
+      "pcm_sha256": "9955ba974c9e0da0696e2af4527c1791189688bcc2ca8fbb0b655c8968319c14",
+      "source_text": "nu",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "omega-3e01ec14a39a2531": {
+      "pcm_sha256": "00769f6277a34ae803c4033fc03ad093703f840390f8d7eb354bc21add1e1a3d",
+      "source_text": "omega",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "omicron-516874b7f635bbb7": {
+      "pcm_sha256": "662adcd865fda479f9b4e98b92fdade11ddbf922330013ca8486d86d924aebcb",
+      "source_text": "omicron",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "one": {
+      "pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+      "source_text": "一。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "phi-187975886dffeb45": {
+      "pcm_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97",
+      "source_text": "fie",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "pi-1bd5bec170d6693d": {
+      "pcm_sha256": "2b9cc7155e71b022852a03181c468f6bafec0250a67ee2f9494028864fd5f5ce",
+      "source_text": "pi",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "prime": {
+      "pcm_sha256": "2e08b3a4e1c1f2dc794cc7ab06fd9d39c9e3b191ce5afa37e799ce0a5d101ae5",
+      "source_text": "苤。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "psi-9762f01fe78119ce": {
+      "pcm_sha256": "73620697b92c4af5b9b3d4fd026a6d819dcbf75a8f429ede9547fd5e812ce951",
+      "source_text": "sigh",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "rho-c096b343d1facf02": {
+      "pcm_sha256": "ea4f2f12bb8f3baac453cae5308e72099de74d007bd850d34332f10f8084d7cc",
+      "source_text": "rho",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "sigma-c36fe5932c62f035": {
+      "pcm_sha256": "b35859a90f35db99b9805a609261d96c7fb6d839518dedb932d20f4d793ab273",
+      "source_text": "sigma",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "tau-422bef404ef9611a": {
+      "pcm_sha256": "22390ba2541db2d296c51c61c6ef3c7367117e985825bc45c589bee694f1dc8e",
+      "source_text": "tau",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "theta-184c9d43c5c6e44c": {
+      "pcm_sha256": "edf7d434353931f61e65a7eb7d9eb930d749b079bb262e35a1468d1c45a99f07",
+      "source_text": "theta",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "two": {
+      "pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+      "source_text": "二。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "upsilon-4867508ba7e3ed4c": {
+      "pcm_sha256": "814b44273141bdc94a7f072cc84e3cfa614d06fae2422b1d371a21fa6fab8b9c",
+      "source_text": "upsilon",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "xi-3a2f8c843337c970": {
+      "pcm_sha256": "f301e40e5c414e40359c75af828896b8154000ed68bf9ac8e2eb5ba7581de4ed",
+      "source_text": "xi",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "zeta-a3dea857719aecf8": {
+      "pcm_sha256": "37f9e377ae17d7899752c8e411a02014df11964cd9fea4e8600107ecdb1db63a",
+      "source_text": "zeta",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "requested_model": "qwen4-max",
+  "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "checks": [
+    {
+      "task": "reasoning",
+      "model": "qwen4-max",
+      "request_id": "chatcmpl-ba6f0ed3-5dcf-9eba-9e09-9c0b4580f79a",
+      "answer": "52/15",
+      "thinking_enabled": true,
+      "has_reasoning_field": true
+    },
+    {
+      "task": "vision",
+      "model": "qwen4-max",
+      "request_id": "chatcmpl-d0f893e4-4606-9ab7-8176-c95becb07894",
+      "answer": "绿",
+      "thinking_enabled": false,
+      "has_reasoning_field": false
+    }
+  ]
+}

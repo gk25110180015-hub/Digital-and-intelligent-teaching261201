@@ -1,0 +1,77 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "先积 x，再积 y。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "15bb02294db4ad6cb5828ec86ca584c442c67582aebdbf4f0a6ec7fd6ea51fef",
+    "source_event_hash": "00b7a873b39faa755eeec635dac5817f763d0bbeffd78b7cd42585072101bb54"
+  },
+  "cache_key": "d3e420080c710f04e128e18a43feb8027a2e42a54f1478637883f0db1070a50b",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3532500,
+      "text": "先",
+      "start_s": 0.104333,
+      "end_s": 0.457583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4576250,
+      "duration": 2037910,
+      "text": "积",
+      "start_s": 0.457625,
+      "end_s": 0.661416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6614160,
+      "duration": 4619580,
+      "text": "x",
+      "start_s": 0.661416,
+      "end_s": 1.123374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13407500,
+      "duration": 1902080,
+      "text": "再",
+      "start_s": 1.34075,
+      "end_s": 1.530958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15309580,
+      "duration": 2037910,
+      "text": "积",
+      "start_s": 1.530958,
+      "end_s": 1.734749
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17347910,
+      "duration": 3260830,
+      "text": "y",
+      "start_s": 1.734791,
+      "end_s": 2.060874
+    }
+  ],
+  "events_sha256": "00b7a873b39faa755eeec635dac5817f763d0bbeffd78b7cd42585072101bb54",
+  "metrics": {
+    "audio_sha256": "38579ba4b60ecabb616acd28c92bded6ef009c764b72617618d8636fd9ffcf9f",
+    "pcm_sha256": "15bb02294db4ad6cb5828ec86ca584c442c67582aebdbf4f0a6ec7fd6ea51fef",
+    "sample_rate": 24000,
+    "sample_count": 64512,
+    "duration_s": 2.688,
+    "peak_dbfs": -3.5057,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "固定这样的 x，抛物线在下面，所以 y 至少是 x 平方，直线在上面，所以 y 最大是二 x。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "f0b35308d954a638f394662cf3863703bfbedc7f1e8587e30aac5903b60af013",
+    "pcm_sha256": "175d98767191c0b2615d20a9a47a4b021d86135f64501ffa7a8b389aa42188c7",
+    "sample_rate": 24000,
+    "sample_count": 229732,
+    "duration_s": 9.572166666666666,
+    "peak_dbfs": -4.7417,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "固",
+        "start_ms": 55,
+        "end_ms": 235,
+        "source": "provider"
+      },
+      {
+        "text": "定",
+        "start_ms": 235,
+        "end_ms": 435,
+        "source": "provider"
+      },
+      {
+        "text": "这",
+        "start_ms": 435,
+        "end_ms": 575,
+        "source": "provider"
+      },
+      {
+        "text": "样",
+        "start_ms": 575,
+        "end_ms": 685,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 685,
+        "end_ms": 825,
+        "source": "provider"
+      },
+      {
+        "text": "x，",
+        "start_ms": 825,
+        "end_ms": 1245,
+        "source": "provider"
+      },
+      {
+        "text": "抛",
+        "start_ms": 1555,
+        "end_ms": 1835,
+        "source": "provider"
+      },
+      {
+        "text": "物",
+        "start_ms": 1835,
+        "end_ms": 1895,
+        "source": "provider"
+      },
+      {
+        "text": "线",
+        "start_ms": 1895,
+        "end_ms": 2145,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 2145,
+        "end_ms": 2265,
+        "source": "provider"
+      },
+      {
+        "text": "下",
+        "start_ms": 2265,
+        "end_ms": 2555,
+        "source": "provider"
+      },
+      {
+        "text": "面，",
+        "start_ms": 2555,
+        "end_ms": 2775,
+        "source": "provider"
+      },
+      {
+        "text": "所",
+        "start_ms": 3040,
+        "end_ms": 3245,
+        "source": "provider"
+      },
+      {
+        "text": "以",
+        "start_ms": 3245,
+        "end_ms": 3445,
+        "source": "provider"
+      },
+      {
+        "text": "y",
+        "start_ms": 3445,
+        "end_ms": 3775,
+        "source": "provider"
+      },
+      {
+        "text": "至",
+        "start_ms": 3775,
+        "end_ms": 3985,
+        "source": "provider"
+      },
+      {
+        "text": "少",
+        "start_ms": 3985,
+        "end_ms": 4205,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 4205,
+        "end_ms": 4455,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 4455,
+        "end_ms": 4755,
+        "source": "provider"
+      },
+      {
+        "text": "平",
+        "start_ms": 4755,
+        "end_ms": 5005,
+        "source": "provider"
+      },
+      {
+        "text": "方，",
+        "start_ms": 5005,
+        "end_ms": 5285,
+        "source": "provider"
+      },
+      {
+        "text": "直",
+        "start_ms": 5835,
+        "end_ms": 6005,
+        "source": "provider"
+      },
+      {
+        "text": "线",
+        "start_ms": 6005,
+        "end_ms": 6225,
+        "source": "provider"
+      },
+      {
+        "text": "在",
+        "start_ms": 6225,
+        "end_ms": 6345,
+        "source": "provider"
+      },
+      {
+        "text": "上",
+        "start_ms": 6345,
+        "end_ms": 6645,
+        "source": "provider"
+      },
+      {
+        "text": "面，",
+        "start_ms": 6645,
+        "end_ms": 6885,
+        "source": "provider"
+      },
+      {
+        "text": "所",
+        "start_ms": 7145,
+        "end_ms": 7435,
+        "source": "provider"
+      },
+      {
+        "text": "以",
+        "start_ms": 7435,
+        "end_ms": 7615,
+        "source": "provider"
+      },
+      {
+        "text": "y",
+        "start_ms": 7615,
+        "end_ms": 7885,
+        "source": "provider"
+      },
+      {
+        "text": "最",
+        "start_ms": 7885,
+        "end_ms": 8095,
+        "source": "provider"
+      },
+      {
+        "text": "大",
+        "start_ms": 8095,
+        "end_ms": 8305,
+        "source": "provider"
+      },
+      {
+        "text": "是",
+        "start_ms": 8305,
+        "end_ms": 8585,
+        "source": "provider"
+      },
+      {
+        "text": "二",
+        "start_ms": 8665,
+        "end_ms": 8785,
+        "source": "provider"
+      },
+      {
+        "text": "x。",
+        "start_ms": 8785,
+        "end_ms": 8875,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "175d98767191c0b2615d20a9a47a4b021d86135f64501ffa7a8b389aa42188c7",
+  "events": [
+    {
+      "text": "固",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.055,
+      "end_s": 0.235
+    },
+    {
+      "text": "定",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.235,
+      "end_s": 0.435
+    },
+    {
+      "text": "这",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.435,
+      "end_s": 0.575
+    },
+    {
+      "text": "样",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.575,
+      "end_s": 0.685
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.685,
+      "end_s": 0.825
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 0.825,
+      "end_s": 1.245
+    },
+    {
+      "text": "抛",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.555,
+      "end_s": 1.835
+    },
+    {
+      "text": "物",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.835,
+      "end_s": 1.895
+    },
+    {
+      "text": "线",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.895,
+      "end_s": 2.145
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.145,
+      "end_s": 2.265
+    },
+    {
+      "text": "下",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.265,
+      "end_s": 2.555
+    },
+    {
+      "text": "面",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.555,
+      "end_s": 2.775
+    },
+    {
+      "text": "所",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 3.04,
+      "end_s": 3.245
+    },
+    {
+      "text": "以",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 3.245,
+      "end_s": 3.445
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.445,
+      "end_s": 3.775
+    },
+    {
+      "text": "至",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.775,
+      "end_s": 3.985
+    },
+    {
+      "text": "少",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.985,
+      "end_s": 4.205
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.205,
+      "end_s": 4.455
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        24,
+        25
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.455,
+      "end_s": 4.755
+    },
+    {
+      "text": "平",
+      "spoken_span": [
+        26,
+        27
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 4.755,
+      "end_s": 5.005
+    },
+    {
+      "text": "方",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 5.005,
+      "end_s": 5.285
+    },
+    {
+      "text": "直",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.835,
+      "end_s": 6.005
+    },
+    {
+      "text": "线",
+      "spoken_span": [
+        30,
+        31
+      ],
+      "provider_event_span": [
+        22,
+        23
+      ],
+      "provider_normalized_span": [
+        22,
+        23
+      ],
+      "start_s": 6.005,
+      "end_s": 6.225
+    },
+    {
+      "text": "在",
+      "spoken_span": [
+        31,
+        32
+      ],
+      "provider_event_span": [
+        23,
+        24
+      ],
+      "provider_normalized_span": [
+        23,
+        24
+      ],
+      "start_s": 6.225,
+      "end_s": 6.345
+    },
+    {
+      "text": "上",
+      "spoken_span": [
+        32,
+        33
+      ],
+      "provider_event_span": [
+        24,
+        25
+      ],
+      "provider_normalized_span": [
+        24,
+        25
+      ],
+      "start_s": 6.345,
+      "end_s": 6.645
+    },
+    {
+      "text": "面",
+      "spoken_span": [
+        33,
+        34
+      ],
+      "provider_event_span": [
+        25,
+        26
+      ],
+      "provider_normalized_span": [
+        25,
+        26
+      ],
+      "start_s": 6.645,
+      "end_s": 6.885
+    },
+    {
+      "text": "所",
+      "spoken_span": [
+        35,
+        36
+      ],
+      "provider_event_span": [
+        26,
+        27
+      ],
+      "provider_normalized_span": [
+        26,
+        27
+      ],
+      "start_s": 7.145,
+      "end_s": 7.435
+    },
+    {
+      "text": "以",
+      "spoken_span": [
+        36,
+        37
+      ],
+      "provider_event_span": [
+        27,
+        28
+      ],
+      "provider_normalized_span": [
+        27,
+        28
+      ],
+      "start_s": 7.435,
+      "end_s": 7.615
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        38,
+        39
+      ],
+      "provider_event_span": [
+        28,
+        29
+      ],
+      "provider_normalized_span": [
+        28,
+        29
+      ],
+      "start_s": 7.615,
+      "end_s": 7.885
+    },
+    {
+      "text": "最",
+      "spoken_span": [
+        40,
+        41
+      ],
+      "provider_event_span": [
+        29,
+        30
+      ],
+      "provider_normalized_span": [
+        29,
+        30
+      ],
+      "start_s": 7.885,
+      "end_s": 8.095
+    },
+    {
+      "text": "大",
+      "spoken_span": [
+        41,
+        42
+      ],
+      "provider_event_span": [
+        30,
+        31
+      ],
+      "provider_normalized_span": [
+        30,
+        31
+      ],
+      "start_s": 8.095,
+      "end_s": 8.305
+    },
+    {
+      "text": "是",
+      "spoken_span": [
+        42,
+        43
+      ],
+      "provider_event_span": [
+        31,
+        32
+      ],
+      "provider_normalized_span": [
+        31,
+        32
+      ],
+      "start_s": 8.305,
+      "end_s": 8.585
+    },
+    {
+      "text": "二",
+      "spoken_span": [
+        43,
+        44
+      ],
+      "provider_event_span": [
+        32,
+        33
+      ],
+      "provider_normalized_span": [
+        32,
+        33
+      ],
+      "start_s": 8.665,
+      "end_s": 8.785
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        45,
+        46
+      ],
+      "provider_event_span": [
+        33,
+        34
+      ],
+      "provider_normalized_span": [
+        33,
+        34
+      ],
+      "start_s": 8.785,
+      "end_s": 8.875
+    }
+  ],
+  "events_sha256": "cf8bffb68fecf2b448a509a2af2d0691e1753070b8d559d6da97e7f0c85c27f6",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "13183b49f6f4c4ce054b166823285110625276c3ec92c20118913795b121d26b"
+}

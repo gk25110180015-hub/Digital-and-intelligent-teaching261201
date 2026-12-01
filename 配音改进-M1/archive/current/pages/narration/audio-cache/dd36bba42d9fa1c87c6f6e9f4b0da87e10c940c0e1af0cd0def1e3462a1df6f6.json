@@ -1,0 +1,101 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "关键是把积分区域，用不等式准确表示出来。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "b1bec5de33ea0d1d73799f0a06c51b810a38ca0a925a9c97581d81c1def1acbe",
+    "source_event_hash": "82545e4838771e4f545895fcf14791b44a0159d6f36a0fd69e9fd6c40de3da92"
+  },
+  "cache_key": "dd36bba42d9fa1c87c6f6e9f4b0da87e10c940c0e1af0cd0def1e3462a1df6f6",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4483750,
+      "text": "关键",
+      "start_s": 0.104333,
+      "end_s": 0.552708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5527080,
+      "duration": 1494580,
+      "text": "是",
+      "start_s": 0.552708,
+      "end_s": 0.702166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7021660,
+      "duration": 1630410,
+      "text": "把",
+      "start_s": 0.702166,
+      "end_s": 0.865207
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8923750,
+      "duration": 3668330,
+      "text": "积分",
+      "start_s": 0.892375,
+      "end_s": 1.259208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12728330,
+      "duration": 5298750,
+      "text": "区域",
+      "start_s": 1.272833,
+      "end_s": 1.802708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21016250,
+      "duration": 7744580,
+      "text": "用不等式",
+      "start_s": 2.101625,
+      "end_s": 2.876083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29032500,
+      "duration": 4483750,
+      "text": "准确",
+      "start_s": 2.90325,
+      "end_s": 3.351625
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33652080,
+      "duration": 3260830,
+      "text": "表示",
+      "start_s": 3.365208,
+      "end_s": 3.691291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37048750,
+      "duration": 4619580,
+      "text": "出来",
+      "start_s": 3.704875,
+      "end_s": 4.166833
+    }
+  ],
+  "events_sha256": "82545e4838771e4f545895fcf14791b44a0159d6f36a0fd69e9fd6c40de3da92",
+  "metrics": {
+    "audio_sha256": "5913be908788666da4141159d8f62dcabcd6c47b2215aa8d784d13ab3bd89d35",
+    "pcm_sha256": "b1bec5de33ea0d1d73799f0a06c51b810a38ca0a925a9c97581d81c1def1acbe",
+    "sample_rate": 24000,
+    "sample_count": 115200,
+    "duration_s": 4.8,
+    "peak_dbfs": -5.2636,
+    "clipped_samples": 0
+  }
+}

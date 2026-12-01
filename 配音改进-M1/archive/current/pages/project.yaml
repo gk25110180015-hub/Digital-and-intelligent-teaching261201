@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pages": [
+    "ir/01.json",
+    "ir/02.json",
+    "ir/03.json",
+    "ir/04.json"
+  ],
+  "groups": [
+    {
+      "title": "累次积分公式",
+      "filename": "01_累次积分公式.mp4",
+      "pages": [
+        0,
+        1
+      ]
+    },
+    {
+      "title": "累次积分例题",
+      "filename": "02_累次积分例题.mp4",
+      "pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "settings": {
+    "speed": 1.0,
+    "fps": 25,
+    "pause": 0.45,
+    "hold": 2.0,
+    "mode": "phase_c",
+    "background": "original",
+    "pen": true,
+    "presentation": "teaching",
+    "narration": {
+      "subtitles": false
+    }
+  }
+}

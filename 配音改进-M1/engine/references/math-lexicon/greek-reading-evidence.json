@@ -1,0 +1,93 @@
+{
+  "version": "2026-12-01.1",
+  "checked_on": "2026-12-01",
+  "sources": {
+    "cambridge-phi": {
+      "title": "Cambridge Dictionary — English pronunciation of phi",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/phi",
+      "scope": "English, UK and US"
+    },
+    "oxford-phi": {
+      "title": "Oxford Advanced American Dictionary — phi",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/phi",
+      "scope": "North American English"
+    },
+    "valdosta-math": {
+      "title": "Valdosta State University — Greek Alphabet Commonly used in Math and Physics",
+      "url": "https://barnbaum.valdosta.edu/personal/teaching_MISC/greek.htm",
+      "scope": "US mathematics and physics classroom, row for the named letter"
+    },
+    "hmc-math": {
+      "title": "Harvey Mudd College CS 152 — Greek Mathematical Symbols",
+      "url": "https://www.cs.hmc.edu/~rhodes/cs152/handouts/GreekSymbols.pdf",
+      "scope": "US mathematics teaching handout, table 1, row named in the reading record"
+    },
+    "modern-el-phi": {
+      "title": "Dictionary of Standard Modern Greek — φι, Centre for the Greek Language",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%A6",
+      "scope": "Modern Greek letter name. Dictionary transcription [fí]."
+    }
+  },
+  "letter_notes": {
+    "alpha": {"source":"hmc-math","compatible":true,"cue":"两个音节，重音在第一个音节，第二音节以 f 起头。"},
+    "beta": {"source":"valdosta-math","compatible":true,"cue":"首音节用英语 bay 的元音，尾音节轻读。"},
+    "gamma": {"source":"hmc-math","compatible":true,"cue":"开头是硬 g，第一音节重读，第二音节以 m 起头。"},
+    "delta": {"source":"valdosta-math","compatible":true,"cue":"首音节收在 l 上，接轻读的第二音节。"},
+    "epsilon": {"source":"hmc-math","compatible":true,"cue":"三个音节，重音在第一音节。"},
+    "zeta": {"source":"valdosta-math","compatible":true,"cue":"开头是 z，第一音节的元音同英语 day。"},
+    "eta": {"source":"hmc-math","compatible":true,"cue":"第一音节用英语 day 中的双元音，重读第一音节。"},
+    "theta": {"source":"valdosta-math","compatible":true,"cue":"开头是英语 th，第一音节的元音同英语 day。"},
+    "iota": {"source":"valdosta-math","compatible":true,"cue":"三个音节，前两个元音依次是英语 eye 和 oh。"},
+    "kappa": {"source":"hmc-math","compatible":true,"cue":"开头是 k，重读第一音节，尾音节以 p 起头。"},
+    "lambda": {"source":"valdosta-math","compatible":true,"cue":"首音节以 m 结尾，后接以 d 起头的音节。"},
+    "mu": {"source":"hmc-math","compatible":true,"cue":"一个音节，m 后接英语 you 的音。","alternatives":"Valdosta 的课程表另列无 /j/ 的读法。","also":["valdosta-math"]},
+    "nu": {"source":"hmc-math","compatible":true,"cue":"一个音节，以 n 开始，元音与英语 two 相同。"},
+    "xi": {"source":"hmc-math","compatible":false,"cue":"该表列韵尾与 eye 相同、以 z 开头的读法。Valdosta 的表列 /ks/ 开头、同样以双元音收尾的读法。课程留存值 Z IY1 与这两项有别。","also":["valdosta-math"]},
+    "omicron": {"source":"hmc-math","compatible":false,"cue":"表中列三音节并重读第一音节，首音节近英语 oh。课程档案首元音用 AA1。"},
+    "pi": {"source":"valdosta-math","compatible":true,"cue":"一个音节，开头是 p，元音同英语 eye。"},
+    "rho": {"source":"hmc-math","compatible":true,"cue":"一个音节，开头是英语 r，元音同英语 go。"},
+    "sigma": {"source":"hmc-math","compatible":true,"cue":"两个音节，第一音节重读，第二音节以 m 起头。"},
+    "tau": {"source":"hmc-math","compatible":true,"cue":"一个音节，与英语 now 押韵，开头换成 t。"},
+    "upsilon": {"source":"hmc-math","compatible":true,"cue":"三个音节，第一音节的读音与英语 up 相同。"},
+    "chi": {"source":"valdosta-math","compatible":true,"cue":"一个音节，以 k 起头，接英语 eye 的双元音。"},
+    "psi": {"source":"valdosta-math","compatible":true,"cue":"一个音节，读作英语 sigh，开头直接发 s。"},
+    "omega": {"source":"hmc-math","compatible":false,"cue":"该讲义重读第二音节，第二音节元音近英语 day。课程档案第二音节元音为 EH1。"}
+  },
+  "records": [
+    {
+      "id": "phi/en-fai",
+      "letter": "phi",
+      "variant": "en-fai",
+      "language": "en",
+      "alphabet": "ipa",
+      "phonemes": "faɪ",
+      "cmu": "F AY1",
+      "source_ids": ["cambridge-phi", "oxford-phi", "valdosta-math"],
+      "selection_basis": "2026-12-01 课程使用者指定：与 fly 的元音相同，开头只有 f。英语词典及数理课堂资料均有此读法。",
+      "guide": "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+    },
+    {
+      "id": "phi/en-fii",
+      "letter": "phi",
+      "variant": "en-fii",
+      "language": "en",
+      "alphabet": "ipa",
+      "phonemes": "fiː",
+      "cmu": "F IY1",
+      "source_ids": ["valdosta-math", "hmc-math"],
+      "selection_basis": "部分英语数理课程使用与 fee 同音的变体。",
+      "guide": "数学符号 phi 读成一个英语音节 /fiː/，与英语 fee 同音。"
+    },
+    {
+      "id": "phi/el-fi",
+      "letter": "phi",
+      "variant": "el-fi",
+      "language": "el",
+      "alphabet": "ipa",
+      "phonemes": "fi",
+      "source_ids": ["modern-el-phi"],
+      "selection_basis": "现代希腊语的字母名 φι。词典给出 [fí]，这里以 /fi/ 记录音段。",
+      "guide": "在现代希腊语中，字母名 φι 发一个音节 /fi/。"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "解。先积 x，再积 y。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "b618febb331fe82b37561273667aa55bfa7a330483e53ec6a41fa2866c2b8fda",
+    "source_event_hash": "20831e21c7d3fc363af50f6f9b88fb0551efdeb3ac8cf3b175572ecf58b4590d"
+  },
+  "cache_key": "8d978fafac2b2a6309628dc233239a6dc8ca678cb7ebd1ce6de4b1b5b21b4a45",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4347910,
+      "text": "解",
+      "start_s": 0.104333,
+      "end_s": 0.539124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11412910,
+      "duration": 3532500,
+      "text": "先",
+      "start_s": 1.141291,
+      "end_s": 1.494541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14945830,
+      "duration": 2037910,
+      "text": "积",
+      "start_s": 1.494583,
+      "end_s": 1.698374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16983750,
+      "duration": 4619580,
+      "text": "x",
+      "start_s": 1.698375,
+      "end_s": 2.160333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23777080,
+      "duration": 1902080,
+      "text": "再",
+      "start_s": 2.377708,
+      "end_s": 2.567916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25679160,
+      "duration": 2037910,
+      "text": "积",
+      "start_s": 2.567916,
+      "end_s": 2.771707
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27717500,
+      "duration": 3260830,
+      "text": "y",
+      "start_s": 2.77175,
+      "end_s": 3.097833
+    }
+  ],
+  "events_sha256": "20831e21c7d3fc363af50f6f9b88fb0551efdeb3ac8cf3b175572ecf58b4590d",
+  "metrics": {
+    "audio_sha256": "28a32c6d0621b940b6505a16088f67d4387c797c2c892ce87ef6ae4f002dab5b",
+    "pcm_sha256": "b618febb331fe82b37561273667aa55bfa7a330483e53ec6a41fa2866c2b8fda",
+    "sample_rate": 24000,
+    "sample_count": 89280,
+    "duration_s": 3.72,
+    "peak_dbfs": -3.6388,
+    "clipped_samples": 0
+  }
+}

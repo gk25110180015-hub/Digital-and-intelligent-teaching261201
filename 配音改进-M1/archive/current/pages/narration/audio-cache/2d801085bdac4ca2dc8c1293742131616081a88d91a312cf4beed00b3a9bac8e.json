@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "外层，x 从 a 到 b 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "f61f04da64fd60457dd7d358ec0c7889dd8880a3c868e320b8f70b87f1cf9c33",
+    "source_event_hash": "2693cc8b6e9940bb17084302a4462ed216b28cd4a74b1a653721359b713a8f3f"
+  },
+  "cache_key": "2d801085bdac4ca2dc8c1293742131616081a88d91a312cf4beed00b3a9bac8e",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6521660,
+      "text": "外层",
+      "start_s": 0.104333,
+      "end_s": 0.756499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9875000,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 0.9875,
+      "end_s": 1.354333
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13679160,
+      "duration": 2989160,
+      "text": "从",
+      "start_s": 1.367916,
+      "end_s": 1.666832
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16668330,
+      "duration": 1902080,
+      "text": "a",
+      "start_s": 1.666833,
+      "end_s": 1.857041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18570830,
+      "duration": 2037910,
+      "text": "到",
+      "start_s": 1.857083,
+      "end_s": 2.060874
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20744580,
+      "duration": 2173750,
+      "text": "b",
+      "start_s": 2.074458,
+      "end_s": 2.291833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22918330,
+      "duration": 4891250,
+      "text": "积分",
+      "start_s": 2.291833,
+      "end_s": 2.780958
+    }
+  ],
+  "events_sha256": "2693cc8b6e9940bb17084302a4462ed216b28cd4a74b1a653721359b713a8f3f",
+  "metrics": {
+    "audio_sha256": "f07d9ec4ab1439ba91f8fb24d59db3492ca4c6a65867b5a2949b0055cb729f8a",
+    "pcm_sha256": "f61f04da64fd60457dd7d358ec0c7889dd8880a3c868e320b8f70b87f1cf9c33",
+    "sample_rate": 24000,
+    "sample_count": 81792,
+    "duration_s": 3.408,
+    "peak_dbfs": -4.0114,
+    "clipped_samples": 0
+  }
+}

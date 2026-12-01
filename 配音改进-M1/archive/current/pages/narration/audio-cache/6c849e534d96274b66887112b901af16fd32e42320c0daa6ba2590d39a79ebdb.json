@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "psi一 y，小于等于 x，小于等于psi二 y。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "reviewed-term-splice",
+    "provider_version": "1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "measured_term_splice",
+    "source_pcm_sha256": "cf52211b2e0ed07d1024ee3e6aca82c59e2da5265ea813f26d0658a0a869df81",
+    "source_event_hash": "a987baf38c2f751b8c6fb6f3378ef9535267ddce709c53a5c0995deea93bf8f7"
+  },
+  "cache_key": "6c849e534d96274b66887112b901af16fd32e42320c0daa6ba2590d39a79ebdb",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "psi",
+      "start_s": 0.13433333333333333,
+      "end_s": 0.5253333333333333,
+      "offset": 1343333,
+      "duration": 3910000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "sigh",
+      "phonemes": "saɪ",
+      "bank_token": "psi-9762f01fe78119ce"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "一",
+      "start_s": 0.5253333333333333,
+      "end_s": 0.6265416666666667,
+      "offset": 5253333,
+      "duration": 1012083,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.539125,
+      "original_end_s": 0.71575
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 0.6265416666666667,
+      "end_s": 0.9390416666666667,
+      "offset": 6265417,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.71575,
+      "original_end_s": 1.02825
+    },
+    {
+      "type": "WordBoundary",
+      "text": "小于",
+      "start_s": 1.1972083333333334,
+      "end_s": 1.5640416666666668,
+      "offset": 11972083,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.286416,
+      "original_end_s": 1.653249
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 1.577625,
+      "end_s": 1.9172916666666666,
+      "offset": 15776250,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.666833,
+      "original_end_s": 2.006499
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 1.9173333333333333,
+      "end_s": 2.3792916666666666,
+      "offset": 19173333,
+      "duration": 4619583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.006541,
+      "original_end_s": 2.468499
+    },
+    {
+      "type": "WordBoundary",
+      "text": "小于",
+      "start_s": 2.6238333333333332,
+      "end_s": 2.9770833333333333,
+      "offset": 26238333,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.713041,
+      "original_end_s": 3.066291
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 2.990666666666667,
+      "end_s": 3.276,
+      "offset": 29906667,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.079875,
+      "original_end_s": 3.365208
+    },
+    {
+      "type": "WordBoundary",
+      "text": "psi",
+      "start_s": 3.3861666666666665,
+      "end_s": 3.7771666666666666,
+      "offset": 33861667,
+      "duration": 3910000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "sigh",
+      "phonemes": "saɪ",
+      "bank_token": "psi-9762f01fe78119ce"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 3.7771666666666666,
+      "end_s": 3.9291666666666667,
+      "offset": 37771667,
+      "duration": 1520000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.772833,
+      "original_end_s": 3.990208
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 3.9291666666666667,
+      "end_s": 4.241666666666666,
+      "offset": 39291667,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.990208,
+      "original_end_s": 4.302708
+    }
+  ],
+  "events_sha256": "a987baf38c2f751b8c6fb6f3378ef9535267ddce709c53a5c0995deea93bf8f7",
+  "metrics": {
+    "audio_sha256": "ab53aae68509aa34da0860d3880fa2bcd0d83b6a193f11d4043c1ff1e3418175",
+    "pcm_sha256": "cf52211b2e0ed07d1024ee3e6aca82c59e2da5265ea813f26d0658a0a869df81",
+    "sample_rate": 24000,
+    "sample_count": 116615,
+    "duration_s": 4.858958333333334,
+    "peak_dbfs": -4.3158,
+    "clipped_samples": 0
+  }
+}

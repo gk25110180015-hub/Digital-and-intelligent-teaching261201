@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "方括号内是，x y，加二分之 y 平方。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "bb703a647d9a34b8476fed8351621798fd3d06deced068c806b0449527118918",
+    "source_event_hash": "def81f0cd0d9142f20b58b5f64ebe879d27b1096f4877423e3502cbe15f70ffb"
+  },
+  "cache_key": "a4677ab9d6c3b32ace0d26b24d0bceffdfcc4e285a780742665ed8a076eeb115",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6114160,
+      "text": "方括号",
+      "start_s": 0.104333,
+      "end_s": 0.715749
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7157500,
+      "duration": 2853330,
+      "text": "内",
+      "start_s": 0.71575,
+      "end_s": 1.001083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10962080,
+      "duration": 3668330,
+      "text": "是",
+      "start_s": 1.096208,
+      "end_s": 1.463041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17347910,
+      "duration": 3396660,
+      "text": "x",
+      "start_s": 1.734791,
+      "end_s": 2.074457
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20880410,
+      "duration": 2853330,
+      "text": "y",
+      "start_s": 2.088041,
+      "end_s": 2.373374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26451250,
+      "duration": 2173750,
+      "text": "加",
+      "start_s": 2.645125,
+      "end_s": 2.8625
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28760830,
+      "duration": 4076250,
+      "text": "二分",
+      "start_s": 2.876083,
+      "end_s": 3.283708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32972910,
+      "duration": 1358750,
+      "text": "之",
+      "start_s": 3.297291,
+      "end_s": 3.433166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34331660,
+      "duration": 2037910,
+      "text": "y",
+      "start_s": 3.433166,
+      "end_s": 3.636957
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36505410,
+      "duration": 5434580,
+      "text": "平方",
+      "start_s": 3.650541,
+      "end_s": 4.193999
+    }
+  ],
+  "events_sha256": "def81f0cd0d9142f20b58b5f64ebe879d27b1096f4877423e3502cbe15f70ffb",
+  "metrics": {
+    "audio_sha256": "8726271bf693d08d09b90b153193e7ccf3d744c342adf336c7925d6168008697",
+    "pcm_sha256": "bb703a647d9a34b8476fed8351621798fd3d06deced068c806b0449527118918",
+    "sample_rate": 24000,
+    "sample_count": 115776,
+    "duration_s": 4.824,
+    "peak_dbfs": -3.2735,
+    "clipped_samples": 0
+  }
+}

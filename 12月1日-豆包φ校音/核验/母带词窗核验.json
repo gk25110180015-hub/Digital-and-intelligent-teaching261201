@@ -1,0 +1,97 @@
+{
+  "source": "archived unchanged 4 complete sentence recordings",
+  "donor": "English scifi final syllable",
+  "total_affected": 8,
+  "outside_windows_byte_identical": true,
+  "unchanged_all_cue_lengths": true,
+  "checks": [
+    {
+      "uid": "p1_07",
+      "span": [
+        9,
+        12
+      ],
+      "before_samples": 13560,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999907,
+      "changed_samples": 13558
+    },
+    {
+      "uid": "p1_07",
+      "span": [
+        38,
+        41
+      ],
+      "before_samples": 13320,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999907,
+      "changed_samples": 13316
+    },
+    {
+      "uid": "p1_09",
+      "span": [
+        30,
+        33
+      ],
+      "before_samples": 13440,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999908,
+      "changed_samples": 13433
+    },
+    {
+      "uid": "p1_09",
+      "span": [
+        53,
+        56
+      ],
+      "before_samples": 14160,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999908,
+      "changed_samples": 14154
+    },
+    {
+      "uid": "p1_13",
+      "span": [
+        13,
+        16
+      ],
+      "before_samples": 13800,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999907,
+      "changed_samples": 13796
+    },
+    {
+      "uid": "p1_13",
+      "span": [
+        30,
+        33
+      ],
+      "before_samples": 13440,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999896,
+      "changed_samples": 13436
+    },
+    {
+      "uid": "p1_16",
+      "span": [
+        44,
+        47
+      ],
+      "before_samples": 13200,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.999912,
+      "changed_samples": 13198
+    },
+    {
+      "uid": "p1_16",
+      "span": [
+        61,
+        64
+      ],
+      "before_samples": 13920,
+      "full_syllable_samples": 12420,
+      "pcm_donor_correlation": 0.99991,
+      "changed_samples": 13914
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Blinding, loudness, complete and incomplete returns, missing-cue rejection: OK
+short 36 {'dev': 21, 'heldout': 15}
+greek 72 {'dev': 51, 'heldout': 21}
+long 3 {'dev': 2, 'heldout': 1}
+fixture_sha256 e6171422e6aa2a8eba5f136862d539c2bbdd87055868fffcd276eca366358079

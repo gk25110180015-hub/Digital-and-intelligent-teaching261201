@@ -1,0 +1,18 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 2853330,
+    "text": "化",
+    "start_s": 0.104333,
+    "end_s": 0.389666
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3896660,
+    "duration": 4212080,
+    "text": "成",
+    "start_s": 0.389666,
+    "end_s": 0.810874
+  }
+]

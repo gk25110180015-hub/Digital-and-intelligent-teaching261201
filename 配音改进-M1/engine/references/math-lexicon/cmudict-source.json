@@ -1,0 +1,9 @@
+{
+  "package": "cmudict-1.1.1-py3-none-any.whl",
+  "release": "https://pypi.org/project/cmudict/1.1.1/",
+  "package_sha256": "4b4737c0fa52375b1601d7b63824f155879a824064b6ecac07d347eae60fc046",
+  "data_path": "cmudict/data/cmudict.dict",
+  "data_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "license_file": "CMUdict-LICENSE",
+  "selected_arpabet_entries": 19
+}

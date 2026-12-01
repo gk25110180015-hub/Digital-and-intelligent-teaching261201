@@ -1,0 +1,102 @@
+{
+  "quality": "preview",
+  "upstream_commit": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+  "raw_sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee",
+  "method": "Upstream SVG paths rasterized independently by librsvg, checked against H.264 decoded frames.",
+  "pages": [
+    {
+      "page": 1,
+      "characters": 84,
+      "strokes": 762,
+      "sources": {
+        "makemeahanzi/graphics.txt": 591,
+        "designed_symbol_template": 171
+      },
+      "min_frames_per_stroke": 2,
+      "final_mask": {
+        "reference_pixels": 24026,
+        "observed_pixels": 24351,
+        "missing": 0,
+        "extra": 3,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 0.99988
+      }
+    },
+    {
+      "page": 2,
+      "characters": 48,
+      "strokes": 504,
+      "sources": {
+        "makemeahanzi/graphics.txt": 333,
+        "designed_symbol_template": 171
+      },
+      "min_frames_per_stroke": 2,
+      "final_mask": {
+        "reference_pixels": 25999,
+        "observed_pixels": 26676,
+        "missing": 0,
+        "extra": 0,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 1.0
+      }
+    },
+    {
+      "page": 3,
+      "characters": 40,
+      "strokes": 479,
+      "sources": {
+        "makemeahanzi/graphics.txt": 300,
+        "designed_symbol_template": 179
+      },
+      "min_frames_per_stroke": 2,
+      "final_mask": {
+        "reference_pixels": 17846,
+        "observed_pixels": 18168,
+        "missing": 0,
+        "extra": 1,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 0.99994
+      },
+      "opening_mask": {
+        "reference_pixels": 4292,
+        "observed_pixels": 4410,
+        "missing": 0,
+        "extra": 0,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 1.0
+      },
+      "entry_strokes": 157,
+      "animated_strokes": 322
+    },
+    {
+      "page": 4,
+      "characters": 81,
+      "strokes": 725,
+      "sources": {
+        "makemeahanzi/graphics.txt": 618,
+        "designed_symbol_template": 107
+      },
+      "min_frames_per_stroke": 2,
+      "final_mask": {
+        "reference_pixels": 25235,
+        "observed_pixels": 25653,
+        "missing": 0,
+        "extra": 0,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 1.0
+      },
+      "opening_mask": {
+        "reference_pixels": 4893,
+        "observed_pixels": 4889,
+        "missing": 0,
+        "extra": 0,
+        "tolerant_recall": 1.0,
+        "tolerant_precision": 1.0
+      },
+      "entry_strokes": 157,
+      "animated_strokes": 568
+    }
+  ],
+  "passed": true,
+  "errors": []
+}

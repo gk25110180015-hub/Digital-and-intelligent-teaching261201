@@ -1,0 +1,162 @@
+{
+  "recommended_audition": "p1_07.wav",
+  "reason": "两个词窗完整，下标紧接，两个位置的元音包络均较接近同声线双元音对照，整句时长8.49秒。",
+  "status": "supplemental_candidate_only",
+  "human_listening": "pending",
+  "limits": "服务音素回传为空。元音包络距离无法辨认辅音 /l/ 或确定听感。源对照 fight/five、feet/feed 为同声线速度1.0，此轮为0.92。服务词窗之外可能仍含目标语音，尤其 p1_09、p1_13，保留全句试听。",
+  "method": "score_phi.py vowel_features: three voiced time bins, 19 spectral-envelope bands; compare RMS-dB within matched reference groups. For speech gaps, 10 ms non-overlapping RMS frames, threshold -40 dBFS.",
+  "records": [
+    {
+      "cue": "p1_07",
+      "pcm_hash_matches": true,
+      "transcript": "matched",
+      "provider_phonemes_count": 0,
+      "words": [
+        {
+          "file": "p1_07-phi-1.wav",
+          "sample_range": [
+            43800,
+            49560
+          ],
+          "window_exact": true,
+          "duration_ms": 240,
+          "left_word": "x，",
+          "right_word": "一",
+          "right_gap_ms": 0,
+          "longest_below_minus40_dbfs_ms": 0,
+          "ay_distance_db": 5.9,
+          "iy_distance_db": 13.36
+        },
+        {
+          "file": "p1_07-phi-2.wav",
+          "sample_range": [
+            154680,
+            159960
+          ],
+          "window_exact": true,
+          "duration_ms": 220,
+          "left_word": "于",
+          "right_word": "二",
+          "right_gap_ms": 0,
+          "longest_below_minus40_dbfs_ms": 0,
+          "ay_distance_db": 6.39,
+          "iy_distance_db": 12.31
+        }
+      ]
+    },
+    {
+      "cue": "p1_09",
+      "pcm_hash_matches": true,
+      "transcript": "matched",
+      "provider_phonemes_count": 0,
+      "words": [
+        {
+          "file": "p1_09-phi-1.wav",
+          "sample_range": [
+            154680,
+            159720
+          ],
+          "window_exact": true,
+          "duration_ms": 210,
+          "left_word": "界",
+          "right_word": "一",
+          "right_gap_ms": 310,
+          "longest_below_minus40_dbfs_ms": 90,
+          "ay_distance_db": 6.02,
+          "iy_distance_db": 12.29
+        },
+        {
+          "file": "p1_09-phi-2.wav",
+          "sample_range": [
+            264120,
+            268440
+          ],
+          "window_exact": true,
+          "duration_ms": 180,
+          "left_word": "界",
+          "right_word": "二",
+          "right_gap_ms": 200,
+          "longest_below_minus40_dbfs_ms": 80,
+          "ay_distance_db": 7.18,
+          "iy_distance_db": 13.33
+        }
+      ]
+    },
+    {
+      "cue": "p1_13",
+      "pcm_hash_matches": true,
+      "transcript": "matched",
+      "provider_phonemes_count": 0,
+      "words": [
+        {
+          "file": "p1_13-phi-1.wav",
+          "sample_range": [
+            67320,
+            71400
+          ],
+          "window_exact": true,
+          "duration_ms": 170,
+          "left_word": "是",
+          "right_word": "一",
+          "right_gap_ms": 290,
+          "longest_below_minus40_dbfs_ms": 120,
+          "ay_distance_db": 7.21,
+          "iy_distance_db": 12.29
+        },
+        {
+          "file": "p1_13-phi-2.wav",
+          "sample_range": [
+            147480,
+            152280
+          ],
+          "window_exact": true,
+          "duration_ms": 200,
+          "left_word": "是",
+          "right_word": "二",
+          "right_gap_ms": 240,
+          "longest_below_minus40_dbfs_ms": 70,
+          "ay_distance_db": 6.27,
+          "iy_distance_db": 11.64
+        }
+      ]
+    },
+    {
+      "cue": "p1_16",
+      "pcm_hash_matches": true,
+      "transcript": "matched",
+      "provider_phonemes_count": 0,
+      "words": [
+        {
+          "file": "p1_16-phi-1.wav",
+          "sample_range": [
+            209400,
+            214200
+          ],
+          "window_exact": true,
+          "duration_ms": 200,
+          "left_word": "是",
+          "right_word": "一",
+          "right_gap_ms": 0,
+          "longest_below_minus40_dbfs_ms": 0,
+          "ay_distance_db": 7.14,
+          "iy_distance_db": 13.07
+        },
+        {
+          "file": "p1_16-phi-2.wav",
+          "sample_range": [
+            274920,
+            279480
+          ],
+          "window_exact": true,
+          "duration_ms": 190,
+          "left_word": "是",
+          "right_word": "二",
+          "right_gap_ms": 0,
+          "longest_below_minus40_dbfs_ms": 0,
+          "ay_distance_db": 6.57,
+          "iy_distance_db": 12.02
+        }
+      ]
+    }
+  ]
+}

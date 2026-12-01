@@ -1,0 +1,553 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "两条边界都把 y 写成了 x 的函数，所以先积 y，再积 x。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "2bcb1d97fc8a70cd8b0440066aecdcb7705a2847c64765f459a5b7fd212032dc",
+    "pcm_sha256": "1b62d8389cbd40ceebefba377b2905358c3098f09b2c881efe3ee09073ba56d8",
+    "sample_rate": 24000,
+    "sample_count": 156757,
+    "duration_s": 6.531541666666667,
+    "peak_dbfs": -2.6528,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "两",
+        "start_ms": 55,
+        "end_ms": 305,
+        "source": "provider"
+      },
+      {
+        "text": "条",
+        "start_ms": 305,
+        "end_ms": 535,
+        "source": "provider"
+      },
+      {
+        "text": "边",
+        "start_ms": 535,
+        "end_ms": 815,
+        "source": "provider"
+      },
+      {
+        "text": "界",
+        "start_ms": 815,
+        "end_ms": 1065,
+        "source": "provider"
+      },
+      {
+        "text": "都",
+        "start_ms": 1065,
+        "end_ms": 1215,
+        "source": "provider"
+      },
+      {
+        "text": "把",
+        "start_ms": 1215,
+        "end_ms": 1425,
+        "source": "provider"
+      },
+      {
+        "text": "y",
+        "start_ms": 1425,
+        "end_ms": 1665,
+        "source": "provider"
+      },
+      {
+        "text": "写",
+        "start_ms": 1665,
+        "end_ms": 1935,
+        "source": "provider"
+      },
+      {
+        "text": "成",
+        "start_ms": 1935,
+        "end_ms": 2125,
+        "source": "provider"
+      },
+      {
+        "text": "了",
+        "start_ms": 2125,
+        "end_ms": 2205,
+        "source": "provider"
+      },
+      {
+        "text": "x",
+        "start_ms": 2205,
+        "end_ms": 2605,
+        "source": "provider"
+      },
+      {
+        "text": "的",
+        "start_ms": 2605,
+        "end_ms": 2695,
+        "source": "provider"
+      },
+      {
+        "text": "函",
+        "start_ms": 2695,
+        "end_ms": 2965,
+        "source": "provider"
+      },
+      {
+        "text": "数，",
+        "start_ms": 2965,
+        "end_ms": 3295,
+        "source": "provider"
+      },
+      {
+        "text": "所",
+        "start_ms": 3685,
+        "end_ms": 3885,
+        "source": "provider"
+      },
+      {
+        "text": "以",
+        "start_ms": 3885,
+        "end_ms": 4005,
+        "source": "provider"
+      },
+      {
+        "text": "先",
+        "start_ms": 4005,
+        "end_ms": 4335,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 4335,
+        "end_ms": 4645,
+        "source": "provider"
+      },
+      {
+        "text": "y，",
+        "start_ms": 4645,
+        "end_ms": 4885,
+        "source": "provider"
+      },
+      {
+        "text": "再",
+        "start_ms": 5165,
+        "end_ms": 5415,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 5415,
+        "end_ms": 5685,
+        "source": "provider"
+      },
+      {
+        "text": "x。",
+        "start_ms": 5775,
+        "end_ms": 6185,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "1b62d8389cbd40ceebefba377b2905358c3098f09b2c881efe3ee09073ba56d8",
+  "events": [
+    {
+      "text": "两",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.055,
+      "end_s": 0.305
+    },
+    {
+      "text": "条",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.305,
+      "end_s": 0.535
+    },
+    {
+      "text": "边",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.535,
+      "end_s": 0.815
+    },
+    {
+      "text": "界",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.815,
+      "end_s": 1.065
+    },
+    {
+      "text": "都",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 1.065,
+      "end_s": 1.215
+    },
+    {
+      "text": "把",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.215,
+      "end_s": 1.425
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.425,
+      "end_s": 1.665
+    },
+    {
+      "text": "写",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.665,
+      "end_s": 1.935
+    },
+    {
+      "text": "成",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.935,
+      "end_s": 2.125
+    },
+    {
+      "text": "了",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 2.125,
+      "end_s": 2.205
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.205,
+      "end_s": 2.605
+    },
+    {
+      "text": "的",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.605,
+      "end_s": 2.695
+    },
+    {
+      "text": "函",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.695,
+      "end_s": 2.965
+    },
+    {
+      "text": "数",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 2.965,
+      "end_s": 3.295
+    },
+    {
+      "text": "所",
+      "spoken_span": [
+        19,
+        20
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 3.685,
+      "end_s": 3.885
+    },
+    {
+      "text": "以",
+      "spoken_span": [
+        20,
+        21
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 3.885,
+      "end_s": 4.005
+    },
+    {
+      "text": "先",
+      "spoken_span": [
+        21,
+        22
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 4.005,
+      "end_s": 4.335
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        22,
+        23
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 4.335,
+      "end_s": 4.645
+    },
+    {
+      "text": "y",
+      "spoken_span": [
+        24,
+        25
+      ],
+      "provider_event_span": [
+        18,
+        19
+      ],
+      "provider_normalized_span": [
+        18,
+        19
+      ],
+      "start_s": 4.645,
+      "end_s": 4.885
+    },
+    {
+      "text": "再",
+      "spoken_span": [
+        26,
+        27
+      ],
+      "provider_event_span": [
+        19,
+        20
+      ],
+      "provider_normalized_span": [
+        19,
+        20
+      ],
+      "start_s": 5.165,
+      "end_s": 5.415
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        27,
+        28
+      ],
+      "provider_event_span": [
+        20,
+        21
+      ],
+      "provider_normalized_span": [
+        20,
+        21
+      ],
+      "start_s": 5.415,
+      "end_s": 5.685
+    },
+    {
+      "text": "x",
+      "spoken_span": [
+        29,
+        30
+      ],
+      "provider_event_span": [
+        21,
+        22
+      ],
+      "provider_normalized_span": [
+        21,
+        22
+      ],
+      "start_s": 5.775,
+      "end_s": 6.185
+    }
+  ],
+  "events_sha256": "812bf53215d254725d545176996f70e0e5454f75a2b52f362a4ab705a7f86d89",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "76120e7c4c1425432980df6ad6af58d9d65b1178e7138b72929410f84c9e7927"
+}

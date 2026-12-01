@@ -1,0 +1,99 @@
+{
+  "baseline": {
+    "pages": 57,
+    "probe": 4
+  },
+  "providers": {
+    "doubao": {
+      "model": "doubao-seed-tts-3.0",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "native_units": 15,
+      "controlled_spans": 15,
+      "alignment": {
+        "provider_events": 15
+      },
+      "transcript_status": {
+        "matched": 15
+      },
+      "cache_only_recheck": 15,
+      "repaired_unit": [
+        "p3_03"
+      ],
+      "unchanged_units": 14,
+      "videos": [
+        {
+          "file": "教学解释成片/豆包-公式篇.mp4",
+          "sha256": "c0b41ba9cf11d8919e8ee3352b14c9503f18279eebb67af8d372f0530caad4d0",
+          "duration_s": 107.68,
+          "fps": 25
+        },
+        {
+          "file": "教学解释成片/豆包-例题篇.mp4",
+          "sha256": "77cae01b729d2bd0aed46b5a0312c2274865a276b5a968bee0e843a649e66bcc",
+          "duration_s": 116.96,
+          "fps": 25
+        }
+      ],
+      "unclassified_writing_tails_over_3s": []
+    },
+    "qwen": {
+      "model": "qwen-audio-3.0-tts-plus",
+      "voice": "longanlingxin",
+      "native_units": 15,
+      "controlled_spans": 15,
+      "alignment": {
+        "unavailable": 15
+      },
+      "transcript_status": {
+        "not_returned": 15
+      },
+      "cache_only_recheck": 15,
+      "repaired_unit": [
+        "p3_03"
+      ],
+      "unchanged_units": 14,
+      "videos": [
+        {
+          "file": "教学解释成片/千问-公式篇.mp4",
+          "sha256": "87da0e80bd036863757050c6ddca17140f052bd9c98941753e54e2bd60d837e5",
+          "duration_s": 106.48,
+          "fps": 25
+        },
+        {
+          "file": "教学解释成片/千问-例题篇.mp4",
+          "sha256": "2d7af68b412d6f9f981ff791c0ae781b33bf0b03b3393257eba212ce12ed0b05",
+          "duration_s": 117.44,
+          "fps": 25
+        }
+      ],
+      "unclassified_writing_tails_over_3s": []
+    }
+  },
+  "qwen4": {
+    "requested_model": "qwen4-max",
+    "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "checks": [
+      {
+        "task": "reasoning",
+        "model": "qwen4-max",
+        "request_id": "chatcmpl-ba6f0ed3-5dcf-9eba-9e09-9c0b4580f79a",
+        "answer": "52/15",
+        "thinking_enabled": true,
+        "has_reasoning_field": true
+      },
+      {
+        "task": "vision",
+        "model": "qwen4-max",
+        "request_id": "chatcmpl-d0f893e4-4606-9ab7-8176-c95becb07894",
+        "answer": "绿",
+        "thinking_enabled": false,
+        "has_reasoning_field": false
+      }
+    ]
+  },
+  "updated_tests": [
+    "Ran 93 tests in 16.134s",
+    "",
+    "OK"
+  ]
+}

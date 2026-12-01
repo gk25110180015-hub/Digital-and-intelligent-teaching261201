@@ -1,0 +1,236 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "我们来看累次积分。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true,
+        "pronunciation_dictionary": {
+          "tone": [
+            "累次积分/(lei3)(ci4)(ji1)(fen1)"
+          ]
+        }
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "1db69c725b5e3f0cf318033d5677ca15175d97653591641df8548039f19dc3dd",
+    "pcm_sha256": "43483d0ba22d2344b3c1b62235dc6e4ed2edd1826fe27a7cf154642f66718832",
+    "sample_rate": 24000,
+    "sample_count": 47002,
+    "duration_s": 1.9584166666666667,
+    "peak_dbfs": -6.0748,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "我",
+        "start_ms": 0,
+        "end_ms": 175,
+        "source": "provider"
+      },
+      {
+        "text": "们",
+        "start_ms": 175,
+        "end_ms": 275,
+        "source": "provider"
+      },
+      {
+        "text": "来",
+        "start_ms": 275,
+        "end_ms": 425,
+        "source": "provider"
+      },
+      {
+        "text": "看",
+        "start_ms": 425,
+        "end_ms": 745,
+        "source": "provider"
+      },
+      {
+        "text": "累",
+        "start_ms": 745,
+        "end_ms": 885,
+        "source": "provider"
+      },
+      {
+        "text": "次",
+        "start_ms": 885,
+        "end_ms": 1085,
+        "source": "provider"
+      },
+      {
+        "text": "积",
+        "start_ms": 1085,
+        "end_ms": 1295,
+        "source": "provider"
+      },
+      {
+        "text": "分。",
+        "start_ms": 1295,
+        "end_ms": 1575,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "43483d0ba22d2344b3c1b62235dc6e4ed2edd1826fe27a7cf154642f66718832",
+  "events": [
+    {
+      "text": "我",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.0,
+      "end_s": 0.175
+    },
+    {
+      "text": "们",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.175,
+      "end_s": 0.275
+    },
+    {
+      "text": "来",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.275,
+      "end_s": 0.425
+    },
+    {
+      "text": "看",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.425,
+      "end_s": 0.745
+    },
+    {
+      "text": "累",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.745,
+      "end_s": 0.885
+    },
+    {
+      "text": "次",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 0.885,
+      "end_s": 1.085
+    },
+    {
+      "text": "积",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.085,
+      "end_s": 1.295
+    },
+    {
+      "text": "分",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.295,
+      "end_s": 1.575
+    }
+  ],
+  "events_sha256": "7ef18e39ac330c257e91591f2d7b73fda1f8887bd44eb5f87476f0cf66f869da",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "6ac5fb135fc9971f707f927cbc73b0573ee6208050f75e0830797d62a51ec4b8"
+}

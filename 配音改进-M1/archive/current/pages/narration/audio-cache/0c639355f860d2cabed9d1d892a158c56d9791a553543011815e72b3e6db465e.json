@@ -1,0 +1,189 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "6dd38ebe4828110999195420f196909c842eae362a8daf5bbdfe70c5bc4ccbaa",
+    "source_event_hash": "0d45cc7bf1811b00668803bfbabdb71838310283e7e6f1c0a1bc86cbfd9cc8bc"
+  },
+  "cache_key": "0c639355f860d2cabed9d1d892a158c56d9791a553543011815e72b3e6db465e",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5162910,
+      "text": "等于",
+      "start_s": 0.104333,
+      "end_s": 0.620624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8244580,
+      "duration": 2445830,
+      "text": "从",
+      "start_s": 0.824458,
+      "end_s": 1.069041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10690410,
+      "duration": 6114160,
+      "text": "零到二",
+      "start_s": 1.069041,
+      "end_s": 1.680457
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20201250,
+      "duration": 2173750,
+      "text": "对",
+      "start_s": 2.020125,
+      "end_s": 2.2375
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22646660,
+      "duration": 2581660,
+      "text": "四",
+      "start_s": 2.264666,
+      "end_s": 2.522832
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25228330,
+      "duration": 3532500,
+      "text": "x",
+      "start_s": 2.522833,
+      "end_s": 2.876083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28896660,
+      "duration": 5842500,
+      "text": "平方",
+      "start_s": 2.889666,
+      "end_s": 3.473916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36912910,
+      "duration": 3125000,
+      "text": "减",
+      "start_s": 3.691291,
+      "end_s": 4.003791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40037910,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 4.003791,
+      "end_s": 4.370624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43842500,
+      "duration": 5162910,
+      "text": "立方",
+      "start_s": 4.38425,
+      "end_s": 4.900541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51858750,
+      "duration": 2581660,
+      "text": "减",
+      "start_s": 5.185875,
+      "end_s": 5.444041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54576250,
+      "duration": 7744580,
+      "text": "二分之一",
+      "start_s": 5.457625,
+      "end_s": 6.232083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62320830,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 6.232083,
+      "end_s": 6.598916
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65989160,
+      "duration": 951250,
+      "text": "的",
+      "start_s": 6.598916,
+      "end_s": 6.694041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67076250,
+      "duration": 2309580,
+      "text": "四",
+      "start_s": 6.707625,
+      "end_s": 6.938583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69385830,
+      "duration": 1766250,
+      "text": "次",
+      "start_s": 6.938583,
+      "end_s": 7.115208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71152080,
+      "duration": 3260830,
+      "text": "方",
+      "start_s": 7.115208,
+      "end_s": 7.441291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76451250,
+      "duration": 4483750,
+      "text": "关于",
+      "start_s": 7.645125,
+      "end_s": 8.0935
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81206660,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 8.120666,
+      "end_s": 8.487499
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84875000,
+      "duration": 5027080,
+      "text": "积分",
+      "start_s": 8.4875,
+      "end_s": 8.990208
+    }
+  ],
+  "events_sha256": "0d45cc7bf1811b00668803bfbabdb71838310283e7e6f1c0a1bc86cbfd9cc8bc",
+  "metrics": {
+    "audio_sha256": "fbb8881c9e08191de882f8f4dcfa61eb78661c32f348e50120a8a7394fc38ec1",
+    "pcm_sha256": "6dd38ebe4828110999195420f196909c842eae362a8daf5bbdfe70c5bc4ccbaa",
+    "sample_rate": 24000,
+    "sample_count": 230400,
+    "duration_s": 9.6,
+    "peak_dbfs": -4.1608,
+    "clipped_samples": 0
+  }
+}

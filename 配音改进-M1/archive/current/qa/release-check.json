@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "version": "zh-classroom-greek-20261125",
+  "changed_utterances": [
+    "p1_07",
+    "p1_09",
+    "p1_13",
+    "p1_16",
+    "p2_06",
+    "p2_10"
+  ],
+  "unchanged_utterances": 55,
+  "ledger_sha256": "974082f4f92463235440e0946ba088b9c8092798aa5f25f918433b34b01a0b19",
+  "appearances": [
+    {
+      "utterance": "p1_07",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 39.31033333333333,
+      "end_s": 39.665333333333336,
+      "decoded_r": 0.999987
+    },
+    {
+      "utterance": "p1_07",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 42.62945833333333,
+      "end_s": 42.984458333333336,
+      "decoded_r": 0.999989
+    },
+    {
+      "utterance": "p1_09",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 51.799875,
+      "end_s": 52.154875,
+      "decoded_r": 0.999989
+    },
+    {
+      "utterance": "p1_09",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 54.46041666666667,
+      "end_s": 54.815416666666664,
+      "decoded_r": 0.999986
+    },
+    {
+      "utterance": "p1_13",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 76.27308333333333,
+      "end_s": 76.62808333333334,
+      "decoded_r": 0.999988
+    },
+    {
+      "utterance": "p1_13",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 77.751375,
+      "end_s": 78.106375,
+      "decoded_r": 0.999989
+    },
+    {
+      "utterance": "p1_16",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 93.46720833333333,
+      "end_s": 93.82220833333334,
+      "decoded_r": 0.999989
+    },
+    {
+      "utterance": "p1_16",
+      "letter": "phi",
+      "recording": "phi-187975886dffeb45",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 94.9175,
+      "end_s": 95.2725,
+      "decoded_r": 0.999988
+    },
+    {
+      "utterance": "p2_06",
+      "letter": "psi",
+      "recording": "psi-9762f01fe78119ce",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 119.68633333333334,
+      "end_s": 120.07733333333333,
+      "decoded_r": 0.99996
+    },
+    {
+      "utterance": "p2_06",
+      "letter": "psi",
+      "recording": "psi-9762f01fe78119ce",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 122.93816666666666,
+      "end_s": 123.32916666666667,
+      "decoded_r": 0.99996
+    },
+    {
+      "utterance": "p2_10",
+      "letter": "psi",
+      "recording": "psi-9762f01fe78119ce",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 144.17416666666668,
+      "end_s": 144.56516666666667,
+      "decoded_r": 0.999389
+    },
+    {
+      "utterance": "p2_10",
+      "letter": "psi",
+      "recording": "psi-9762f01fe78119ce",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "file": "01_累次积分公式.mp4",
+      "start_s": 145.2645,
+      "end_s": 145.6555,
+      "decoded_r": 0.999968
+    }
+  ],
+  "files": [
+    {
+      "file": "01_累次积分公式.mp4",
+      "seconds": 183.92,
+      "sha256": "c26b6a009560b34f9c5e60927126b117bfc519ea7e307d3cce379fa0b51c8759",
+      "equals_previous": false
+    },
+    {
+      "file": "02_累次积分例题.mp4",
+      "seconds": 162.44,
+      "sha256": "2922f3d2c9b0d6b850d302a492a7ab2db2f331276b7bc4c3e61617ce8134091e",
+      "equals_previous": true
+    },
+    {
+      "file": "03_数学口读四式.mp4",
+      "seconds": 11.92,
+      "sha256": "263f38d80702d4cd3d817e7b348d5610c6fe146cf9d773a9ba7b5bc6122136da",
+      "equals_previous": true
+    }
+  ]
+}

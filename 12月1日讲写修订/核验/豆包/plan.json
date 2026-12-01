@@ -1,0 +1,8060 @@
+{
+  "schema_version": "2.0",
+  "mode": "teaching_explain",
+  "source_plan_sha256": "9c0e1ecd66ec5c372118f1460041da11e738bf04c8b5bca56295dc8abf0dce1b",
+  "reading_profile": "zh-classroom-v1",
+  "pronunciation_lexicon_version": "2026-12-01",
+  "board_revision": "d51042c5bbee2b2af61011402afa2a0169c69aad26a3cbe561b72ff4902a8faa",
+  "source_board_revision": "e1e663cb88b60887eb5a7a005f53b69e63aef958aca2a7af95a3fe0bf70a10dd",
+  "utterances": [
+    {
+      "id": "p1_01",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "累次积分",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e001",
+          "content": "累次积分",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e001"
+      ],
+      "spoken_text": "我们来看累次积分。",
+      "tts_text": "我们来看累次积分。",
+      "subtitle_text": "我们来看累次积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e001:s1",
+            "e001:s2",
+            "e001:s3",
+            "e001:s4",
+            "e001:s5",
+            "e001:s6",
+            "e001:s7",
+            "e001:s8",
+            "e001:s9",
+            "e001:s10",
+            "e001:s11"
+          ],
+          "semantic": "累",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e001:s12",
+            "e001:s13",
+            "e001:s14",
+            "e001:s15",
+            "e001:s16",
+            "e001:s17"
+          ],
+          "semantic": "次",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/2"
+          ],
+          "stroke_ids": [
+            "e001:s18",
+            "e001:s19",
+            "e001:s20",
+            "e001:s21",
+            "e001:s22",
+            "e001:s23",
+            "e001:s24",
+            "e001:s25",
+            "e001:s26",
+            "e001:s27"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/3"
+          ],
+          "stroke_ids": [
+            "e001:s28",
+            "e001:s29",
+            "e001:s30",
+            "e001:s31"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "累次积分。",
+      "source_refs": [
+        "p1_01"
+      ],
+      "review_status": "draft",
+      "step_role": "title",
+      "teaching_goal": "引入累次积分",
+      "confirmed_math": "累次积分",
+      "board_steps": [
+        {
+          "board_text": "累次积分",
+          "anchor_text": "累次积分",
+          "spoken_span": [
+            4,
+            8
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 4,
+          "end": 8,
+          "text": "累次积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 4,
+          "end": 8,
+          "text": "累次积分",
+          "term_id": "iterated_integral",
+          "language": "zh-CN",
+          "phonemes": "lei3 ci4 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "累次积分",
+          "priority": 100,
+          "explicit_pronunciation": false,
+          "native_required": true
+        }
+      ]
+    },
+    {
+      "id": "p1_02",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "累次积分是把二重积分化成两个定积分依次计算。",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e002",
+          "content": "累次积分是把二重积分化成两个定积分依次计算。关键是把积分区域用不等式准确表示出",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e002"
+      ],
+      "spoken_text": "累次积分，就是把一个二重积分化成两个定积分，先算里面的，再算外面的。",
+      "tts_text": "累次积分，就是把一个二重积分，化成两个定积分，先算里面的，再算外面的。",
+      "subtitle_text": "累次积分，就是把一个二重积分化成两个定积分，先算里面的，再算外面的。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e002:s1",
+            "e002:s2",
+            "e002:s3",
+            "e002:s4",
+            "e002:s5",
+            "e002:s6",
+            "e002:s7",
+            "e002:s8",
+            "e002:s9",
+            "e002:s10",
+            "e002:s11"
+          ],
+          "semantic": "累",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e002:s12",
+            "e002:s13",
+            "e002:s14",
+            "e002:s15",
+            "e002:s16",
+            "e002:s17"
+          ],
+          "semantic": "次",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/2"
+          ],
+          "stroke_ids": [
+            "e002:s18",
+            "e002:s19",
+            "e002:s20",
+            "e002:s21",
+            "e002:s22",
+            "e002:s23",
+            "e002:s24",
+            "e002:s25",
+            "e002:s26",
+            "e002:s27"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/3"
+          ],
+          "stroke_ids": [
+            "e002:s28",
+            "e002:s29",
+            "e002:s30",
+            "e002:s31"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/4"
+          ],
+          "stroke_ids": [
+            "e002:s32",
+            "e002:s33",
+            "e002:s34",
+            "e002:s35",
+            "e002:s36",
+            "e002:s37",
+            "e002:s38",
+            "e002:s39",
+            "e002:s40"
+          ],
+          "semantic": "是",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/5"
+          ],
+          "stroke_ids": [
+            "e002:s41",
+            "e002:s42",
+            "e002:s43",
+            "e002:s44",
+            "e002:s45",
+            "e002:s46",
+            "e002:s47"
+          ],
+          "semantic": "把",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/6"
+          ],
+          "stroke_ids": [
+            "e002:s48",
+            "e002:s49"
+          ],
+          "semantic": "二",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/7"
+          ],
+          "stroke_ids": [
+            "e002:s50",
+            "e002:s51",
+            "e002:s52",
+            "e002:s53",
+            "e002:s54",
+            "e002:s55",
+            "e002:s56",
+            "e002:s57",
+            "e002:s58"
+          ],
+          "semantic": "重",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/8"
+          ],
+          "stroke_ids": [
+            "e002:s59",
+            "e002:s60",
+            "e002:s61",
+            "e002:s62",
+            "e002:s63",
+            "e002:s64",
+            "e002:s65",
+            "e002:s66",
+            "e002:s67",
+            "e002:s68"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/9"
+          ],
+          "stroke_ids": [
+            "e002:s69",
+            "e002:s70",
+            "e002:s71",
+            "e002:s72"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/10"
+          ],
+          "stroke_ids": [
+            "e002:s73",
+            "e002:s74",
+            "e002:s75",
+            "e002:s76"
+          ],
+          "semantic": "化",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/11"
+          ],
+          "stroke_ids": [
+            "e002:s77",
+            "e002:s78",
+            "e002:s79",
+            "e002:s80",
+            "e002:s81",
+            "e002:s82"
+          ],
+          "semantic": "成",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/12"
+          ],
+          "stroke_ids": [
+            "e002:s83",
+            "e002:s84",
+            "e002:s85",
+            "e002:s86",
+            "e002:s87",
+            "e002:s88",
+            "e002:s89"
+          ],
+          "semantic": "两",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/13"
+          ],
+          "stroke_ids": [
+            "e002:s90",
+            "e002:s91",
+            "e002:s92"
+          ],
+          "semantic": "个",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/14"
+          ],
+          "stroke_ids": [
+            "e002:s93",
+            "e002:s94",
+            "e002:s95",
+            "e002:s96",
+            "e002:s97",
+            "e002:s98",
+            "e002:s99",
+            "e002:s100"
+          ],
+          "semantic": "定",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/15"
+          ],
+          "stroke_ids": [
+            "e002:s101",
+            "e002:s102",
+            "e002:s103",
+            "e002:s104",
+            "e002:s105",
+            "e002:s106",
+            "e002:s107",
+            "e002:s108",
+            "e002:s109",
+            "e002:s110"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/16"
+          ],
+          "stroke_ids": [
+            "e002:s111",
+            "e002:s112",
+            "e002:s113",
+            "e002:s114"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/17"
+          ],
+          "stroke_ids": [
+            "e002:s115",
+            "e002:s116",
+            "e002:s117",
+            "e002:s118",
+            "e002:s119",
+            "e002:s120",
+            "e002:s121",
+            "e002:s122"
+          ],
+          "semantic": "依",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/18"
+          ],
+          "stroke_ids": [
+            "e002:s123",
+            "e002:s124",
+            "e002:s125",
+            "e002:s126",
+            "e002:s127",
+            "e002:s128"
+          ],
+          "semantic": "次",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/19"
+          ],
+          "stroke_ids": [
+            "e002:s129",
+            "e002:s130",
+            "e002:s131",
+            "e002:s132"
+          ],
+          "semantic": "计",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/20"
+          ],
+          "stroke_ids": [
+            "e002:s133",
+            "e002:s134",
+            "e002:s135",
+            "e002:s136",
+            "e002:s137",
+            "e002:s138",
+            "e002:s139",
+            "e002:s140",
+            "e002:s141",
+            "e002:s142",
+            "e002:s143",
+            "e002:s144",
+            "e002:s145",
+            "e002:s146"
+          ],
+          "semantic": "算",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/21"
+          ],
+          "stroke_ids": [
+            "e002:s147"
+          ],
+          "semantic": "。",
+          "policy": "silent_attached",
+          "attach_to": "p1_02"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "累次积分，是把二重积分化成两个定积分，依次计算。",
+      "source_refs": [
+        "p1_02"
+      ],
+      "review_status": "draft",
+      "step_role": "definition",
+      "teaching_goal": "说明两个定积分依次计算",
+      "confirmed_math": "累次积分是把二重积分化成两个定积分依次计算。",
+      "board_steps": [
+        {
+          "board_text": "累次积分是把",
+          "anchor_text": "累次积分，就是把一个",
+          "spoken_span": [
+            0,
+            10
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "board_text": "二重积分",
+          "anchor_text": "二重积分",
+          "spoken_span": [
+            10,
+            14
+          ],
+          "binding_indices": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "board_text": "化成两个",
+          "anchor_text": "化成两个",
+          "spoken_span": [
+            14,
+            18
+          ],
+          "binding_indices": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "board_text": "定积分",
+          "anchor_text": "定积分",
+          "spoken_span": [
+            18,
+            21
+          ],
+          "binding_indices": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "board_text": "依次计算。",
+          "anchor_text": "先算里面的，再算外面的",
+          "spoken_span": [
+            22,
+            33
+          ],
+          "binding_indices": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "累次积分"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "text": "二重积分"
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "text": "定积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "累次积分",
+          "term_id": "iterated_integral",
+          "language": "zh-CN",
+          "phonemes": "lei3 ci4 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "累次积分",
+          "priority": 100,
+          "explicit_pronunciation": false,
+          "native_required": true
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ],
+      "phrase_breaks": [
+        {
+          "after": 14,
+          "kind": "short",
+          "term_id": "double_integral"
+        }
+      ]
+    },
+    {
+      "id": "p1_03",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "关键是把积分区域用不等式准确表示出来。",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e002",
+          "content": "累次积分是把二重积分化成两个定积分依次计算。关键是把积分区域用不等式准确表示出",
+          "source_latex": null
+        },
+        {
+          "element_id": "e003",
+          "content": "来。",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e002",
+        "page_01/e003"
+      ],
+      "spoken_text": "这一行的关键，是把积分区域说清楚。要用不等式把它准确地表示出来，这样才能定出积分限。",
+      "tts_text": "这一行的关键，是把积分区域说清楚。要用不等式把它准确地表示出来，这样才能定出积分限。",
+      "subtitle_text": "这一行的关键，是把积分区域说清楚。要用不等式把它准确地表示出来，这样才能定出积分限。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/22"
+          ],
+          "stroke_ids": [
+            "e002:s148",
+            "e002:s149",
+            "e002:s150",
+            "e002:s151",
+            "e002:s152",
+            "e002:s153"
+          ],
+          "semantic": "关",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/23"
+          ],
+          "stroke_ids": [
+            "e002:s154",
+            "e002:s155",
+            "e002:s156",
+            "e002:s157",
+            "e002:s158",
+            "e002:s159",
+            "e002:s160",
+            "e002:s161",
+            "e002:s162",
+            "e002:s163",
+            "e002:s164",
+            "e002:s165",
+            "e002:s166"
+          ],
+          "semantic": "键",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/24"
+          ],
+          "stroke_ids": [
+            "e002:s167",
+            "e002:s168",
+            "e002:s169",
+            "e002:s170",
+            "e002:s171",
+            "e002:s172",
+            "e002:s173",
+            "e002:s174",
+            "e002:s175"
+          ],
+          "semantic": "是",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/25"
+          ],
+          "stroke_ids": [
+            "e002:s176",
+            "e002:s177",
+            "e002:s178",
+            "e002:s179",
+            "e002:s180",
+            "e002:s181",
+            "e002:s182"
+          ],
+          "semantic": "把",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/26"
+          ],
+          "stroke_ids": [
+            "e002:s183",
+            "e002:s184",
+            "e002:s185",
+            "e002:s186",
+            "e002:s187",
+            "e002:s188",
+            "e002:s189",
+            "e002:s190",
+            "e002:s191",
+            "e002:s192"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/27"
+          ],
+          "stroke_ids": [
+            "e002:s193",
+            "e002:s194",
+            "e002:s195",
+            "e002:s196"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/28"
+          ],
+          "stroke_ids": [
+            "e002:s197",
+            "e002:s198",
+            "e002:s199",
+            "e002:s200"
+          ],
+          "semantic": "区",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/29"
+          ],
+          "stroke_ids": [
+            "e002:s201",
+            "e002:s202",
+            "e002:s203",
+            "e002:s204",
+            "e002:s205",
+            "e002:s206",
+            "e002:s207",
+            "e002:s208",
+            "e002:s209",
+            "e002:s210",
+            "e002:s211"
+          ],
+          "semantic": "域",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/30"
+          ],
+          "stroke_ids": [
+            "e002:s212",
+            "e002:s213",
+            "e002:s214",
+            "e002:s215",
+            "e002:s216"
+          ],
+          "semantic": "用",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/31"
+          ],
+          "stroke_ids": [
+            "e002:s217",
+            "e002:s218",
+            "e002:s219",
+            "e002:s220"
+          ],
+          "semantic": "不",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/32"
+          ],
+          "stroke_ids": [
+            "e002:s221",
+            "e002:s222",
+            "e002:s223",
+            "e002:s224",
+            "e002:s225",
+            "e002:s226",
+            "e002:s227",
+            "e002:s228",
+            "e002:s229",
+            "e002:s230",
+            "e002:s231",
+            "e002:s232"
+          ],
+          "semantic": "等",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/33"
+          ],
+          "stroke_ids": [
+            "e002:s233",
+            "e002:s234",
+            "e002:s235",
+            "e002:s236",
+            "e002:s237",
+            "e002:s238"
+          ],
+          "semantic": "式",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/34"
+          ],
+          "stroke_ids": [
+            "e002:s239",
+            "e002:s240",
+            "e002:s241",
+            "e002:s242",
+            "e002:s243",
+            "e002:s244",
+            "e002:s245",
+            "e002:s246",
+            "e002:s247",
+            "e002:s248"
+          ],
+          "semantic": "准",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/35"
+          ],
+          "stroke_ids": [
+            "e002:s249",
+            "e002:s250",
+            "e002:s251",
+            "e002:s252",
+            "e002:s253",
+            "e002:s254",
+            "e002:s255",
+            "e002:s256",
+            "e002:s257",
+            "e002:s258",
+            "e002:s259",
+            "e002:s260"
+          ],
+          "semantic": "确",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/36"
+          ],
+          "stroke_ids": [
+            "e002:s261",
+            "e002:s262",
+            "e002:s263",
+            "e002:s264",
+            "e002:s265",
+            "e002:s266",
+            "e002:s267",
+            "e002:s268"
+          ],
+          "semantic": "表",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/37"
+          ],
+          "stroke_ids": [
+            "e002:s269",
+            "e002:s270",
+            "e002:s271",
+            "e002:s272",
+            "e002:s273"
+          ],
+          "semantic": "示",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/38"
+          ],
+          "stroke_ids": [
+            "e002:s274",
+            "e002:s275",
+            "e002:s276",
+            "e002:s277",
+            "e002:s278"
+          ],
+          "semantic": "出",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e003:s1",
+            "e003:s2",
+            "e003:s3",
+            "e003:s4",
+            "e003:s5",
+            "e003:s6",
+            "e003:s7"
+          ],
+          "semantic": "来",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e003:s8"
+          ],
+          "semantic": "。",
+          "policy": "silent_attached",
+          "attach_to": "p1_03"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "关键是把积分区域，用不等式准确表示出来。",
+      "source_refs": [
+        "p1_03"
+      ],
+      "review_status": "draft",
+      "step_role": "reason",
+      "teaching_goal": "从区域确定积分范围",
+      "confirmed_math": "关键是把积分区域用不等式准确表示出来。",
+      "board_steps": [
+        {
+          "board_text": "关键是把",
+          "anchor_text": "这一行的关键，是把",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "积分区域",
+          "anchor_text": "积分区域",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "binding_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "board_text": "用",
+          "anchor_text": "要用",
+          "spoken_span": [
+            17,
+            19
+          ],
+          "binding_indices": [
+            8
+          ]
+        },
+        {
+          "board_text": "不等式准确表示出来。",
+          "anchor_text": "不等式",
+          "spoken_span": [
+            19,
+            22
+          ],
+          "binding_indices": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 9,
+          "end": 13,
+          "text": "积分区域"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "text": "不等式"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p1_04",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "先积 y 再积 x",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e004",
+          "content": "先积 y 再积 x",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e004"
+      ],
+      "spoken_text": "这里先积 y，再对外层的变量 x 积分。",
+      "tts_text": "这里先积 y，再对外层的变量 x 积分。",
+      "subtitle_text": "这里先积 y，再对外层的变量 x 积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e004:s1",
+            "e004:s2",
+            "e004:s3",
+            "e004:s4",
+            "e004:s5",
+            "e004:s6"
+          ],
+          "semantic": "先",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s7",
+            "e004:s8",
+            "e004:s9",
+            "e004:s10",
+            "e004:s11",
+            "e004:s12",
+            "e004:s13",
+            "e004:s14",
+            "e004:s15",
+            "e004:s16"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run3/0"
+          ],
+          "stroke_ids": [
+            "e004:s17"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run4/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s18",
+            "e004:s19",
+            "e004:s20",
+            "e004:s21",
+            "e004:s22",
+            "e004:s23"
+          ],
+          "semantic": "再",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run4/0/2"
+          ],
+          "stroke_ids": [
+            "e004:s24",
+            "e004:s25",
+            "e004:s26",
+            "e004:s27",
+            "e004:s28",
+            "e004:s29",
+            "e004:s30",
+            "e004:s31",
+            "e004:s32",
+            "e004:s33"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run8/0"
+          ],
+          "stroke_ids": [
+            "e004:s34",
+            "e004:s35"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "先积 y，再积 x。",
+      "source_refs": [
+        "p1_04"
+      ],
+      "review_status": "draft",
+      "step_role": "choice",
+      "teaching_goal": "先对 y 积分，再对 x 积分",
+      "confirmed_math": "先积 y 再积 x",
+      "board_steps": [
+        {
+          "board_text": "先积",
+          "anchor_text": "这里先积 ",
+          "spoken_span": [
+            0,
+            5
+          ],
+          "binding_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "board_text": "y",
+          "anchor_text": "y",
+          "spoken_span": [
+            5,
+            6
+          ],
+          "binding_indices": [
+            2
+          ]
+        },
+        {
+          "board_text": "再积",
+          "anchor_text": "再对外层的变量 ",
+          "spoken_span": [
+            7,
+            15
+          ],
+          "binding_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "board_text": "x",
+          "anchor_text": "x",
+          "spoken_span": [
+            15,
+            16
+          ],
+          "binding_indices": [
+            5
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 17,
+          "end": 19,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p1_05",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "若 D=\\{(x,y)\\mid",
+      "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+      "ir_sources": [
+        {
+          "element_id": "e005",
+          "content": "若",
+          "source_latex": null
+        },
+        {
+          "element_id": "e006",
+          "content": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e005",
+        "page_01/e006"
+      ],
+      "spoken_text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y。",
+      "tts_text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y。",
+      "subtitle_text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e005:s1",
+            "e005:s2",
+            "e005:s3",
+            "e005:s4",
+            "e005:s5",
+            "e005:s6",
+            "e005:s7",
+            "e005:s8"
+          ],
+          "semantic": "若",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/0"
+          ],
+          "stroke_ids": [
+            "e006:s1",
+            "e006:s2"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/1"
+          ],
+          "stroke_ids": [
+            "e006:s3",
+            "e006:s4"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/2"
+          ],
+          "stroke_ids": [
+            "e006:s5"
+          ],
+          "semantic": "{",
+          "policy": "silent_attached",
+          "attach_to": "p1_05"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/3"
+          ],
+          "stroke_ids": [
+            "e006:s6"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_05"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/4"
+          ],
+          "stroke_ids": [
+            "e006:s7",
+            "e006:s8"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/5"
+          ],
+          "stroke_ids": [
+            "e006:s9"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_05"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/6"
+          ],
+          "stroke_ids": [
+            "e006:s10"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/7"
+          ],
+          "stroke_ids": [
+            "e006:s11"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_05"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/8"
+          ],
+          "stroke_ids": [
+            "e006:s12"
+          ],
+          "semantic": "|",
+          "policy": "semantic_paraphrase"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "若，D 是满足下列条件的点 x，y 的集合。",
+      "source_refs": [
+        "p1_05"
+      ],
+      "review_status": "draft",
+      "step_role": "setup",
+      "teaching_goal": "用点的集合描述区域 D",
+      "confirmed_math": "若 D=\\{(x,y)\\mid",
+      "board_steps": [
+        {
+          "board_text": "若D={(x,y)|",
+          "anchor_text": "我们把区域 D 写成点的集合，每个点的坐标是 x 和 y",
+          "spoken_span": [
+            0,
+            28
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_06",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "a\\le x\\le b",
+      "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+      "ir_sources": [
+        {
+          "element_id": "e006",
+          "content": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e006"
+      ],
+      "spoken_text": "从左往右读，a 小于等于 x，x 又小于等于 b，两个端点都包括。",
+      "tts_text": "从左往右读，a 小于等于 x，x 又小于等于 b，两个端点都包括。",
+      "subtitle_text": "从左往右读，a 小于等于 x，x 又小于等于 b，两个端点都包括。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/9"
+          ],
+          "stroke_ids": [
+            "e006:s13"
+          ],
+          "semantic": "a",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/10"
+          ],
+          "stroke_ids": [
+            "e006:s14",
+            "e006:s15"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/11"
+          ],
+          "stroke_ids": [
+            "e006:s16",
+            "e006:s17"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/12"
+          ],
+          "stroke_ids": [
+            "e006:s18",
+            "e006:s19"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/13"
+          ],
+          "stroke_ids": [
+            "e006:s20"
+          ],
+          "semantic": "b",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/14"
+          ],
+          "stroke_ids": [
+            "e006:s21"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_06"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "a 小于等于 x，小于等于 b。",
+      "source_refs": [
+        "p1_06"
+      ],
+      "review_status": "draft",
+      "step_role": "bounds",
+      "teaching_goal": "写出 a≤x≤b",
+      "confirmed_math": "a\\le x\\le b",
+      "board_steps": [
+        {
+          "board_text": "a≤",
+          "anchor_text": "a",
+          "spoken_span": [
+            6,
+            7
+          ],
+          "binding_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "board_text": "x≤",
+          "anchor_text": "x",
+          "spoken_span": [
+            13,
+            14
+          ],
+          "binding_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "b,",
+          "anchor_text": "b",
+          "spoken_span": [
+            23,
+            24
+          ],
+          "binding_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_07",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\varphi_1(x)\\le y\\le\\varphi_2(x)\\}",
+      "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+      "ir_sources": [
+        {
+          "element_id": "e006",
+          "content": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},",
+          "source_latex": "D=\\{(x,y)\\mid a\\leq x\\leq b,\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)\\},"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e006"
+      ],
+      "spoken_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "tts_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "subtitle_text": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/16/base"
+          ],
+          "stroke_ids": [
+            "e006:s22"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/16/sub"
+          ],
+          "stroke_ids": [
+            "e006:s23"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/17"
+          ],
+          "stroke_ids": [
+            "e006:s24"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/18"
+          ],
+          "stroke_ids": [
+            "e006:s25",
+            "e006:s26"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/19"
+          ],
+          "stroke_ids": [
+            "e006:s27"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/20"
+          ],
+          "stroke_ids": [
+            "e006:s28",
+            "e006:s29"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/21"
+          ],
+          "stroke_ids": [
+            "e006:s30"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/22"
+          ],
+          "stroke_ids": [
+            "e006:s31",
+            "e006:s32"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/23/base"
+          ],
+          "stroke_ids": [
+            "e006:s33"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/23/sub"
+          ],
+          "stroke_ids": [
+            "e006:s34"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/24"
+          ],
+          "stroke_ids": [
+            "e006:s35"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/25"
+          ],
+          "stroke_ids": [
+            "e006:s36",
+            "e006:s37"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/26"
+          ],
+          "stroke_ids": [
+            "e006:s38"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/27"
+          ],
+          "stroke_ids": [
+            "e006:s39"
+          ],
+          "semantic": "}",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/28"
+          ],
+          "stroke_ids": [
+            "e006:s40"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_07"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "phi一 x，小于等于 y，小于等于phi二 x。",
+      "source_refs": [
+        "p1_07"
+      ],
+      "review_status": "draft",
+      "step_role": "bounds",
+      "teaching_goal": "φ₁(x)≤y≤φ₂(x)",
+      "confirmed_math": "\\varphi_1(x)\\le y\\le\\varphi_2(x)\\}",
+      "board_steps": [
+        {
+          "board_text": "φ1(x)≤y",
+          "anchor_text": "phi 一",
+          "spoken_span": [
+            9,
+            14
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "board_text": "≤",
+          "anchor_text": "而 y 又小于等于 ",
+          "spoken_span": [
+            28,
+            38
+          ],
+          "binding_indices": [
+            7
+          ]
+        },
+        {
+          "board_text": "φ2(x)},",
+          "anchor_text": "phi 二",
+          "spoken_span": [
+            38,
+            43
+          ],
+          "binding_indices": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 9,
+          "end": 12,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p1_08",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "则称 D 为 x 型区域。",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e007",
+          "content": "则称 D 为 x 型区域。固定 x 后，y 从下边界 φ₁(x) 变化到上边界 φ₂(x)，先对 y 积分，再让",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e007"
+      ],
+      "spoken_text": "能用这两个条件描述的区域 D，叫做 x 型区域。",
+      "tts_text": "能用这两个条件描述的区域 D，叫做 x 型区域。",
+      "subtitle_text": "能用这两个条件描述的区域 D，叫做 x 型区域。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e007:s1",
+            "e007:s2",
+            "e007:s3",
+            "e007:s4",
+            "e007:s5",
+            "e007:s6"
+          ],
+          "semantic": "则",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s7",
+            "e007:s8",
+            "e007:s9",
+            "e007:s10",
+            "e007:s11",
+            "e007:s12",
+            "e007:s13",
+            "e007:s14",
+            "e007:s15",
+            "e007:s16"
+          ],
+          "semantic": "称",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run3/0"
+          ],
+          "stroke_ids": [
+            "e007:s17",
+            "e007:s18"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run4/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s19",
+            "e007:s20",
+            "e007:s21",
+            "e007:s22"
+          ],
+          "semantic": "为",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run7/0"
+          ],
+          "stroke_ids": [
+            "e007:s23",
+            "e007:s24"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s25",
+            "e007:s26",
+            "e007:s27",
+            "e007:s28",
+            "e007:s29",
+            "e007:s30",
+            "e007:s31",
+            "e007:s32",
+            "e007:s33"
+          ],
+          "semantic": "型",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s34",
+            "e007:s35",
+            "e007:s36",
+            "e007:s37"
+          ],
+          "semantic": "区",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/3"
+          ],
+          "stroke_ids": [
+            "e007:s38",
+            "e007:s39",
+            "e007:s40",
+            "e007:s41",
+            "e007:s42",
+            "e007:s43",
+            "e007:s44",
+            "e007:s45",
+            "e007:s46",
+            "e007:s47",
+            "e007:s48"
+          ],
+          "semantic": "域",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/4"
+          ],
+          "stroke_ids": [
+            "e007:s49"
+          ],
+          "semantic": "。",
+          "policy": "silent_attached",
+          "attach_to": "p1_08"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "则称 D 为 x 型区域。",
+      "source_refs": [
+        "p1_08"
+      ],
+      "review_status": "draft",
+      "step_role": "definition",
+      "teaching_goal": "命名 x 型区域",
+      "confirmed_math": "则称 D 为 x 型区域。",
+      "board_steps": [
+        {
+          "board_text": "则称D为",
+          "anchor_text": "能用这两个条件描述的区域 D，叫做 ",
+          "spoken_span": [
+            0,
+            18
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "x型区域。",
+          "anchor_text": "x 型区域",
+          "spoken_span": [
+            18,
+            23
+          ],
+          "binding_indices": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_09",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "固定 x 后，y 从下边界 \\varphi_1(x) 变化到上边界 \\varphi_2(x)，",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e007",
+          "content": "则称 D 为 x 型区域。固定 x 后，y 从下边界 φ₁(x) 变化到上边界 φ₂(x)，先对 y 积分，再让",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e007"
+      ],
+      "spoken_text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "tts_text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "subtitle_text": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/5"
+          ],
+          "stroke_ids": [
+            "e007:s50",
+            "e007:s51",
+            "e007:s52",
+            "e007:s53",
+            "e007:s54",
+            "e007:s55",
+            "e007:s56",
+            "e007:s57"
+          ],
+          "semantic": "固",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run8/0/6"
+          ],
+          "stroke_ids": [
+            "e007:s58",
+            "e007:s59",
+            "e007:s60",
+            "e007:s61",
+            "e007:s62",
+            "e007:s63",
+            "e007:s64",
+            "e007:s65"
+          ],
+          "semantic": "定",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run16/0"
+          ],
+          "stroke_ids": [
+            "e007:s66",
+            "e007:s67"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run17/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s68",
+            "e007:s69",
+            "e007:s70",
+            "e007:s71",
+            "e007:s72",
+            "e007:s73"
+          ],
+          "semantic": "后",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run17/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s74"
+          ],
+          "semantic": "，",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run20/0"
+          ],
+          "stroke_ids": [
+            "e007:s75"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run21/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s76",
+            "e007:s77",
+            "e007:s78",
+            "e007:s79"
+          ],
+          "semantic": "从",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run21/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s80",
+            "e007:s81",
+            "e007:s82"
+          ],
+          "semantic": "下",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run21/0/3"
+          ],
+          "stroke_ids": [
+            "e007:s83",
+            "e007:s84",
+            "e007:s85",
+            "e007:s86",
+            "e007:s87"
+          ],
+          "semantic": "边",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run21/0/4"
+          ],
+          "stroke_ids": [
+            "e007:s88",
+            "e007:s89",
+            "e007:s90",
+            "e007:s91",
+            "e007:s92",
+            "e007:s93",
+            "e007:s94",
+            "e007:s95",
+            "e007:s96"
+          ],
+          "semantic": "界",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run27/0/base"
+          ],
+          "stroke_ids": [
+            "e007:s97"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run27/0/sub/0"
+          ],
+          "stroke_ids": [
+            "e007:s98"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run27/1"
+          ],
+          "stroke_ids": [
+            "e007:s99"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run27/2"
+          ],
+          "stroke_ids": [
+            "e007:s100",
+            "e007:s101"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run27/3"
+          ],
+          "stroke_ids": [
+            "e007:s102"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s103",
+            "e007:s104",
+            "e007:s105",
+            "e007:s106",
+            "e007:s107",
+            "e007:s108",
+            "e007:s109",
+            "e007:s110"
+          ],
+          "semantic": "变",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s111",
+            "e007:s112",
+            "e007:s113",
+            "e007:s114"
+          ],
+          "semantic": "化",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/3"
+          ],
+          "stroke_ids": [
+            "e007:s115",
+            "e007:s116",
+            "e007:s117",
+            "e007:s118",
+            "e007:s119",
+            "e007:s120",
+            "e007:s121",
+            "e007:s122"
+          ],
+          "semantic": "到",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/4"
+          ],
+          "stroke_ids": [
+            "e007:s123",
+            "e007:s124",
+            "e007:s125"
+          ],
+          "semantic": "上",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/5"
+          ],
+          "stroke_ids": [
+            "e007:s126",
+            "e007:s127",
+            "e007:s128",
+            "e007:s129",
+            "e007:s130"
+          ],
+          "semantic": "边",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run32/0/6"
+          ],
+          "stroke_ids": [
+            "e007:s131",
+            "e007:s132",
+            "e007:s133",
+            "e007:s134",
+            "e007:s135",
+            "e007:s136",
+            "e007:s137",
+            "e007:s138",
+            "e007:s139"
+          ],
+          "semantic": "界",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run40/0/base"
+          ],
+          "stroke_ids": [
+            "e007:s140"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run40/0/sub/0"
+          ],
+          "stroke_ids": [
+            "e007:s141"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run40/1"
+          ],
+          "stroke_ids": [
+            "e007:s142"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run40/2"
+          ],
+          "stroke_ids": [
+            "e007:s143",
+            "e007:s144"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run40/3"
+          ],
+          "stroke_ids": [
+            "e007:s145"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run45/0/0"
+          ],
+          "stroke_ids": [
+            "e007:s146"
+          ],
+          "semantic": "，",
+          "policy": "silent_attached",
+          "attach_to": "p1_09"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "固定 x 后，y 从下边界phi一 x，变化到上边界phi二 x。",
+      "source_refs": [
+        "p1_09"
+      ],
+      "review_status": "draft",
+      "step_role": "interpretation",
+      "teaching_goal": "固定 x 后沿竖向截线取 y",
+      "confirmed_math": "固定 x 后，y 从下边界 \\varphi_1(x) 变化到上边界 \\varphi_2(x)，",
+      "board_steps": [
+        {
+          "board_text": "固定x后，",
+          "anchor_text": "固定 x 后，想象过这里画一条竖线",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "board_text": "y从下边界",
+          "anchor_text": "沿着竖线，y 从下边界 ",
+          "spoken_span": [
+            18,
+            30
+          ],
+          "binding_indices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "board_text": "φ1(x)",
+          "anchor_text": "phi 一",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "binding_indices": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "board_text": "变化到上边界",
+          "anchor_text": "一直取到上边界 ",
+          "spoken_span": [
+            45,
+            53
+          ],
+          "binding_indices": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "board_text": "φ2(x)，",
+          "anchor_text": "phi 二",
+          "spoken_span": [
+            53,
+            58
+          ],
+          "binding_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 30,
+          "end": 33,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p1_10",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "先对 y 积分，再让 x 在 [a,b] 上变化，得到",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e007",
+          "content": "则称 D 为 x 型区域。固定 x 后，y 从下边界 φ₁(x) 变化到上边界 φ₂(x)，先对 y 积分，再让",
+          "source_latex": null
+        },
+        {
+          "element_id": "e008",
+          "content": "x 在 [a,b] 上变化，得到",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e007",
+        "page_01/e008"
+      ],
+      "spoken_text": "沿这段竖线，先对 y 积分。再让 x 在闭区间 a 到 b 上变化，竖线就扫过整个区域。",
+      "tts_text": "沿这段竖线，先对 y 积分。再让 x 在闭区间 a 到 b 上变化，竖线就扫过整个区域。",
+      "subtitle_text": "沿这段竖线，先对 y 积分。再让 x 在闭区间 a 到 b 上变化，竖线就扫过整个区域。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run45/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s147",
+            "e007:s148",
+            "e007:s149",
+            "e007:s150",
+            "e007:s151",
+            "e007:s152"
+          ],
+          "semantic": "先",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run45/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s153",
+            "e007:s154",
+            "e007:s155",
+            "e007:s156",
+            "e007:s157"
+          ],
+          "semantic": "对",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run49/0"
+          ],
+          "stroke_ids": [
+            "e007:s158"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run50/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s159",
+            "e007:s160",
+            "e007:s161",
+            "e007:s162",
+            "e007:s163",
+            "e007:s164",
+            "e007:s165",
+            "e007:s166",
+            "e007:s167",
+            "e007:s168"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run50/0/2"
+          ],
+          "stroke_ids": [
+            "e007:s169",
+            "e007:s170",
+            "e007:s171",
+            "e007:s172"
+          ],
+          "semantic": "分",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run50/0/3"
+          ],
+          "stroke_ids": [
+            "e007:s173"
+          ],
+          "semantic": "，",
+          "policy": "silent_attached",
+          "attach_to": "p1_10"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run50/0/4"
+          ],
+          "stroke_ids": [
+            "e007:s174",
+            "e007:s175",
+            "e007:s176",
+            "e007:s177",
+            "e007:s178",
+            "e007:s179"
+          ],
+          "semantic": "再",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run50/0/5"
+          ],
+          "stroke_ids": [
+            "e007:s180",
+            "e007:s181",
+            "e007:s182",
+            "e007:s183",
+            "e007:s184"
+          ],
+          "semantic": "让",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run0/0"
+          ],
+          "stroke_ids": [
+            "e008:s1",
+            "e008:s2"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run1/0/1"
+          ],
+          "stroke_ids": [
+            "e008:s3",
+            "e008:s4",
+            "e008:s5",
+            "e008:s6",
+            "e008:s7",
+            "e008:s8"
+          ],
+          "semantic": "在",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run4/0"
+          ],
+          "stroke_ids": [
+            "e008:s9"
+          ],
+          "semantic": "[",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run4/1"
+          ],
+          "stroke_ids": [
+            "e008:s10"
+          ],
+          "semantic": "a",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run4/2"
+          ],
+          "stroke_ids": [
+            "e008:s11"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_10"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run4/3"
+          ],
+          "stroke_ids": [
+            "e008:s12"
+          ],
+          "semantic": "b",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run4/4"
+          ],
+          "stroke_ids": [
+            "e008:s13"
+          ],
+          "semantic": "]",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/1"
+          ],
+          "stroke_ids": [
+            "e008:s14",
+            "e008:s15",
+            "e008:s16"
+          ],
+          "semantic": "上",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/2"
+          ],
+          "stroke_ids": [
+            "e008:s17",
+            "e008:s18",
+            "e008:s19",
+            "e008:s20",
+            "e008:s21",
+            "e008:s22",
+            "e008:s23",
+            "e008:s24"
+          ],
+          "semantic": "变",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/3"
+          ],
+          "stroke_ids": [
+            "e008:s25",
+            "e008:s26",
+            "e008:s27",
+            "e008:s28"
+          ],
+          "semantic": "化",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/4"
+          ],
+          "stroke_ids": [
+            "e008:s29"
+          ],
+          "semantic": "，",
+          "policy": "silent_attached",
+          "attach_to": "p1_10"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/5"
+          ],
+          "stroke_ids": [
+            "e008:s30",
+            "e008:s31",
+            "e008:s32",
+            "e008:s33",
+            "e008:s34",
+            "e008:s35",
+            "e008:s36",
+            "e008:s37",
+            "e008:s38",
+            "e008:s39",
+            "e008:s40"
+          ],
+          "semantic": "得",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/run9/0/6"
+          ],
+          "stroke_ids": [
+            "e008:s41",
+            "e008:s42",
+            "e008:s43",
+            "e008:s44",
+            "e008:s45",
+            "e008:s46",
+            "e008:s47",
+            "e008:s48"
+          ],
+          "semantic": "到",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到。",
+      "source_refs": [
+        "p1_10"
+      ],
+      "review_status": "draft",
+      "step_role": "interpretation",
+      "teaching_goal": "先积 y，再使 x 扫过闭区间",
+      "confirmed_math": "先对 y 积分，再让 x 在 [a,b] 上变化，得到",
+      "board_steps": [
+        {
+          "board_text": "先对",
+          "anchor_text": "沿这段竖线，先对 ",
+          "spoken_span": [
+            0,
+            9
+          ],
+          "binding_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "board_text": "y积分，",
+          "anchor_text": "y 积分",
+          "spoken_span": [
+            9,
+            13
+          ],
+          "binding_indices": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "board_text": "再让x在[",
+          "anchor_text": "再让 x 在闭区间 ",
+          "spoken_span": [
+            14,
+            24
+          ],
+          "binding_indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "board_text": "a,b]上变化，得到",
+          "anchor_text": "a 到 b",
+          "spoken_span": [
+            24,
+            29
+          ],
+          "binding_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 11,
+          "end": 13,
+          "text": "积分"
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "text": "闭区间"
+        }
+      ]
+    },
+    {
+      "id": "p1_11",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\iint_D f(x,y)\\,d\\sigma=",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e009"
+      ],
+      "spoken_text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y。",
+      "tts_text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y。",
+      "subtitle_text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s1",
+            "e009:s2"
+          ],
+          "semantic": "∬",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/0/sub"
+          ],
+          "stroke_ids": [
+            "e009:s3",
+            "e009:s4"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/1"
+          ],
+          "stroke_ids": [
+            "e009:s5",
+            "e009:s6"
+          ],
+          "semantic": "f",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2"
+          ],
+          "stroke_ids": [
+            "e009:s7"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_11"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/3"
+          ],
+          "stroke_ids": [
+            "e009:s8",
+            "e009:s9"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/4"
+          ],
+          "stroke_ids": [
+            "e009:s10"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_11"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/5"
+          ],
+          "stroke_ids": [
+            "e009:s11"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/6"
+          ],
+          "stroke_ids": [
+            "e009:s12"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_11"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/8/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e009:s13"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/9"
+          ],
+          "stroke_ids": [
+            "e009:s14"
+          ],
+          "semantic": "σ",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/10"
+          ],
+          "stroke_ids": [
+            "e009:s15",
+            "e009:s16"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "f x y，在区域 D 上的二重积分，等于。",
+      "source_refs": [
+        "p1_11"
+      ],
+      "review_status": "draft",
+      "step_role": "equation",
+      "teaching_goal": "等式左边的积分对象",
+      "confirmed_math": "\\iint_D f(x,y)\\,d\\sigma=",
+      "board_steps": [
+        {
+          "board_text": "∬Df(x,y)dσ=",
+          "anchor_text": "把这个过程写成等式。左边是函数 f 在区域 D 上的二重积分，自变量是 x 和 y",
+          "spoken_span": [
+            0,
+            41
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 26,
+          "end": 30,
+          "text": "二重积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 26,
+          "end": 30,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p1_12",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\int_a^b[\\cdots]dx",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e009"
+      ],
+      "spoken_text": "右边先写外层的积分号，x 的范围从 a 到 b。",
+      "tts_text": "右边先写外层的积分号，x 的范围从 a 到 b。",
+      "subtitle_text": "右边先写外层的积分号，x 的范围从 a 到 b。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/11/base"
+          ],
+          "stroke_ids": [
+            "e009:s17"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/11/sub"
+          ],
+          "stroke_ids": [
+            "e009:s18"
+          ],
+          "semantic": "a",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/11/sup"
+          ],
+          "stroke_ids": [
+            "e009:s19"
+          ],
+          "semantic": "b",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/left"
+          ],
+          "stroke_ids": [
+            "e009:s20"
+          ],
+          "semantic": "[",
+          "policy": "silent_attached",
+          "attach_to": "p1_12"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "外层，x 从 a 到 b 积分。",
+      "source_refs": [
+        "p1_12"
+      ],
+      "review_status": "draft",
+      "step_role": "outer",
+      "teaching_goal": "外层 x 从 a 到 b",
+      "confirmed_math": "\\int_a^b[\\cdots]dx",
+      "board_steps": [
+        {
+          "board_text": "∫",
+          "anchor_text": "外层的积分号",
+          "spoken_span": [
+            4,
+            10
+          ],
+          "binding_indices": [
+            0
+          ]
+        },
+        {
+          "board_text": "a",
+          "anchor_text": "a 到 ",
+          "spoken_span": [
+            18,
+            22
+          ],
+          "binding_indices": [
+            1
+          ]
+        },
+        {
+          "board_text": "b[",
+          "anchor_text": "b",
+          "spoken_span": [
+            22,
+            23
+          ],
+          "binding_indices": [
+            2,
+            3
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p1_13",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e009"
+      ],
+      "spoken_text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "tts_text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "subtitle_text": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s21"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sub/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s22"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sub/0/sub"
+          ],
+          "stroke_ids": [
+            "e009:s23"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sub/1"
+          ],
+          "stroke_ids": [
+            "e009:s24"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sub/2"
+          ],
+          "stroke_ids": [
+            "e009:s25",
+            "e009:s26"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sub/3"
+          ],
+          "stroke_ids": [
+            "e009:s27"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sup/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s28"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sup/0/sub"
+          ],
+          "stroke_ids": [
+            "e009:s29"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sup/1"
+          ],
+          "stroke_ids": [
+            "e009:s30"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sup/2"
+          ],
+          "stroke_ids": [
+            "e009:s31",
+            "e009:s32"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/0/sup/3"
+          ],
+          "stroke_ids": [
+            "e009:s33"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/1"
+          ],
+          "stroke_ids": [
+            "e009:s34",
+            "e009:s35"
+          ],
+          "semantic": "f",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/2"
+          ],
+          "stroke_ids": [
+            "e009:s36"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/3"
+          ],
+          "stroke_ids": [
+            "e009:s37",
+            "e009:s38"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/4"
+          ],
+          "stroke_ids": [
+            "e009:s39"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/5"
+          ],
+          "stroke_ids": [
+            "e009:s40"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/6"
+          ],
+          "stroke_ids": [
+            "e009:s41"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/8/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e009:s42"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/body/9"
+          ],
+          "stroke_ids": [
+            "e009:s43"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/12/right"
+          ],
+          "stroke_ids": [
+            "e009:s44"
+          ],
+          "semantic": "]",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/13/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e009:s45"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase",
+          "semantic_utterance_id": "p1_12"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/14"
+          ],
+          "stroke_ids": [
+            "e009:s46",
+            "e009:s47"
+          ],
+          "semantic": "x",
+          "policy": "semantic_paraphrase",
+          "semantic_utterance_id": "p1_12"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/15"
+          ],
+          "stroke_ids": [
+            "e009:s48"
+          ],
+          "semantic": ".",
+          "policy": "silent_attached",
+          "attach_to": "p1_13"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "source_refs": [
+        "p1_13"
+      ],
+      "review_status": "draft",
+      "step_role": "inner",
+      "teaching_goal": "内层上下限、被积函数与内外层微分",
+      "confirmed_math": "\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy",
+      "board_steps": [
+        {
+          "board_text": "∫",
+          "anchor_text": "括号里是内层积分，下限是 ",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "binding_indices": [
+            0
+          ]
+        },
+        {
+          "board_text": "φ1(x)",
+          "anchor_text": "phi 一",
+          "spoken_span": [
+            13,
+            18
+          ],
+          "binding_indices": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "board_text": "φ2(x)",
+          "anchor_text": "phi 二",
+          "spoken_span": [
+            30,
+            35
+          ],
+          "binding_indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "board_text": "f(x,y)dy",
+          "anchor_text": "被积函数是 f，这一步对 y 积分",
+          "spoken_span": [
+            43,
+            60
+          ],
+          "binding_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "board_text": "]dx.",
+          "anchor_text": "再在括号外对 x 积分",
+          "spoken_span": [
+            61,
+            72
+          ],
+          "binding_indices": [
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 6,
+          "end": 8,
+          "text": "积分"
+        },
+        {
+          "start": 43,
+          "end": 47,
+          "text": "被积函数"
+        },
+        {
+          "start": 58,
+          "end": 60,
+          "text": "积分"
+        },
+        {
+          "start": 70,
+          "end": 72,
+          "text": "积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 13,
+          "end": 16,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 30,
+          "end": 33,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p1_13_observe",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\left[\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y\\right]\\mathrm{d}x."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e009"
+      ],
+      "spoken_text": "现在对照这对方括号，先把 x 看成常数，算完里面的积分，再算外面这一层。",
+      "tts_text": "现在对照这对方括号，先把 x 看成常数，算完里面的积分，再算外面这一层。",
+      "subtitle_text": "现在对照这对方括号，先把 x 看成常数，算完里面的积分，再算外面这一层。",
+      "pause_after_ms": 360,
+      "bindings": [],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "内层，y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "source_refs": [
+        "p1_12",
+        "p1_13"
+      ],
+      "review_status": "draft",
+      "step_role": "observe",
+      "teaching_goal": "先算内层",
+      "confirmed_math": "先算内层",
+      "board_steps": [],
+      "visual_policy": "observe",
+      "visible_refs": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/left"
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/12/right"
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 25,
+          "end": 27,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p1_14",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "也常简写为",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e010",
+          "content": "也常简写为",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e010"
+      ],
+      "spoken_text": "这个等式还有一种常用的简写。",
+      "tts_text": "这个等式还有一种常用的简写。",
+      "subtitle_text": "这个等式还有一种常用的简写。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e010:s1",
+            "e010:s2",
+            "e010:s3"
+          ],
+          "semantic": "也",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e010:s4",
+            "e010:s5",
+            "e010:s6",
+            "e010:s7",
+            "e010:s8",
+            "e010:s9",
+            "e010:s10",
+            "e010:s11",
+            "e010:s12",
+            "e010:s13",
+            "e010:s14"
+          ],
+          "semantic": "常",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/run0/0/2"
+          ],
+          "stroke_ids": [
+            "e010:s15",
+            "e010:s16",
+            "e010:s17",
+            "e010:s18",
+            "e010:s19",
+            "e010:s20",
+            "e010:s21",
+            "e010:s22",
+            "e010:s23",
+            "e010:s24",
+            "e010:s25",
+            "e010:s26",
+            "e010:s27"
+          ],
+          "semantic": "简",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/run0/0/3"
+          ],
+          "stroke_ids": [
+            "e010:s28",
+            "e010:s29",
+            "e010:s30",
+            "e010:s31",
+            "e010:s32"
+          ],
+          "semantic": "写",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/run0/0/4"
+          ],
+          "stroke_ids": [
+            "e010:s33",
+            "e010:s34",
+            "e010:s35",
+            "e010:s36"
+          ],
+          "semantic": "为",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "也常简写为。",
+      "source_refs": [
+        "p1_14"
+      ],
+      "review_status": "draft",
+      "step_role": "notation",
+      "teaching_goal": "引出同一等式的简写",
+      "confirmed_math": "也常简写为",
+      "board_steps": [
+        {
+          "board_text": "也常简写为",
+          "anchor_text": "这个等式还有一种常用的简写",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_15",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\iint_D f(x,y)\\,d\\sigma=",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+      "ir_sources": [
+        {
+          "element_id": "e011",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e011"
+      ],
+      "spoken_text": "等号左边照写，仍然是 f 在区域 D 上的二重积分。",
+      "tts_text": "等号左边照写，仍然是 f 在区域 D 上的二重积分。",
+      "subtitle_text": "等号左边照写，仍然是 f 在区域 D 上的二重积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/0/base"
+          ],
+          "stroke_ids": [
+            "e011:s1",
+            "e011:s2"
+          ],
+          "semantic": "∬",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/0/sub"
+          ],
+          "stroke_ids": [
+            "e011:s3",
+            "e011:s4"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/1"
+          ],
+          "stroke_ids": [
+            "e011:s5",
+            "e011:s6"
+          ],
+          "semantic": "f",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/2"
+          ],
+          "stroke_ids": [
+            "e011:s7"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_15"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/3"
+          ],
+          "stroke_ids": [
+            "e011:s8",
+            "e011:s9"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/4"
+          ],
+          "stroke_ids": [
+            "e011:s10"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_15"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/5"
+          ],
+          "stroke_ids": [
+            "e011:s11"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/6"
+          ],
+          "stroke_ids": [
+            "e011:s12"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_15"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/8/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e011:s13"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/9"
+          ],
+          "stroke_ids": [
+            "e011:s14"
+          ],
+          "semantic": "σ",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/10"
+          ],
+          "stroke_ids": [
+            "e011:s15",
+            "e011:s16"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "f x y 在区域 D 上的二重积分，等于。",
+      "source_refs": [
+        "p1_15"
+      ],
+      "review_status": "draft",
+      "step_role": "equation",
+      "teaching_goal": "识别简写中相同的左端",
+      "confirmed_math": "\\iint_D f(x,y)\\,d\\sigma=",
+      "board_steps": [
+        {
+          "board_text": "∬Df(x,y)dσ=",
+          "anchor_text": "等号左边照写，仍然是 f 在区域 D 上的二重积分",
+          "spoken_span": [
+            0,
+            25
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 21,
+          "end": 25,
+          "text": "二重积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 21,
+          "end": 25,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p1_16",
+      "page_id": "page_01",
+      "source_file": "input/001/ff44fb63ef50c93b24e9f5726b2d59c3.png",
+      "source_text": "\\int_a^b dx\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy",
+      "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+      "ir_sources": [
+        {
+          "element_id": "e011",
+          "content": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y.",
+          "source_latex": "\\iint_D f(x,y)\\,\\mathrm{d}\\sigma=\\int_a^b\\mathrm{d}x\\int_{\\varphi_1(x)}^{\\varphi_2(x)} f(x,y)\\,\\mathrm{d}y."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e011"
+      ],
+      "spoken_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "tts_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "subtitle_text": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/11/base"
+          ],
+          "stroke_ids": [
+            "e011:s17"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/11/sub"
+          ],
+          "stroke_ids": [
+            "e011:s18"
+          ],
+          "semantic": "a",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/11/sup"
+          ],
+          "stroke_ids": [
+            "e011:s19"
+          ],
+          "semantic": "b",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/12/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e011:s20"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/13"
+          ],
+          "stroke_ids": [
+            "e011:s21",
+            "e011:s22"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/base"
+          ],
+          "stroke_ids": [
+            "e011:s23"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sub/0/base"
+          ],
+          "stroke_ids": [
+            "e011:s24"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sub/0/sub"
+          ],
+          "stroke_ids": [
+            "e011:s25"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sub/1"
+          ],
+          "stroke_ids": [
+            "e011:s26"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sub/2"
+          ],
+          "stroke_ids": [
+            "e011:s27",
+            "e011:s28"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sub/3"
+          ],
+          "stroke_ids": [
+            "e011:s29"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sup/0/base"
+          ],
+          "stroke_ids": [
+            "e011:s30"
+          ],
+          "semantic": "φ",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sup/0/sub"
+          ],
+          "stroke_ids": [
+            "e011:s31"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sup/1"
+          ],
+          "stroke_ids": [
+            "e011:s32"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sup/2"
+          ],
+          "stroke_ids": [
+            "e011:s33",
+            "e011:s34"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/14/sup/3"
+          ],
+          "stroke_ids": [
+            "e011:s35"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/15"
+          ],
+          "stroke_ids": [
+            "e011:s36",
+            "e011:s37"
+          ],
+          "semantic": "f",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/16"
+          ],
+          "stroke_ids": [
+            "e011:s38"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/17"
+          ],
+          "stroke_ids": [
+            "e011:s39",
+            "e011:s40"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/18"
+          ],
+          "stroke_ids": [
+            "e011:s41"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/19"
+          ],
+          "stroke_ids": [
+            "e011:s42"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/20"
+          ],
+          "stroke_ids": [
+            "e011:s43"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/22/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e011:s44"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/23"
+          ],
+          "stroke_ids": [
+            "e011:s45"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e011",
+          "object_ids": [
+            "e011/24"
+          ],
+          "stroke_ids": [
+            "e011:s46"
+          ],
+          "semantic": ".",
+          "policy": "silent_attached",
+          "attach_to": "p1_16"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "外层 x 从 a 到 b，内层 y 从phi一 x 到phi二 x，对 f x y 积分。",
+      "source_refs": [
+        "p1_16"
+      ],
+      "review_status": "draft",
+      "step_role": "notation",
+      "teaching_goal": "外层微分前置，内层先算",
+      "confirmed_math": "\\int_a^b dx\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy",
+      "board_steps": [
+        {
+          "board_text": "∫ab",
+          "anchor_text": "右边先写从 a 到 b 的积分，把外层的",
+          "spoken_span": [
+            0,
+            20
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "board_text": "dx",
+          "anchor_text": "微分 d x",
+          "spoken_span": [
+            20,
+            26
+          ],
+          "binding_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "board_text": "∫",
+          "anchor_text": "内层积分",
+          "spoken_span": [
+            35,
+            39
+          ],
+          "binding_indices": [
+            5
+          ]
+        },
+        {
+          "board_text": "φ1(x)",
+          "anchor_text": "phi 一",
+          "spoken_span": [
+            44,
+            49
+          ],
+          "binding_indices": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "board_text": "φ2(x)",
+          "anchor_text": "phi 二",
+          "spoken_span": [
+            61,
+            66
+          ],
+          "binding_indices": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "board_text": "f(x,y)dy.",
+          "anchor_text": "对 f 先积 y，这个计算次序和上一行一样",
+          "spoken_span": [
+            74,
+            95
+          ],
+          "binding_indices": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 13,
+          "end": 15,
+          "text": "积分"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "text": "微分"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "text": "积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 44,
+          "end": 47,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        },
+        {
+          "start": 61,
+          "end": 64,
+          "text": "phi",
+          "term_id": "phi",
+          "language": "en-US",
+          "phonemes": "faɪ",
+          "alphabet": "ipa",
+          "atomic": true,
+          "reference_text": "斐",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p3_01",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "例题",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e001",
+          "content": "例题",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e001"
+      ],
+      "spoken_text": "用一道例题试试这个方法。",
+      "tts_text": "用一道例题试试这个方法。",
+      "subtitle_text": "用一道例题试试这个方法。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e001:s1",
+            "e001:s2",
+            "e001:s3",
+            "e001:s4",
+            "e001:s5",
+            "e001:s6",
+            "e001:s7",
+            "e001:s8"
+          ],
+          "semantic": "例",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e001:s9",
+            "e001:s10",
+            "e001:s11",
+            "e001:s12",
+            "e001:s13",
+            "e001:s14",
+            "e001:s15",
+            "e001:s16",
+            "e001:s17",
+            "e001:s18",
+            "e001:s19",
+            "e001:s20",
+            "e001:s21",
+            "e001:s22",
+            "e001:s23"
+          ],
+          "semantic": "题",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "例题。",
+      "source_refs": [
+        "p3_01"
+      ],
+      "review_status": "draft",
+      "step_role": "title",
+      "teaching_goal": "进入例题",
+      "confirmed_math": "例题",
+      "board_steps": [
+        {
+          "board_text": "例题",
+          "anchor_text": "用一道例题试试这个方法",
+          "spoken_span": [
+            0,
+            11
+          ],
+          "binding_indices": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_02",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "计算 I=\\iint_D(x+y)\\,d\\sigma",
+      "source_latex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+      "ir_sources": [
+        {
+          "element_id": "e002",
+          "content": "计算",
+          "source_latex": null
+        },
+        {
+          "element_id": "e003",
+          "content": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,",
+          "source_latex": "I=\\iint_D(x+y)\\,\\mathrm{d}\\sigma,"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e002",
+        "page_03/e003"
+      ],
+      "spoken_text": "题目要求计算 I。它是 x 加 y 在区域 D 上的二重积分。",
+      "tts_text": "题目要求计算 I。它是 x 加 y 在区域 D 上的二重积分。",
+      "subtitle_text": "题目要求计算 I。它是 x 加 y 在区域 D 上的二重积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e002:s1",
+            "e002:s2",
+            "e002:s3",
+            "e002:s4"
+          ],
+          "semantic": "计",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e002:s5",
+            "e002:s6",
+            "e002:s7",
+            "e002:s8",
+            "e002:s9",
+            "e002:s10",
+            "e002:s11",
+            "e002:s12",
+            "e002:s13",
+            "e002:s14",
+            "e002:s15",
+            "e002:s16",
+            "e002:s17",
+            "e002:s18"
+          ],
+          "semantic": "算",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0"
+          ],
+          "stroke_ids": [
+            "e003:s1",
+            "e003:s2",
+            "e003:s3"
+          ],
+          "semantic": "I",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/1"
+          ],
+          "stroke_ids": [
+            "e003:s4",
+            "e003:s5"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/2/base"
+          ],
+          "stroke_ids": [
+            "e003:s6",
+            "e003:s7"
+          ],
+          "semantic": "∬",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/2/sub"
+          ],
+          "stroke_ids": [
+            "e003:s8",
+            "e003:s9"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/3"
+          ],
+          "stroke_ids": [
+            "e003:s10"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p3_02"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/4"
+          ],
+          "stroke_ids": [
+            "e003:s11",
+            "e003:s12"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/5"
+          ],
+          "stroke_ids": [
+            "e003:s13",
+            "e003:s14"
+          ],
+          "semantic": "+",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/6"
+          ],
+          "stroke_ids": [
+            "e003:s15"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/7"
+          ],
+          "stroke_ids": [
+            "e003:s16"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p3_02"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/9/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e003:s17"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/10"
+          ],
+          "stroke_ids": [
+            "e003:s18"
+          ],
+          "semantic": "σ",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/11"
+          ],
+          "stroke_ids": [
+            "e003:s19"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p3_02"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "计算 I。I 等于 x 加 y，在区域 D 上的二重积分。",
+      "source_refs": [
+        "p3_02"
+      ],
+      "review_status": "draft",
+      "step_role": "problem",
+      "teaching_goal": "读清目标量和被积函数",
+      "confirmed_math": "计算 I=\\iint_D(x+y)\\,d\\sigma",
+      "board_steps": [
+        {
+          "board_text": "计算I=",
+          "anchor_text": "题目要求计算 I",
+          "spoken_span": [
+            0,
+            8
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "∬D(",
+          "anchor_text": "它是 ",
+          "spoken_span": [
+            9,
+            12
+          ],
+          "binding_indices": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "board_text": "x+y)dσ,",
+          "anchor_text": "x 加 y",
+          "spoken_span": [
+            12,
+            17
+          ],
+          "binding_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 26,
+          "end": 30,
+          "text": "二重积分"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 26,
+          "end": 30,
+          "text": "二重积分",
+          "term_id": "double_integral",
+          "language": "zh-CN",
+          "phonemes": "er4 chong2 ji1 fen1",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "二重积分",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p3_03",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "其中 D 是曲线 y=x^2 与 y=2x 所围成的区域。",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e004",
+          "content": "其中 D 是曲线 y = x² 与 y = 2x 所围成的区域。",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e004"
+      ],
+      "spoken_text": "其中一条边界曲线是抛物线，y 等于 x 平方，另一条是直线，y 等于二 x。它们围起来的部分就是区域 D。",
+      "tts_text": "其中一条边界曲线是抛物线，y 等于 x 平方，另一条是直线，y 等于二 x。它们围起来的部分就是区域 D。",
+      "subtitle_text": "其中一条边界曲线是抛物线，y 等于 x 平方，另一条是直线，y 等于二 x。它们围起来的部分就是区域 D。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e004:s1",
+            "e004:s2",
+            "e004:s3",
+            "e004:s4",
+            "e004:s5",
+            "e004:s6",
+            "e004:s7",
+            "e004:s8"
+          ],
+          "semantic": "其",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s9",
+            "e004:s10",
+            "e004:s11",
+            "e004:s12"
+          ],
+          "semantic": "中",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run3/0"
+          ],
+          "stroke_ids": [
+            "e004:s13",
+            "e004:s14"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run4/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s15",
+            "e004:s16",
+            "e004:s17",
+            "e004:s18",
+            "e004:s19",
+            "e004:s20",
+            "e004:s21",
+            "e004:s22",
+            "e004:s23"
+          ],
+          "semantic": "是",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run4/0/2"
+          ],
+          "stroke_ids": [
+            "e004:s24",
+            "e004:s25",
+            "e004:s26",
+            "e004:s27",
+            "e004:s28",
+            "e004:s29"
+          ],
+          "semantic": "曲",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run4/0/3"
+          ],
+          "stroke_ids": [
+            "e004:s30",
+            "e004:s31",
+            "e004:s32",
+            "e004:s33",
+            "e004:s34",
+            "e004:s35",
+            "e004:s36",
+            "e004:s37"
+          ],
+          "semantic": "线",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run9/0"
+          ],
+          "stroke_ids": [
+            "e004:s38"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run9/1"
+          ],
+          "stroke_ids": [
+            "e004:s39",
+            "e004:s40"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run9/2/base"
+          ],
+          "stroke_ids": [
+            "e004:s41",
+            "e004:s42"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run9/2/sup/0"
+          ],
+          "stroke_ids": [
+            "e004:s43"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run15/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s44",
+            "e004:s45",
+            "e004:s46"
+          ],
+          "semantic": "与",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run18/0"
+          ],
+          "stroke_ids": [
+            "e004:s47"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run18/1"
+          ],
+          "stroke_ids": [
+            "e004:s48",
+            "e004:s49"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run18/2"
+          ],
+          "stroke_ids": [
+            "e004:s50"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run18/3"
+          ],
+          "stroke_ids": [
+            "e004:s51",
+            "e004:s52"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/1"
+          ],
+          "stroke_ids": [
+            "e004:s53",
+            "e004:s54",
+            "e004:s55",
+            "e004:s56",
+            "e004:s57",
+            "e004:s58",
+            "e004:s59",
+            "e004:s60"
+          ],
+          "semantic": "所",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/2"
+          ],
+          "stroke_ids": [
+            "e004:s61",
+            "e004:s62",
+            "e004:s63",
+            "e004:s64",
+            "e004:s65",
+            "e004:s66",
+            "e004:s67"
+          ],
+          "semantic": "围",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/3"
+          ],
+          "stroke_ids": [
+            "e004:s68",
+            "e004:s69",
+            "e004:s70",
+            "e004:s71",
+            "e004:s72",
+            "e004:s73"
+          ],
+          "semantic": "成",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/4"
+          ],
+          "stroke_ids": [
+            "e004:s74",
+            "e004:s75",
+            "e004:s76",
+            "e004:s77",
+            "e004:s78",
+            "e004:s79",
+            "e004:s80",
+            "e004:s81"
+          ],
+          "semantic": "的",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/5"
+          ],
+          "stroke_ids": [
+            "e004:s82",
+            "e004:s83",
+            "e004:s84",
+            "e004:s85"
+          ],
+          "semantic": "区",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/6"
+          ],
+          "stroke_ids": [
+            "e004:s86",
+            "e004:s87",
+            "e004:s88",
+            "e004:s89",
+            "e004:s90",
+            "e004:s91",
+            "e004:s92",
+            "e004:s93",
+            "e004:s94",
+            "e004:s95",
+            "e004:s96"
+          ],
+          "semantic": "域",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/run24/0/7"
+          ],
+          "stroke_ids": [
+            "e004:s97"
+          ],
+          "semantic": "。",
+          "policy": "silent_attached",
+          "attach_to": "p3_03"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "其中，D 是由曲线 y 等于 x 平方，与 y 等于二 x，所围成的区域。",
+      "source_refs": [
+        "p3_03"
+      ],
+      "review_status": "draft",
+      "step_role": "geometry",
+      "teaching_goal": "认出区域的两条边界",
+      "confirmed_math": "其中 D 是曲线 y=x^2 与 y=2x 所围成的区域。",
+      "board_steps": [
+        {
+          "board_text": "其中D是曲线",
+          "anchor_text": "其中一条边界曲线是抛物线，",
+          "spoken_span": [
+            0,
+            13
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "board_text": "y=x2",
+          "anchor_text": "y 等于 x 平方",
+          "spoken_span": [
+            13,
+            22
+          ],
+          "binding_indices": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "board_text": "与",
+          "anchor_text": "另一条是直线，",
+          "spoken_span": [
+            23,
+            30
+          ],
+          "binding_indices": [
+            10
+          ]
+        },
+        {
+          "board_text": "y=2x",
+          "anchor_text": "y 等于二 x",
+          "spoken_span": [
+            30,
+            37
+          ],
+          "binding_indices": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "board_text": "所围成的区域。",
+          "anchor_text": "它们围起来的部分就是区域 D",
+          "spoken_span": [
+            38,
+            52
+          ],
+          "binding_indices": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 6,
+          "end": 8,
+          "text": "曲线"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 6,
+          "end": 8,
+          "text": "曲线",
+          "term_id": "curve",
+          "language": "zh-CN",
+          "phonemes": "qu3 xian4",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "曲线",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p3_04",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "解（先积 y 再积 x）：",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e005",
+          "content": "解（先积 y 再积 x）：两条曲线的交点满足 x² = 2x，所以 x = 0, 2。区域可表示为",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e005"
+      ],
+      "spoken_text": "两条边界都把 y 写成了 x 的函数，所以先积 y，再积 x。",
+      "tts_text": "两条边界都把 y 写成了 x 的函数，所以先积 y，再积 x。",
+      "subtitle_text": "两条边界都把 y 写成了 x 的函数，所以先积 y，再积 x。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e005:s1",
+            "e005:s2",
+            "e005:s3",
+            "e005:s4",
+            "e005:s5",
+            "e005:s6",
+            "e005:s7",
+            "e005:s8",
+            "e005:s9",
+            "e005:s10",
+            "e005:s11",
+            "e005:s12",
+            "e005:s13"
+          ],
+          "semantic": "解",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e005:s14"
+          ],
+          "semantic": "（",
+          "policy": "silent_attached",
+          "attach_to": "p3_04"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run0/0/2"
+          ],
+          "stroke_ids": [
+            "e005:s15",
+            "e005:s16",
+            "e005:s17",
+            "e005:s18",
+            "e005:s19",
+            "e005:s20"
+          ],
+          "semantic": "先",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run0/0/3"
+          ],
+          "stroke_ids": [
+            "e005:s21",
+            "e005:s22",
+            "e005:s23",
+            "e005:s24",
+            "e005:s25",
+            "e005:s26",
+            "e005:s27",
+            "e005:s28",
+            "e005:s29",
+            "e005:s30"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run5/0"
+          ],
+          "stroke_ids": [
+            "e005:s31"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run6/0/1"
+          ],
+          "stroke_ids": [
+            "e005:s32",
+            "e005:s33",
+            "e005:s34",
+            "e005:s35",
+            "e005:s36",
+            "e005:s37"
+          ],
+          "semantic": "再",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run6/0/2"
+          ],
+          "stroke_ids": [
+            "e005:s38",
+            "e005:s39",
+            "e005:s40",
+            "e005:s41",
+            "e005:s42",
+            "e005:s43",
+            "e005:s44",
+            "e005:s45",
+            "e005:s46",
+            "e005:s47"
+          ],
+          "semantic": "积",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run10/0"
+          ],
+          "stroke_ids": [
+            "e005:s48",
+            "e005:s49"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/0"
+          ],
+          "stroke_ids": [
+            "e005:s50"
+          ],
+          "semantic": "）",
+          "policy": "silent_attached",
+          "attach_to": "p3_04"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/1"
+          ],
+          "stroke_ids": [
+            "e005:s51",
+            "e005:s52"
+          ],
+          "semantic": "：",
+          "policy": "silent_attached",
+          "attach_to": "p3_04"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "解。先积 y，再积 x。",
+      "source_refs": [
+        "p3_04"
+      ],
+      "review_status": "draft",
+      "step_role": "choice",
+      "teaching_goal": "由边界形式选择次序",
+      "confirmed_math": "解（先积 y 再积 x）：",
+      "board_steps": [
+        {
+          "board_text": "解（先积",
+          "anchor_text": "两条边界都把 y 写成了 x 的函数，所以先积 ",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "y",
+          "anchor_text": "y",
+          "spoken_span": [
+            24,
+            25
+          ],
+          "binding_indices": [
+            4
+          ]
+        },
+        {
+          "board_text": "再积",
+          "anchor_text": "再积 ",
+          "spoken_span": [
+            26,
+            29
+          ],
+          "binding_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "board_text": "x）：",
+          "anchor_text": "x",
+          "spoken_span": [
+            29,
+            30
+          ],
+          "binding_indices": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_05",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "两条曲线的交点满足 x^2=2x，所以 x=0,2。",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e005",
+          "content": "解（先积 y 再积 x）：两条曲线的交点满足 x² = 2x，所以 x = 0, 2。区域可表示为",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e005"
+      ],
+      "spoken_text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y，所以 x 平方等于二 x。移项、提取公因式 x，解得 x 等于零或二。",
+      "tts_text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y，所以 x 平方等于二 x。移项、提取公因式 x，解得 x 等于零或二。",
+      "subtitle_text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y，所以 x 平方等于二 x。移项、提取公因式 x，解得 x 等于零或二。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/2"
+          ],
+          "stroke_ids": [
+            "e005:s53",
+            "e005:s54",
+            "e005:s55",
+            "e005:s56",
+            "e005:s57",
+            "e005:s58",
+            "e005:s59"
+          ],
+          "semantic": "两",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/3"
+          ],
+          "stroke_ids": [
+            "e005:s60",
+            "e005:s61",
+            "e005:s62",
+            "e005:s63",
+            "e005:s64",
+            "e005:s65",
+            "e005:s66"
+          ],
+          "semantic": "条",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/4"
+          ],
+          "stroke_ids": [
+            "e005:s67",
+            "e005:s68",
+            "e005:s69",
+            "e005:s70",
+            "e005:s71",
+            "e005:s72"
+          ],
+          "semantic": "曲",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/5"
+          ],
+          "stroke_ids": [
+            "e005:s73",
+            "e005:s74",
+            "e005:s75",
+            "e005:s76",
+            "e005:s77",
+            "e005:s78",
+            "e005:s79",
+            "e005:s80"
+          ],
+          "semantic": "线",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/6"
+          ],
+          "stroke_ids": [
+            "e005:s81",
+            "e005:s82",
+            "e005:s83",
+            "e005:s84",
+            "e005:s85",
+            "e005:s86",
+            "e005:s87",
+            "e005:s88"
+          ],
+          "semantic": "的",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/7"
+          ],
+          "stroke_ids": [
+            "e005:s89",
+            "e005:s90",
+            "e005:s91",
+            "e005:s92",
+            "e005:s93",
+            "e005:s94"
+          ],
+          "semantic": "交",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/8"
+          ],
+          "stroke_ids": [
+            "e005:s95",
+            "e005:s96",
+            "e005:s97",
+            "e005:s98",
+            "e005:s99",
+            "e005:s100",
+            "e005:s101",
+            "e005:s102",
+            "e005:s103"
+          ],
+          "semantic": "点",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/9"
+          ],
+          "stroke_ids": [
+            "e005:s104",
+            "e005:s105",
+            "e005:s106",
+            "e005:s107",
+            "e005:s108",
+            "e005:s109",
+            "e005:s110",
+            "e005:s111",
+            "e005:s112",
+            "e005:s113",
+            "e005:s114",
+            "e005:s115",
+            "e005:s116"
+          ],
+          "semantic": "满",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run11/0/10"
+          ],
+          "stroke_ids": [
+            "e005:s117",
+            "e005:s118",
+            "e005:s119",
+            "e005:s120",
+            "e005:s121",
+            "e005:s122",
+            "e005:s123"
+          ],
+          "semantic": "足",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run23/0/base"
+          ],
+          "stroke_ids": [
+            "e005:s124",
+            "e005:s125"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run23/0/sup/0"
+          ],
+          "stroke_ids": [
+            "e005:s126"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run23/1"
+          ],
+          "stroke_ids": [
+            "e005:s127",
+            "e005:s128"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run23/2"
+          ],
+          "stroke_ids": [
+            "e005:s129"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run23/3"
+          ],
+          "stroke_ids": [
+            "e005:s130",
+            "e005:s131"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run30/0/0"
+          ],
+          "stroke_ids": [
+            "e005:s132"
+          ],
+          "semantic": "，",
+          "policy": "silent_attached",
+          "attach_to": "p3_05"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run30/0/1"
+          ],
+          "stroke_ids": [
+            "e005:s133",
+            "e005:s134",
+            "e005:s135",
+            "e005:s136",
+            "e005:s137",
+            "e005:s138",
+            "e005:s139",
+            "e005:s140"
+          ],
+          "semantic": "所",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run30/0/2"
+          ],
+          "stroke_ids": [
+            "e005:s141",
+            "e005:s142",
+            "e005:s143",
+            "e005:s144"
+          ],
+          "semantic": "以",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run34/0"
+          ],
+          "stroke_ids": [
+            "e005:s145",
+            "e005:s146"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run34/1"
+          ],
+          "stroke_ids": [
+            "e005:s147",
+            "e005:s148"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run34/2"
+          ],
+          "stroke_ids": [
+            "e005:s149"
+          ],
+          "semantic": "0",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run34/3"
+          ],
+          "stroke_ids": [
+            "e005:s150"
+          ],
+          "semantic": ",",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run34/4"
+          ],
+          "stroke_ids": [
+            "e005:s151"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/0"
+          ],
+          "stroke_ids": [
+            "e005:s152"
+          ],
+          "semantic": "。",
+          "policy": "silent_attached",
+          "attach_to": "p3_05"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "两条曲线的交点满足，x 平方等于二 x，所以 x 等于零或二。",
+      "source_refs": [
+        "p3_05"
+      ],
+      "review_status": "draft",
+      "step_role": "intersection",
+      "teaching_goal": "x²=2x 的两个交点横坐标",
+      "confirmed_math": "两条曲线的交点满足 x^2=2x，所以 x=0,2。",
+      "board_steps": [
+        {
+          "board_text": "两条曲线的交点满足",
+          "anchor_text": "先找两条曲线的交点。交点处，两个表达式给出同一个 y",
+          "spoken_span": [
+            0,
+            26
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "board_text": "x2=2x，",
+          "anchor_text": "x 平方等于二 x",
+          "spoken_span": [
+            30,
+            39
+          ],
+          "binding_indices": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "board_text": "所以x=",
+          "anchor_text": "移项、提取公因式 x，解得 x 等于",
+          "spoken_span": [
+            40,
+            58
+          ],
+          "binding_indices": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "board_text": "0,2。",
+          "anchor_text": "零或二",
+          "spoken_span": [
+            58,
+            61
+          ],
+          "binding_indices": [
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "曲线"
+        }
+      ],
+      "pronunciation_spans": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "曲线",
+          "term_id": "curve",
+          "language": "zh-CN",
+          "phonemes": "qu3 xian4",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "曲线",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "p3_06",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "区域可表示为",
+      "source_latex": null,
+      "ir_sources": [
+        {
+          "element_id": "e005",
+          "content": "解（先积 y 再积 x）：两条曲线的交点满足 x² = 2x，所以 x = 0, 2。区域可表示为",
+          "source_latex": null
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e005"
+      ],
+      "spoken_text": "有了交点，就可以用不等式表示这块区域了。",
+      "tts_text": "有了交点，就可以用不等式表示这块区域了。",
+      "subtitle_text": "有了交点，就可以用不等式表示这块区域了。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/1"
+          ],
+          "stroke_ids": [
+            "e005:s153",
+            "e005:s154",
+            "e005:s155",
+            "e005:s156"
+          ],
+          "semantic": "区",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/2"
+          ],
+          "stroke_ids": [
+            "e005:s157",
+            "e005:s158",
+            "e005:s159",
+            "e005:s160",
+            "e005:s161",
+            "e005:s162",
+            "e005:s163",
+            "e005:s164",
+            "e005:s165",
+            "e005:s166",
+            "e005:s167"
+          ],
+          "semantic": "域",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/3"
+          ],
+          "stroke_ids": [
+            "e005:s168",
+            "e005:s169",
+            "e005:s170",
+            "e005:s171",
+            "e005:s172"
+          ],
+          "semantic": "可",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/4"
+          ],
+          "stroke_ids": [
+            "e005:s173",
+            "e005:s174",
+            "e005:s175",
+            "e005:s176",
+            "e005:s177",
+            "e005:s178",
+            "e005:s179",
+            "e005:s180"
+          ],
+          "semantic": "表",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/5"
+          ],
+          "stroke_ids": [
+            "e005:s181",
+            "e005:s182",
+            "e005:s183",
+            "e005:s184",
+            "e005:s185"
+          ],
+          "semantic": "示",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e005",
+          "object_ids": [
+            "e005/run42/0/6"
+          ],
+          "stroke_ids": [
+            "e005:s186",
+            "e005:s187",
+            "e005:s188",
+            "e005:s189"
+          ],
+          "semantic": "为",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "区域可表示为。",
+      "source_refs": [
+        "p3_06"
+      ],
+      "review_status": "draft",
+      "step_role": "setup",
+      "teaching_goal": "把有界区域写成不等式",
+      "confirmed_math": "区域可表示为",
+      "board_steps": [
+        {
+          "board_text": "区域可表示为",
+          "anchor_text": "有了交点，就可以用不等式表示这块区域了",
+          "spoken_span": [
+            0,
+            19
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 9,
+          "end": 12,
+          "text": "不等式"
+        }
+      ]
+    },
+    {
+      "id": "p3_07",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "D=\\{(x,y)\\mid0\\le x\\le2,",
+      "source_latex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+      "ir_sources": [
+        {
+          "element_id": "e006",
+          "content": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+          "source_latex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e006"
+      ],
+      "spoken_text": "区域 D 里的点要同时满足两个条件。第一个条件是 x 在零和二之间，包括两个端点。",
+      "tts_text": "区域 D 里的点要同时满足两个条件。第一个条件是 x 在零和二之间，包括两个端点。",
+      "subtitle_text": "区域 D 里的点要同时满足两个条件。第一个条件是 x 在零和二之间，包括两个端点。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/0"
+          ],
+          "stroke_ids": [
+            "e006:s1",
+            "e006:s2"
+          ],
+          "semantic": "D",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/1"
+          ],
+          "stroke_ids": [
+            "e006:s3",
+            "e006:s4"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/2"
+          ],
+          "stroke_ids": [
+            "e006:s5"
+          ],
+          "semantic": "{",
+          "policy": "silent_attached",
+          "attach_to": "p3_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/3"
+          ],
+          "stroke_ids": [
+            "e006:s6"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p3_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/4"
+          ],
+          "stroke_ids": [
+            "e006:s7",
+            "e006:s8"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/5"
+          ],
+          "stroke_ids": [
+            "e006:s9"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p3_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/6"
+          ],
+          "stroke_ids": [
+            "e006:s10"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/7"
+          ],
+          "stroke_ids": [
+            "e006:s11"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p3_07"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/8"
+          ],
+          "stroke_ids": [
+            "e006:s12"
+          ],
+          "semantic": "|",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/9"
+          ],
+          "stroke_ids": [
+            "e006:s13"
+          ],
+          "semantic": "0",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/10"
+          ],
+          "stroke_ids": [
+            "e006:s14",
+            "e006:s15"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/11"
+          ],
+          "stroke_ids": [
+            "e006:s16",
+            "e006:s17"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/12"
+          ],
+          "stroke_ids": [
+            "e006:s18",
+            "e006:s19"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/13"
+          ],
+          "stroke_ids": [
+            "e006:s20"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/14"
+          ],
+          "stroke_ids": [
+            "e006:s21"
+          ],
+          "semantic": ",",
+          "policy": "silent_attached",
+          "attach_to": "p3_07"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "D 中的点满足，零小于等于 x，小于等于二。",
+      "source_refs": [
+        "p3_07"
+      ],
+      "review_status": "draft",
+      "step_role": "outer_bounds",
+      "teaching_goal": "0≤x≤2",
+      "confirmed_math": "D=\\{(x,y)\\mid0\\le x\\le2,",
+      "board_steps": [
+        {
+          "board_text": "D={(x,y)|",
+          "anchor_text": "区域 D 里的点要同时满足两个条件",
+          "spoken_span": [
+            0,
+            17
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "board_text": "0≤x≤2,",
+          "anchor_text": "零和二",
+          "spoken_span": [
+            28,
+            31
+          ],
+          "binding_indices": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_08",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "x^2\\le y\\le2x\\}",
+      "source_latex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+      "ir_sources": [
+        {
+          "element_id": "e006",
+          "content": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}.",
+          "source_latex": "D=\\{(x,y)\\mid 0\\leq x\\leq 2,\\ x^2\\leq y\\leq 2x\\}."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e006"
+      ],
+      "spoken_text": "固定这样的 x，抛物线在下面，所以 y 至少是 x 平方，直线在上面，所以 y 最大是二 x。",
+      "tts_text": "固定这样的 x，抛物线在下面，所以 y 至少是 x 平方，直线在上面，所以 y 最大是二 x。",
+      "subtitle_text": "固定这样的 x，抛物线在下面，所以 y 至少是 x 平方，直线在上面，所以 y 最大是二 x。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/16/base"
+          ],
+          "stroke_ids": [
+            "e006:s22",
+            "e006:s23"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/16/sup"
+          ],
+          "stroke_ids": [
+            "e006:s24"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/17"
+          ],
+          "stroke_ids": [
+            "e006:s25",
+            "e006:s26"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/18"
+          ],
+          "stroke_ids": [
+            "e006:s27"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/19"
+          ],
+          "stroke_ids": [
+            "e006:s28",
+            "e006:s29"
+          ],
+          "semantic": "≤",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/20"
+          ],
+          "stroke_ids": [
+            "e006:s30"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/21"
+          ],
+          "stroke_ids": [
+            "e006:s31",
+            "e006:s32"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/22"
+          ],
+          "stroke_ids": [
+            "e006:s33"
+          ],
+          "semantic": "}",
+          "policy": "silent_attached",
+          "attach_to": "p3_08"
+        },
+        {
+          "element_id": "e006",
+          "object_ids": [
+            "e006/23"
+          ],
+          "stroke_ids": [
+            "e006:s34"
+          ],
+          "semantic": ".",
+          "policy": "silent_attached",
+          "attach_to": "p3_08"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "x 平方，小于等于 y，小于等于二 x。",
+      "source_refs": [
+        "p3_08"
+      ],
+      "review_status": "draft",
+      "step_role": "inner_bounds",
+      "teaching_goal": "x²≤y≤2x",
+      "confirmed_math": "x^2\\le y\\le2x\\}",
+      "board_steps": [
+        {
+          "board_text": "x2≤y",
+          "anchor_text": "x 平方",
+          "spoken_span": [
+            24,
+            28
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "board_text": "≤2x}.",
+          "anchor_text": "直线在上面，所以 y 最大是二 x",
+          "spoken_span": [
+            29,
+            46
+          ],
+          "binding_indices": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_09",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "因此 I=\\int_0^2 dx\\int_{x^2}^{2x}(x+y)\\,dy",
+      "source_latex": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+      "ir_sources": [
+        {
+          "element_id": "e007",
+          "content": "因此",
+          "source_latex": null
+        },
+        {
+          "element_id": "e008",
+          "content": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y",
+          "source_latex": "I=\\int_0^2\\mathrm{d}x\\int_{x^2}^{2x}(x+y)\\,\\mathrm{d}y"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e007",
+        "page_03/e008"
+      ],
+      "spoken_text": "因此，I 的外层是对 x 从零到二积分。内层的下限是 x 平方，上限是二 x，这里对整个 x 加 y 关于 y 积分。",
+      "tts_text": "因此，I 的外层是对 x 从零到二积分。内层的下限是 x 平方，上限是二 x，这里对整个 x 加 y 关于 y 积分。",
+      "subtitle_text": "因此，I 的外层是对 x 从零到二积分。内层的下限是 x 平方，上限是二 x，这里对整个 x 加 y 关于 y 积分。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run0/0/0"
+          ],
+          "stroke_ids": [
+            "e007:s1",
+            "e007:s2",
+            "e007:s3",
+            "e007:s4",
+            "e007:s5",
+            "e007:s6"
+          ],
+          "semantic": "因",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e007",
+          "object_ids": [
+            "e007/run0/0/1"
+          ],
+          "stroke_ids": [
+            "e007:s7",
+            "e007:s8",
+            "e007:s9",
+            "e007:s10",
+            "e007:s11",
+            "e007:s12"
+          ],
+          "semantic": "此",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/0"
+          ],
+          "stroke_ids": [
+            "e008:s1",
+            "e008:s2",
+            "e008:s3"
+          ],
+          "semantic": "I",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/1"
+          ],
+          "stroke_ids": [
+            "e008:s4",
+            "e008:s5"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/2/base"
+          ],
+          "stroke_ids": [
+            "e008:s6"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/2/sub"
+          ],
+          "stroke_ids": [
+            "e008:s7"
+          ],
+          "semantic": "0",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/2/sup"
+          ],
+          "stroke_ids": [
+            "e008:s8"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/3/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e008:s9"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/4"
+          ],
+          "stroke_ids": [
+            "e008:s10",
+            "e008:s11"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/5/base"
+          ],
+          "stroke_ids": [
+            "e008:s12"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/5/sub/0/base"
+          ],
+          "stroke_ids": [
+            "e008:s13",
+            "e008:s14"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/5/sub/0/sup"
+          ],
+          "stroke_ids": [
+            "e008:s15"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/5/sup/0"
+          ],
+          "stroke_ids": [
+            "e008:s16"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/5/sup/1"
+          ],
+          "stroke_ids": [
+            "e008:s17",
+            "e008:s18"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/6"
+          ],
+          "stroke_ids": [
+            "e008:s19"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p3_09"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/7"
+          ],
+          "stroke_ids": [
+            "e008:s20",
+            "e008:s21"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/8"
+          ],
+          "stroke_ids": [
+            "e008:s22",
+            "e008:s23"
+          ],
+          "semantic": "+",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/9"
+          ],
+          "stroke_ids": [
+            "e008:s24"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/10"
+          ],
+          "stroke_ids": [
+            "e008:s25"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p3_09"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/12/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e008:s26"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e008",
+          "object_ids": [
+            "e008/13"
+          ],
+          "stroke_ids": [
+            "e008:s27"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+      "source_refs": [
+        "p3_09"
+      ],
+      "review_status": "draft",
+      "step_role": "setup",
+      "teaching_goal": "I=∫₀² dx ∫(x+y)dy，内限为 x² 到 2x",
+      "confirmed_math": "因此 I=\\int_0^2 dx\\int_{x^2}^{2x}(x+y)\\,dy",
+      "board_steps": [
+        {
+          "board_text": "因此I=∫02dx",
+          "anchor_text": "因此",
+          "spoken_span": [
+            0,
+            2
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "board_text": "∫x22x",
+          "anchor_text": "内层的下限是 x 平方，上限是二 x",
+          "spoken_span": [
+            20,
+            38
+          ],
+          "binding_indices": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "board_text": "(",
+          "anchor_text": "这里对整个 ",
+          "spoken_span": [
+            39,
+            45
+          ],
+          "binding_indices": [
+            14
+          ]
+        },
+        {
+          "board_text": "x+y)dy",
+          "anchor_text": "x 加 y",
+          "spoken_span": [
+            45,
+            50
+          ],
+          "binding_indices": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 17,
+          "end": 19,
+          "text": "积分"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p3_10",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "=\\int_0^2[\\cdots]dx",
+      "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e009"
+      ],
+      "spoken_text": "计算时先抄下外层零到二的积分号，方括号里来算内层。",
+      "tts_text": "计算时先抄下外层零到二的积分号，方括号里来算内层。",
+      "subtitle_text": "计算时先抄下外层零到二的积分号，方括号里来算内层。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/0"
+          ],
+          "stroke_ids": [
+            "e009:s1",
+            "e009:s2"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/1/base"
+          ],
+          "stroke_ids": [
+            "e009:s3"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/1/sub"
+          ],
+          "stroke_ids": [
+            "e009:s4"
+          ],
+          "semantic": "0",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/1/sup"
+          ],
+          "stroke_ids": [
+            "e009:s5"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/left"
+          ],
+          "stroke_ids": [
+            "e009:s6"
+          ],
+          "semantic": "[",
+          "policy": "silent_attached",
+          "attach_to": "p3_10"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "等于，从零到二，对 x 积分。",
+      "source_refs": [
+        "p3_10"
+      ],
+      "review_status": "draft",
+      "step_role": "calculation",
+      "teaching_goal": "保留外层，先求内层",
+      "confirmed_math": "=\\int_0^2[\\cdots]dx",
+      "board_steps": [
+        {
+          "board_text": "=∫02[",
+          "anchor_text": "计算时先抄下外层零到二的积分号，方括号里来算内层",
+          "spoken_span": [
+            0,
+            24
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p3_11",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "xy+\\frac{y^2}{2}",
+      "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e009"
+      ],
+      "spoken_text": "对 y 积分，x 当作常数，第一项就得到 x 乘 y。第二项对 y 积分，得到 y 平方的一半，把两项相加。",
+      "tts_text": "对 y 积分，x 当作常数，第一项就得到 x 乘 y。第二项对 y 积分，得到 y 平方的一半，把两项相加。",
+      "subtitle_text": "对 y 积分，x 当作常数，第一项就得到 x 乘 y。第二项对 y 积分，得到 y 平方的一半，把两项相加。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/0"
+          ],
+          "stroke_ids": [
+            "e009:s7",
+            "e009:s8"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/1"
+          ],
+          "stroke_ids": [
+            "e009:s9"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/2"
+          ],
+          "stroke_ids": [
+            "e009:s10",
+            "e009:s11"
+          ],
+          "semantic": "+",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/3/numerator/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s12"
+          ],
+          "semantic": "y",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/3/numerator/0/sup"
+          ],
+          "stroke_ids": [
+            "e009:s13"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/3/denominator/0"
+          ],
+          "stroke_ids": [
+            "e009:s14"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/body/3/bar"
+          ],
+          "stroke_ids": [
+            "e009:s15"
+          ],
+          "semantic": "fraction_bar",
+          "policy": "silent_attached",
+          "attach_to": "p3_11"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "方括号内是，x y，加二分之 y 平方。",
+      "source_refs": [
+        "p3_11"
+      ],
+      "review_status": "draft",
+      "step_role": "antiderivative",
+      "teaching_goal": "关于 y 的原函数 xy+y²/2",
+      "confirmed_math": "xy+\\frac{y^2}{2}",
+      "board_steps": [
+        {
+          "board_text": "xy",
+          "anchor_text": "x 乘 y",
+          "spoken_span": [
+            21,
+            26
+          ],
+          "binding_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "board_text": "+",
+          "anchor_text": "第二项对 y 积分，得到 ",
+          "spoken_span": [
+            27,
+            40
+          ],
+          "binding_indices": [
+            2
+          ]
+        },
+        {
+          "board_text": "y22fraction_bar",
+          "anchor_text": "y 平方的一半",
+          "spoken_span": [
+            40,
+            47
+          ],
+          "binding_indices": [
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "积分"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p3_12",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "[\\cdots]_{x^2}^{2x}",
+      "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e009"
+      ],
+      "spoken_text": "方括号右下角记下限 x 平方，右上角记上限二 x。对 x 的积分留到最后算。",
+      "tts_text": "方括号右下角记下限 x 平方，右上角记上限二 x。对 x 的积分留到最后算。",
+      "subtitle_text": "方括号右下角记下限 x 平方，右上角记上限二 x。对 x 的积分留到最后算。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/base/right"
+          ],
+          "stroke_ids": [
+            "e009:s16"
+          ],
+          "semantic": "]",
+          "policy": "silent_attached",
+          "attach_to": "p3_12"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/sub/0/base"
+          ],
+          "stroke_ids": [
+            "e009:s17",
+            "e009:s18"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/sub/0/sup"
+          ],
+          "stroke_ids": [
+            "e009:s19"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/sup/0"
+          ],
+          "stroke_ids": [
+            "e009:s20"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/2/sup/1"
+          ],
+          "stroke_ids": [
+            "e009:s21",
+            "e009:s22"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/3/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e009:s23"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase",
+          "semantic_utterance_id": "p3_10"
+        },
+        {
+          "element_id": "e009",
+          "object_ids": [
+            "e009/4"
+          ],
+          "stroke_ids": [
+            "e009:s24",
+            "e009:s25"
+          ],
+          "semantic": "x",
+          "policy": "semantic_paraphrase",
+          "semantic_utterance_id": "p3_10"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "取上限二 x，下限 x 平方，作差。",
+      "source_refs": [
+        "p3_12"
+      ],
+      "review_status": "draft",
+      "step_role": "substitution",
+      "teaching_goal": "F(x,2x)−F(x,x²)",
+      "confirmed_math": "[\\cdots]_{x^2}^{2x}",
+      "board_steps": [
+        {
+          "board_text": "]",
+          "anchor_text": "方括号右下角记",
+          "spoken_span": [
+            0,
+            7
+          ],
+          "binding_indices": [
+            0
+          ]
+        },
+        {
+          "board_text": "x2",
+          "anchor_text": "下限 x 平方",
+          "spoken_span": [
+            7,
+            14
+          ],
+          "binding_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "board_text": "2xdx",
+          "anchor_text": "上限二 x",
+          "spoken_span": [
+            19,
+            24
+          ],
+          "binding_indices": [
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 30,
+          "end": 32,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p3_12_observe",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "[\\cdots]_{x^2}^{2x}",
+      "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+      "ir_sources": [
+        {
+          "element_id": "e009",
+          "content": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x",
+          "source_latex": "=\\int_0^2\\left[xy+\\frac{y^2}{2}\\right]_{x^2}^{2x}\\mathrm{d}x"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e009"
+      ],
+      "spoken_text": "看清方括号右边的两个数式。要先代入上限，再减去代入下限所得的整个值。",
+      "tts_text": "看清方括号右边的两个数式。要先代入上限，再减去代入下限所得的整个值。",
+      "subtitle_text": "看清方括号右边的两个数式。要先代入上限，再减去代入下限所得的整个值。",
+      "pause_after_ms": 360,
+      "bindings": [],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "取上限二 x，下限 x 平方，作差。",
+      "source_refs": [
+        "p3_12"
+      ],
+      "review_status": "draft",
+      "step_role": "observe",
+      "teaching_goal": "辨认代入顺序",
+      "confirmed_math": "辨认代入顺序",
+      "board_steps": [],
+      "visual_policy": "observe",
+      "visible_refs": [
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/base/right"
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/base"
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sub/0/sup"
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/0"
+        },
+        {
+          "element_id": "e009",
+          "object_id": "e009/2/sup/1"
+        }
+      ]
+    },
+    {
+      "id": "p3_13",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "=\\int_0^2(4x^2-x^3-\\frac12x^4)\\,dx",
+      "source_latex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+      "ir_sources": [
+        {
+          "element_id": "e010",
+          "content": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+          "source_latex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e010"
+      ],
+      "spoken_text": "接下来，对 x 从零到二积分。代入上限，两项合起来是四倍的 x 平方。减去下限的值，先减 x 的三次方，还要减去 x 四次方的一半。",
+      "tts_text": "接下来，对 x 从零到二积分。代入上限，两项合起来是四倍的 x 平方。减去下限的值，先减 x 的三次方，还要减去 x 四次方的一半。",
+      "subtitle_text": "接下来，对 x 从零到二积分。代入上限，两项合起来是四倍的 x 平方。减去下限的值，先减 x 的三次方，还要减去 x 四次方的一半。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/0"
+          ],
+          "stroke_ids": [
+            "e010:s1",
+            "e010:s2"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/1/base"
+          ],
+          "stroke_ids": [
+            "e010:s3"
+          ],
+          "semantic": "∫",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/1/sub"
+          ],
+          "stroke_ids": [
+            "e010:s4"
+          ],
+          "semantic": "0",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/1/sup"
+          ],
+          "stroke_ids": [
+            "e010:s5"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/left"
+          ],
+          "stroke_ids": [
+            "e010:s6"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "p3_13"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/0"
+          ],
+          "stroke_ids": [
+            "e010:s7",
+            "e010:s8"
+          ],
+          "semantic": "4",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/1/base"
+          ],
+          "stroke_ids": [
+            "e010:s9",
+            "e010:s10"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/1/sup"
+          ],
+          "stroke_ids": [
+            "e010:s11"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/2"
+          ],
+          "stroke_ids": [
+            "e010:s12"
+          ],
+          "semantic": "-",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/3/base"
+          ],
+          "stroke_ids": [
+            "e010:s13",
+            "e010:s14"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/3/sup"
+          ],
+          "stroke_ids": [
+            "e010:s15"
+          ],
+          "semantic": "3",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/4"
+          ],
+          "stroke_ids": [
+            "e010:s16"
+          ],
+          "semantic": "-",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/5/numerator/0"
+          ],
+          "stroke_ids": [
+            "e010:s17"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/5/denominator/0"
+          ],
+          "stroke_ids": [
+            "e010:s18"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/5/bar"
+          ],
+          "stroke_ids": [
+            "e010:s19"
+          ],
+          "semantic": "fraction_bar",
+          "policy": "silent_attached",
+          "attach_to": "p3_13"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/6/base"
+          ],
+          "stroke_ids": [
+            "e010:s20",
+            "e010:s21"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/body/6/sup"
+          ],
+          "stroke_ids": [
+            "e010:s22",
+            "e010:s23"
+          ],
+          "semantic": "4",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/2/right"
+          ],
+          "stroke_ids": [
+            "e010:s24"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "p3_13"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/3/mathrm/0"
+          ],
+          "stroke_ids": [
+            "e010:s25"
+          ],
+          "semantic": "d",
+          "policy": "semantic_paraphrase"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/4"
+          ],
+          "stroke_ids": [
+            "e010:s26",
+            "e010:s27"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "等于，从零到二，对四 x 平方，减 x 立方，减二分之一 x 的四次方，关于 x 积分。",
+      "source_refs": [
+        "p3_13"
+      ],
+      "review_status": "draft",
+      "step_role": "simplification",
+      "teaching_goal": "上限代入后减整个下限值",
+      "confirmed_math": "=\\int_0^2(4x^2-x^3-\\frac12x^4)\\,dx",
+      "board_steps": [
+        {
+          "board_text": "=∫02(",
+          "anchor_text": "接下来，对 x 从零到二积分",
+          "spoken_span": [
+            0,
+            14
+          ],
+          "binding_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "board_text": "4x2",
+          "anchor_text": "四倍的 x 平方",
+          "spoken_span": [
+            26,
+            34
+          ],
+          "binding_indices": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "board_text": "-",
+          "anchor_text": "减去下限的值，先减 ",
+          "spoken_span": [
+            35,
+            45
+          ],
+          "binding_indices": [
+            8
+          ]
+        },
+        {
+          "board_text": "x3",
+          "anchor_text": "x 的三次方",
+          "spoken_span": [
+            45,
+            51
+          ],
+          "binding_indices": [
+            9,
+            10
+          ]
+        },
+        {
+          "board_text": "-12fraction_barx4)dx",
+          "anchor_text": "还要减去 x 四次方的一半",
+          "spoken_span": [
+            52,
+            65
+          ],
+          "binding_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "积分"
+        }
+      ]
+    },
+    {
+      "id": "p3_14",
+      "page_id": "page_03",
+      "source_file": "input/003/dc2c4530a691913e07453799e2c9134d.png",
+      "source_text": "=\\frac{52}{15}",
+      "source_latex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+      "ir_sources": [
+        {
+          "element_id": "e010",
+          "content": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}.",
+          "source_latex": "=\\int_0^2\\left(4x^2-x^3-\\frac{1}{2}x^4\\right)\\mathrm{d}x=\\frac{52}{15}."
+        }
+      ],
+      "semantic_node_ids": [
+        "page_03/e010"
+      ],
+      "spoken_text": "最后逐项积分，代入二和零，结果是十五分之五十二。",
+      "tts_text": "最后逐项积分，代入二和零，结果是十五分之五十二。",
+      "subtitle_text": "最后逐项积分，代入二和零，结果是十五分之五十二。",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/5"
+          ],
+          "stroke_ids": [
+            "e010:s28",
+            "e010:s29"
+          ],
+          "semantic": "=",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/6/numerator/0"
+          ],
+          "stroke_ids": [
+            "e010:s30"
+          ],
+          "semantic": "5",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/6/numerator/1"
+          ],
+          "stroke_ids": [
+            "e010:s31"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/6/denominator/0"
+          ],
+          "stroke_ids": [
+            "e010:s32"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/6/denominator/1"
+          ],
+          "stroke_ids": [
+            "e010:s33"
+          ],
+          "semantic": "5",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/6/bar"
+          ],
+          "stroke_ids": [
+            "e010:s34"
+          ],
+          "semantic": "fraction_bar",
+          "policy": "silent_attached",
+          "attach_to": "p3_14"
+        },
+        {
+          "element_id": "e010",
+          "object_ids": [
+            "e010/7"
+          ],
+          "stroke_ids": [
+            "e010:s35"
+          ],
+          "semantic": ".",
+          "policy": "silent_attached",
+          "attach_to": "p3_14"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "source_spoken_text": "等于，十五分之五十二。",
+      "source_refs": [
+        "p3_14"
+      ],
+      "review_status": "draft",
+      "step_role": "result",
+      "teaching_goal": "积分的精确值 52/15",
+      "confirmed_math": "=\\frac{52}{15}",
+      "board_steps": [
+        {
+          "board_text": "=",
+          "anchor_text": "最后逐项积分，代入二和零，结果是",
+          "spoken_span": [
+            0,
+            16
+          ],
+          "binding_indices": [
+            0
+          ]
+        },
+        {
+          "board_text": "5215fraction_bar.",
+          "anchor_text": "十五分之五十二",
+          "spoken_span": [
+            16,
+            23
+          ],
+          "binding_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "protected_terms": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "积分"
+        }
+      ]
+    }
+  ]
+}

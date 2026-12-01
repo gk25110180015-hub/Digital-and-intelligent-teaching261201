@@ -1,0 +1,31 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "text": "读作 sigh，接下来。",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3940410,
+      "text": "读作",
+      "start_s": 0.104333,
+      "end_s": 0.498374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4983750,
+      "duration": 3668330,
+      "text": "sigh",
+      "start_s": 0.498375,
+      "end_s": 0.865208
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11369580,
+      "duration": 6793330,
+      "text": "接下来",
+      "start_s": 1.136958,
+      "end_s": 1.816291
+    }
+  ],
+  "rate": "-8%"
+}

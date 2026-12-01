@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "累次积分，是把二重积分，化成两个定积分，依次计算。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "reviewed-term-splice",
+    "provider_version": "1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "measured_term_splice",
+    "source_pcm_sha256": "d44818ac9ed2e257a8431ac1fd1ecc8a1955c8be865868439cbfa6eea1edff45",
+    "source_event_hash": "cc0c3b813ed4bc36b826efa5e4b8fb2619b19b45c269f84097ce809b02ae8cf0"
+  },
+  "cache_key": "ab29de2cd0380c030e3c544fbf424f8ceed49dd8c37f044d6d880690d7f3e1b2",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "累次",
+      "start_s": 0.10433333333333333,
+      "end_s": 0.5527083333333334,
+      "offset": 1043333,
+      "duration": 4483750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.104333,
+      "original_end_s": 0.552708
+    },
+    {
+      "type": "WordBoundary",
+      "text": "积分",
+      "start_s": 0.5662916666666666,
+      "end_s": 1.0825833333333332,
+      "offset": 5662917,
+      "duration": 5162917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.566291,
+      "original_end_s": 1.082582
+    },
+    {
+      "type": "WordBoundary",
+      "text": "是",
+      "start_s": 1.3815416666666667,
+      "end_s": 1.5581666666666667,
+      "offset": 13815417,
+      "duration": 1766250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.381541,
+      "original_end_s": 1.558166
+    },
+    {
+      "type": "WordBoundary",
+      "text": "把",
+      "start_s": 1.5581666666666667,
+      "end_s": 1.707625,
+      "offset": 15581667,
+      "duration": 1494583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.558166,
+      "original_end_s": 1.707624
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二重积分",
+      "start_s": 1.8037916666666667,
+      "end_s": 2.858791666666667,
+      "offset": 18037917,
+      "duration": 10550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二虫积分。",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "bank_token": "double-integral"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "化成",
+      "start_s": 3.0587916666666666,
+      "end_s": 3.7187916666666667,
+      "offset": 30587917,
+      "duration": 6600000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "化成。",
+      "phonemes": "hua4 cheng2",
+      "bank_token": "convert"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "两个",
+      "start_s": 3.7187916666666667,
+      "end_s": 4.013875,
+      "offset": 37187917,
+      "duration": 2950833,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.21575,
+      "original_end_s": 3.514666
+    },
+    {
+      "type": "WordBoundary",
+      "text": "定",
+      "start_s": 4.027458333333334,
+      "end_s": 4.258416666666666,
+      "offset": 40274583,
+      "duration": 2309583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.52825,
+      "original_end_s": 3.759208
+    },
+    {
+      "type": "WordBoundary",
+      "text": "积分",
+      "start_s": 4.2584583333333335,
+      "end_s": 4.77475,
+      "offset": 42584583,
+      "duration": 5162917,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.75925,
+      "original_end_s": 4.275541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "依次",
+      "start_s": 5.032916666666667,
+      "end_s": 5.39975,
+      "offset": 50329167,
+      "duration": 3668333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.533708,
+      "original_end_s": 4.900541
+    },
+    {
+      "type": "WordBoundary",
+      "text": "计算",
+      "start_s": 5.413333333333333,
+      "end_s": 5.943208333333334,
+      "offset": 54133333,
+      "duration": 5298750,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 4.914125,
+      "original_end_s": 5.444
+    }
+  ],
+  "events_sha256": "cc0c3b813ed4bc36b826efa5e4b8fb2619b19b45c269f84097ce809b02ae8cf0",
+  "metrics": {
+    "audio_sha256": "1cb80d9ff9eeb8b5142d02e365ac905c16178846bb02fb5aa52e756a52019728",
+    "pcm_sha256": "d44818ac9ed2e257a8431ac1fd1ecc8a1955c8be865868439cbfa6eea1edff45",
+    "sample_rate": 24000,
+    "sample_count": 157709,
+    "duration_s": 6.571208333333334,
+    "peak_dbfs": -3.2457,
+    "clipped_samples": 0
+  }
+}

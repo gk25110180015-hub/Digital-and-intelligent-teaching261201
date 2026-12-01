@@ -1,0 +1,557 @@
+{
+  "movies": [
+    {
+      "filename": "page_01.mp4",
+      "sha256": "cbea9851db0660f6442021c350d82e1cb5760d0b7d7882aab32855fe5c400eba",
+      "decoded_samples": 3306496
+    }
+  ],
+  "sample_rate": 24000,
+  "method": "32 ms LPC-14 log spectral envelopes, 5 ms hop, periodic high-energy frames, three relative time bins, 19 triangular bands; RMS dB distance to two AY vs two IY controls. This measures acoustic resemblance, not phonetic correctness. No human rating.",
+  "controls": {
+    "reference-feed": {
+      "voiced_frames": 38,
+      "formants_hz": [
+        [
+          327.0,
+          1349.0
+        ],
+        [
+          320.0,
+          2799.0
+        ],
+        [
+          324.0,
+          2214.0
+        ]
+      ],
+      "ay_rms_db": 11.13,
+      "iy_rms_db": 3.5
+    },
+    "reference-feet": {
+      "voiced_frames": 34,
+      "formants_hz": [
+        [
+          352.0,
+          2042.0
+        ],
+        [
+          324.0,
+          2731.0
+        ],
+        [
+          297.0,
+          3003.0
+        ]
+      ],
+      "ay_rms_db": 11.69,
+      "iy_rms_db": 3.5
+    },
+    "reference-fight": {
+      "voiced_frames": 44,
+      "formants_hz": [
+        [
+          631.0,
+          1146.0
+        ],
+        [
+          620.0,
+          1221.0
+        ],
+        [
+          473.0,
+          2506.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.45
+    },
+    "reference-five": {
+      "voiced_frames": 54,
+      "formants_hz": [
+        [
+          689.0,
+          1020.0
+        ],
+        [
+          641.0,
+          1106.0
+        ],
+        [
+          557.0,
+          2259.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.38
+    }
+  },
+  "windows": [
+    {
+      "id": "p1_07-9",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        9,
+        12
+      ],
+      "rule": {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "7d4554b946d6a040f4903f91515fa5e506053f891c96e597ab4c2d5507ee2661",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        932046,
+        937806
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 22,
+        "formants_hz": [
+          [
+            908.0,
+            1784.0
+          ],
+          [
+            919.0,
+            1817.0
+          ],
+          [
+            806.0,
+            3382.0
+          ]
+        ],
+        "ay_rms_db": 5.9,
+        "iy_rms_db": 13.37
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_07-38",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        38,
+        41
+      ],
+      "rule": {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "7d4554b946d6a040f4903f91515fa5e506053f891c96e597ab4c2d5507ee2661",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1042926,
+        1048206
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 24,
+        "formants_hz": [
+          [
+            771.0,
+            1920.0
+          ],
+          [
+            776.0,
+            1563.0
+          ],
+          [
+            714.0,
+            1104.0
+          ]
+        ],
+        "ay_rms_db": 6.38,
+        "iy_rms_db": 12.31
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-30",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "1c941fc748359a207d11a622e4c26937b71823ace70801f11ecb88b5a4d7c39e",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1377913,
+        1382953
+      ],
+      "correlation": 0.99997,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 12,
+        "formants_hz": [
+          [
+            602.0,
+            914.0
+          ],
+          [
+            617.0,
+            963.0
+          ],
+          [
+            608.0,
+            1000.0
+          ]
+        ],
+        "ay_rms_db": 6.02,
+        "iy_rms_db": 12.31
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-53",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        53,
+        56
+      ],
+      "rule": {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "1c941fc748359a207d11a622e4c26937b71823ace70801f11ecb88b5a4d7c39e",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        1487353,
+        1491673
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 10,
+        "formants_hz": [
+          [
+            742.0,
+            1753.0
+          ],
+          [
+            778.0,
+            1837.0
+          ],
+          [
+            767.0,
+            1017.0
+          ]
+        ],
+        "ay_rms_db": 7.19,
+        "iy_rms_db": 13.34
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-13",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        13,
+        16
+      ],
+      "rule": {
+        "start": 13,
+        "end": 16,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0f79fc06f969c3142171c3149c16a233f6e02d582c17fd25e2f4a6ec2a721350",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        2159603,
+        2163683
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 11,
+        "formants_hz": [
+          [
+            581.0,
+            1749.0
+          ],
+          [
+            709.0,
+            1918.0
+          ],
+          [
+            753.0,
+            1987.0
+          ]
+        ],
+        "ay_rms_db": 7.22,
+        "iy_rms_db": 12.31
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-30",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0f79fc06f969c3142171c3149c16a233f6e02d582c17fd25e2f4a6ec2a721350",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        2239763,
+        2244563
+      ],
+      "correlation": 0.99998,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 10,
+        "formants_hz": [
+          [
+            725.0,
+            1919.0
+          ],
+          [
+            726.0,
+            2028.0
+          ],
+          [
+            733.0,
+            2150.0
+          ]
+        ],
+        "ay_rms_db": 6.28,
+        "iy_rms_db": 11.64
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-44",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        44,
+        47
+      ],
+      "rule": {
+        "start": 44,
+        "end": 47,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0ee0514fb8d9a2edea35e36ddc2e55b54a8e55a05bf238397d806ea23d840622",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        3054030,
+        3058830
+      ],
+      "correlation": 0.99999,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 16,
+        "formants_hz": [
+          [
+            736.0,
+            1829.0
+          ],
+          [
+            714.0,
+            974.0
+          ],
+          [
+            928.0,
+            2431.0
+          ]
+        ],
+        "ay_rms_db": 7.13,
+        "iy_rms_db": 13.07
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-61",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        61,
+        64
+      ],
+      "rule": {
+        "start": 61,
+        "end": 64,
+        "text": "phi",
+        "kind": "cmu",
+        "value": "F AY1",
+        "glyph": "φ",
+        "letter": "phi",
+        "canonical_glyph": "φ",
+        "ssml_surface": "phi"
+      },
+      "request_hash": "0ee0514fb8d9a2edea35e36ddc2e55b54a8e55a05bf238397d806ea23d840622",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "数学符号 phi 读成英语的一个音节 /faɪ/。开头只发短促的清辅音 /f/，随后紧接 fly 的双元音 /aɪ/，略去 fly 中的 /l/。保持连读，仅朗读正文。"
+        ],
+        "speed": 0.92
+      },
+      "encoded_window_samples": [
+        3119550,
+        3124110
+      ],
+      "correlation": 0.99999,
+      "boundary_source": "provider",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 16,
+        "formants_hz": [
+          [
+            789.0,
+            1970.0
+          ],
+          [
+            834.0,
+            2356.0
+          ],
+          [
+            779.0,
+            1082.0
+          ]
+        ],
+        "ay_rms_db": 6.58,
+        "iy_rms_db": 12.02
+      },
+      "nearer_vowel": "AY"
+    }
+  ],
+  "occurrences": 8,
+  "human_listening": "pending"
+}

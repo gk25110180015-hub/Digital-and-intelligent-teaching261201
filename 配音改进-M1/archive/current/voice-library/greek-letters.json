@@ -1,0 +1,451 @@
+{
+  "alphabet": "arpabet",
+  "letters": [
+    {
+      "name": "alpha",
+      "lower": "α",
+      "upper": "Α",
+      "variants": [],
+      "english_phones": "AE1 L F AH0",
+      "tex_commands": [
+        "\\alpha"
+      ],
+      "pronunciation": {
+        "term_id": "alpha",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "AE1 L F AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "beta",
+      "lower": "β",
+      "upper": "Β",
+      "variants": [],
+      "english_phones": "B EY1 T AH0",
+      "tex_commands": [
+        "\\beta"
+      ],
+      "pronunciation": {
+        "term_id": "beta",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "B EY1 T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "gamma",
+      "lower": "γ",
+      "upper": "Γ",
+      "variants": [],
+      "english_phones": "G AE1 M AH0",
+      "tex_commands": [
+        "\\gamma",
+        "\\Gamma"
+      ],
+      "pronunciation": {
+        "term_id": "gamma",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "G AE1 M AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "delta",
+      "lower": "δ",
+      "upper": "Δ",
+      "variants": [],
+      "english_phones": "D EH1 L T AH0",
+      "tex_commands": [
+        "\\delta",
+        "\\Delta"
+      ],
+      "pronunciation": {
+        "term_id": "delta",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "D EH1 L T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "epsilon",
+      "lower": "ε",
+      "upper": "Ε",
+      "variants": [
+        "ϵ"
+      ],
+      "english_phones": "EH1 P S AH0 L AA2 N",
+      "tex_commands": [
+        "\\epsilon",
+        "\\varepsilon"
+      ],
+      "pronunciation": {
+        "term_id": "epsilon",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "EH1 P S AH0 L AA2 N",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "zeta",
+      "lower": "ζ",
+      "upper": "Ζ",
+      "variants": [],
+      "english_phones": "Z EY1 T AH0",
+      "tex_commands": [
+        "\\zeta"
+      ],
+      "pronunciation": {
+        "term_id": "zeta",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "Z EY1 T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "eta",
+      "lower": "η",
+      "upper": "Η",
+      "variants": [],
+      "english_phones": null,
+      "tex_commands": [
+        "\\eta"
+      ],
+      "pronunciation": {
+        "term_id": "eta",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "EY1 T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "theta",
+      "lower": "θ",
+      "upper": "Θ",
+      "variants": [
+        "ϑ"
+      ],
+      "english_phones": "TH EY1 T AH0",
+      "tex_commands": [
+        "\\theta",
+        "\\vartheta",
+        "\\Theta"
+      ],
+      "pronunciation": {
+        "term_id": "theta",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "TH EY1 T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "iota",
+      "lower": "ι",
+      "upper": "Ι",
+      "variants": [],
+      "english_phones": "AY2 OW1 T AH0",
+      "tex_commands": [
+        "\\iota"
+      ],
+      "pronunciation": {
+        "term_id": "iota",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "AY2 OW1 T AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "kappa",
+      "lower": "κ",
+      "upper": "Κ",
+      "variants": [
+        "ϰ"
+      ],
+      "english_phones": "K AE1 P AH0",
+      "tex_commands": [
+        "\\kappa",
+        "\\varkappa"
+      ],
+      "pronunciation": {
+        "term_id": "kappa",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "K AE1 P AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "lambda",
+      "lower": "λ",
+      "upper": "Λ",
+      "variants": [],
+      "english_phones": "L AE1 M D AH0",
+      "tex_commands": [
+        "\\lambda",
+        "\\Lambda"
+      ],
+      "pronunciation": {
+        "term_id": "lambda",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "L AE1 M D AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "mu",
+      "lower": "μ",
+      "upper": "Μ",
+      "variants": [],
+      "english_phones": "M UW1",
+      "tex_commands": [
+        "\\mu"
+      ],
+      "pronunciation": {
+        "term_id": "mu",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "M Y UW1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "nu",
+      "lower": "ν",
+      "upper": "Ν",
+      "variants": [],
+      "english_phones": "N UW1",
+      "tex_commands": [
+        "\\nu"
+      ],
+      "pronunciation": {
+        "term_id": "nu",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "N UW1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "xi",
+      "lower": "ξ",
+      "upper": "Ξ",
+      "variants": [],
+      "english_phones": null,
+      "tex_commands": [
+        "\\xi",
+        "\\Xi"
+      ],
+      "pronunciation": {
+        "term_id": "xi",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "Z IY1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "omicron",
+      "lower": "ο",
+      "upper": "Ο",
+      "variants": [],
+      "english_phones": null,
+      "tex_commands": [
+        "\\omicron"
+      ],
+      "pronunciation": {
+        "term_id": "omicron",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "AA1 M IH0 K R AA2 N",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "pi",
+      "lower": "π",
+      "upper": "Π",
+      "variants": [
+        "ϖ"
+      ],
+      "english_phones": "P AY1",
+      "tex_commands": [
+        "\\pi",
+        "\\varpi",
+        "\\Pi"
+      ],
+      "pronunciation": {
+        "term_id": "pi",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "P AY1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "rho",
+      "lower": "ρ",
+      "upper": "Ρ",
+      "variants": [
+        "ϱ"
+      ],
+      "english_phones": "R OW1",
+      "tex_commands": [
+        "\\rho",
+        "\\varrho"
+      ],
+      "pronunciation": {
+        "term_id": "rho",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "R OW1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "sigma",
+      "lower": "σ",
+      "upper": "Σ",
+      "variants": [
+        "ς"
+      ],
+      "english_phones": "S IH1 G M AH0",
+      "tex_commands": [
+        "\\sigma",
+        "\\varsigma",
+        "\\Sigma"
+      ],
+      "pronunciation": {
+        "term_id": "sigma",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "S IH1 G M AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "tau",
+      "lower": "τ",
+      "upper": "Τ",
+      "variants": [],
+      "english_phones": null,
+      "tex_commands": [
+        "\\tau"
+      ],
+      "pronunciation": {
+        "term_id": "tau",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "T AW1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "upsilon",
+      "lower": "υ",
+      "upper": "Υ",
+      "variants": [],
+      "english_phones": null,
+      "tex_commands": [
+        "\\upsilon",
+        "\\Upsilon"
+      ],
+      "pronunciation": {
+        "term_id": "upsilon",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "AH1 P S IH0 L AA2 N",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "phi",
+      "lower": "φ",
+      "upper": "Φ",
+      "variants": [
+        "ϕ"
+      ],
+      "english_phones": "F AY1",
+      "tex_commands": [
+        "\\phi",
+        "\\varphi",
+        "\\Phi"
+      ],
+      "pronunciation": {
+        "term_id": "phi",
+        "language": "en-US",
+        "alphabet": "ipa",
+        "phonemes": "faɪ",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "chi",
+      "lower": "χ",
+      "upper": "Χ",
+      "variants": [],
+      "english_phones": "K AY1",
+      "tex_commands": [
+        "\\chi"
+      ],
+      "pronunciation": {
+        "term_id": "chi",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "K AY1",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "psi",
+      "lower": "ψ",
+      "upper": "Ψ",
+      "variants": [],
+      "english_phones": "S AY1",
+      "tex_commands": [
+        "\\psi",
+        "\\Psi"
+      ],
+      "pronunciation": {
+        "term_id": "psi",
+        "language": "en-US",
+        "alphabet": "ipa",
+        "phonemes": "saɪ",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    },
+    {
+      "name": "omega",
+      "lower": "ω",
+      "upper": "Ω",
+      "variants": [],
+      "english_phones": "OW0 M EH1 G AH0",
+      "tex_commands": [
+        "\\omega",
+        "\\Omega"
+      ],
+      "pronunciation": {
+        "term_id": "omega",
+        "language": "en-US",
+        "alphabet": "arpabet",
+        "phonemes": "OW0 M EH1 G AH0",
+        "voice": "zh-CN-XiaoxiaoNeural"
+      }
+    }
+  ],
+  "version": "2026-11-25-zh-female-greek-v1",
+  "sources": [
+    "https://www.cs.utexas.edu/~flame/tmp/chapter01-learn-the-greek-alphabet.html",
+    "https://people.bath.ac.uk/ensdasr/greekletters.pdf",
+    "https://www.mines.edu/greek-life/wp-content/uploads/sites/107/2021/02/NPC-Manual-of-Information_2021.pdf"
+  ]
+}

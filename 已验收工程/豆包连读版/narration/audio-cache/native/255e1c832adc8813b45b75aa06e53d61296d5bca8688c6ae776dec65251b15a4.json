@@ -1,0 +1,461 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "有了交点，就可以用不等式表示这块区域了。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "e48c758052ed996afa38a900717f223803fc1441f34521cfe3af60f0a397e139",
+    "pcm_sha256": "8a9a6aab2871cadb699f455c64e76ab5fca4227c2efa624695678631342bcf69",
+    "sample_rate": 24000,
+    "sample_count": 93980,
+    "duration_s": 3.9158333333333335,
+    "peak_dbfs": -5.9936,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "有",
+        "start_ms": 65,
+        "end_ms": 265,
+        "source": "provider"
+      },
+      {
+        "text": "了",
+        "start_ms": 265,
+        "end_ms": 365,
+        "source": "provider"
+      },
+      {
+        "text": "交",
+        "start_ms": 365,
+        "end_ms": 665,
+        "source": "provider"
+      },
+      {
+        "text": "点，",
+        "start_ms": 665,
+        "end_ms": 925,
+        "source": "provider"
+      },
+      {
+        "text": "就",
+        "start_ms": 1095,
+        "end_ms": 1275,
+        "source": "provider"
+      },
+      {
+        "text": "可",
+        "start_ms": 1275,
+        "end_ms": 1445,
+        "source": "provider"
+      },
+      {
+        "text": "以",
+        "start_ms": 1445,
+        "end_ms": 1595,
+        "source": "provider"
+      },
+      {
+        "text": "用",
+        "start_ms": 1595,
+        "end_ms": 1735,
+        "source": "provider"
+      },
+      {
+        "text": "不",
+        "start_ms": 1735,
+        "end_ms": 1875,
+        "source": "provider"
+      },
+      {
+        "text": "等",
+        "start_ms": 1875,
+        "end_ms": 2035,
+        "source": "provider"
+      },
+      {
+        "text": "式",
+        "start_ms": 2035,
+        "end_ms": 2355,
+        "source": "provider"
+      },
+      {
+        "text": "表",
+        "start_ms": 2355,
+        "end_ms": 2515,
+        "source": "provider"
+      },
+      {
+        "text": "示",
+        "start_ms": 2515,
+        "end_ms": 2695,
+        "source": "provider"
+      },
+      {
+        "text": "这",
+        "start_ms": 2695,
+        "end_ms": 2825,
+        "source": "provider"
+      },
+      {
+        "text": "块",
+        "start_ms": 2825,
+        "end_ms": 2975,
+        "source": "provider"
+      },
+      {
+        "text": "区",
+        "start_ms": 2975,
+        "end_ms": 3365,
+        "source": "provider"
+      },
+      {
+        "text": "域",
+        "start_ms": 3365,
+        "end_ms": 3405,
+        "source": "provider"
+      },
+      {
+        "text": "了。",
+        "start_ms": 3405,
+        "end_ms": 3615,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "8a9a6aab2871cadb699f455c64e76ab5fca4227c2efa624695678631342bcf69",
+  "events": [
+    {
+      "text": "有",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.065,
+      "end_s": 0.265
+    },
+    {
+      "text": "了",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.265,
+      "end_s": 0.365
+    },
+    {
+      "text": "交",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.365,
+      "end_s": 0.665
+    },
+    {
+      "text": "点",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.665,
+      "end_s": 0.925
+    },
+    {
+      "text": "就",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 1.095,
+      "end_s": 1.275
+    },
+    {
+      "text": "可",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 1.275,
+      "end_s": 1.445
+    },
+    {
+      "text": "以",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.445,
+      "end_s": 1.595
+    },
+    {
+      "text": "用",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.595,
+      "end_s": 1.735
+    },
+    {
+      "text": "不",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.735,
+      "end_s": 1.875
+    },
+    {
+      "text": "等",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 1.875,
+      "end_s": 2.035
+    },
+    {
+      "text": "式",
+      "spoken_span": [
+        11,
+        12
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 2.035,
+      "end_s": 2.355
+    },
+    {
+      "text": "表",
+      "spoken_span": [
+        12,
+        13
+      ],
+      "provider_event_span": [
+        11,
+        12
+      ],
+      "provider_normalized_span": [
+        11,
+        12
+      ],
+      "start_s": 2.355,
+      "end_s": 2.515
+    },
+    {
+      "text": "示",
+      "spoken_span": [
+        13,
+        14
+      ],
+      "provider_event_span": [
+        12,
+        13
+      ],
+      "provider_normalized_span": [
+        12,
+        13
+      ],
+      "start_s": 2.515,
+      "end_s": 2.695
+    },
+    {
+      "text": "这",
+      "spoken_span": [
+        14,
+        15
+      ],
+      "provider_event_span": [
+        13,
+        14
+      ],
+      "provider_normalized_span": [
+        13,
+        14
+      ],
+      "start_s": 2.695,
+      "end_s": 2.825
+    },
+    {
+      "text": "块",
+      "spoken_span": [
+        15,
+        16
+      ],
+      "provider_event_span": [
+        14,
+        15
+      ],
+      "provider_normalized_span": [
+        14,
+        15
+      ],
+      "start_s": 2.825,
+      "end_s": 2.975
+    },
+    {
+      "text": "区",
+      "spoken_span": [
+        16,
+        17
+      ],
+      "provider_event_span": [
+        15,
+        16
+      ],
+      "provider_normalized_span": [
+        15,
+        16
+      ],
+      "start_s": 2.975,
+      "end_s": 3.365
+    },
+    {
+      "text": "域",
+      "spoken_span": [
+        17,
+        18
+      ],
+      "provider_event_span": [
+        16,
+        17
+      ],
+      "provider_normalized_span": [
+        16,
+        17
+      ],
+      "start_s": 3.365,
+      "end_s": 3.405
+    },
+    {
+      "text": "了",
+      "spoken_span": [
+        18,
+        19
+      ],
+      "provider_event_span": [
+        17,
+        18
+      ],
+      "provider_normalized_span": [
+        17,
+        18
+      ],
+      "start_s": 3.405,
+      "end_s": 3.615
+    }
+  ],
+  "events_sha256": "27dc80cb2ca667416681627bc67662529c8b8c32e13c551c8788b3d675c49b98",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "de974041602f21997711748f7c43dc9174a1fc20b7c8b6d9eb99653425b63d02"
+}

@@ -1,0 +1,573 @@
+{
+  "movies": [
+    {
+      "filename": "page_01.mp4",
+      "sha256": "83cb4aad1d273ba7a5c6673208111a4640d612fdb2758d10bd5e3dace5961777",
+      "decoded_samples": 3472384
+    }
+  ],
+  "sample_rate": 24000,
+  "method": "32 ms LPC-14 log spectral envelopes, 5 ms hop, periodic high-energy frames, three relative time bins, 19 triangular bands; RMS dB distance to two AY vs two IY controls. This measures acoustic resemblance, not phonetic correctness. No human rating.",
+  "controls": {
+    "reference-feed": {
+      "voiced_frames": 38,
+      "formants_hz": [
+        [
+          327.0,
+          1349.0
+        ],
+        [
+          320.0,
+          2799.0
+        ],
+        [
+          324.0,
+          2214.0
+        ]
+      ],
+      "ay_rms_db": 11.13,
+      "iy_rms_db": 3.5
+    },
+    "reference-feet": {
+      "voiced_frames": 34,
+      "formants_hz": [
+        [
+          352.0,
+          2042.0
+        ],
+        [
+          324.0,
+          2731.0
+        ],
+        [
+          297.0,
+          3003.0
+        ]
+      ],
+      "ay_rms_db": 11.69,
+      "iy_rms_db": 3.5
+    },
+    "reference-fight": {
+      "voiced_frames": 44,
+      "formants_hz": [
+        [
+          631.0,
+          1146.0
+        ],
+        [
+          620.0,
+          1221.0
+        ],
+        [
+          473.0,
+          2506.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.45
+    },
+    "reference-five": {
+      "voiced_frames": 54,
+      "formants_hz": [
+        [
+          689.0,
+          1020.0
+        ],
+        [
+          641.0,
+          1106.0
+        ],
+        [
+          557.0,
+          2259.0
+        ]
+      ],
+      "ay_rms_db": 4.04,
+      "iy_rms_db": 11.38
+    }
+  },
+  "windows": [
+    {
+      "id": "p1_07-9",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        9,
+        12
+      ],
+      "request_hash": "dc1ecebb927e9f9f7b60fe4e1a66670c78a276a4e0a7f08b366e18da4032197c",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 9,
+        "end": 12,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        925446,
+        939006
+      ],
+      "correlation": 0.99977,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "789ac95f7ea19101551ddb592b3e0b6153627c5de747b473cd2b4fc204c7e273",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 60,
+        "formants_hz": [
+          [
+            787.0,
+            1468.0
+          ],
+          [
+            986.0,
+            1585.0
+          ],
+          [
+            282.0,
+            2556.0
+          ]
+        ],
+        "ay_rms_db": 6.08,
+        "iy_rms_db": 12.04
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_07-38",
+      "film": "page_01.mp4",
+      "cue": "p1_07",
+      "phrase": "对每个这样的 x，phi 一在 x 处的值小于等于 y，而 y 又小于等于 phi 二在 x 处的值。",
+      "spoken_span": [
+        38,
+        41
+      ],
+      "request_hash": "dc1ecebb927e9f9f7b60fe4e1a66670c78a276a4e0a7f08b366e18da4032197c",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 38,
+        "end": 41,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        1062246,
+        1075566
+      ],
+      "correlation": 0.99985,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "4bebd604f3ff79b7709d97d0a188385b6de2c8a2b26b12c4bdfc86cbd6aa5423",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 56,
+        "formants_hz": [
+          [
+            697.0,
+            1479.0
+          ],
+          [
+            820.0,
+            1674.0
+          ],
+          [
+            280.0,
+            2499.0
+          ]
+        ],
+        "ay_rms_db": 5.72,
+        "iy_rms_db": 11.48
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-30",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "request_hash": "e352cc53d47361420a179fff655e8f4e952c2a5352ca0d778679f42bec425664",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        1417930,
+        1431370
+      ],
+      "correlation": 0.99994,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "50437c60548fad4fd412ff113283dfe001ba35a8129499dcb68940817d6ebb54",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 56,
+        "formants_hz": [
+          [
+            696.0,
+            1271.0
+          ],
+          [
+            777.0,
+            1229.0
+          ],
+          [
+            276.0,
+            2538.0
+          ]
+        ],
+        "ay_rms_db": 5.42,
+        "iy_rms_db": 11.66
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_09-53",
+      "film": "page_01.mp4",
+      "cue": "p1_09",
+      "phrase": "固定 x 后，想象过这里画一条竖线。沿着竖线，y 从下边界 phi 一在 x 处的值出发，一直取到上边界 phi 二在 x 处的值。",
+      "spoken_span": [
+        53,
+        56
+      ],
+      "request_hash": "e352cc53d47361420a179fff655e8f4e952c2a5352ca0d778679f42bec425664",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 53,
+        "end": 56,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        1525210,
+        1539370
+      ],
+      "correlation": 0.99986,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "bdc31b89d29d556f5302b9e40e8a9fa38cc40317a443003d0d90222711e2dfb7",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 60,
+        "formants_hz": [
+          [
+            677.0,
+            1472.0
+          ],
+          [
+            751.0,
+            1551.0
+          ],
+          [
+            266.0,
+            2525.0
+          ]
+        ],
+        "ay_rms_db": 5.55,
+        "iy_rms_db": 11.01
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-13",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        13,
+        16
+      ],
+      "request_hash": "0b1652bd58e61977ea4feb9074bb9cb97b9bb575542edade69f20cbdd2aec565",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 13,
+        "end": 16,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        2214878,
+        2228678
+      ],
+      "correlation": 0.99991,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "a745a7ecda61a4349ecb2e4144509de4bee0676557c466b59c2f809b0716b4b6",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 59,
+        "formants_hz": [
+          [
+            698.0,
+            1470.0
+          ],
+          [
+            757.0,
+            1227.0
+          ],
+          [
+            284.0,
+            2552.0
+          ]
+        ],
+        "ay_rms_db": 5.97,
+        "iy_rms_db": 11.48
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_13-30",
+      "film": "page_01.mp4",
+      "cue": "p1_13",
+      "phrase": "括号里是内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。被积函数是 f，这一步对 y 积分，再在括号外对 x 积分。",
+      "spoken_span": [
+        30,
+        33
+      ],
+      "request_hash": "0b1652bd58e61977ea4feb9074bb9cb97b9bb575542edade69f20cbdd2aec565",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 30,
+        "end": 33,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        2304998,
+        2318438
+      ],
+      "correlation": 0.99993,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "2010afde37e250c7a8e050f0dc5c39b696cf14a074bb8c3f4671492a1580e42d",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 58,
+        "formants_hz": [
+          [
+            650.0,
+            1484.0
+          ],
+          [
+            760.0,
+            1437.0
+          ],
+          [
+            294.0,
+            2564.0
+          ]
+        ],
+        "ay_rms_db": 6.33,
+        "iy_rms_db": 11.4
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-44",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        44,
+        47
+      ],
+      "request_hash": "2f61cc3c7e1b35e65082d127b9357200cb2ca47aa231c3f9f7f0166714f325b3",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 44,
+        "end": 47,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        3156291,
+        3169491
+      ],
+      "correlation": 0.99985,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "1d90050fd6a76f13c4001ff0855e2fb1315b0a045d72958eb0784cc91e5ed739",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 57,
+        "formants_hz": [
+          [
+            715.0,
+            1460.0
+          ],
+          [
+            826.0,
+            1351.0
+          ],
+          [
+            292.0,
+            2541.0
+          ]
+        ],
+        "ay_rms_db": 6.18,
+        "iy_rms_db": 11.55
+      },
+      "nearer_vowel": "AY"
+    },
+    {
+      "id": "p1_16-61",
+      "film": "page_01.mp4",
+      "cue": "p1_16",
+      "phrase": "右边先写从 a 到 b 的积分，把外层的微分 d x 写在前面。接着写内层积分，下限是 phi 一在 x 处的值，上限是 phi 二在 x 处的值。对 f 先积 y，这个计算次序和上一行一样。",
+      "spoken_span": [
+        61,
+        64
+      ],
+      "request_hash": "2f61cc3c7e1b35e65082d127b9357200cb2ca47aa231c3f9f7f0166714f325b3",
+      "voice": "multi_female_tuanzi_v3_uranus_bigtts",
+      "rate": "-8%",
+      "voice_settings": {
+        "instructions": [
+          "用普通话向大学生讲解数学，语气自然，读准变量和术语。",
+          "讲到数学字母 phi 时只读一个音节，先发清辅音 f，再滑向英文 eye 的双元音，与 sigh 押韵。"
+        ],
+        "speed": 0.92
+      },
+      "actual_realization": "context_matched_approved_syllable",
+      "original_submitted_rule": {
+        "start": 61,
+        "end": 64,
+        "text": "phi",
+        "kind": "alias",
+        "value": "fye"
+      },
+      "donor_pcm_sha256": "1fb36f6a11ccff680d41c42f1b4669bb2c85f6cd2a6573b4a3096295aa505ed0",
+      "target_ipa": "faɪ",
+      "reading_record": "phi/en-fai",
+      "encoded_window_samples": [
+        3250371,
+        3264291
+      ],
+      "correlation": 0.99988,
+      "boundary_source": "term_pcm_splice",
+      "realized_pcm_sha256": "da90f2802bd011f54566f75398ab09205bf1a8c8981c9f6396ca1f7a487cc264",
+      "source_pronunciation_verdict": "user_confirmed",
+      "status": "measured",
+      "acoustics": {
+        "voiced_frames": 61,
+        "formants_hz": [
+          [
+            706.0,
+            1534.0
+          ],
+          [
+            862.0,
+            1446.0
+          ],
+          [
+            284.0,
+            2543.0
+          ]
+        ],
+        "ay_rms_db": 5.7,
+        "iy_rms_db": 11.53
+      },
+      "nearer_vowel": "AY"
+    }
+  ],
+  "occurrences": 8,
+  "human_listening": "pending"
+}

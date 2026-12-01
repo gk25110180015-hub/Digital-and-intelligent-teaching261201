@@ -1,0 +1,363 @@
+[
+  {
+    "name": "alpha",
+    "tex": "\\alpha",
+    "spoken": "alpha。",
+    "recording": "alpha-fbbf1e6fff74c099",
+    "phonemes": "AE1 L F AH0",
+    "samples": 13800,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "α",
+      "Α",
+      "\\alpha"
+    ]
+  },
+  {
+    "name": "beta",
+    "tex": "\\beta",
+    "spoken": "beta。",
+    "recording": "beta-d3d89b63e2e36919",
+    "phonemes": "B EY1 T AH0",
+    "samples": 12120,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "β",
+      "Β",
+      "\\beta"
+    ]
+  },
+  {
+    "name": "gamma",
+    "tex": "\\gamma",
+    "spoken": "gamma。",
+    "recording": "gamma-076d49edfa6f5121",
+    "phonemes": "G AE1 M AH0",
+    "samples": 12120,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "γ",
+      "Γ",
+      "\\gamma",
+      "\\Gamma"
+    ]
+  },
+  {
+    "name": "delta",
+    "tex": "\\delta",
+    "spoken": "delta。",
+    "recording": "delta-717dea5899d7472c",
+    "phonemes": "D EH1 L T AH0",
+    "samples": 14040,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "δ",
+      "Δ",
+      "\\delta",
+      "\\Delta"
+    ]
+  },
+  {
+    "name": "epsilon",
+    "tex": "\\epsilon",
+    "spoken": "epsilon。",
+    "recording": "epsilon-ff19fe29f1ec788b",
+    "phonemes": "EH1 P S AH0 L AA2 N",
+    "samples": 15960,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ε",
+      "Ε",
+      "ϵ",
+      "\\epsilon",
+      "\\varepsilon"
+    ]
+  },
+  {
+    "name": "zeta",
+    "tex": "\\zeta",
+    "spoken": "zeta。",
+    "recording": "zeta-a3dea857719aecf8",
+    "phonemes": "Z EY1 T AH0",
+    "samples": 13560,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ζ",
+      "Ζ",
+      "\\zeta"
+    ]
+  },
+  {
+    "name": "eta",
+    "tex": "\\eta",
+    "spoken": "eta。",
+    "recording": "eta-131c43c50af83343",
+    "phonemes": "EY1 T AH0",
+    "samples": 11400,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "η",
+      "Η",
+      "\\eta"
+    ]
+  },
+  {
+    "name": "theta",
+    "tex": "\\theta",
+    "spoken": "theta。",
+    "recording": "theta-184c9d43c5c6e44c",
+    "phonemes": "TH EY1 T AH0",
+    "samples": 13800,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "θ",
+      "Θ",
+      "ϑ",
+      "\\theta",
+      "\\vartheta",
+      "\\Theta"
+    ]
+  },
+  {
+    "name": "iota",
+    "tex": "\\iota",
+    "spoken": "iota。",
+    "recording": "iota-7b6efbfa487952b7",
+    "phonemes": "AY2 OW1 T AH0",
+    "samples": 15480,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ι",
+      "Ι",
+      "\\iota"
+    ]
+  },
+  {
+    "name": "kappa",
+    "tex": "\\kappa",
+    "spoken": "kappa。",
+    "recording": "kappa-bfd3c31efb5e809c",
+    "phonemes": "K AE1 P AH0",
+    "samples": 12600,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "κ",
+      "Κ",
+      "ϰ",
+      "\\kappa",
+      "\\varkappa"
+    ]
+  },
+  {
+    "name": "lambda",
+    "tex": "\\lambda",
+    "spoken": "lambda。",
+    "recording": "lambda-1a7f8df055651991",
+    "phonemes": "L AE1 M D AH0",
+    "samples": 14280,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "λ",
+      "Λ",
+      "\\lambda",
+      "\\Lambda"
+    ]
+  },
+  {
+    "name": "mu",
+    "tex": "\\mu",
+    "spoken": "mu。",
+    "recording": "mu-9ec2437915acdd74",
+    "phonemes": "M Y UW1",
+    "samples": 8760,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "μ",
+      "Μ",
+      "\\mu"
+    ]
+  },
+  {
+    "name": "nu",
+    "tex": "\\nu",
+    "spoken": "nu。",
+    "recording": "nu-29d595a5e2014c8d",
+    "phonemes": "N UW1",
+    "samples": 9480,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ν",
+      "Ν",
+      "\\nu"
+    ]
+  },
+  {
+    "name": "xi",
+    "tex": "\\xi",
+    "spoken": "xi。",
+    "recording": "xi-3a2f8c843337c970",
+    "phonemes": "Z IY1",
+    "samples": 9720,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ξ",
+      "Ξ",
+      "\\xi",
+      "\\Xi"
+    ]
+  },
+  {
+    "name": "omicron",
+    "tex": "\\omicron",
+    "spoken": "omicron。",
+    "recording": "omicron-516874b7f635bbb7",
+    "phonemes": "AA1 M IH0 K R AA2 N",
+    "samples": 17640,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ο",
+      "Ο",
+      "\\omicron"
+    ]
+  },
+  {
+    "name": "pi",
+    "tex": "\\pi",
+    "spoken": "pi。",
+    "recording": "pi-1bd5bec170d6693d",
+    "phonemes": "P AY1",
+    "samples": 9480,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "π",
+      "Π",
+      "ϖ",
+      "\\pi",
+      "\\varpi",
+      "\\Pi"
+    ]
+  },
+  {
+    "name": "rho",
+    "tex": "\\rho",
+    "spoken": "rho。",
+    "recording": "rho-c096b343d1facf02",
+    "phonemes": "R OW1",
+    "samples": 9240,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ρ",
+      "Ρ",
+      "ϱ",
+      "\\rho",
+      "\\varrho"
+    ]
+  },
+  {
+    "name": "sigma",
+    "tex": "\\sigma",
+    "spoken": "sigma。",
+    "recording": "sigma-c36fe5932c62f035",
+    "phonemes": "S IH1 G M AH0",
+    "samples": 14760,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "σ",
+      "Σ",
+      "ς",
+      "\\sigma",
+      "\\varsigma",
+      "\\Sigma"
+    ]
+  },
+  {
+    "name": "tau",
+    "tex": "\\tau",
+    "spoken": "tau。",
+    "recording": "tau-422bef404ef9611a",
+    "phonemes": "T AW1",
+    "samples": 8760,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "τ",
+      "Τ",
+      "\\tau"
+    ]
+  },
+  {
+    "name": "upsilon",
+    "tex": "\\upsilon",
+    "spoken": "upsilon。",
+    "recording": "upsilon-4867508ba7e3ed4c",
+    "phonemes": "AH1 P S IH0 L AA2 N",
+    "samples": 16920,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "υ",
+      "Υ",
+      "\\upsilon",
+      "\\Upsilon"
+    ]
+  },
+  {
+    "name": "phi",
+    "tex": "\\phi",
+    "spoken": "phi。",
+    "recording": "phi-187975886dffeb45",
+    "phonemes": "faɪ",
+    "samples": 8520,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "φ",
+      "Φ",
+      "ϕ",
+      "\\phi",
+      "\\varphi",
+      "\\Phi"
+    ]
+  },
+  {
+    "name": "chi",
+    "tex": "\\chi",
+    "spoken": "chi。",
+    "recording": "chi-94a116f80e2f52c7",
+    "phonemes": "K AY1",
+    "samples": 8760,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "χ",
+      "Χ",
+      "\\chi"
+    ]
+  },
+  {
+    "name": "psi",
+    "tex": "\\psi",
+    "spoken": "psi。",
+    "recording": "psi-9762f01fe78119ce",
+    "phonemes": "saɪ",
+    "samples": 9384,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ψ",
+      "Ψ",
+      "\\psi",
+      "\\Psi"
+    ]
+  },
+  {
+    "name": "omega",
+    "tex": "\\omega",
+    "spoken": "omega。",
+    "recording": "omega-3e01ec14a39a2531",
+    "phonemes": "OW0 M EH1 G AH0",
+    "samples": 15240,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "mapped_forms": [
+      "ω",
+      "Ω",
+      "\\omega",
+      "\\Omega"
+    ]
+  }
+]

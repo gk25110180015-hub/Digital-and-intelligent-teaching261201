@@ -1,0 +1,187 @@
+{
+  "alphabet": "arpabet",
+  "letters": [
+    {
+      "name": "alpha",
+      "lower": "α",
+      "upper": "Α",
+      "variants": [],
+      "english_phones": "AE1 L F AH0"
+    },
+    {
+      "name": "beta",
+      "lower": "β",
+      "upper": "Β",
+      "variants": [],
+      "english_phones": "B EY1 T AH0"
+    },
+    {
+      "name": "gamma",
+      "lower": "γ",
+      "upper": "Γ",
+      "variants": [],
+      "english_phones": "G AE1 M AH0"
+    },
+    {
+      "name": "delta",
+      "lower": "δ",
+      "upper": "Δ",
+      "variants": [],
+      "english_phones": "D EH1 L T AH0"
+    },
+    {
+      "name": "epsilon",
+      "lower": "ε",
+      "upper": "Ε",
+      "variants": [
+        "ϵ"
+      ],
+      "english_phones": "EH1 P S AH0 L AA2 N"
+    },
+    {
+      "name": "zeta",
+      "lower": "ζ",
+      "upper": "Ζ",
+      "variants": [],
+      "english_phones": "Z EY1 T AH0"
+    },
+    {
+      "name": "eta",
+      "lower": "η",
+      "upper": "Η",
+      "variants": [],
+      "english_phones": null
+    },
+    {
+      "name": "theta",
+      "lower": "θ",
+      "upper": "Θ",
+      "variants": [
+        "ϑ"
+      ],
+      "english_phones": "TH EY1 T AH0"
+    },
+    {
+      "name": "iota",
+      "lower": "ι",
+      "upper": "Ι",
+      "variants": [],
+      "english_phones": "AY2 OW1 T AH0"
+    },
+    {
+      "name": "kappa",
+      "lower": "κ",
+      "upper": "Κ",
+      "variants": [
+        "ϰ"
+      ],
+      "english_phones": "K AE1 P AH0"
+    },
+    {
+      "name": "lambda",
+      "lower": "λ",
+      "upper": "Λ",
+      "variants": [],
+      "english_phones": "L AE1 M D AH0"
+    },
+    {
+      "name": "mu",
+      "lower": "μ",
+      "upper": "Μ",
+      "variants": [],
+      "english_phones": "M UW1"
+    },
+    {
+      "name": "nu",
+      "lower": "ν",
+      "upper": "Ν",
+      "variants": [],
+      "english_phones": "N UW1"
+    },
+    {
+      "name": "xi",
+      "lower": "ξ",
+      "upper": "Ξ",
+      "variants": [],
+      "english_phones": null
+    },
+    {
+      "name": "omicron",
+      "lower": "ο",
+      "upper": "Ο",
+      "variants": [],
+      "english_phones": null
+    },
+    {
+      "name": "pi",
+      "lower": "π",
+      "upper": "Π",
+      "variants": [
+        "ϖ"
+      ],
+      "english_phones": "P AY1"
+    },
+    {
+      "name": "rho",
+      "lower": "ρ",
+      "upper": "Ρ",
+      "variants": [
+        "ϱ"
+      ],
+      "english_phones": "R OW1"
+    },
+    {
+      "name": "sigma",
+      "lower": "σ",
+      "upper": "Σ",
+      "variants": [
+        "ς"
+      ],
+      "english_phones": "S IH1 G M AH0"
+    },
+    {
+      "name": "tau",
+      "lower": "τ",
+      "upper": "Τ",
+      "variants": [],
+      "english_phones": null
+    },
+    {
+      "name": "upsilon",
+      "lower": "υ",
+      "upper": "Υ",
+      "variants": [],
+      "english_phones": null
+    },
+    {
+      "name": "phi",
+      "lower": "φ",
+      "upper": "Φ",
+      "variants": [
+        "ϕ"
+      ],
+      "english_phones": "F AY1"
+    },
+    {
+      "name": "chi",
+      "lower": "χ",
+      "upper": "Χ",
+      "variants": [],
+      "english_phones": "K AY1"
+    },
+    {
+      "name": "psi",
+      "lower": "ψ",
+      "upper": "Ψ",
+      "variants": [],
+      "english_phones": "S AY1"
+    },
+    {
+      "name": "omega",
+      "lower": "ω",
+      "upper": "Ω",
+      "variants": [],
+      "english_phones": "OW0 M EH1 G AH0"
+    }
+  ]
+}

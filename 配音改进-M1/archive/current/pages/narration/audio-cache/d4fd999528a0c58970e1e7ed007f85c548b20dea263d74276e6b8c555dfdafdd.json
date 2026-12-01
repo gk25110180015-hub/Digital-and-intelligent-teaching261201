@@ -1,0 +1,77 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "两种积分次序都可以用。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "3694fc3f62c9458ea89b5d9c5a821e54e4ed89e8d43fc4704c770b9be611df06",
+    "source_event_hash": "f8ebbdc9b44e7b69652f1207216e82933a53b706ef98a25333030c52506d8684"
+  },
+  "cache_key": "d4fd999528a0c58970e1e7ed007f85c548b20dea263d74276e6b8c555dfdafdd",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 4212080,
+      "text": "两种",
+      "start_s": 0.104333,
+      "end_s": 0.525541
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5527080,
+      "duration": 3396660,
+      "text": "积分",
+      "start_s": 0.552708,
+      "end_s": 0.892374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9059580,
+      "duration": 5434580,
+      "text": "次序",
+      "start_s": 0.905958,
+      "end_s": 1.449416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14766250,
+      "duration": 1902080,
+      "text": "都",
+      "start_s": 1.476625,
+      "end_s": 1.666833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16804160,
+      "duration": 3396660,
+      "text": "可以",
+      "start_s": 1.680416,
+      "end_s": 2.020082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20201250,
+      "duration": 2853330,
+      "text": "用",
+      "start_s": 2.020125,
+      "end_s": 2.305458
+    }
+  ],
+  "events_sha256": "f8ebbdc9b44e7b69652f1207216e82933a53b706ef98a25333030c52506d8684",
+  "metrics": {
+    "audio_sha256": "1b5c18c70ff31463f531e473885329272c48cc84be48697ae688e387f5582a60",
+    "pcm_sha256": "3694fc3f62c9458ea89b5d9c5a821e54e4ed89e8d43fc4704c770b9be611df06",
+    "sample_rate": 24000,
+    "sample_count": 70272,
+    "duration_s": 2.928,
+    "peak_dbfs": -2.8865,
+    "clipped_samples": 0
+  }
+}

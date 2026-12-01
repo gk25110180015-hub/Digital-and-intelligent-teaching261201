@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "terms": {
+    "double_integral": {
+      "recording": "double-integral",
+      "phonemes": "er4 chong2 ji1 fen1",
+      "language": "zh-CN"
+    },
+    "curve": {
+      "recording": "curve",
+      "phonemes": "qu3 xian4",
+      "language": "zh-CN"
+    },
+    "difference": {
+      "recording": "difference",
+      "phonemes": "zuo4 cha1",
+      "language": "zh-CN"
+    },
+    "prime": {
+      "recording": "prime",
+      "phonemes": "pie3",
+      "language": "zh-CN"
+    },
+    "phi": {
+      "recording": "phi",
+      "phonemes": "faɪ",
+      "language": "en-US"
+    },
+    "psi": {
+      "recording": "psi",
+      "phonemes": "saɪ",
+      "language": "en-US"
+    }
+  },
+  "recordings": {
+    "convert": {
+      "pcm_sha256": "a4b027a746a31229e3fba4c0c44a9dff6392d400a84ecad8b252c8ba58c2a16b",
+      "source_text": "化成。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "curve": {
+      "pcm_sha256": "cac1fce2a3c5cc06e91f71615fb6c026069e307bf29ac11d4e67866c52c8b257",
+      "source_text": "取线。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "difference": {
+      "pcm_sha256": "167df2dc58e19f614cb9f21b73987def5e5e22a45d6f0a77b42298f2d59578fa",
+      "source_text": "做插。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "double-integral": {
+      "pcm_sha256": "3b744960bc6c38efbeda85bb1d94b218f7e0f3c0adf31a8797ad3982b6c8dd5c",
+      "source_text": "二虫积分。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "one": {
+      "pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+      "source_text": "一。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "phi": {
+      "pcm_sha256": "79b46ad5bf0f8b02746acbf8d1480022c4c34866d65c8e54fb31e37e8b575ffb",
+      "source_text": "fie.",
+      "voice": "en-US-JennyNeural"
+    },
+    "prime": {
+      "pcm_sha256": "2e08b3a4e1c1f2dc794cc7ab06fd9d39c9e3b191ce5afa37e799ce0a5d101ae5",
+      "source_text": "苤。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    "psi": {
+      "pcm_sha256": "7084396bfbf5a59f63fa5b98516f9e2eec2567510b247803e32a27131e09566a",
+      "source_text": "sigh.",
+      "voice": "en-US-JennyNeural"
+    },
+    "two": {
+      "pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+      "source_text": "二。",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    }
+  }
+}

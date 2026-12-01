@@ -1,0 +1,18 @@
+{
+  "name": "theta",
+  "source_text": "theta.",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 6250000,
+      "text": "theta",
+      "start_s": 0.104333,
+      "end_s": 0.729333
+    }
+  ],
+  "pcm_sha256": "c3ce770f611ee9aae2f32f5f336b687b5ab2ddeab712921a97e8075a29962160",
+  "samples": 44928
+}

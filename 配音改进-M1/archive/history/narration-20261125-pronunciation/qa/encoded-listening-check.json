@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "affected_utterances": [
+    "p1_02",
+    "p1_07",
+    "p1_09",
+    "p1_11",
+    "p1_13",
+    "p1_15",
+    "p1_16",
+    "p2_06",
+    "p2_08",
+    "p2_10",
+    "p2_13",
+    "p3_02",
+    "p3_03",
+    "p3_05",
+    "p3_12",
+    "p4_02",
+    "p4_03",
+    "p4_11",
+    "probe_prime"
+  ],
+  "other_changed_utterances": [],
+  "original_occurrences": {
+    "二重积分": 8,
+    "曲线": 3,
+    "作差": 1,
+    "phi": 8,
+    "psi": 4,
+    "撇": 1
+  },
+  "groups": [
+    {
+      "filename": "01_累次积分公式.mp4",
+      "duration_s": 185.32,
+      "sha256": "89906ff77f6c6b656203672e8ec725d5dfca354b06140d9858781d1ac023bc19"
+    },
+    {
+      "filename": "02_累次积分例题.mp4",
+      "duration_s": 162.44,
+      "sha256": "2922f3d2c9b0d6b850d302a492a7ab2db2f331276b7bc4c3e61617ce8134091e"
+    },
+    {
+      "filename": "03_数学口读四式.mp4",
+      "duration_s": 11.92,
+      "sha256": "263f38d80702d4cd3d817e7b348d5610c6fe146cf9d773a9ba7b5bc6122136da"
+    }
+  ],
+  "chapters": [
+    {
+      "term": "二重积分／化成",
+      "utterance_id": "p1_02",
+      "compilation_s": 0.0,
+      "filename": "01_累次积分公式.mp4",
+      "video_s": 3.24,
+      "duration_s": 6.571208333333334
+    },
+    {
+      "term": "曲线",
+      "utterance_id": "p3_03",
+      "compilation_s": 7.021,
+      "filename": "02_累次积分例题.mp4",
+      "video_s": 9.032,
+      "duration_s": 7.5637083333333335
+    },
+    {
+      "term": "作差",
+      "utterance_id": "p3_12",
+      "compilation_s": 15.035,
+      "filename": "02_累次积分例题.mp4",
+      "video_s": 62.712,
+      "duration_s": 4.668333333333333
+    },
+    {
+      "term": "φ · phi",
+      "utterance_id": "p1_07",
+      "compilation_s": 20.153,
+      "filename": "01_累次积分公式.mp4",
+      "video_s": 39.176,
+      "duration_s": 5.519666666666667
+    },
+    {
+      "term": "ψ · psi",
+      "utterance_id": "p2_06",
+      "compilation_s": 26.123,
+      "filename": "01_累次积分公式.mp4",
+      "video_s": 120.352,
+      "duration_s": 5.156958333333334
+    },
+    {
+      "term": "f 撇 x",
+      "utterance_id": "probe_prime",
+      "compilation_s": 31.73,
+      "filename": "03_数学口读四式.mp4",
+      "video_s": 2.592,
+      "duration_s": 2.0006666666666666
+    }
+  ],
+  "listen_sha256": "68da1066bca94baada2a2ce8561a00546078ef79e649484e1fae08596891601b"
+}

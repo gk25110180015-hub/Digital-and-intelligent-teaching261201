@@ -1,0 +1,2 @@
+/home/user7/codex-workspace/board-video-runs/greek-pronunciation-rag-20261201/default-policy/tmpj1q6p92a/new-lesson/narration/audio_bundle.json
+{"cli": "/home/user7/codex-workspace/handwriting-board/bin/handwriting-board", "provider": "doubao", "cache_hits": 32, "selected_model": "doubao-seed-tts-3.0", "selected_voice": "multi_female_tuanzi_v3_uranus_bigtts", "phi_cues": ["p1_07", "p1_09", "p1_13", "p1_16"], "verified_phi": 8, "matching_pcm_and_event_hashes": 32, "film_sha256": "cbea9851db0660f6442021c350d82e1cb5760d0b7d7882aab32855fe5c400eba"}

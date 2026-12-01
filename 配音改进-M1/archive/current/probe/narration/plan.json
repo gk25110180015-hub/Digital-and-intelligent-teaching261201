@@ -1,0 +1,354 @@
+{
+  "pronunciation_lexicon_version": "2026-11-25",
+  "schema_version": "1.0",
+  "board_revision": "b9f100b3570d59e977119264010647d6ce12251af49d1b776a7edc25524ad434",
+  "mode": "read_only",
+  "reading_profile": "zh-classroom-v1",
+  "utterances": [
+    {
+      "id": "probe_fx",
+      "page_id": "page_01",
+      "source_file": "input/001/数学口读四式.md",
+      "source_text": "f(x)",
+      "source_latex": "f(x)",
+      "ir_sources": [
+        {
+          "element_id": "e001",
+          "content": "f(x)",
+          "source_latex": "f(x)"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e001"
+      ],
+      "spoken_text": "f x。",
+      "tts_text": "f x。",
+      "subtitle_text": "f x",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/0"
+          ],
+          "stroke_ids": [
+            "e001:s1",
+            "e001:s2"
+          ],
+          "semantic": "f",
+          "policy": "word_anchor",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "anchor_text": "f"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/1"
+          ],
+          "stroke_ids": [
+            "e001:s3"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "probe_fx"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/2"
+          ],
+          "stroke_ids": [
+            "e001:s4",
+            "e001:s5"
+          ],
+          "semantic": "x",
+          "policy": "word_anchor",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "anchor_text": "x"
+        },
+        {
+          "element_id": "e001",
+          "object_ids": [
+            "e001/3"
+          ],
+          "stroke_ids": [
+            "e001:s6"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "probe_fx"
+        }
+      ],
+      "rule_version": "zh-classroom-v1"
+    },
+    {
+      "id": "probe_prime",
+      "page_id": "page_01",
+      "source_file": "input/001/数学口读四式.md",
+      "source_text": "f'(x)",
+      "source_latex": "f'(x)",
+      "ir_sources": [
+        {
+          "element_id": "e002",
+          "content": "f'(x)",
+          "source_latex": "f'(x)"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e002"
+      ],
+      "spoken_text": "f 撇 x。",
+      "tts_text": "f 撇 x。",
+      "subtitle_text": "f 撇 x",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/0"
+          ],
+          "stroke_ids": [
+            "e002:s1",
+            "e002:s2"
+          ],
+          "semantic": "f",
+          "policy": "word_anchor",
+          "spoken_span": [
+            0,
+            1
+          ],
+          "anchor_text": "f"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/1"
+          ],
+          "stroke_ids": [
+            "e002:s3"
+          ],
+          "semantic": "'",
+          "policy": "word_anchor",
+          "spoken_span": [
+            2,
+            3
+          ],
+          "anchor_text": "撇"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/2"
+          ],
+          "stroke_ids": [
+            "e002:s4"
+          ],
+          "semantic": "(",
+          "policy": "silent_attached",
+          "attach_to": "probe_prime"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/3"
+          ],
+          "stroke_ids": [
+            "e002:s5",
+            "e002:s6"
+          ],
+          "semantic": "x",
+          "policy": "word_anchor",
+          "spoken_span": [
+            4,
+            5
+          ],
+          "anchor_text": "x"
+        },
+        {
+          "element_id": "e002",
+          "object_ids": [
+            "e002/4"
+          ],
+          "stroke_ids": [
+            "e002:s7"
+          ],
+          "semantic": ")",
+          "policy": "silent_attached",
+          "attach_to": "probe_prime"
+        }
+      ],
+      "rule_version": "zh-classroom-v1",
+      "pronunciation_spans": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "撇",
+          "term_id": "prime",
+          "language": "zh-CN",
+          "phonemes": "pie3",
+          "alphabet": "pinyin",
+          "atomic": true,
+          "reference_text": "撇",
+          "priority": 100,
+          "explicit_pronunciation": true
+        }
+      ]
+    },
+    {
+      "id": "probe_fraction",
+      "page_id": "page_01",
+      "source_file": "input/001/数学口读四式.md",
+      "source_text": "\\frac{52}{15}",
+      "source_latex": "\\frac{52}{15}",
+      "ir_sources": [
+        {
+          "element_id": "e003",
+          "content": "\\frac{52}{15}",
+          "source_latex": "\\frac{52}{15}"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e003"
+      ],
+      "spoken_text": "十五分之五十二。",
+      "tts_text": "十五分之五十二。",
+      "subtitle_text": "十五分之五十二",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0/numerator/0"
+          ],
+          "stroke_ids": [
+            "e003:s1"
+          ],
+          "semantic": "5",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0/numerator/1"
+          ],
+          "stroke_ids": [
+            "e003:s2"
+          ],
+          "semantic": "2",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0/denominator/0"
+          ],
+          "stroke_ids": [
+            "e003:s3"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0/denominator/1"
+          ],
+          "stroke_ids": [
+            "e003:s4"
+          ],
+          "semantic": "5",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e003",
+          "object_ids": [
+            "e003/0/bar"
+          ],
+          "stroke_ids": [
+            "e003:s5"
+          ],
+          "semantic": "fraction_bar",
+          "policy": "silent_attached",
+          "attach_to": "probe_fraction"
+        }
+      ],
+      "rule_version": "zh-classroom-v1"
+    },
+    {
+      "id": "probe_root",
+      "page_id": "page_01",
+      "source_file": "input/001/数学口读四式.md",
+      "source_text": "\\sqrt{x+1}",
+      "source_latex": "\\sqrt{x+1}",
+      "ir_sources": [
+        {
+          "element_id": "e004",
+          "content": "\\sqrt{x+1}",
+          "source_latex": "\\sqrt{x+1}"
+        }
+      ],
+      "semantic_node_ids": [
+        "page_01/e004"
+      ],
+      "spoken_text": "x 加一，整体开平方。",
+      "tts_text": "x 加一，整体开平方。",
+      "subtitle_text": "x 加一，整体开平方",
+      "pause_after_ms": 240,
+      "bindings": [
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/0/root"
+          ],
+          "stroke_ids": [
+            "e004:s1"
+          ],
+          "semantic": "radical",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/0/radicand/0"
+          ],
+          "stroke_ids": [
+            "e004:s2",
+            "e004:s3"
+          ],
+          "semantic": "x",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/0/radicand/1"
+          ],
+          "stroke_ids": [
+            "e004:s4",
+            "e004:s5"
+          ],
+          "semantic": "+",
+          "policy": "semantic_group"
+        },
+        {
+          "element_id": "e004",
+          "object_ids": [
+            "e004/0/radicand/2"
+          ],
+          "stroke_ids": [
+            "e004:s6"
+          ],
+          "semantic": "1",
+          "policy": "semantic_group"
+        }
+      ],
+      "rule_version": "zh-classroom-v1"
+    }
+  ]
+}

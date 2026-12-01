@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pages": [
+    "ir/01.json"
+  ],
+  "groups": [
+    {
+      "title": "数学口读四式",
+      "filename": "03_数学口读四式.mp4",
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "settings": {
+    "speed": 1.0,
+    "fps": 25,
+    "pause": 0.45,
+    "hold": 2.0,
+    "mode": "phase_c",
+    "background": "original",
+    "pen": true,
+    "narration": {
+      "subtitles": false
+    }
+  }
+}

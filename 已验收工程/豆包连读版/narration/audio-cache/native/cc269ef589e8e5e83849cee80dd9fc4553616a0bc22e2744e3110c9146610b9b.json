@@ -1,0 +1,300 @@
+{
+  "identity": {
+    "version": 1,
+    "provider": "doubao",
+    "model": "doubao-seed-tts-3.0",
+    "request": {
+      "url": "https://voice.cn-beijing.volces.com/api/v3/text-to-speech/multi_female_tuanzi_v3_uranus_bigtts/streaming",
+      "body": {
+        "model_id": "doubao-seed-tts-3.0",
+        "text": "用一道例题试试这个方法。",
+        "language_code": "zh",
+        "output_format": {
+          "format": "pcm",
+          "sample_rate": 24000
+        },
+        "voice_settings": {
+          "instructions": [
+            "用普通话向大学生讲解数学，语气自然，读准变量和术语。"
+          ],
+          "speed": 0.92
+        },
+        "enable_subtitle": true
+      }
+    }
+  },
+  "metrics": {
+    "audio_sha256": "9fca9aa924592dca1ed1763b85ec76c9efd3b0a0bfd1318826adcd39ed0db11a",
+    "pcm_sha256": "0521b722050c2ea6249bea2d28290c5579070f182422f8190c2e03e4db001ed9",
+    "sample_rate": 24000,
+    "sample_count": 52092,
+    "duration_s": 2.1705,
+    "peak_dbfs": -5.4552,
+    "clipped_samples": 0
+  },
+  "provider_metadata": {
+    "original_sample_rate": 24000,
+    "alignment_events": [
+      {
+        "text": "用",
+        "start_ms": 95,
+        "end_ms": 225,
+        "source": "provider"
+      },
+      {
+        "text": "一",
+        "start_ms": 225,
+        "end_ms": 345,
+        "source": "provider"
+      },
+      {
+        "text": "道",
+        "start_ms": 345,
+        "end_ms": 505,
+        "source": "provider"
+      },
+      {
+        "text": "例",
+        "start_ms": 505,
+        "end_ms": 695,
+        "source": "provider"
+      },
+      {
+        "text": "题",
+        "start_ms": 695,
+        "end_ms": 955,
+        "source": "provider"
+      },
+      {
+        "text": "试",
+        "start_ms": 955,
+        "end_ms": 1135,
+        "source": "provider"
+      },
+      {
+        "text": "试",
+        "start_ms": 1135,
+        "end_ms": 1285,
+        "source": "provider"
+      },
+      {
+        "text": "这",
+        "start_ms": 1285,
+        "end_ms": 1405,
+        "source": "provider"
+      },
+      {
+        "text": "个",
+        "start_ms": 1405,
+        "end_ms": 1475,
+        "source": "provider"
+      },
+      {
+        "text": "方",
+        "start_ms": 1475,
+        "end_ms": 1705,
+        "source": "provider"
+      },
+      {
+        "text": "法。",
+        "start_ms": 1705,
+        "end_ms": 2005,
+        "source": "provider"
+      }
+    ],
+    "original_format": "s16le"
+  },
+  "raw_sha256": "0521b722050c2ea6249bea2d28290c5579070f182422f8190c2e03e4db001ed9",
+  "events": [
+    {
+      "text": "用",
+      "spoken_span": [
+        0,
+        1
+      ],
+      "provider_event_span": [
+        0,
+        1
+      ],
+      "provider_normalized_span": [
+        0,
+        1
+      ],
+      "start_s": 0.095,
+      "end_s": 0.225
+    },
+    {
+      "text": "一",
+      "spoken_span": [
+        1,
+        2
+      ],
+      "provider_event_span": [
+        1,
+        2
+      ],
+      "provider_normalized_span": [
+        1,
+        2
+      ],
+      "start_s": 0.225,
+      "end_s": 0.345
+    },
+    {
+      "text": "道",
+      "spoken_span": [
+        2,
+        3
+      ],
+      "provider_event_span": [
+        2,
+        3
+      ],
+      "provider_normalized_span": [
+        2,
+        3
+      ],
+      "start_s": 0.345,
+      "end_s": 0.505
+    },
+    {
+      "text": "例",
+      "spoken_span": [
+        3,
+        4
+      ],
+      "provider_event_span": [
+        3,
+        4
+      ],
+      "provider_normalized_span": [
+        3,
+        4
+      ],
+      "start_s": 0.505,
+      "end_s": 0.695
+    },
+    {
+      "text": "题",
+      "spoken_span": [
+        4,
+        5
+      ],
+      "provider_event_span": [
+        4,
+        5
+      ],
+      "provider_normalized_span": [
+        4,
+        5
+      ],
+      "start_s": 0.695,
+      "end_s": 0.955
+    },
+    {
+      "text": "试",
+      "spoken_span": [
+        5,
+        6
+      ],
+      "provider_event_span": [
+        5,
+        6
+      ],
+      "provider_normalized_span": [
+        5,
+        6
+      ],
+      "start_s": 0.955,
+      "end_s": 1.135
+    },
+    {
+      "text": "试",
+      "spoken_span": [
+        6,
+        7
+      ],
+      "provider_event_span": [
+        6,
+        7
+      ],
+      "provider_normalized_span": [
+        6,
+        7
+      ],
+      "start_s": 1.135,
+      "end_s": 1.285
+    },
+    {
+      "text": "这",
+      "spoken_span": [
+        7,
+        8
+      ],
+      "provider_event_span": [
+        7,
+        8
+      ],
+      "provider_normalized_span": [
+        7,
+        8
+      ],
+      "start_s": 1.285,
+      "end_s": 1.405
+    },
+    {
+      "text": "个",
+      "spoken_span": [
+        8,
+        9
+      ],
+      "provider_event_span": [
+        8,
+        9
+      ],
+      "provider_normalized_span": [
+        8,
+        9
+      ],
+      "start_s": 1.405,
+      "end_s": 1.475
+    },
+    {
+      "text": "方",
+      "spoken_span": [
+        9,
+        10
+      ],
+      "provider_event_span": [
+        9,
+        10
+      ],
+      "provider_normalized_span": [
+        9,
+        10
+      ],
+      "start_s": 1.475,
+      "end_s": 1.705
+    },
+    {
+      "text": "法",
+      "spoken_span": [
+        10,
+        11
+      ],
+      "provider_event_span": [
+        10,
+        11
+      ],
+      "provider_normalized_span": [
+        10,
+        11
+      ],
+      "start_s": 1.705,
+      "end_s": 2.005
+    }
+  ],
+  "events_sha256": "c4a38e2b513a2f2d8dad7a7b021ab9901092cefe1b47f977ae66b61ec3534904",
+  "alignment_status": "provider_events",
+  "metadata_sha256": "258a869c6678e63fb20393de4e2ebba1f2ba2da2e0bb36729cf69d18743ef658"
+}

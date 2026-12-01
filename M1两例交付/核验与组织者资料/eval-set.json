@@ -1,0 +1,2533 @@
+{
+  "version": "2026-11-30.1",
+  "status": "frozen_inputs_unscored",
+  "references": {
+    "short": "任务书附录 C（展开为可讲的语义句）",
+    "greek": "engine/references/math-lexicon/greek-letters.json",
+    "greek_sha256": "d1afe488d07831401ece7d288ebaaf58331cf3983eed2dfd1a8e5f5fd3c2bd04",
+    "course_readings": "engine/references/math-lexicon/zh-calculus.json",
+    "course_readings_sha256": "459dca766588fa2563bff703c0bcf7ca6adec8ca86b79971d3f5e3428276ae98"
+  },
+  "reading_notes": {
+    "曲线": {
+      "standard": "qu1 xian4",
+      "course_override": "qu3 xian4"
+    },
+    "hearing_targets": "听审目标。供应商支持情况与实际发声另行记录。",
+    "folds": "仅 dev 用于调参。保留集固定，成对的范围对照留在同一组。",
+    "hold": "发出观察提示后留观察时间。explain 期间保持画面，口头解释。"
+  },
+  "short": [
+    {
+      "id": "A01",
+      "fold": "dev",
+      "source": "累次积分定义",
+      "scope_anchors": [
+        {
+          "text": "累次积分",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "二重积分",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "text": "两个定积分",
+          "start": 13,
+          "end": 18
+        },
+        {
+          "text": "依次计算",
+          "start": 19,
+          "end": 23
+        }
+      ],
+      "spoken_text": "累次积分，是把二重积分化成两个定积分，依次计算。",
+      "hearing_targets": [
+        {
+          "text": "二重积分",
+          "start": 7,
+          "end": 11,
+          "alphabet": "pinyin",
+          "expected": "er4 chong2 ji1 fen1"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "fold": "heldout",
+      "source": "φ₁(x) ≤ y ≤ φ₂(x)",
+      "scope_anchors": [
+        {
+          "text": "phi 下标一在 x 处的值",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "text": "小于等于 y",
+          "start": 15,
+          "end": 21
+        },
+        {
+          "text": "小于等于 phi 下标二在 x 处的值",
+          "start": 25,
+          "end": 44
+        }
+      ],
+      "spoken_text": "phi 下标一在 x 处的值，小于等于 y，y 又小于等于 phi 下标二在 x 处的值。",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        },
+        {
+          "text": "phi",
+          "start": 30,
+          "end": 33,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "fold": "heldout",
+      "source": "φ₁(x) ≤ y ≤ φ₂(x)，x 固定",
+      "scope_anchors": [
+        {
+          "text": "固定 x",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "下边界 phi 下标一",
+          "start": 10,
+          "end": 21
+        },
+        {
+          "text": "上边界 phi 下标二",
+          "start": 32,
+          "end": 43
+        }
+      ],
+      "spoken_text": "固定 x 后，y 从下边界 phi 下标一在 x 处的值，变化到上边界 phi 下标二在 x 处的值。",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 14,
+          "end": 17,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        },
+        {
+          "text": "phi",
+          "start": 36,
+          "end": 39,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "fold": "heldout",
+      "source": "ψ₁(y) ≤ x ≤ ψ₂(y)",
+      "scope_anchors": [
+        {
+          "text": "psi 下标一在 y 处的值",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "text": "小于等于 x",
+          "start": 15,
+          "end": 21
+        },
+        {
+          "text": "小于等于 psi 下标二在 y 处的值",
+          "start": 25,
+          "end": 44
+        }
+      ],
+      "spoken_text": "psi 下标一在 y 处的值，小于等于 x，x 又小于等于 psi 下标二在 y 处的值。",
+      "hearing_targets": [
+        {
+          "text": "psi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        },
+        {
+          "text": "psi",
+          "start": 30,
+          "end": 33,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "fold": "dev",
+      "source": "D 由 y=x² 与 y=2x 的相应弧段围成",
+      "scope_anchors": [
+        {
+          "text": "区域 D",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "两条曲线",
+          "start": 6,
+          "end": 10
+        },
+        {
+          "text": "y 等于 x 平方",
+          "start": 17,
+          "end": 26
+        },
+        {
+          "text": "y 等于二 x",
+          "start": 32,
+          "end": 39
+        }
+      ],
+      "spoken_text": "区域 D 由两条曲线围成，一条是 y 等于 x 平方，另一条是 y 等于二 x。",
+      "hearing_targets": [
+        {
+          "text": "曲线",
+          "start": 8,
+          "end": 10,
+          "alphabet": "pinyin",
+          "expected": "qu3 xian4"
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "fold": "dev",
+      "source": "x²=2x ⇒ x∈{0,2}",
+      "scope_anchors": [
+        {
+          "text": "x 平方等于二 x",
+          "start": 2,
+          "end": 11
+        },
+        {
+          "text": "x 等于零或二",
+          "start": 15,
+          "end": 22
+        }
+      ],
+      "spoken_text": "令 x 平方等于二 x，解得 x 等于零或二。",
+      "hearing_targets": []
+    },
+    {
+      "id": "A07",
+      "fold": "dev",
+      "source": "xy+y²/2",
+      "scope_anchors": [
+        {
+          "text": "x 与 y 的乘积",
+          "start": 3,
+          "end": 12
+        },
+        {
+          "text": "y 平方的一半",
+          "start": 17,
+          "end": 24
+        }
+      ],
+      "spoken_text": "先取 x 与 y 的乘积，再加上 y 平方的一半。",
+      "hearing_targets": []
+    },
+    {
+      "id": "A08",
+      "fold": "dev",
+      "source": "F(x,2x)−F(x,x²)",
+      "scope_anchors": [
+        {
+          "text": "上限二 x",
+          "start": 3,
+          "end": 8
+        },
+        {
+          "text": "下限 x 平方",
+          "start": 12,
+          "end": 19
+        },
+        {
+          "text": "前一个值减去后一个值",
+          "start": 21,
+          "end": 31
+        },
+        {
+          "text": "作差",
+          "start": 32,
+          "end": 34
+        }
+      ],
+      "spoken_text": "先代入上限二 x，再代入下限 x 平方，用前一个值减去后一个值，作差。",
+      "hearing_targets": [
+        {
+          "text": "作差",
+          "start": 32,
+          "end": 34,
+          "alphabet": "pinyin",
+          "expected": "zuo4 cha1"
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "fold": "dev",
+      "source": "52/15",
+      "scope_anchors": [
+        {
+          "text": "十五分之五十二",
+          "start": 8,
+          "end": 15
+        }
+      ],
+      "spoken_text": "这一步化简，得到十五分之五十二。",
+      "hearing_targets": []
+    },
+    {
+      "id": "A10",
+      "fold": "dev",
+      "source": "f(x)",
+      "scope_anchors": [
+        {
+          "text": "函数值",
+          "start": 5,
+          "end": 8
+        },
+        {
+          "text": "f x",
+          "start": 16,
+          "end": 19
+        }
+      ],
+      "spoken_text": "这里写的是函数值，按课堂习惯读 f x。",
+      "hearing_targets": []
+    },
+    {
+      "id": "A11",
+      "fold": "dev",
+      "source": "f′(x)",
+      "scope_anchors": [
+        {
+          "text": "一阶导数",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "text": "f 撇 x",
+          "start": 15,
+          "end": 20
+        }
+      ],
+      "spoken_text": "这里的一撇表示一阶导数，读作 f 撇 x。",
+      "hearing_targets": [
+        {
+          "text": "撇",
+          "start": 4,
+          "end": 5,
+          "alphabet": "pinyin",
+          "expected": "pie3"
+        },
+        {
+          "text": "撇",
+          "start": 17,
+          "end": 18,
+          "alphabet": "pinyin",
+          "expected": "pie3"
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "fold": "dev",
+      "source": "√(x+1)",
+      "scope_anchors": [
+        {
+          "text": "x 与一相加",
+          "start": 3,
+          "end": 9
+        },
+        {
+          "text": "这个和整体开平方",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "spoken_text": "先把 x 与一相加，再将这个和整体开平方。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B01",
+      "fold": "dev",
+      "source": "二重积分、三重积分、重根",
+      "scope_anchors": [
+        {
+          "text": "二重积分",
+          "start": 5,
+          "end": 9
+        },
+        {
+          "text": "三重积分",
+          "start": 10,
+          "end": 14
+        },
+        {
+          "text": "重根",
+          "start": 23,
+          "end": 25
+        }
+      ],
+      "spoken_text": "前两个词是二重积分和三重积分，第三个词是方程的重根。",
+      "hearing_targets": [
+        {
+          "text": "二重积分",
+          "start": 5,
+          "end": 9,
+          "alphabet": "pinyin",
+          "expected": "er4 chong2 ji1 fen1"
+        },
+        {
+          "text": "三重积分",
+          "start": 10,
+          "end": 14,
+          "alphabet": "pinyin",
+          "expected": "san1 chong2 ji1 fen1"
+        },
+        {
+          "text": "重根",
+          "start": 23,
+          "end": 25,
+          "alphabet": "pinyin",
+          "expected": "chong2 gen1"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "fold": "dev",
+      "source": "矩阵的第一行与行列式",
+      "scope_anchors": [
+        {
+          "text": "第一行",
+          "start": 5,
+          "end": 8
+        },
+        {
+          "text": "方阵的行列式",
+          "start": 14,
+          "end": 20
+        }
+      ],
+      "spoken_text": "先看矩阵的第一行，再计算这个方阵的行列式。",
+      "hearing_targets": [
+        {
+          "text": "第一行",
+          "start": 5,
+          "end": 8,
+          "alphabet": "pinyin",
+          "expected": "di4 yi1 hang2"
+        },
+        {
+          "text": "行列式",
+          "start": 17,
+          "end": 20,
+          "alphabet": "pinyin",
+          "expected": "hang2 lie4 shi4"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "fold": "dev",
+      "source": "连续曲线；一段歌曲；弯曲",
+      "scope_anchors": [
+        {
+          "text": "连续曲线",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "text": "一段歌曲",
+          "start": 20,
+          "end": 24
+        },
+        {
+          "text": "向下弯曲",
+          "start": 25,
+          "end": 29
+        }
+      ],
+      "spoken_text": "这里写的是一条连续曲线。比较后面两个词，一段歌曲，向下弯曲。",
+      "hearing_targets": [
+        {
+          "text": "曲线",
+          "start": 9,
+          "end": 11,
+          "alphabet": "pinyin",
+          "expected": "qu3 xian4"
+        },
+        {
+          "text": "歌曲",
+          "start": 22,
+          "end": 24,
+          "alphabet": "pinyin",
+          "expected": "ge1 qu3"
+        },
+        {
+          "text": "弯曲",
+          "start": 27,
+          "end": 29,
+          "alphabet": "pinyin",
+          "expected": "wan1 qu1"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "fold": "dev",
+      "source": "代入原式后作差",
+      "scope_anchors": [
+        {
+          "text": "代入原式",
+          "start": 6,
+          "end": 10
+        },
+        {
+          "text": "前一个值减去后一个值",
+          "start": 13,
+          "end": 23
+        },
+        {
+          "text": "作差",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "spoken_text": "把上面的式子代入原式，再用前一个值减去后一个值，作差。",
+      "hearing_targets": [
+        {
+          "text": "作差",
+          "start": 24,
+          "end": 26,
+          "alphabet": "pinyin",
+          "expected": "zuo4 cha1"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "fold": "heldout",
+      "source": "φ₁′(x)",
+      "scope_anchors": [
+        {
+          "text": "phi 下标一",
+          "start": 4,
+          "end": 11
+        },
+        {
+          "text": "一阶导数",
+          "start": 19,
+          "end": 23
+        },
+        {
+          "text": "x 处的值",
+          "start": 27,
+          "end": 32
+        }
+      ],
+      "spoken_text": "先找到 phi 下标一这个函数，求它的一阶导数，再取 x 处的值。",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 4,
+          "end": 7,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "fold": "heldout",
+      "source": "ψ₂(y+h)−ψ₂(y)",
+      "scope_anchors": [
+        {
+          "text": "psi 下标二在 y 加 h 处的值",
+          "start": 3,
+          "end": 21
+        },
+        {
+          "text": "减去",
+          "start": 23,
+          "end": 25
+        },
+        {
+          "text": "在 y 处的值",
+          "start": 30,
+          "end": 37
+        }
+      ],
+      "spoken_text": "先算 psi 下标二在 y 加 h 处的值，再减去同一个函数在 y 处的值。",
+      "hearing_targets": [
+        {
+          "text": "psi",
+          "start": 3,
+          "end": 6,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "fold": "dev",
+      "source": "ε>0，δ>0",
+      "scope_anchors": [
+        {
+          "text": "epsilon 大于零",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "text": "delta 也大于零",
+          "start": 12,
+          "end": 22
+        }
+      ],
+      "spoken_text": "epsilon 大于零，delta 也大于零。",
+      "hearing_targets": [
+        {
+          "text": "epsilon",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "EH1 P S AH0 L AA2 N"
+        },
+        {
+          "text": "delta",
+          "start": 12,
+          "end": 17,
+          "alphabet": "arpabet",
+          "expected": "D EH1 L T AH0"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "fold": "dev",
+      "source": "θ∈[0,2π]",
+      "scope_anchors": [
+        {
+          "text": "theta",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "从零到二 pi",
+          "start": 8,
+          "end": 15
+        },
+        {
+          "text": "闭区间",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "text": "两个端点都包括",
+          "start": 21,
+          "end": 28
+        }
+      ],
+      "spoken_text": "theta 属于从零到二 pi 的闭区间，两个端点都包括。",
+      "hearing_targets": [
+        {
+          "text": "theta",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "TH EY1 T AH0"
+        },
+        {
+          "text": "pi",
+          "start": 13,
+          "end": 15,
+          "alphabet": "arpabet",
+          "expected": "P AY1"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "fold": "dev",
+      "source": "μ，ν，v",
+      "scope_anchors": [
+        {
+          "text": "希腊字母 mu 和 nu",
+          "start": 4,
+          "end": 16
+        },
+        {
+          "text": "拉丁字母 v",
+          "start": 22,
+          "end": 28
+        }
+      ],
+      "spoken_text": "前两个是希腊字母 mu 和 nu，最后一个是拉丁字母 v。",
+      "hearing_targets": [
+        {
+          "text": "mu",
+          "start": 9,
+          "end": 11,
+          "alphabet": "arpabet",
+          "expected": "M Y UW1"
+        },
+        {
+          "text": "nu",
+          "start": 14,
+          "end": 16,
+          "alphabet": "arpabet",
+          "expected": "N UW1"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "fold": "heldout",
+      "source": "η，ξ，χ，ζ",
+      "scope_anchors": [
+        {
+          "text": "eta、xi、chi、zeta",
+          "start": 12,
+          "end": 27
+        }
+      ],
+      "spoken_text": "请依次辨认四个希腊字母，eta、xi、chi、zeta。",
+      "hearing_targets": [
+        {
+          "text": "eta",
+          "start": 12,
+          "end": 15,
+          "alphabet": "arpabet",
+          "expected": "EY1 T AH0"
+        },
+        {
+          "text": "xi",
+          "start": 16,
+          "end": 18,
+          "alphabet": "arpabet",
+          "expected": "Z IY1"
+        },
+        {
+          "text": "chi",
+          "start": 19,
+          "end": 22,
+          "alphabet": "arpabet",
+          "expected": "K AY1"
+        },
+        {
+          "text": "zeta",
+          "start": 23,
+          "end": 27,
+          "alphabet": "arpabet",
+          "expected": "Z EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "fold": "dev",
+      "source": "Σ；∑ₖ₌₁ⁿ k²",
+      "scope_anchors": [
+        {
+          "text": "大写 sigma",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "text": "求和式",
+          "start": 27,
+          "end": 30
+        },
+        {
+          "text": "k 从一取到 n",
+          "start": 32,
+          "end": 40
+        },
+        {
+          "text": "每项是 k 平方",
+          "start": 41,
+          "end": 49
+        }
+      ],
+      "spoken_text": "大写 sigma 单独出现时可以表示一个字母。在右边的求和式里，k 从一取到 n，每项是 k 平方。",
+      "hearing_targets": [
+        {
+          "text": "sigma",
+          "start": 3,
+          "end": 8,
+          "alphabet": "arpabet",
+          "expected": "S IH1 G M AH0"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "fold": "heldout",
+      "source": "α₁+α₂；α₁₂",
+      "scope_anchors": [
+        {
+          "text": "alpha 下标一加 alpha 下标二",
+          "start": 4,
+          "end": 24
+        },
+        {
+          "text": "只有一项",
+          "start": 27,
+          "end": 31
+        },
+        {
+          "text": "alpha 下标十二",
+          "start": 35,
+          "end": 45
+        }
+      ],
+      "spoken_text": "左边是 alpha 下标一加 alpha 下标二，右边只有一项，读作 alpha 下标十二。",
+      "hearing_targets": [
+        {
+          "text": "alpha",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        },
+        {
+          "text": "alpha",
+          "start": 15,
+          "end": 20,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        },
+        {
+          "text": "alpha",
+          "start": 35,
+          "end": 40,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "fold": "heldout",
+      "source": "1/(x+y)",
+      "scope_anchors": [
+        {
+          "text": "分子是一",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "分母是 x 加 y 的和",
+          "start": 5,
+          "end": 17
+        }
+      ],
+      "spoken_text": "分子是一，分母是 x 加 y 的和。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B14",
+      "fold": "heldout",
+      "source": "1/x+y",
+      "scope_anchors": [
+        {
+          "text": "x 的倒数",
+          "start": 3,
+          "end": 8
+        },
+        {
+          "text": "分数外面加上 y",
+          "start": 11,
+          "end": 19
+        }
+      ],
+      "spoken_text": "先取 x 的倒数，再在分数外面加上 y。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B15",
+      "fold": "heldout",
+      "source": "(x+1)²",
+      "scope_anchors": [
+        {
+          "text": "x 和一相加",
+          "start": 3,
+          "end": 9
+        },
+        {
+          "text": "这个和整体平方",
+          "start": 12,
+          "end": 19
+        }
+      ],
+      "spoken_text": "先把 x 和一相加，再把这个和整体平方。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B16",
+      "fold": "heldout",
+      "source": "x+1²",
+      "scope_anchors": [
+        {
+          "text": "一的平方",
+          "start": 2,
+          "end": 6
+        },
+        {
+          "text": "与 x 相加",
+          "start": 10,
+          "end": 16
+        }
+      ],
+      "spoken_text": "先算一的平方，再把它与 x 相加。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B17",
+      "fold": "heldout",
+      "source": "−x²；(−x)²",
+      "scope_anchors": [
+        {
+          "text": "先算 x 平方",
+          "start": 2,
+          "end": 9
+        },
+        {
+          "text": "再取相反数",
+          "start": 10,
+          "end": 15
+        },
+        {
+          "text": "先取负 x",
+          "start": 18,
+          "end": 23
+        },
+        {
+          "text": "负 x 整体平方",
+          "start": 26,
+          "end": 34
+        }
+      ],
+      "spoken_text": "左式先算 x 平方，再取相反数。右式先取负 x，再把负 x 整体平方。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B18",
+      "fold": "heldout",
+      "source": "f⁻¹，此处 f 可逆",
+      "scope_anchors": [
+        {
+          "text": "f 可逆",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "text": "f 的反函数",
+          "start": 23,
+          "end": 29
+        }
+      ],
+      "spoken_text": "这里已经假定 f 可逆，f 的负一次上标表示 f 的反函数。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B19",
+      "fold": "heldout",
+      "source": "[f(x)]⁻¹，f(x)≠0",
+      "scope_anchors": [
+        {
+          "text": "函数值非零",
+          "start": 2,
+          "end": 7
+        },
+        {
+          "text": "整个函数值取倒数",
+          "start": 9,
+          "end": 17
+        },
+        {
+          "text": "一除以 f x",
+          "start": 20,
+          "end": 27
+        }
+      ],
+      "spoken_text": "这个函数值非零，把整个函数值取倒数，得到一除以 f x。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B20",
+      "fold": "heldout",
+      "source": "f⁽ⁿ⁾(x)；[f(x)]ⁿ；f 迭代 n 次",
+      "scope_anchors": [
+        {
+          "text": "n 阶导数在 x 处的值",
+          "start": 9,
+          "end": 21
+        },
+        {
+          "text": "函数值的 n 次幂",
+          "start": 26,
+          "end": 35
+        },
+        {
+          "text": "函数连续作用 n 次",
+          "start": 44,
+          "end": 54
+        }
+      ],
+      "spoken_text": "第一式是 f 的 n 阶导数在 x 处的值。第二式是函数值的 n 次幂，第三种记法表示把函数连续作用 n 次。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B21",
+      "fold": "dev",
+      "source": "∂f/∂x；df/dx",
+      "scope_anchors": [
+        {
+          "text": "其余自变量固定",
+          "start": 7,
+          "end": 14
+        },
+        {
+          "text": "f 对 x 的偏导数",
+          "start": 17,
+          "end": 27
+        },
+        {
+          "text": "一元情形",
+          "start": 29,
+          "end": 33
+        },
+        {
+          "text": "f 对 x 的导数",
+          "start": 36,
+          "end": 45
+        }
+      ],
+      "spoken_text": "在多元情形，把其余自变量固定，求 f 对 x 的偏导数。在一元情形，求 f 对 x 的导数。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B22",
+      "fold": "dev",
+      "source": "lim(x→0) sin(x)/x=1（弧度制）",
+      "scope_anchors": [
+        {
+          "text": "用弧度度量角",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "text": "x 趋于零",
+          "start": 9,
+          "end": 14
+        },
+        {
+          "text": "x 的正弦除以 x",
+          "start": 16,
+          "end": 25
+        },
+        {
+          "text": "极限等于一",
+          "start": 30,
+          "end": 35
+        }
+      ],
+      "spoken_text": "用弧度度量角。当 x 趋于零时，x 的正弦除以 x，这个商的极限等于一。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B23",
+      "fold": "dev",
+      "source": "∑ₖ₌₁ⁿ k²",
+      "scope_anchors": [
+        {
+          "text": "对 k 从一到 n 求和",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "text": "每项是 k 的平方",
+          "start": 13,
+          "end": 22
+        }
+      ],
+      "spoken_text": "对 k 从一到 n 求和，每项是 k 的平方。",
+      "hearing_targets": []
+    },
+    {
+      "id": "B24",
+      "fold": "dev",
+      "source": "在题设条件下 xₙ→x",
+      "scope_anchors": [
+        {
+          "text": "前面给定的条件",
+          "start": 1,
+          "end": 8
+        },
+        {
+          "text": "数列 x 下标 n",
+          "start": 10,
+          "end": 19
+        },
+        {
+          "text": "收敛到 x",
+          "start": 20,
+          "end": 25
+        }
+      ],
+      "spoken_text": "在前面给定的条件下，数列 x 下标 n 收敛到 x。",
+      "hearing_targets": []
+    }
+  ],
+  "greek": [
+    {
+      "id": "G-alpha-name",
+      "context": "name",
+      "symbol": "α",
+      "fold": "dev",
+      "source": "α",
+      "spoken_text": "alpha",
+      "hearing_targets": [
+        {
+          "text": "alpha",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-alpha-index_power",
+      "context": "index_power",
+      "symbol": "α",
+      "fold": "dev",
+      "source": "α₁²",
+      "spoken_text": "alpha 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "alpha",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-alpha-sentence",
+      "context": "sentence",
+      "symbol": "α",
+      "fold": "dev",
+      "source": "0 < α < 1",
+      "spoken_text": "取参数 alpha 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "alpha",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "AE1 L F AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-beta-name",
+      "context": "name",
+      "symbol": "β",
+      "fold": "dev",
+      "source": "β",
+      "spoken_text": "beta",
+      "hearing_targets": [
+        {
+          "text": "beta",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "B EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-beta-index_power",
+      "context": "index_power",
+      "symbol": "β",
+      "fold": "dev",
+      "source": "β₁²",
+      "spoken_text": "beta 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "beta",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "B EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-beta-sentence",
+      "context": "sentence",
+      "symbol": "β",
+      "fold": "dev",
+      "source": "0 < β < 1",
+      "spoken_text": "取参数 beta 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "beta",
+          "start": 4,
+          "end": 8,
+          "alphabet": "arpabet",
+          "expected": "B EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-gamma-name",
+      "context": "name",
+      "symbol": "γ",
+      "fold": "dev",
+      "source": "γ",
+      "spoken_text": "gamma",
+      "hearing_targets": [
+        {
+          "text": "gamma",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "G AE1 M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-gamma-index_power",
+      "context": "index_power",
+      "symbol": "γ",
+      "fold": "dev",
+      "source": "γ₁²",
+      "spoken_text": "gamma 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "gamma",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "G AE1 M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-gamma-sentence",
+      "context": "sentence",
+      "symbol": "γ",
+      "fold": "dev",
+      "source": "0 < γ < 1",
+      "spoken_text": "取参数 gamma 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "gamma",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "G AE1 M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-delta-name",
+      "context": "name",
+      "symbol": "δ",
+      "fold": "dev",
+      "source": "δ",
+      "spoken_text": "delta",
+      "hearing_targets": [
+        {
+          "text": "delta",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "D EH1 L T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-delta-index_power",
+      "context": "index_power",
+      "symbol": "δ",
+      "fold": "dev",
+      "source": "δ₁²",
+      "spoken_text": "delta 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "delta",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "D EH1 L T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-delta-sentence",
+      "context": "sentence",
+      "symbol": "δ",
+      "fold": "dev",
+      "source": "0 < δ < 1",
+      "spoken_text": "取参数 delta 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "delta",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "D EH1 L T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-epsilon-name",
+      "context": "name",
+      "symbol": "ε",
+      "fold": "dev",
+      "source": "ε",
+      "spoken_text": "epsilon",
+      "hearing_targets": [
+        {
+          "text": "epsilon",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "EH1 P S AH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-epsilon-index_power",
+      "context": "index_power",
+      "symbol": "ε",
+      "fold": "dev",
+      "source": "ε₁²",
+      "spoken_text": "epsilon 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "epsilon",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "EH1 P S AH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-epsilon-sentence",
+      "context": "sentence",
+      "symbol": "ε",
+      "fold": "dev",
+      "source": "0 < ε < 1",
+      "spoken_text": "取参数 epsilon 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "epsilon",
+          "start": 4,
+          "end": 11,
+          "alphabet": "arpabet",
+          "expected": "EH1 P S AH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-zeta-name",
+      "context": "name",
+      "symbol": "ζ",
+      "fold": "dev",
+      "source": "ζ",
+      "spoken_text": "zeta",
+      "hearing_targets": [
+        {
+          "text": "zeta",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "Z EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-zeta-index_power",
+      "context": "index_power",
+      "symbol": "ζ",
+      "fold": "dev",
+      "source": "ζ₁²",
+      "spoken_text": "zeta 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "zeta",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "Z EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-zeta-sentence",
+      "context": "sentence",
+      "symbol": "ζ",
+      "fold": "dev",
+      "source": "0 < ζ < 1",
+      "spoken_text": "取参数 zeta 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "zeta",
+          "start": 4,
+          "end": 8,
+          "alphabet": "arpabet",
+          "expected": "Z EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-eta-name",
+      "context": "name",
+      "symbol": "η",
+      "fold": "heldout",
+      "source": "η",
+      "spoken_text": "eta",
+      "hearing_targets": [
+        {
+          "text": "eta",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-eta-index_power",
+      "context": "index_power",
+      "symbol": "η",
+      "fold": "heldout",
+      "source": "η₁²",
+      "spoken_text": "eta 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "eta",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-eta-sentence",
+      "context": "sentence",
+      "symbol": "η",
+      "fold": "heldout",
+      "source": "0 < η < 1",
+      "spoken_text": "取参数 eta 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "eta",
+          "start": 4,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-theta-name",
+      "context": "name",
+      "symbol": "θ",
+      "fold": "dev",
+      "source": "θ",
+      "spoken_text": "theta",
+      "hearing_targets": [
+        {
+          "text": "theta",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "TH EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-theta-index_power",
+      "context": "index_power",
+      "symbol": "θ",
+      "fold": "dev",
+      "source": "θ₁²",
+      "spoken_text": "theta 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "theta",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "TH EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-theta-sentence",
+      "context": "sentence",
+      "symbol": "θ",
+      "fold": "dev",
+      "source": "0 < θ < 1",
+      "spoken_text": "取参数 theta 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "theta",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "TH EY1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-iota-name",
+      "context": "name",
+      "symbol": "ι",
+      "fold": "dev",
+      "source": "ι",
+      "spoken_text": "iota",
+      "hearing_targets": [
+        {
+          "text": "iota",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "AY2 OW1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-iota-index_power",
+      "context": "index_power",
+      "symbol": "ι",
+      "fold": "dev",
+      "source": "ι₁²",
+      "spoken_text": "iota 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "iota",
+          "start": 0,
+          "end": 4,
+          "alphabet": "arpabet",
+          "expected": "AY2 OW1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-iota-sentence",
+      "context": "sentence",
+      "symbol": "ι",
+      "fold": "dev",
+      "source": "0 < ι < 1",
+      "spoken_text": "取参数 iota 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "iota",
+          "start": 4,
+          "end": 8,
+          "alphabet": "arpabet",
+          "expected": "AY2 OW1 T AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-kappa-name",
+      "context": "name",
+      "symbol": "κ",
+      "fold": "dev",
+      "source": "κ",
+      "spoken_text": "kappa",
+      "hearing_targets": [
+        {
+          "text": "kappa",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "K AE1 P AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-kappa-index_power",
+      "context": "index_power",
+      "symbol": "κ",
+      "fold": "dev",
+      "source": "κ₁²",
+      "spoken_text": "kappa 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "kappa",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "K AE1 P AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-kappa-sentence",
+      "context": "sentence",
+      "symbol": "κ",
+      "fold": "dev",
+      "source": "0 < κ < 1",
+      "spoken_text": "取参数 kappa 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "kappa",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "K AE1 P AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-lambda-name",
+      "context": "name",
+      "symbol": "λ",
+      "fold": "dev",
+      "source": "λ",
+      "spoken_text": "lambda",
+      "hearing_targets": [
+        {
+          "text": "lambda",
+          "start": 0,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "L AE1 M D AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-lambda-index_power",
+      "context": "index_power",
+      "symbol": "λ",
+      "fold": "dev",
+      "source": "λ₁²",
+      "spoken_text": "lambda 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "lambda",
+          "start": 0,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "L AE1 M D AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-lambda-sentence",
+      "context": "sentence",
+      "symbol": "λ",
+      "fold": "dev",
+      "source": "0 < λ < 1",
+      "spoken_text": "取参数 lambda 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "lambda",
+          "start": 4,
+          "end": 10,
+          "alphabet": "arpabet",
+          "expected": "L AE1 M D AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-mu-name",
+      "context": "name",
+      "symbol": "μ",
+      "fold": "dev",
+      "source": "μ",
+      "spoken_text": "mu",
+      "hearing_targets": [
+        {
+          "text": "mu",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "M Y UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-mu-index_power",
+      "context": "index_power",
+      "symbol": "μ",
+      "fold": "dev",
+      "source": "μ₁²",
+      "spoken_text": "mu 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "mu",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "M Y UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-mu-sentence",
+      "context": "sentence",
+      "symbol": "μ",
+      "fold": "dev",
+      "source": "0 < μ < 1",
+      "spoken_text": "取参数 mu 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "mu",
+          "start": 4,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "M Y UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-nu-name",
+      "context": "name",
+      "symbol": "ν",
+      "fold": "dev",
+      "source": "ν",
+      "spoken_text": "nu",
+      "hearing_targets": [
+        {
+          "text": "nu",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "N UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-nu-index_power",
+      "context": "index_power",
+      "symbol": "ν",
+      "fold": "dev",
+      "source": "ν₁²",
+      "spoken_text": "nu 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "nu",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "N UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-nu-sentence",
+      "context": "sentence",
+      "symbol": "ν",
+      "fold": "dev",
+      "source": "0 < ν < 1",
+      "spoken_text": "取参数 nu 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "nu",
+          "start": 4,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "N UW1"
+        }
+      ]
+    },
+    {
+      "id": "G-xi-name",
+      "context": "name",
+      "symbol": "ξ",
+      "fold": "heldout",
+      "source": "ξ",
+      "spoken_text": "xi",
+      "hearing_targets": [
+        {
+          "text": "xi",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "Z IY1"
+        }
+      ]
+    },
+    {
+      "id": "G-xi-index_power",
+      "context": "index_power",
+      "symbol": "ξ",
+      "fold": "heldout",
+      "source": "ξ₁²",
+      "spoken_text": "xi 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "xi",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "Z IY1"
+        }
+      ]
+    },
+    {
+      "id": "G-xi-sentence",
+      "context": "sentence",
+      "symbol": "ξ",
+      "fold": "heldout",
+      "source": "0 < ξ < 1",
+      "spoken_text": "取参数 xi 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "xi",
+          "start": 4,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "Z IY1"
+        }
+      ]
+    },
+    {
+      "id": "G-omicron-name",
+      "context": "name",
+      "symbol": "ο",
+      "fold": "heldout",
+      "source": "ο",
+      "spoken_text": "omicron",
+      "hearing_targets": [
+        {
+          "text": "omicron",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "AA1 M IH0 K R AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-omicron-index_power",
+      "context": "index_power",
+      "symbol": "ο",
+      "fold": "heldout",
+      "source": "ο₁²",
+      "spoken_text": "omicron 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "omicron",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "AA1 M IH0 K R AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-omicron-sentence",
+      "context": "sentence",
+      "symbol": "ο",
+      "fold": "heldout",
+      "source": "0 < ο < 1",
+      "spoken_text": "取参数 omicron 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "omicron",
+          "start": 4,
+          "end": 11,
+          "alphabet": "arpabet",
+          "expected": "AA1 M IH0 K R AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-pi-name",
+      "context": "name",
+      "symbol": "π",
+      "fold": "dev",
+      "source": "π",
+      "spoken_text": "pi",
+      "hearing_targets": [
+        {
+          "text": "pi",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "P AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-pi-index_power",
+      "context": "index_power",
+      "symbol": "π",
+      "fold": "dev",
+      "source": "π₁²",
+      "spoken_text": "pi 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "pi",
+          "start": 0,
+          "end": 2,
+          "alphabet": "arpabet",
+          "expected": "P AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-pi-sentence",
+      "context": "sentence",
+      "symbol": "π",
+      "fold": "dev",
+      "source": "0 < π < 1",
+      "spoken_text": "取参数 pi 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "pi",
+          "start": 4,
+          "end": 6,
+          "alphabet": "arpabet",
+          "expected": "P AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-rho-name",
+      "context": "name",
+      "symbol": "ρ",
+      "fold": "dev",
+      "source": "ρ",
+      "spoken_text": "rho",
+      "hearing_targets": [
+        {
+          "text": "rho",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "R OW1"
+        }
+      ]
+    },
+    {
+      "id": "G-rho-index_power",
+      "context": "index_power",
+      "symbol": "ρ",
+      "fold": "dev",
+      "source": "ρ₁²",
+      "spoken_text": "rho 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "rho",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "R OW1"
+        }
+      ]
+    },
+    {
+      "id": "G-rho-sentence",
+      "context": "sentence",
+      "symbol": "ρ",
+      "fold": "dev",
+      "source": "0 < ρ < 1",
+      "spoken_text": "取参数 rho 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "rho",
+          "start": 4,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "R OW1"
+        }
+      ]
+    },
+    {
+      "id": "G-sigma-name",
+      "context": "name",
+      "symbol": "σ",
+      "fold": "dev",
+      "source": "σ",
+      "spoken_text": "sigma",
+      "hearing_targets": [
+        {
+          "text": "sigma",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "S IH1 G M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-sigma-index_power",
+      "context": "index_power",
+      "symbol": "σ",
+      "fold": "dev",
+      "source": "σ₁²",
+      "spoken_text": "sigma 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "sigma",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "S IH1 G M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-sigma-sentence",
+      "context": "sentence",
+      "symbol": "σ",
+      "fold": "dev",
+      "source": "0 < σ < 1",
+      "spoken_text": "取参数 sigma 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "sigma",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "S IH1 G M AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-tau-name",
+      "context": "name",
+      "symbol": "τ",
+      "fold": "dev",
+      "source": "τ",
+      "spoken_text": "tau",
+      "hearing_targets": [
+        {
+          "text": "tau",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "T AW1"
+        }
+      ]
+    },
+    {
+      "id": "G-tau-index_power",
+      "context": "index_power",
+      "symbol": "τ",
+      "fold": "dev",
+      "source": "τ₁²",
+      "spoken_text": "tau 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "tau",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "T AW1"
+        }
+      ]
+    },
+    {
+      "id": "G-tau-sentence",
+      "context": "sentence",
+      "symbol": "τ",
+      "fold": "dev",
+      "source": "0 < τ < 1",
+      "spoken_text": "取参数 tau 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "tau",
+          "start": 4,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "T AW1"
+        }
+      ]
+    },
+    {
+      "id": "G-upsilon-name",
+      "context": "name",
+      "symbol": "υ",
+      "fold": "heldout",
+      "source": "υ",
+      "spoken_text": "upsilon",
+      "hearing_targets": [
+        {
+          "text": "upsilon",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "AH1 P S IH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-upsilon-index_power",
+      "context": "index_power",
+      "symbol": "υ",
+      "fold": "heldout",
+      "source": "υ₁²",
+      "spoken_text": "upsilon 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "upsilon",
+          "start": 0,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "AH1 P S IH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-upsilon-sentence",
+      "context": "sentence",
+      "symbol": "υ",
+      "fold": "heldout",
+      "source": "0 < υ < 1",
+      "spoken_text": "取参数 upsilon 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "upsilon",
+          "start": 4,
+          "end": 11,
+          "alphabet": "arpabet",
+          "expected": "AH1 P S IH0 L AA2 N"
+        }
+      ]
+    },
+    {
+      "id": "G-phi-name",
+      "context": "name",
+      "symbol": "φ",
+      "fold": "heldout",
+      "source": "φ",
+      "spoken_text": "phi",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-phi-index_power",
+      "context": "index_power",
+      "symbol": "φ",
+      "fold": "heldout",
+      "source": "φ₁²",
+      "spoken_text": "phi 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-phi-sentence",
+      "context": "sentence",
+      "symbol": "φ",
+      "fold": "heldout",
+      "source": "0 < φ < 1",
+      "spoken_text": "取参数 phi 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "phi",
+          "start": 4,
+          "end": 7,
+          "alphabet": "ipa",
+          "expected": "faɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-chi-name",
+      "context": "name",
+      "symbol": "χ",
+      "fold": "heldout",
+      "source": "χ",
+      "spoken_text": "chi",
+      "hearing_targets": [
+        {
+          "text": "chi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "K AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-chi-index_power",
+      "context": "index_power",
+      "symbol": "χ",
+      "fold": "heldout",
+      "source": "χ₁²",
+      "spoken_text": "chi 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "chi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "arpabet",
+          "expected": "K AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-chi-sentence",
+      "context": "sentence",
+      "symbol": "χ",
+      "fold": "heldout",
+      "source": "0 < χ < 1",
+      "spoken_text": "取参数 chi 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "chi",
+          "start": 4,
+          "end": 7,
+          "alphabet": "arpabet",
+          "expected": "K AY1"
+        }
+      ]
+    },
+    {
+      "id": "G-psi-name",
+      "context": "name",
+      "symbol": "ψ",
+      "fold": "heldout",
+      "source": "ψ",
+      "spoken_text": "psi",
+      "hearing_targets": [
+        {
+          "text": "psi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-psi-index_power",
+      "context": "index_power",
+      "symbol": "ψ",
+      "fold": "heldout",
+      "source": "ψ₁²",
+      "spoken_text": "psi 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "psi",
+          "start": 0,
+          "end": 3,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-psi-sentence",
+      "context": "sentence",
+      "symbol": "ψ",
+      "fold": "heldout",
+      "source": "0 < ψ < 1",
+      "spoken_text": "取参数 psi 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "psi",
+          "start": 4,
+          "end": 7,
+          "alphabet": "ipa",
+          "expected": "saɪ"
+        }
+      ]
+    },
+    {
+      "id": "G-omega-name",
+      "context": "name",
+      "symbol": "ω",
+      "fold": "dev",
+      "source": "ω",
+      "spoken_text": "omega",
+      "hearing_targets": [
+        {
+          "text": "omega",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "OW0 M EH1 G AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-omega-index_power",
+      "context": "index_power",
+      "symbol": "ω",
+      "fold": "dev",
+      "source": "ω₁²",
+      "spoken_text": "omega 下标一这一项的平方。",
+      "hearing_targets": [
+        {
+          "text": "omega",
+          "start": 0,
+          "end": 5,
+          "alphabet": "arpabet",
+          "expected": "OW0 M EH1 G AH0"
+        }
+      ]
+    },
+    {
+      "id": "G-omega-sentence",
+      "context": "sentence",
+      "symbol": "ω",
+      "fold": "dev",
+      "source": "0 < ω < 1",
+      "spoken_text": "取参数 omega 严格大于零并且严格小于一。",
+      "hearing_targets": [
+        {
+          "text": "omega",
+          "start": 4,
+          "end": 9,
+          "alphabet": "arpabet",
+          "expected": "OW0 M EH1 G AH0"
+        }
+      ]
+    }
+  ],
+  "long": [
+    {
+      "id": "L01",
+      "role": "概念",
+      "fold": "dev",
+      "source": "连续函数在竖向简单区域上的二重积分；φ₁(x)≤y≤φ₂(x)，a≤x≤b",
+      "target_seconds": [
+        60,
+        90
+      ],
+      "measured_seconds": null,
+      "cues": [
+        {
+          "id": "L01-01",
+          "visual_action": "slide",
+          "spoken_text": "先观察区域 D 的投影。我们想知道，怎样把区域上的一次累积，改写成先后进行的两个定积分。这里假定被积函数连续，区域能用上下两条边界描述。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L01-02",
+          "visual_action": "animation",
+          "spoken_text": "在横轴上固定一个 x，画一条竖直线。它在区域内截出一段，下端在下边界 phi 下标一上，上端在上边界 phi 下标二上。沿这一小段移动时，x 固定，变化的是 y。",
+          "hearing_targets": [
+            {
+              "text": "phi",
+              "start": 35,
+              "end": 38,
+              "alphabet": "ipa",
+              "expected": "faɪ"
+            },
+            {
+              "text": "phi",
+              "start": 51,
+              "end": 54,
+              "alphabet": "ipa",
+              "expected": "faɪ"
+            }
+          ]
+        },
+        {
+          "id": "L01-03",
+          "visual_action": "hold",
+          "spoken_text": "请观察竖线移动时两个端点怎样变化。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L01-04",
+          "visual_action": "board",
+          "spoken_text": "现在把这段话写成积分限。先对 y 积分，下限取下边界在 x 处的值，上限取上边界在 x 处的值。算完内层积分，得到的量仍然可以随 x 改变。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L01-05",
+          "visual_action": "explain",
+          "spoken_text": "最后让 x 从投影的左端 a 走到右端 b，再对 x 积分。请对照图形检查，内层从下往上走，外层从左往右扫，两次累积恰好覆盖整个区域。",
+          "hearing_targets": []
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "role": "证明",
+      "fold": "heldout",
+      "source": "若 aₙ→a，bₙ→b，则 aₙ+bₙ→a+b；ε>0",
+      "target_seconds": [
+        60,
+        90
+      ],
+      "measured_seconds": null,
+      "cues": [
+        {
+          "id": "L02-01",
+          "visual_action": "slide",
+          "spoken_text": "我们用极限的定义证明两个收敛数列的和也收敛。假设数列 a 下标 n 收敛到 a，数列 b 下标 n 收敛到 b。目标是证明它们逐项相加以后，极限等于 a 加 b。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L02-02",
+          "visual_action": "board",
+          "spoken_text": "任取一个正数 epsilon。先让第一个数列的误差小于 epsilon 的一半，再让第二个数列的误差也小于这个数。两个收敛条件分别给出一个起始下标。",
+          "hearing_targets": [
+            {
+              "text": "epsilon",
+              "start": 7,
+              "end": 14,
+              "alphabet": "arpabet",
+              "expected": "EH1 P S AH0 L AA2 N"
+            },
+            {
+              "text": "epsilon",
+              "start": 28,
+              "end": 35,
+              "alphabet": "arpabet",
+              "expected": "EH1 P S AH0 L AA2 N"
+            }
+          ]
+        },
+        {
+          "id": "L02-03",
+          "visual_action": "explain",
+          "spoken_text": "要让两个条件同时成立，我们取这两个下标中较大的一个。从它起往后看，每一项都已经进入各自规定的误差范围。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L02-04",
+          "visual_action": "hold",
+          "spoken_text": "看一眼这两段下标范围重叠在哪里。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L02-05",
+          "visual_action": "board",
+          "spoken_text": "把和数列与目标值之差重新分组，用三角不等式，它的绝对值至多是两个误差绝对值的和。两项各自严格小于 epsilon 的一半，所以和严格小于 epsilon。这个论证对任意正的 epsilon 都成立，结论得证。",
+          "hearing_targets": [
+            {
+              "text": "epsilon",
+              "start": 49,
+              "end": 56,
+              "alphabet": "arpabet",
+              "expected": "EH1 P S AH0 L AA2 N"
+            },
+            {
+              "text": "epsilon",
+              "start": 69,
+              "end": 76,
+              "alphabet": "arpabet",
+              "expected": "EH1 P S AH0 L AA2 N"
+            },
+            {
+              "text": "epsilon",
+              "start": 87,
+              "end": 94,
+              "alphabet": "arpabet",
+              "expected": "EH1 P S AH0 L AA2 N"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "role": "例题",
+      "fold": "dev",
+      "source": "D: 0≤x≤2，x²≤y≤2x；∬D(x+y)dσ=52/15",
+      "target_seconds": [
+        60,
+        90
+      ],
+      "measured_seconds": null,
+      "cues": [
+        {
+          "id": "L03-01",
+          "visual_action": "slide",
+          "spoken_text": "求 x 加 y 在区域 D 上的二重积分。边界由抛物线 y 等于 x 平方和直线 y 等于二 x 给出。先把两个表达式相等，解出交点的横坐标是零和二。",
+          "hearing_targets": [
+            {
+              "text": "二重积分",
+              "start": 16,
+              "end": 20,
+              "alphabet": "pinyin",
+              "expected": "er4 chong2 ji1 fen1"
+            }
+          ]
+        },
+        {
+          "id": "L03-02",
+          "visual_action": "animation",
+          "spoken_text": "在这两个交点之间固定 x。看竖直截线，抛物线在下面，直线在上面。因此内层对 y 积分，范围从 x 平方到二 x，外层对 x 从零积到二。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L03-03",
+          "visual_action": "hold",
+          "spoken_text": "看清上下两条边界以后，再往下算。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L03-04",
+          "visual_action": "board",
+          "spoken_text": "对 y 积分时，x 是常数。一个原函数是 x 乘 y，再加上 y 平方的一半。先代入上限二 x，得到四倍的 x 平方；再代入下限 x 平方，得到 x 的三次方加上 x 四次方的一半。",
+          "hearing_targets": []
+        },
+        {
+          "id": "L03-05",
+          "visual_action": "explain",
+          "spoken_text": "用上限对应的值减去下限对应的值，作差以后再对 x 积分。逐项算完并代入零和二，答案是十五分之五十二。区域内 x 和 y 都非负，最后的正号也符合几何上的判断。",
+          "hearing_targets": [
+            {
+              "text": "作差",
+              "start": 16,
+              "end": 18,
+              "alphabet": "pinyin",
+              "expected": "zuo4 cha1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fixture_sha256": "e6171422e6aa2a8eba5f136862d539c2bbdd87055868fffcd276eca366358079"
+}

@@ -1,0 +1,165 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "先对 y 积分，再让 x 在 a 到 b 的闭区间上变化，得到。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "64eb61bdefc34048b86558cb83fb69f80c962655dfa68bcbbd3de3b8e4ae02c4",
+    "source_event_hash": "902682dfe4d6228fd73bda53a4cddd93d610d17921190385020c53ef4caf708b"
+  },
+  "cache_key": "5353c90640ce731abd5036fb5ac8313a771d8270ffa3014a4e5862a07d9b4678",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 3125000,
+      "text": "先",
+      "start_s": 0.104333,
+      "end_s": 0.416833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4168330,
+      "duration": 1494580,
+      "text": "对",
+      "start_s": 0.416833,
+      "end_s": 0.566291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5934580,
+      "duration": 2445830,
+      "text": "y",
+      "start_s": 0.593458,
+      "end_s": 0.838041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8380410,
+      "duration": 5570830,
+      "text": "积分",
+      "start_s": 0.838041,
+      "end_s": 1.395124
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17212080,
+      "duration": 2173750,
+      "text": "再",
+      "start_s": 1.721208,
+      "end_s": 1.938583
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19385830,
+      "duration": 2445830,
+      "text": "让",
+      "start_s": 1.938583,
+      "end_s": 2.183166
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21831660,
+      "duration": 4076250,
+      "text": "x",
+      "start_s": 2.183166,
+      "end_s": 2.590791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26043330,
+      "duration": 2717500,
+      "text": "在",
+      "start_s": 2.604333,
+      "end_s": 2.876083
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28760830,
+      "duration": 1766250,
+      "text": "a",
+      "start_s": 2.876083,
+      "end_s": 3.052708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30662910,
+      "duration": 2173750,
+      "text": "到",
+      "start_s": 3.066291,
+      "end_s": 3.283666
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32972910,
+      "duration": 2037910,
+      "text": "b",
+      "start_s": 3.297291,
+      "end_s": 3.501082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35010830,
+      "duration": 1087080,
+      "text": "的",
+      "start_s": 3.501083,
+      "end_s": 3.609791
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36369580,
+      "duration": 3396660,
+      "text": "闭区",
+      "start_s": 3.636958,
+      "end_s": 3.976624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39766250,
+      "duration": 1902080,
+      "text": "间",
+      "start_s": 3.976625,
+      "end_s": 4.166833
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41804160,
+      "duration": 1902080,
+      "text": "上",
+      "start_s": 4.180416,
+      "end_s": 4.370624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43842500,
+      "duration": 5298750,
+      "text": "变化",
+      "start_s": 4.38425,
+      "end_s": 4.914125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51722910,
+      "duration": 5027080,
+      "text": "得到",
+      "start_s": 5.172291,
+      "end_s": 5.674999
+    }
+  ],
+  "events_sha256": "902682dfe4d6228fd73bda53a4cddd93d610d17921190385020c53ef4caf708b",
+  "metrics": {
+    "audio_sha256": "f1ebed849c7979ec683d732c2805d5789e117f02b2802d78cdaafc82ae297b68",
+    "pcm_sha256": "64eb61bdefc34048b86558cb83fb69f80c962655dfa68bcbbd3de3b8e4ae02c4",
+    "sample_rate": 24000,
+    "sample_count": 150912,
+    "duration_s": 6.288,
+    "peak_dbfs": -3.5192,
+    "clipped_samples": 0
+  }
+}

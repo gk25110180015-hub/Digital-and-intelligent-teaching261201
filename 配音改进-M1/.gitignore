@@ -1,0 +1,10 @@
+本地留档/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+engine/.tools/phasec/full-index/
+engine/.tools/workbench/
+engine/.tools/python
+archive/current/pages/narration/term-library
+archive/current/probe/narration/term-library

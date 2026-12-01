@@ -1,0 +1,787 @@
+{
+  "passed": true,
+  "errors": [],
+  "quality": "final",
+  "groups": [
+    {
+      "filename": "01_累次积分公式.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "c26b6a009560b34f9c5e60927126b117bfc519ea7e307d3cce379fa0b51c8759",
+      "duration_s": 183.92,
+      "frames": 4598,
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "audio": {
+        "expected_samples": 4414080,
+        "decoded_samples": 4414464,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -2.32,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p1_01",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_02",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_03",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_04",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_05",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_06",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_07",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_08",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_09",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_10",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_11",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_12",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_13",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_14",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_15",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p1_16",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_01",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_02",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_03",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_05",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_06",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_07",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_08",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_09",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_10",
+            "correlation": 0.99993,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_11",
+            "correlation": 0.99995,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_12",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_13",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_14",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p2_15",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_01",
+          "strokes": 762,
+          "on_entry": 0,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 0,
+              "reference_pixels": 0,
+              "observed_pixels": 0,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 1225,
+              "completed_strokes": 449,
+              "reference_pixels": 25522,
+              "observed_pixels": 26497,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99996,
+              "tolerant_precision": 0.99996
+            },
+            {
+              "frame": 2502,
+              "completed_strokes": 762,
+              "reference_pixels": 50717,
+              "observed_pixels": 51706,
+              "missing": 1,
+              "extra": 1,
+              "tolerant_recall": 0.99998,
+              "tolerant_precision": 0.99998
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 35,
+              "utterance_id": "p1_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 163,
+              "utterance_id": "p1_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 445,
+              "utterance_id": "p1_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 708,
+              "utterance_id": "p1_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 820,
+              "utterance_id": "p1_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 930,
+              "utterance_id": "p1_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1045,
+              "utterance_id": "p1_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1152,
+              "utterance_id": "p1_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1316,
+              "utterance_id": "p1_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1530,
+              "utterance_id": "p1_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1708,
+              "utterance_id": "p1_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1818,
+              "utterance_id": "p1_12",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1950,
+              "utterance_id": "p1_13",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2064,
+              "utterance_id": "p1_14",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2181,
+              "utterance_id": "p1_15",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2355,
+              "utterance_id": "p1_16",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        },
+        {
+          "page": "page_02",
+          "strokes": 504,
+          "on_entry": 0,
+          "frames": [
+            {
+              "frame": 2503,
+              "completed_strokes": 0,
+              "reference_pixels": 0,
+              "observed_pixels": 0,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 3561,
+              "completed_strokes": 285,
+              "reference_pixels": 25006,
+              "observed_pixels": 25359,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 4597,
+              "completed_strokes": 504,
+              "reference_pixels": 55886,
+              "observed_pixels": 57189,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 2538,
+              "utterance_id": "p2_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2618,
+              "utterance_id": "p2_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2701,
+              "utterance_id": "p2_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2840,
+              "utterance_id": "p2_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2941,
+              "utterance_id": "p2_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3050,
+              "utterance_id": "p2_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3175,
+              "utterance_id": "p2_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3406,
+              "utterance_id": "p2_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3515,
+              "utterance_id": "p2_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3639,
+              "utterance_id": "p2_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3811,
+              "utterance_id": "p2_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3944,
+              "utterance_id": "p2_12",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4129,
+              "utterance_id": "p2_13",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4279,
+              "utterance_id": "p2_14",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 4463,
+              "utterance_id": "p2_15",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "02_累次积分例题.mp4",
+      "stream_types": [
+        "video",
+        "audio"
+      ],
+      "subtitle_sidecar": false,
+      "sha256": "2922f3d2c9b0d6b850d302a492a7ab2db2f331276b7bc4c3e61617ce8134091e",
+      "duration_s": 162.44,
+      "frames": 4061,
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "audio": {
+        "expected_samples": 3898560,
+        "decoded_samples": 3899392,
+        "sample_rate": 24000,
+        "pcm_peak_dbfs": -2.91,
+        "max_offset_ms": 0.0,
+        "utterances": [
+          {
+            "utterance_id": "p3_01",
+            "correlation": 0.99999,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_02",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_03",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_05",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_06",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_07",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_08",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_09",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_10",
+            "correlation": 0.99999,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_11",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_12",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_13",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p3_14",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_01",
+            "correlation": 0.99999,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_02",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_03",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_04",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_05",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_06",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_07",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_08",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_09",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_10",
+            "correlation": 0.99998,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_11",
+            "correlation": 0.99996,
+            "offset_samples": 0
+          },
+          {
+            "utterance_id": "p4_12",
+            "correlation": 0.99997,
+            "offset_samples": 0
+          }
+        ]
+      },
+      "pages": [
+        {
+          "page": "page_03",
+          "strokes": 479,
+          "on_entry": 157,
+          "frames": [
+            {
+              "frame": 0,
+              "completed_strokes": 157,
+              "reference_pixels": 9060,
+              "observed_pixels": 9321,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 1062,
+              "completed_strokes": 380,
+              "reference_pixels": 22423,
+              "observed_pixels": 23304,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 2048,
+              "completed_strokes": 479,
+              "reference_pixels": 38016,
+              "observed_pixels": 39282,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 35,
+              "utterance_id": "p3_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 142,
+              "utterance_id": "p3_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 320,
+              "utterance_id": "p3_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 468,
+              "utterance_id": "p3_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 632,
+              "utterance_id": "p3_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 797,
+              "utterance_id": "p3_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 914,
+              "utterance_id": "p3_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1038,
+              "utterance_id": "p3_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1218,
+              "utterance_id": "p3_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1389,
+              "utterance_id": "p3_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1502,
+              "utterance_id": "p3_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1626,
+              "utterance_id": "p3_12",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1811,
+              "utterance_id": "p3_13",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 1973,
+              "utterance_id": "p3_14",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        },
+        {
+          "page": "page_04",
+          "strokes": 725,
+          "on_entry": 157,
+          "frames": [
+            {
+              "frame": 2049,
+              "completed_strokes": 157,
+              "reference_pixels": 10348,
+              "observed_pixels": 10649,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 3027,
+              "completed_strokes": 300,
+              "reference_pixels": 28857,
+              "observed_pixels": 29586,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            },
+            {
+              "frame": 4060,
+              "completed_strokes": 725,
+              "reference_pixels": 53756,
+              "observed_pixels": 55309,
+              "missing": 0,
+              "extra": 0,
+              "tolerant_recall": 1.0,
+              "tolerant_precision": 1.0
+            }
+          ],
+          "prime": [],
+          "spoken_frame_overlay_checks": [
+            {
+              "frame": 2084,
+              "utterance_id": "p4_01",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2191,
+              "utterance_id": "p4_02",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2369,
+              "utterance_id": "p4_03",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2516,
+              "utterance_id": "p4_04",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2617,
+              "utterance_id": "p4_05",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2727,
+              "utterance_id": "p4_06",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2852,
+              "utterance_id": "p4_07",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 2969,
+              "utterance_id": "p4_08",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3101,
+              "utterance_id": "p4_09",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3204,
+              "utterance_id": "p4_10",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3341,
+              "utterance_id": "p4_11",
+              "unexpected_ink_pixels": 0
+            },
+            {
+              "frame": 3707,
+              "utterance_id": "p4_12",
+              "unexpected_ink_pixels": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

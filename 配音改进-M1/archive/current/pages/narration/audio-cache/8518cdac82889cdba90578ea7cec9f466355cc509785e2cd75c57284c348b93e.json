@@ -1,0 +1,197 @@
+{
+  "identity": {
+    "cache_schema": 1,
+    "tts_text": "因此，I 等于，外层 x 从零到二，内层 y 从 x 平方到二 x，对 x 加 y 积分。",
+    "rate": "-8%",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "provider": "edge-tts",
+    "provider_version": "7.3.1",
+    "language": "zh-CN",
+    "reading_profile": "zh-classroom-v1",
+    "source": "reference_pcm",
+    "source_pcm_sha256": "4166efb118e82c10c634a2000a14d6405b1adbd911bbef8d132551211f859def",
+    "source_event_hash": "2399e7ed96ecd03f8d43e8973ef3ef023672fc5fe0c05592af7d08e5850081f4"
+  },
+  "cache_key": "8518cdac82889cdba90578ea7cec9f466355cc509785e2cd75c57284c348b93e",
+  "bookmarks": [],
+  "events": [
+    {
+      "type": "WordBoundary",
+      "offset": 1043330,
+      "duration": 5570830,
+      "text": "因此",
+      "start_s": 0.104333,
+      "end_s": 0.661416
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9603330,
+      "duration": 1766250,
+      "text": "I",
+      "start_s": 0.960333,
+      "end_s": 1.136958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11505410,
+      "duration": 5162910,
+      "text": "等于",
+      "start_s": 1.150541,
+      "end_s": 1.666832
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19385830,
+      "duration": 5570830,
+      "text": "外层",
+      "start_s": 1.938583,
+      "end_s": 2.495666
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24956660,
+      "duration": 3804160,
+      "text": "x",
+      "start_s": 2.495666,
+      "end_s": 2.876082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29032500,
+      "duration": 2173750,
+      "text": "从",
+      "start_s": 2.90325,
+      "end_s": 3.120625
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31206660,
+      "duration": 6114160,
+      "text": "零到二",
+      "start_s": 3.120666,
+      "end_s": 3.732082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41125000,
+      "duration": 1766250,
+      "text": "内",
+      "start_s": 4.1125,
+      "end_s": 4.289125
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42891250,
+      "duration": 2445830,
+      "text": "层",
+      "start_s": 4.289125,
+      "end_s": 4.533708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45337080,
+      "duration": 2853330,
+      "text": "y",
+      "start_s": 4.533708,
+      "end_s": 4.819041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49412910,
+      "duration": 3260830,
+      "text": "从",
+      "start_s": 4.941291,
+      "end_s": 5.267374
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52809580,
+      "duration": 3260830,
+      "text": "x",
+      "start_s": 5.280958,
+      "end_s": 5.607041
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56070830,
+      "duration": 4755410,
+      "text": "平方",
+      "start_s": 5.607083,
+      "end_s": 6.082624
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61097910,
+      "duration": 1494580,
+      "text": "到",
+      "start_s": 6.109791,
+      "end_s": 6.259249
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62728330,
+      "duration": 2581250,
+      "text": "二",
+      "start_s": 6.272833,
+      "end_s": 6.530958
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65309580,
+      "duration": 4347910,
+      "text": "x",
+      "start_s": 6.530958,
+      "end_s": 6.965749
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71967500,
+      "duration": 2581250,
+      "text": "对",
+      "start_s": 7.19675,
+      "end_s": 7.454875
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74548750,
+      "duration": 3668330,
+      "text": "x",
+      "start_s": 7.454875,
+      "end_s": 7.821708
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78489160,
+      "duration": 2173750,
+      "text": "加",
+      "start_s": 7.848916,
+      "end_s": 8.066291
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80662910,
+      "duration": 2037910,
+      "text": "y",
+      "start_s": 8.066291,
+      "end_s": 8.270082
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82837080,
+      "duration": 5027080,
+      "text": "积分",
+      "start_s": 8.283708,
+      "end_s": 8.786416
+    }
+  ],
+  "events_sha256": "2399e7ed96ecd03f8d43e8973ef3ef023672fc5fe0c05592af7d08e5850081f4",
+  "metrics": {
+    "audio_sha256": "40b1b6bdf3645157d7a01e33cd91c333129f3c254f57bf5360265d2673a34ab2",
+    "pcm_sha256": "4166efb118e82c10c634a2000a14d6405b1adbd911bbef8d132551211f859def",
+    "sample_rate": 24000,
+    "sample_count": 226368,
+    "duration_s": 9.432,
+    "peak_dbfs": -3.5343,
+    "clipped_samples": 0
+  }
+}

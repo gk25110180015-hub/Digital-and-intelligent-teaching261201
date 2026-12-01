@@ -1,0 +1,258 @@
+{
+  "id": "p1_07",
+  "version": "1",
+  "provider": "reviewed-term-splice",
+  "text": "phi一 x，小于等于 y，小于等于phi二 x。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "pcm_sha256": "4159acf81f66e29394b3c7c916186cdab1ed2ee4564b5ca1ffced8ffbeb9b8ee",
+  "events": [
+    {
+      "type": "WordBoundary",
+      "text": "phi",
+      "start_s": 0.13433333333333333,
+      "end_s": 0.48933333333333334,
+      "offset": 1343333,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "fie",
+      "phonemes": "faɪ",
+      "bank_token": "phi-187975886dffeb45"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "一",
+      "start_s": 0.48933333333333334,
+      "end_s": 0.8443333333333334,
+      "offset": 4893333,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "一。",
+      "phonemes": "yi1",
+      "bank_token": "one"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 0.8443333333333334,
+      "end_s": 1.2422916666666666,
+      "offset": 8443333,
+      "duration": 3979583,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 0.593458,
+      "original_end_s": 1.055416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "小于",
+      "start_s": 1.4732916666666667,
+      "end_s": 1.8129583333333332,
+      "offset": 14732917,
+      "duration": 3396667,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.286416,
+      "original_end_s": 1.626082
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 1.8265416666666667,
+      "end_s": 2.1254583333333334,
+      "offset": 18265417,
+      "duration": 2989167,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.639666,
+      "original_end_s": 1.938582
+    },
+    {
+      "type": "WordBoundary",
+      "text": "y",
+      "start_s": 2.1254583333333334,
+      "end_s": 2.4379583333333334,
+      "offset": 21254583,
+      "duration": 3125000,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 1.938583,
+      "original_end_s": 2.251083
+    },
+    {
+      "type": "WordBoundary",
+      "text": "小于",
+      "start_s": 2.696125,
+      "end_s": 3.049375,
+      "offset": 26961250,
+      "duration": 3532500,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.50925,
+      "original_end_s": 2.8625
+    },
+    {
+      "type": "WordBoundary",
+      "text": "等于",
+      "start_s": 3.0629583333333334,
+      "end_s": 3.348291666666667,
+      "offset": 30629583,
+      "duration": 2853333,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 2.876083,
+      "original_end_s": 3.161416
+    },
+    {
+      "type": "WordBoundary",
+      "text": "phi",
+      "start_s": 3.4534583333333333,
+      "end_s": 3.8084583333333333,
+      "offset": 34534583,
+      "duration": 3550000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "fie",
+      "phonemes": "faɪ",
+      "bank_token": "phi-187975886dffeb45"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "二",
+      "start_s": 3.8084583333333333,
+      "end_s": 4.208458333333334,
+      "offset": 38084583,
+      "duration": 4000000,
+      "timing_source": "term_pcm_splice",
+      "raw_text": "二。",
+      "phonemes": "er4",
+      "bank_token": "two"
+    },
+    {
+      "type": "WordBoundary",
+      "text": "x",
+      "start_s": 4.208458333333334,
+      "end_s": 4.620583333333333,
+      "offset": 42084583,
+      "duration": 4121250,
+      "timing_source": "shifted_provider_boundary",
+      "original_start_s": 3.609791,
+      "original_end_s": 4.098916
+    }
+  ],
+  "utterance_id": "p1_07",
+  "sample_count": 125992,
+  "source_pcm_sha256": "844733372cef173c9bbc6567dbe63cf21f90c09e2f1e4651d8659da11a44a855",
+  "placements": [
+    {
+      "term_id": "phi",
+      "label": "phi",
+      "phonemes": "faɪ",
+      "start_sample": 3224,
+      "end_sample": 11744,
+      "inserted_silence_samples": 0,
+      "text": "fie",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [],
+      "source": "reviewed_recording",
+      "provenance": {
+        "source": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "public_carrier": "读作 fie，接下来。",
+        "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+        "crossfade_start_sample": 2280,
+        "crossfade_end_sample": 2856,
+        "normalized_rms_requested_db": -18.3,
+        "pitch_ratio": 0.81,
+        "final_level_trim_db": 0.0,
+        "metrics": {
+          "duration_s": 0.355,
+          "f0_median_hz": 255.3,
+          "active_rms_db": -17.5
+        },
+        "source_file": "phi-carrier/speech.wav"
+      },
+      "bank_token": "phi-187975886dffeb45",
+      "raw_pcm_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97",
+      "crop_start_sample": 0,
+      "crop_end_sample": 8520
+    },
+    {
+      "term_id": "phi",
+      "label": "一",
+      "phonemes": "yi1",
+      "start_sample": 11744,
+      "end_sample": 20264,
+      "inserted_silence_samples": 0,
+      "text": "一。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 4076250,
+          "text": "一",
+          "start_s": 0.104333,
+          "end_s": 0.511958
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "one",
+      "raw_pcm_sha256": "06429a3cc53d04523f6e47fea70ad1f5009f16865580280a0bc9a3fd29c1d21e",
+      "crop_start_sample": 4080,
+      "crop_end_sample": 12600
+    },
+    {
+      "term_id": "phi",
+      "label": "phi",
+      "phonemes": "faɪ",
+      "start_sample": 82883,
+      "end_sample": 91403,
+      "inserted_silence_samples": 0,
+      "text": "fie",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [],
+      "source": "reviewed_recording",
+      "provenance": {
+        "source": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "public_carrier": "读作 fie，接下来。",
+        "method": "Mandarin carrier recording; original fricative, cosine crossfade into formant-preserving pitch-adjusted vowel; level alignment",
+        "crossfade_start_sample": 2280,
+        "crossfade_end_sample": 2856,
+        "normalized_rms_requested_db": -18.3,
+        "pitch_ratio": 0.81,
+        "final_level_trim_db": 0.0,
+        "metrics": {
+          "duration_s": 0.355,
+          "f0_median_hz": 255.3,
+          "active_rms_db": -17.5
+        },
+        "source_file": "phi-carrier/speech.wav"
+      },
+      "bank_token": "phi-187975886dffeb45",
+      "raw_pcm_sha256": "8a4f82b9816e218a94379827c32f31d88cfaa1914f03fb40c6891b313f7aab97",
+      "crop_start_sample": 0,
+      "crop_end_sample": 8520
+    },
+    {
+      "term_id": "phi",
+      "label": "二",
+      "phonemes": "er4",
+      "start_sample": 91403,
+      "end_sample": 101003,
+      "inserted_silence_samples": 0,
+      "text": "二。",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "events": [
+        {
+          "type": "WordBoundary",
+          "offset": 1043330,
+          "duration": 4483750,
+          "text": "二",
+          "start_s": 0.104333,
+          "end_s": 0.552708
+        }
+      ],
+      "rate": "-8%",
+      "bank_token": "two",
+      "raw_pcm_sha256": "ad8bbd3ae3bfbf39093fad201646ade083c9ebe3af698e1a09881a2e1342e4e4",
+      "crop_start_sample": 4680,
+      "crop_end_sample": 14280
+    }
+  ],
+  "events_sha256": "287c7f30740718afda85e8fea9f7f14e2a92d2d04cc04dddc2a74406418be48e"
+}
